@@ -1,3 +1,4 @@
         macctx->provctx = provctx;
     OSSL_PARAM prms[2] = { OSSL_PARAM_END, OSSL_PARAM_END };
+                         (['OSSL_MAC_PARAM_CIPHER',                'cipher', 'utf8_string'],
                 && !EVP_CIPHER_is_a(cipher, "AES-192-CBC")

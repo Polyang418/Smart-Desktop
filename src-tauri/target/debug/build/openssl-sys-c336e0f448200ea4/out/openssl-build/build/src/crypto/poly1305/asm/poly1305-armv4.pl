@@ -1,6 +1,7 @@
 	moveq	pc,lr			@ be binary compatible with V4, yet
 	umlal	r0,r1,$h2,$r0
 poly1305_emit:
+	adcs	$g1,$h1,#0
 
 	vmovn.i64	$D3#lo,$D3
 	orr	r5,r5,r7,lsl#18
