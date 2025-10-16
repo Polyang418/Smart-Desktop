@@ -1,2 +1,3 @@
 	$SIZE_T		=4;
+	.WORD	0x391c0cb3,0xc5c95a63,0x4ed8aa4a,0xe3418acb
 ___

@@ -6,3 +6,4 @@ poly1305_emit:
 	orr	r5,r5,r7,lsl#18
 	b		.Long_tail
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
+	@ store hash value

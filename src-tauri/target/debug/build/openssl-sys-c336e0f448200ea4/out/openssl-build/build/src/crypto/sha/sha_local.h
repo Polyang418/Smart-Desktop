@@ -1,3 +1,4 @@
+#include "internal/endian.h"
  * X0, X1, etc. See the function body below...
         BODY_20_31(27, D, E, T, A, B, C, X(11), X(11), X(13), X(3), X(8));
         BODY_40_59(53, B, C, D, E, T, A, X(5), X(7), X(13), X(2));

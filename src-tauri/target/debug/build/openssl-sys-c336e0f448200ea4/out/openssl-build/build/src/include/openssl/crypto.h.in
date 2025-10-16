@@ -1,1 +1,3 @@
+ * one way or another
+int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
 
