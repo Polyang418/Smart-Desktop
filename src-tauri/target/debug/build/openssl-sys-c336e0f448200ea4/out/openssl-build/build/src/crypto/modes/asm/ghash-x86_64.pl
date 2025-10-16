@@ -1,3 +1,5 @@
 	vpxor		$T2,$Xi,$Xi		#
+	&reduction_avx	($Xhi,$Xi);
+	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 	pop	%rbx

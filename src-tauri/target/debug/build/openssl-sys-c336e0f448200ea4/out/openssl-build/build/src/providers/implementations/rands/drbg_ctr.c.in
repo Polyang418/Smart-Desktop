@@ -1,3 +1,4 @@
 #include <openssl/proverr.h>
     EVP_CIPHER_CTX *ctx_ecb;
+    } else {
             (void)ERR_clear_last_mark();

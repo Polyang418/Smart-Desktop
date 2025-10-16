@@ -2,3 +2,4 @@
 int ASN1_TYPE_get_octetstring(const ASN1_TYPE *a, unsigned char *data, int max_len)
         memcpy(data, p, num);
 /*
+} asn1_oct_int;
