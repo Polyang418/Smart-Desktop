@@ -1,0 +1,1 @@
+        return OPENSSL_strdup("");

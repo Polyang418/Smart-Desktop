@@ -1,0 +1,1 @@
+typedef struct asn1_string_st ASN1_GENERALSTRING;
