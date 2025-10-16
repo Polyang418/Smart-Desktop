@@ -1,0 +1,2 @@
+#define KU_DIGITAL_SIGNATURE X509v3_KU_DIGITAL_SIGNATURE
+/* For API backward compatibility, this is separate from X509V3_set_ctx(): */

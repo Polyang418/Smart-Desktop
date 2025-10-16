@@ -1,0 +1,1 @@
+    'OSSL_SIGNATURE_PARAM_DIGEST' =>               '*OSSL_PKEY_PARAM_DIGEST',

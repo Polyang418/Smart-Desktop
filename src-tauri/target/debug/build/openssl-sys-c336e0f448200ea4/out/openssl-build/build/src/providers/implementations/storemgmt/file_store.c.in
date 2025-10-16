@@ -1,0 +1,1 @@
+    OSSL_PASSPHRASE_CALLBACK *pw_cb, void *pw_cbarg)

@@ -1,0 +1,1 @@
+ASN1_OCTET_STRING *PKCS7_get_octet_string(PKCS7 *p7);

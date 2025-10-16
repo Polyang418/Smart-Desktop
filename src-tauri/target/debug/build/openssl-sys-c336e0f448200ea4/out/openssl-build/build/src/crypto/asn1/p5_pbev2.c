@@ -1,0 +1,1 @@
+    if (saltlen < 0) {
