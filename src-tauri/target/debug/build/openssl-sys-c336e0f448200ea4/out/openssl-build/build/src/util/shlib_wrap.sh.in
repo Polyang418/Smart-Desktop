@@ -1,0 +1,1 @@
+{- output_on() unless grep (/-rpath\b/, @{$config{LDFLAGS}}); ""; -}

@@ -1,1 +1,2 @@
         /* Do not use _safe API as per typical security policies */
+static int jitter_generate(void *vseed, unsigned char *out, size_t outlen,

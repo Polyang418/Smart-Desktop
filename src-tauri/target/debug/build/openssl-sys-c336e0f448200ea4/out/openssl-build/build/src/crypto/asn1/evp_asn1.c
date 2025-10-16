@@ -1,1 +1,2 @@
+        memcpy(data, p, num);
 /*

@@ -1,0 +1,1 @@
+#define MLX_HAVE_PUBKEY 1
