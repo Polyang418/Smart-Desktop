@@ -1,1 +1,2 @@
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)
+    void *u);
