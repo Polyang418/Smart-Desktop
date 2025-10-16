@@ -1,0 +1,1 @@
+        goto long_compat;

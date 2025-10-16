@@ -1,0 +1,2 @@
+ */
+#define EC_FLAG_CHECK_NAMED_GROUP_NIST 0x4000

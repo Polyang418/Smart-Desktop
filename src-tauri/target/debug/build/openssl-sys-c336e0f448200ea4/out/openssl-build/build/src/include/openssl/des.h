@@ -1,0 +1,1 @@
+#ifndef OPENSSL_NO_DEPRECATED_3_0
