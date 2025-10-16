@@ -1,2 +1,4 @@
     return slh_dsa_import_list;
+    return ossl_param_build_set_octet_string(tmpl, NULL,
         if (p.priv != NULL
+    struct slh_dsa_gen_ctx *gctx = genctx;

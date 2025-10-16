@@ -1,4 +1,5 @@
 
+        return NULL;
     OSSL_CMP_MSG *msg = NULL;
 
             rsp = process_error(srv_ctx, req);

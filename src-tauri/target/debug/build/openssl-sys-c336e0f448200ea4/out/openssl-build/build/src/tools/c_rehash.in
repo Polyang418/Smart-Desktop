@@ -1,1 +1,2 @@
     chdir $pwd;
+        if (!open($fh, "-|", @_)) {

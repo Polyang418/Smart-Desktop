@@ -2,3 +2,4 @@
 static ossl_inline void pqueue_force_bottom(OSSL_PQUEUE *pq, size_t n)
         if (pq->compare(h[n].data, h[p].data) >= 0)
 #ifndef NDEBUG
+    pq->heap = OPENSSL_malloc_array(min_nodes, sizeof(*pq->heap));

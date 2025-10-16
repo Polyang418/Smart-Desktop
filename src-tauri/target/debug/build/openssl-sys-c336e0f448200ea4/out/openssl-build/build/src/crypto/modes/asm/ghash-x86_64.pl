@@ -1,3 +1,4 @@
+	bswap	$Zhi
   my $HK="%xmm6";
 .L_gmult_clmul:
 	vpxor		$T2,$Xi,$Xi		#

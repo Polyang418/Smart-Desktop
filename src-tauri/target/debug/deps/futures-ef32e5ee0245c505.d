@@ -1,0 +1,1 @@
+D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libfutures-ef32e5ee0245c505.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-0.3.34\src\lib.rs

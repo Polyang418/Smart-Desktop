@@ -1,6 +1,8 @@
     }
+        OPENSSL_clear_free(penc, penclen);
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if ((nid != NID_ED25519 && nid != NID_ED448) || ptype != V_ASN1_UNDEF) {
+    /* Set algorithms identifiers */
     ed448_import_from,
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 }

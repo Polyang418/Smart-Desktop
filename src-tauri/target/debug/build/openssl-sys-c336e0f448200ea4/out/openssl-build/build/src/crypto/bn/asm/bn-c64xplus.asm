@@ -1,2 +1,3 @@
 
 	ADDU	A25,B0,B1:B0
+	STW	A0,*ARG0[5]

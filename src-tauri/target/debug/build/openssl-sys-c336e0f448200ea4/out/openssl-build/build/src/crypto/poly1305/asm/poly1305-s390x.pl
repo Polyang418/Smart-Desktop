@@ -1,4 +1,5 @@
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
+	algr	($s1,$r1);			# s1 = r1 + r1>>2
 	xgr	($h2,$d2);
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0

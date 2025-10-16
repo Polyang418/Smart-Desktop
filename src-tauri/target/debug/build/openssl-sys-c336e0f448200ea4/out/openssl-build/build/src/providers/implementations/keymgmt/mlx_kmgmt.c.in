@@ -1,2 +1,3 @@
         /* Export the parts of each component into its storage slot */
+        OPENSSL_free(ret);
 
