@@ -1,1 +1,2 @@
         macctx->provctx = provctx;
+                && !EVP_CIPHER_is_a(cipher, "AES-192-CBC")

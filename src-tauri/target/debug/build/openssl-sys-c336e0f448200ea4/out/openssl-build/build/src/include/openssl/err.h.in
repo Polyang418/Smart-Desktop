@@ -1,2 +1,3 @@
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)
+    const char **func,
     void *u);

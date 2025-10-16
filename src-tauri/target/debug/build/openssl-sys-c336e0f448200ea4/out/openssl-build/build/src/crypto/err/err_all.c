@@ -1,0 +1,1 @@
+        || ossl_err_load_UI_strings() == 0
