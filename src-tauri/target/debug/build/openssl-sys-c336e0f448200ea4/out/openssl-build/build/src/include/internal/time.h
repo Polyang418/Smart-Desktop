@@ -1,0 +1,1 @@
+#define OSSL_TIME_NS (OSSL_TIME_US / 1000)
