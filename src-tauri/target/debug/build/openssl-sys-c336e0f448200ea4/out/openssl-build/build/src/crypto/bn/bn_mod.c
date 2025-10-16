@@ -1,0 +1,1 @@
+        ta = ap[ai] & mask;

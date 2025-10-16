@@ -1,0 +1,1 @@
+typedef struct quic_reactor_wait_ctx_st QUIC_REACTOR_WAIT_CTX;
