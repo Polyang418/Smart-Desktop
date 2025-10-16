@@ -1,0 +1,1 @@
+# env-dep:CARGO_PKG_VERSION_MAJOR=6

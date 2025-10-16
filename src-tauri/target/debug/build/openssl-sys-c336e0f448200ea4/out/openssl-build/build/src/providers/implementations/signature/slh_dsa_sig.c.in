@@ -1,1 +1,2 @@
     const uint8_t *tbs, size_t tbslen)
+            (void (*)(void))slh_dsa_digest_signverify_init },                           \

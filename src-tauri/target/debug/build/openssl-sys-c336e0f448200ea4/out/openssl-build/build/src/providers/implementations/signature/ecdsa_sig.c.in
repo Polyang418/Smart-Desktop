@@ -1,1 +1,2 @@
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
+{

@@ -1,1 +1,3 @@
+	vpsrlvq		5*32-96(%r9),$A11,@T[1]
+	vpor		@T[7],@T[1],@T[1]	# $A11 -> future $A01
 	vpor		@T[8],@T[2],@T[2]	# $A01 -> future $A20

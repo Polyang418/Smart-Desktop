@@ -1,0 +1,1 @@
+#define OSSL_TLS_GROUP_ID_sect163k1 0x0001

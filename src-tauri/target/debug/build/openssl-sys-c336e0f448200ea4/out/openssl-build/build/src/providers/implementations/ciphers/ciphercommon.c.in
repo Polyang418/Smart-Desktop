@@ -1,1 +1,3 @@
+    }
         return 0;
+int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,

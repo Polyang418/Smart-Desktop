@@ -1,0 +1,1 @@
+            (void)ERR_clear_last_mark();

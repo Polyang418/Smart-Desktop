@@ -1,0 +1,2 @@
+  $BNDEF_aarch64=OPENSSL_BN_ASM_MONT
+GENERATE[x86-gf2m.S]=asm/x86-gf2m.pl

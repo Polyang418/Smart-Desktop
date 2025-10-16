@@ -1,1 +1,2 @@
+ * Hashtable key rules
  */
