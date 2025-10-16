@@ -1,0 +1,1 @@
+        || tag != ID_SEQUENCE

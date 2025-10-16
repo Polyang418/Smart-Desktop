@@ -1,2 +1,3 @@
+use OpenSSL::paramnames qw(produce_param_decoder);
 #include <openssl/core.h>
         ctx->provctx = provctx;

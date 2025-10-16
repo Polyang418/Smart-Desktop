@@ -1,0 +1,1 @@
+For a given `static ref NAME: TYPE = EXPR;`, the macro generates a unique type that

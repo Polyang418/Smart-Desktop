@@ -1,2 +1,3 @@
 
     ret = X509V3_EXT_nconf(ctmp, ctx, name, value);
+    X509V3_CTX *ctx, int ext_nid, const char *value)

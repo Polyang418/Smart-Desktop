@@ -1,0 +1,1 @@
+windows_targets::link!("kernel32.dll" "system" fn SetLastError(code: u32));

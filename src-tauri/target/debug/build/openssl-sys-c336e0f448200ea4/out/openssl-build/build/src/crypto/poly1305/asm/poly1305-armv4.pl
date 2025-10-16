@@ -1,4 +1,8 @@
 	moveq	pc,lr			@ be binary compatible with V4, yet
 	umlal	r0,r1,$h2,$r0
+poly1305_emit:
+
+	vmovn.i64	$D3#lo,$D3
+	orr	r5,r5,r7,lsl#18
 	b		.Long_tail
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
