@@ -1,3 +1,5 @@
+            for (;;) {
+    int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;
     }
         rr[1] = bn_mul_add_words(&(r[1]), a, na, b[1]);

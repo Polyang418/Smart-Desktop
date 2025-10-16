@@ -1,0 +1,1 @@
+#endif /* HWAES_CAPABLE */

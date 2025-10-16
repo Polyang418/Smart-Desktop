@@ -1,1 +1,2 @@
 #define S390X_ECDSA_SIGN_P256 9
+#define S390X_KMA_LPC 0x100

@@ -1,5 +1,6 @@
 #endif
     const BIGNUM *order, const BIGNUM *cofactor);
+
  *  \param  ctx  BN_CTX object (optional)
  *  \param  ctx    BN_CTX object (optional)
  */

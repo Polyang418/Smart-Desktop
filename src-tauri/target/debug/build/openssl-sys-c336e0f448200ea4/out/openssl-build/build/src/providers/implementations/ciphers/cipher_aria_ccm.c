@@ -1,0 +1,1 @@
+/* Dispatch functions for ARIA CCM mode */
