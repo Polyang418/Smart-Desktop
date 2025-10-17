@@ -1,1 +1,2 @@
+cargo:rustc-check-cfg=cfg(cfg_macro_not_allowed)
 cargo:rustc-cfg=host_os="windows"

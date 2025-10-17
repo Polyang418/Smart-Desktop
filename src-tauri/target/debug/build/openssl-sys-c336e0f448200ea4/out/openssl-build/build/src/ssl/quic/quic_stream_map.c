@@ -7,3 +7,4 @@
     case QUIC_SSTREAM_STATE_DATA_SENT:
 
         /* Wrong state - caller error. */
+        return NULL;

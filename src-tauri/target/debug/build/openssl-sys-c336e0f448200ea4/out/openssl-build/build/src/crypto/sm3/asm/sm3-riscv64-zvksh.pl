@@ -1,1 +1,2 @@
+    @{[vle32_v $V8, $INPUT]} # v8 := {w15, ..., w8}
     # Prepare a register with {w67, w66, w65, w64, w63, w62, w61, w60}

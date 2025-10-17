@@ -4,3 +4,4 @@
      * Internal API, so should not fail - but we do negative testing of this
     int ret;
 }
+    pkt->subs->flags |= WPACKET_FLAGS_QUIC_VLINT;

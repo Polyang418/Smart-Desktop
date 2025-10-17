@@ -1,3 +1,4 @@
 # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
 
+    return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
 

@@ -1,3 +1,4 @@
+/*
 static OSSL_FUNC_mac_final_fn hmac_final;
         return NULL;
     }

@@ -1,3 +1,4 @@
+    const DES_key_schedule *ks, unsigned char iv[8]);
         int num = EVP_CIPHER_CTX_get_num(ctx);
     return 1;
     if (SPARC_DES_CAPABLE) {

@@ -3,4 +3,5 @@
     if (cctx->ssl != NULL) {
     }
 typedef struct {
+            return ctrl_switch_option(cctx, runcmd);
         cctx->poptions = NULL;

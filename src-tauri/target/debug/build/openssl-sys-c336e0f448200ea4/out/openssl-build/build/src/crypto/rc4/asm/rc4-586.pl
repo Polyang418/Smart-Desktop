@@ -1,4 +1,5 @@
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
+	&add	(&LB($yy),&LB($tx));
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }
 	&jnc	(&label("c1stloop"));
 &asciz	("rc4(4x,int)");

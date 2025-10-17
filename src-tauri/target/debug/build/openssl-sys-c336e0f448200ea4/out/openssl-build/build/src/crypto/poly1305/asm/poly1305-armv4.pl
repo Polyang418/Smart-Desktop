@@ -1,4 +1,5 @@
 	moveq	pc,lr			@ be binary compatible with V4, yet
+	orr	r2,r1,r2,lsl#16
 	umlal	r0,r1,$h2,$r0
 poly1305_emit:
 	adcs	$g1,$h1,#0

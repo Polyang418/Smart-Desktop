@@ -1,1 +1,2 @@
+    KDF_HMAC_DRBG *ctx;
     if (p.ent != NULL) {

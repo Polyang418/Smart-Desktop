@@ -15,5 +15,6 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
         0x66,
     hashctx = EVP_MD_CTX_new();
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
+    } param;
     if (siglen != ED25519_SIGSIZE)
         && OPENSSL_s390xcap_P.kdsa[0]

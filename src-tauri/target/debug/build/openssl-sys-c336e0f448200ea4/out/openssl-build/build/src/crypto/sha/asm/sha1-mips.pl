@@ -1,2 +1,3 @@
+# this file except in compliance with the License.  You can obtain a copy
 	srl	$t1,$a,27
 .globl	sha1_block_data_order
