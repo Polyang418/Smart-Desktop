@@ -2,6 +2,7 @@
 	umlal	r0,r1,$h2,$r0
 poly1305_emit:
 	adcs	$g1,$h1,#0
+	rev	$h3,$h3
 
 	vmovn.i64	$D3#lo,$D3
 

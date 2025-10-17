@@ -10,4 +10,5 @@
 /** Decodes a private key from a memory buffer.
  *  it is actually specified in ANSI X9.63.
  *  \param  dgstlen  length of the hash value
+        EC_KEY *eckey));
         EC_KEY *eckey),
