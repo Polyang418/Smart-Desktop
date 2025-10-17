@@ -1,5 +1,6 @@
      * is not valid.
     ctx->verify_message = 1;
+    unsigned char digest[EVP_MAX_MD_SIZE];
         (void (*)(void))ecdsa_gettable_ctx_md_params },
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
 {

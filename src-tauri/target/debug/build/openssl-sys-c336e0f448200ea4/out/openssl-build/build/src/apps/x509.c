@@ -8,6 +8,7 @@
             goto err;
             goto err;
             else
+        } else if (i == ext) {
     EVP_PKEY_free(pubkey);
 {
         if (*q != ',' && *q != '\0') {

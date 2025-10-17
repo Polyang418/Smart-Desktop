@@ -1,2 +1,3 @@
  * an object abstraction, leaving it to the callback to figure out what it
     BIO_free(in);
+    /* any2obj_decode_final() frees |mem| for us */

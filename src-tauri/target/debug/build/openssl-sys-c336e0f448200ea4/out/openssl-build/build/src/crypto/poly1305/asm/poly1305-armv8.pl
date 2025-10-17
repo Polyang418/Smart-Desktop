@@ -1,3 +1,4 @@
+	tst	w17,#ARMV7_NEON
 	stp	$h0,$h1,[$mac]		// write result
 
 	umlal	$ACC3,$IN23_2,${R1}[2]

@@ -1,0 +1,1 @@
+#define SM4_KEY_SCHEDULE 32

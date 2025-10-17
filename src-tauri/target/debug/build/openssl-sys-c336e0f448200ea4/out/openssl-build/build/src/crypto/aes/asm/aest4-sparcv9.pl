@@ -4,5 +4,6 @@
 2:	alignaddrl	$out, %g0, $out
     $code.=<<___;
 _aes128_decrypt_2x:
+	aes_eround01	%f16, %f0, %f2, %f8
 .align	32
 .type	_aes192_decrypt_1x,#function

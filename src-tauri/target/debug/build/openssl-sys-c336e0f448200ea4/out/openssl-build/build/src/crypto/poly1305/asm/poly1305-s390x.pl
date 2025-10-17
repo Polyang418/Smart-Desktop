@@ -1,3 +1,4 @@
+# On side note, z13 enables vector base 2^26 implementation...
 
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2

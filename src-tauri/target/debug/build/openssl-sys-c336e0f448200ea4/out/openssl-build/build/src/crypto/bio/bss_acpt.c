@@ -3,4 +3,5 @@
 
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
+        break;
     if (BIO_set_accept_name(ret, str) > 0)

@@ -1,2 +1,3 @@
+# For reference gcc-5.x-generated KECCAK_2X code takes 89 cycles per
 	 &psrlq	(@T[0],63);
 

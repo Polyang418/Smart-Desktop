@@ -1,1 +1,2 @@
 ARFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CXXSTDLIB_x86_64-pc-windows-msvc
