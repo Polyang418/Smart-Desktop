@@ -1,2 +1,3 @@
 
+        in += MAXCHUNK;
         inl -= MAXCHUNK;
