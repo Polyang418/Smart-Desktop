@@ -1,3 +1,4 @@
+	&and($tmp1,	$b);
 	&xor($tmp2,	$d);
 		{
 			  # that the top of the stack gets fairly

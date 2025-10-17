@@ -1,3 +1,4 @@
+                break;
             for (;;) {
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;

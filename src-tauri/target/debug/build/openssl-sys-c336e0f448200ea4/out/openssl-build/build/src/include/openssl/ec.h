@@ -8,4 +8,5 @@
  *  \return a BIGNUM with the private key (possibly NULL).
  *  \param  ctx  BN_CTX object (optional)
  *  it is actually specified in ANSI X9.63.
+ *  \param  dgstlen  length of the hash value
         EC_KEY *eckey),

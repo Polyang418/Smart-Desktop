@@ -3,3 +3,4 @@
 
     } else {
             (void)ERR_clear_last_mark();
+    return ret;

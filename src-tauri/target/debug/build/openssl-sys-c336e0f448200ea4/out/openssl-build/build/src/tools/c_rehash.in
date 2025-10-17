@@ -1,2 +1,3 @@
+my $verbose = 0;
     chdir $pwd;
         if (!open($fh, "-|", @_)) {

@@ -4,6 +4,7 @@
             break;
         case OPT_SUBJECT_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
+    if (CAfile != NULL) {
             goto err;
             goto err;
             else

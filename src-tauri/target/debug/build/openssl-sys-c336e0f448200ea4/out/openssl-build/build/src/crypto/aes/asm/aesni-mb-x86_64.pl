@@ -1,4 +1,5 @@
 if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
+	# stack layout
 	aesenc		$rndkey,@out[1]
 	dec	$num
 .cfi_def_cfa_register	%rsp

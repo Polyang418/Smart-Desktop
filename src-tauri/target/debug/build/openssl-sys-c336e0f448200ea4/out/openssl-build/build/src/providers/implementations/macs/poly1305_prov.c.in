@@ -1,2 +1,3 @@
+static OSSL_FUNC_mac_freectx_fn poly1305_free;
         return 1;
 {

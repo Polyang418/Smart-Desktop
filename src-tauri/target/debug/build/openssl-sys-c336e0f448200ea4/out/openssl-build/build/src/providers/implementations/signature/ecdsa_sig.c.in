@@ -1,4 +1,5 @@
      * is not valid.
+    ctx->verify_message = 1;
         (void (*)(void))ecdsa_gettable_ctx_md_params },
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
 {

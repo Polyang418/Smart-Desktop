@@ -1,1 +1,2 @@
+#define BLAKE2S_BLOCKBYTES 64
     BLAKE2B_PARAM params;
