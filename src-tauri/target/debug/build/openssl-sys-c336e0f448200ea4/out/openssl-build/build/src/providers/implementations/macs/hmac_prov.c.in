@@ -2,3 +2,4 @@ static OSSL_FUNC_mac_final_fn hmac_final;
         return NULL;
     }
 
+    struct hmac_set_ctx_params_st p;

@@ -1,0 +1,1 @@
+# define DSO_EXTENSION "{- platform->dsoext() -}"

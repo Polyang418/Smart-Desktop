@@ -1,4 +1,5 @@
 	addq	$alo,$hi0,$lo0
+	cmpult	$lo1,$hi1,v0
 	mulq	$hi1,$m1,$lo1
 	s8addq	$j,$ap,$aj
 	addq	$nhi,v0,$hi1

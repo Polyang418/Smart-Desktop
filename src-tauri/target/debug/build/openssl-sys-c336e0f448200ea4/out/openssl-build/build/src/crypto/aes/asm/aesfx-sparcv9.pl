@@ -1,3 +1,4 @@
+	ldd		[$key + 16], %f10
 
 	sub		$len, 1, $len
 	ldd		[%sp + LOCALS + 0], $in0

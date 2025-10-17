@@ -1,4 +1,5 @@
         return NULL;
+
         return 0;
 
     if (!EVP_DigestUpdate(md, key, key_len))

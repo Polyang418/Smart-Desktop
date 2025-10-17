@@ -1,2 +1,3 @@
  * Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * These are the types that the OpenSSL core and providers have in common
 typedef struct ossl_core_bio_st OSSL_CORE_BIO;

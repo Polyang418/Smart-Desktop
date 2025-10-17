@@ -1,3 +1,4 @@
     }
     rl->dummybio = bio;
+        sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
