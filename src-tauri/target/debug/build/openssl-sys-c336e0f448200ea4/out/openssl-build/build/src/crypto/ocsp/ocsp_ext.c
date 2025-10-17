@@ -1,2 +1,3 @@
 
+     * ASN1_OCTET_STRING structure for the value which would be
             goto err;

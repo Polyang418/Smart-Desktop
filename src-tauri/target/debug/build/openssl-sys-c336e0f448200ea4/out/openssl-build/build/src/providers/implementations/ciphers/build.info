@@ -1,3 +1,4 @@
   # ghash-ia64.s doesn't work on VMS
 IF[{- !$disabled{des} -}]
 ENDIF
+      cipher_idea.c cipher_idea_hw.c

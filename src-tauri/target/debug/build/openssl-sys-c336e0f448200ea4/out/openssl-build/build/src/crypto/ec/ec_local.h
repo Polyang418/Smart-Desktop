@@ -1,5 +1,8 @@
                           * ASN1) */
     EC_POINT *pub_key;
     BN_CTX *);
+int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
     EC_POINT *r, EC_POINT *s,
     const BIGNUM *scalars[], BN_CTX *ctx);
+    const EC_POINT *point,
+#define EC_KEY_METHOD_DYNAMIC 1

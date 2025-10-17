@@ -1,2 +1,3 @@
                        HASH => \%gendata,
         }
+Print the config attributes for this config target.

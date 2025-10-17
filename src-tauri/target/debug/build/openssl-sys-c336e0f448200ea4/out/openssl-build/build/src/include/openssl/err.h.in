@@ -1,5 +1,6 @@
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)
+#define ERR_R_PKCS12_LIB (ERR_LIB_PKCS12 /* 35 */ | ERR_RFLAG_COMMON)
         ERR_set_debug(OPENSSL_FILE, OPENSSL_LINE, OPENSSL_FUNC), \
     const char **func,
     void *u);

@@ -1,6 +1,7 @@
 	bswap	$Zhi
   my $HK="%xmm6";
 .L_gmult_clmul:
+
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
