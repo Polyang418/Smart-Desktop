@@ -4,3 +4,4 @@
     BIO_clear_retry_flags(b);
             if (ret <= 0) {
                 BIO_copy_next_retry(b);
+            obs = ibs;

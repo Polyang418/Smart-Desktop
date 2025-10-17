@@ -1,1 +1,2 @@
+static OSSL_FUNC_kdf_freectx_fn kdf_pbkdf1_free;
     { OSSL_FUNC_KDF_DERIVE, (void (*)(void))kdf_pbkdf1_derive },

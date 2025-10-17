@@ -1,1 +1,2 @@
 
+    char *nm = NULL;

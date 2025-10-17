@@ -2,6 +2,7 @@
 
 
     addi $LEN, $LEN, -16
+    li $T0, 10
 
 $code .= <<___;
 .globl rv64i_zvkned_encrypt

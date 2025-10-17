@@ -1,1 +1,2 @@
                         window.
+int UI_method_set_ex_data(UI_METHOD *method, int idx, void *data);

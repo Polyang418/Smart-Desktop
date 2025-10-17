@@ -1,3 +1,4 @@
+}
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,
     }

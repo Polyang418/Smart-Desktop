@@ -4,6 +4,7 @@ poly1305_emit:
 	adcs	$g1,$h1,#0
 
 	vmovn.i64	$D3#lo,$D3
+
 	orr	r5,r5,r7,lsl#18
 	b		.Long_tail
 	vmlal.u32	$D4,$H3#lo,${R1}[0]

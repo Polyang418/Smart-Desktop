@@ -1,2 +1,4 @@
      * OSSL_FUNC_digest_newctx()
+     */
+    OSSL_FUNC_signature_query_key_types_fn *query_key_types;
     OSSL_FUNC_kem_dupctx_fn *dupctx;

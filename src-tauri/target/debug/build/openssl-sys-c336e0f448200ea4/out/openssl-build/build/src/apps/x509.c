@@ -6,6 +6,7 @@
             WARN_NO_CA("-CAcreateserial");
             goto err;
             goto err;
+            else
     EVP_PKEY_free(pubkey);
 {
         if (*q != ',' && *q != '\0') {
