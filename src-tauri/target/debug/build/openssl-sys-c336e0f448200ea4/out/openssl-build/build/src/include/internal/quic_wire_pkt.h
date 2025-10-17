@@ -1,4 +1,6 @@
+    /*
     QUIC_CONN_ID dst_conn_id;
 } QUIC_PKT_HDR;
+ * known contextually, and should be passed as short_conn_id_len. If
  * ossl_quic_wire_encode_pkt_hdr() will succeed.
  *

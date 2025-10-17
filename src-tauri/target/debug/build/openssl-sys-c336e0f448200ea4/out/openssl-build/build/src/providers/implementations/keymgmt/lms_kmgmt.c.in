@@ -1,1 +1,2 @@
     struct lms_import_st p;
+        return 1; /* nothing to validate */

@@ -1,0 +1,1 @@
+GENERATE[sm4-x86_64.S]=asm/sm4-x86_64.pl

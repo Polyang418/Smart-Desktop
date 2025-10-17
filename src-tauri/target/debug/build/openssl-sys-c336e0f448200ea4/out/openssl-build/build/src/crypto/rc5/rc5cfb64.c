@@ -1,0 +1,1 @@
+                iv = (unsigned char *)ivec;

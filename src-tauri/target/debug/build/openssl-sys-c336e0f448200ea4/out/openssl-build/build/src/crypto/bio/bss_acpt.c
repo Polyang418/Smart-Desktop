@@ -1,3 +1,6 @@
                           * at least the "else" part will always be
                     b->num = (int)INVALID_SOCKET;
+
+            data->accepted_mode |= BIO_SOCK_NONBLOCK;
+        else
     if (BIO_set_accept_name(ret, str) > 0)

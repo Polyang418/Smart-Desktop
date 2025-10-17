@@ -1,5 +1,6 @@
 /* clang-format on */
 {- produce_param_decoder('cipher_generic_set_ctx_params',
+    return 1;
     }
 {
             return 0;

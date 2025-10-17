@@ -1,4 +1,5 @@
 
+||	ADDKPC	__decrypt,B0
 	.if	__TI_EABI__
 	LDW	*${KPA}[0],A16
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16

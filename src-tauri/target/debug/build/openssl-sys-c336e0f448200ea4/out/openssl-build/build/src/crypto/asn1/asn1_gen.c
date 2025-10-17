@@ -4,4 +4,5 @@
 
         ASN1_GEN_STR("GENSTR", V_ASN1_GENERALSTRING),
         /* Special cases */
+    int no_unused = 1;
         }
