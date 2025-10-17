@@ -2,3 +2,4 @@
     if (ui->strings == NULL) {
     int ret = -1;
     }
+    return uis->type;

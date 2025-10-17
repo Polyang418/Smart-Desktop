@@ -1,0 +1,1 @@
+#define DSA_R_BAD_Q_VALUE 102

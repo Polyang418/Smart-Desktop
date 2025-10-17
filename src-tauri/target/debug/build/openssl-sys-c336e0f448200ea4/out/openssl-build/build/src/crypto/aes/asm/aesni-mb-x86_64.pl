@@ -1,4 +1,5 @@
 if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	aesenc		$rndkey,@out[1]
 	dec	$num
+	vaesenc		$rndkey1,@out[4],@out[4]
 	# +64	distances between inputs and outputs

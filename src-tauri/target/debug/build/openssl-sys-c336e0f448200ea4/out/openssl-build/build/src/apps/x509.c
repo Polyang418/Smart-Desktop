@@ -1,4 +1,6 @@
     OPT_OCSP_URI,
+    OPT_MODULUS,
+        case OPT_NOT_BEFORE:
             break;
         case OPT_SUBJECT_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
@@ -6,4 +8,5 @@
             goto err;
     EVP_PKEY_free(pubkey);
 {
+        if (*q != ',' && *q != '\0') {
         ret = 1;

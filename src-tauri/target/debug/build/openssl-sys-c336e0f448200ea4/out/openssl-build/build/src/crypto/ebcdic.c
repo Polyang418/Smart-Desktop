@@ -2,3 +2,4 @@
     /*
 /* The ascii-to-ebcdic table: */
     0xcc, 0x60, 0x3a, 0x23, 0x40, 0x27, 0x3d, 0x22, /* .........`:#@'=" */
+ * The US-ASCII to EBCDIC (character set IBM-1047) table: This table is

@@ -1,3 +1,4 @@
 
  * Set the timestamp of an SCT (epoch time in milliseconds).
+
  * If |out| points to an allocated string, the TLS-format SCT will be written

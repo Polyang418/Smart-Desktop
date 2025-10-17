@@ -1,2 +1,3 @@
+static void *krb5kdf_new(void *provctx)
     const unsigned char *constant, unsigned int constant_len)
         carry >>= 8;

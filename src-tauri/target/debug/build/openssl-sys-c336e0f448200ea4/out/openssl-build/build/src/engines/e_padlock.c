@@ -1,3 +1,4 @@
+ * doesn't exist elsewhere, but it even can't be compiled on other platforms!
 
         return NULL;
 {

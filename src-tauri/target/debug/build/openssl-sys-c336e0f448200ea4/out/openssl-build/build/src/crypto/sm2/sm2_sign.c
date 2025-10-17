@@ -1,1 +1,2 @@
+        goto done;
     return ret;
