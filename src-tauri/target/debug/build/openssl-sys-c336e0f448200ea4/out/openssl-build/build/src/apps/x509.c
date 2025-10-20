@@ -10,6 +10,7 @@
             else
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);
+        return 1;
 {
         if (*q != ',' && *q != '\0') {
         ret = 1;

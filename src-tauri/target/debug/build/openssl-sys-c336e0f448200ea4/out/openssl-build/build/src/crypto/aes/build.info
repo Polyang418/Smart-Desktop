@@ -1,2 +1,3 @@
+IF[{- !$disabled{asm} -}]
 # separate module and it's dynamically linked with libcrypto.  Otherwise, it
 # added again.

@@ -3,6 +3,7 @@
     unsigned char digest[EVP_MAX_MD_SIZE];
         (void (*)(void))ecdsa_gettable_ctx_md_params },
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
+    static const char *keytypes[] = { "EC", NULL };
 {
 }
         static const char desc[] = "ECDSA-" MD " Verify Message Init";  \

@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+    int certReqId; /* of ir/cr/kur, OSSL_CMP_CERTREQID_NONE for p10cr */
 
         return NULL;
     return msg;

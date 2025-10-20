@@ -4,3 +4,4 @@ static COMP_METHOD zstd_oneshot_method = {
         ossl_comp_zstd_cleanup();
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
+        return 1;

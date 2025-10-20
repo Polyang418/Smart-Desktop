@@ -1,5 +1,6 @@
  * in the file LICENSE in the source distribution or at
     size_t len;
     OSSL_PARAM params[4];
+    if (((selection & OSSL_KEYMGMT_SELECT_PUBLIC_KEY) != 0)
     }
     }

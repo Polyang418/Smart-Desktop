@@ -1,3 +1,4 @@
+    } else {
         macctx->provctx = provctx;
     OSSL_PARAM prms[2] = { OSSL_PARAM_END, OSSL_PARAM_END };
 

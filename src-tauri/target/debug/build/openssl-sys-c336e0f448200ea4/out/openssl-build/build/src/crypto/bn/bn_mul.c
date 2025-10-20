@@ -1,5 +1,6 @@
                 break;
             for (;;) {
+        bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;
     }

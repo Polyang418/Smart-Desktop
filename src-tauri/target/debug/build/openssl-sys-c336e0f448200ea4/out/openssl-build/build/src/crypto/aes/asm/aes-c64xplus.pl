@@ -1,5 +1,6 @@
 
 ||	ADDKPC	__decrypt,B0
+	PACKL4	$Td0[0],$Td2[2],$Td0[0]
 	.if	__TI_EABI__
 	LDW	*${KPA}[0],A16
 	STW	B19,*${KPA}[-1]

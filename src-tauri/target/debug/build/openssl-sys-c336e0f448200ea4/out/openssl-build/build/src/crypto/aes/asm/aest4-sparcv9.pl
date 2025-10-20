@@ -1,4 +1,5 @@
 # AES for SPARC T4.
+# underutilized. It should be noted that T4 out-of-order execution
 #ifndef __ASSEMBLER__
 .align	32
 	sll		%g1, 3, %g1
