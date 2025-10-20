@@ -7,6 +7,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	je	.Lenc8x_tail
 	vaesenc		$rndkey1,@out[4],@out[4]
 	# +64	distances between inputs and outputs
+	vmovdqu	($key),$zero			# 0-round key
 	movaps	-0xb8(%rax),%xmm8
 	mov	16(%rax),%rax		# pull saved stack pointer
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER

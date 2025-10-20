@@ -1,1 +1,2 @@
 
+#define OSSL_SELF_TEST_PHASE_NONE "None"

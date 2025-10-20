@@ -1,0 +1,1 @@
+cargo:rustc-check-cfg=cfg(opt_level, values("s"))

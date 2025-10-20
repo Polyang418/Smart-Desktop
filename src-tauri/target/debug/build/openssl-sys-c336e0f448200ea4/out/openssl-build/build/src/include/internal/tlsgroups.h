@@ -1,1 +1,2 @@
 #define OSSL_TLS_GROUP_ID_sect163k1 0x0001
+#define OSSL_TLS_GROUP_ID_gc512A 0x0026

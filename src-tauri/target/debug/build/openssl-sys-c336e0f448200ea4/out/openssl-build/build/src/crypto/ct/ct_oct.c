@@ -1,2 +1,3 @@
 
+    if (len2 > MAX_SCT_LIST_SIZE)
 
