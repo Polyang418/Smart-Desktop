@@ -2,6 +2,7 @@
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
         if (ctx == NULL) {                                \
         if (ctx == NULL) {                                                       \
+        }                                                                        \
      */
     case OSSL_CMP_OPT_SUBJECTALTNAME_CRITICAL:
         return ctx->setSubjectAltNameCritical;

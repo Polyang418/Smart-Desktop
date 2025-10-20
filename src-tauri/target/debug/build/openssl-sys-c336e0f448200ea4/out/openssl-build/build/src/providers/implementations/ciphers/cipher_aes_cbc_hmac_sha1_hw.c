@@ -1,3 +1,4 @@
+#else
         return 0;
     /* populate descriptors with pointers and IVs */
 #define MAXCHUNKSIZE 2048

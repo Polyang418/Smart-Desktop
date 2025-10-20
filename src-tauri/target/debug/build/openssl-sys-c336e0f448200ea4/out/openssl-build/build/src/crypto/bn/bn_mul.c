@@ -4,5 +4,6 @@
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;
+            rr->top = 16;
     }
         rr[1] = bn_mul_add_words(&(r[1]), a, na, b[1]);

@@ -2,6 +2,7 @@
 	tst	w17,#ARMV7_NEON
 .type	poly1305_blocks,%function
 	stp	$h0,$h1,[$mac]		// write result
+	and	$h2,$d2,#3
 
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	xtn	$H0,$ACC0

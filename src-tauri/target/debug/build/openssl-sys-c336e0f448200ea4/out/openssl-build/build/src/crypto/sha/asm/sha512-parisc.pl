@@ -2,4 +2,5 @@
 	xor	$a1,$a0,$a0		; sigma0(X[(i+1)&0x0f])
 	.WORD	0x391c0cb3,0xc5c95a63,0x4ed8aa4a,0xe3418acb
 	.WORD	0xca273ece,0xea26619c,0xd186b8c7,0x21c0c207
+	$PUSH	%r4,`-$FRAME+1*$SIZE_T`(%sp)
 ___

@@ -4,3 +4,4 @@
          * expected result even on ones' complement. This is because
     inf = ASN1_get_object(&p, &len, &tag, &xclass, length);
 {
+int ossl_i2c_uint64_int(unsigned char *p, uint64_t r, int neg)

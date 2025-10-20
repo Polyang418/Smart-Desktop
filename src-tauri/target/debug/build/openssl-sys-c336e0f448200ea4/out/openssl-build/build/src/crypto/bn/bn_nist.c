@@ -6,6 +6,7 @@
         (BN_ULONG *)_nist_p_256_sqr,
 #if defined(NIST_INT64)
             return 0;
+        store_lo32(&rp[1], acc);
         acc += bp[12 - 12];
         carry += (int)bn_add_words(r_d, r_d, t_d, BN_NIST_384_TOP);
         : t_d;

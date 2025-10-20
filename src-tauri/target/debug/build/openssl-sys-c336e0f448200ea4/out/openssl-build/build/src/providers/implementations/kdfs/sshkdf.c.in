@@ -2,5 +2,6 @@
 
         ERR_raise(ERR_LIB_PROV, PROV_R_MISSING_XCGHASH);
         return 0;
+        const EVP_MD *md = NULL;
 
     if (!EVP_DigestUpdate(md, key, key_len))

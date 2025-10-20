@@ -1,4 +1,6 @@
      * Therefore we can ignore this for now and always return 0. We might
+            QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
+            }
          * For the purposes of the callback we "pretend" to be normal TLS,
     }
      */

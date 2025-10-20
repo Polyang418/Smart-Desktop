@@ -1,3 +1,4 @@
+	mov		%o7, %g1
 	ldd		[$key + 16], %f10
 	fxor		$r0lo, %f2, %f2
 

@@ -1,2 +1,3 @@
 /*
+static int pbkdf2_lower_bound_check_passed(int saltlen, uint64_t iter,
         ERR_raise(ERR_LIB_PROV, PROV_R_MISSING_SALT);

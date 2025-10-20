@@ -1,7 +1,10 @@
 	shr	\$4,$Zlo
 	bswap	$Zhi
+
   my $HK="%xmm6";
 .L_gmult_clmul:
+	movq		%rax,$T3
+	paddd		$T2,$T2			# <<(64+56+1)
 
 ___
 	vpxor		$T2,$Xi,$Xi		#

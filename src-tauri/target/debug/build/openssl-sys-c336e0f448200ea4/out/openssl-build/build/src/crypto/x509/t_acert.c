@@ -4,3 +4,4 @@
         }
 
         const X509_ALGOR *sig_alg;
+err:

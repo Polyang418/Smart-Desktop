@@ -4,6 +4,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	dec	$num
 .cfi_def_cfa_register	%rsp
 	movups		0x30-0x78($key),$rndkey1
+	 vpxor	@inp[2],@out[6],@out[6]
 	je	.Lenc8x_tail
 	vaesenc		$rndkey1,@out[4],@out[4]
 	# +64	distances between inputs and outputs
