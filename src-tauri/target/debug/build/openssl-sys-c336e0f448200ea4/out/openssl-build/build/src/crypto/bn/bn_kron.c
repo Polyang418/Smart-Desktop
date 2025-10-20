@@ -1,2 +1,3 @@
+     * is $(-1)^{(n^2-1)/8}$ (using TeX notation).
     B = BN_CTX_get(ctx);
             ret = -ret;

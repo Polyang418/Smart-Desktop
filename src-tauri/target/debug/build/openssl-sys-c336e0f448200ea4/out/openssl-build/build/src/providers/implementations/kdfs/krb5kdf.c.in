@@ -1,3 +1,4 @@
 static void *krb5kdf_new(void *provctx)
+ * N-fold(K) where blocksize is N, and constant_len is K
     const unsigned char *constant, unsigned int constant_len)
         carry >>= 8;

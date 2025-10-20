@@ -1,4 +1,5 @@
 #
+    @{[vle32_v $V9, $KEYP]}
 
 
     addi $LEN, $LEN, -16
@@ -8,5 +9,6 @@
 $code .= <<___;
 .globl rv64i_zvkned_encrypt
     @{[vse32_v $V1, $OUTP]}
+    @{[vaesem_vs $V1, $V16]}
     @{[vle32_v $V20, $KEYP]}
 

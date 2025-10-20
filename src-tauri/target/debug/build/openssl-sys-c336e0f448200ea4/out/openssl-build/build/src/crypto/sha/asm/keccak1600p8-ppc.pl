@@ -6,3 +6,4 @@ if ($flavour =~ /64/) {
 .Lprocess_block:
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
+	.quad	0x000000000000800a,0

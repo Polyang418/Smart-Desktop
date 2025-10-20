@@ -1,4 +1,6 @@
+    BIO_BUF_MEM *bb;
 
     long ret = 1;
     case BIO_C_SET_BUF_MEM:
     if (bp->flags & BIO_FLAGS_MEM_RDONLY)
+     */

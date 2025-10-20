@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
 
         return NULL;
+    return msg;
     const OSSL_CMP_MSG *req)
     OSSL_CMP_MSG *msg = NULL;
 /*

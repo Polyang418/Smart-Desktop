@@ -4,3 +4,4 @@
 
     if (pssl != NULL)
         /* strip leading '[' and trailing ']' from escaped IPv6 address */
+     * compatible with other HTTP client implementations like wget, curl and git

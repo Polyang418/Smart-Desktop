@@ -1,4 +1,5 @@
   # ghash-ia64.s doesn't work on VMS
+  # appropriate one, and define the appropriate macros
         ciphercommon.c ciphercommon_hw.c ciphercommon_block.c \
 IF[{- !$disabled{des} -}]
 ENDIF

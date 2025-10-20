@@ -1,4 +1,5 @@
     int rv = 0;
+        } else {
             <= 0)
                     bn = pinfo->t;
 

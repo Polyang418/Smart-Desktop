@@ -1,3 +1,4 @@
+	// Load inputs
 .align	5
 
 	csel $s2,$s2,$t2,cs

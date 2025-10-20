@@ -1,4 +1,5 @@
 	$SIGNX	r3,r0
+	addi	r4,r4,1
 	blr
 
 

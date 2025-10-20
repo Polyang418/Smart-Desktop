@@ -1,0 +1,1 @@
+    BIGNUM *ret = NULL, *r0, *r1, *r2;

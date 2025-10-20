@@ -11,6 +11,7 @@
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object
 /** Decodes a private key from a memory buffer.
+ */
  *  it is actually specified in ANSI X9.63.
  *  \param  dgstlen  length of the hash value
     int (*keygen)(EC_KEY *key));

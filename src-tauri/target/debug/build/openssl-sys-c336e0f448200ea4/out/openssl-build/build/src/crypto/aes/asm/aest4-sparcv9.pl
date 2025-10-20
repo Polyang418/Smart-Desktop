@@ -1,3 +1,4 @@
+# AES for SPARC T4.
 #ifndef __ASSEMBLER__
 .align	32
 	sll		%g1, 3, %g1
