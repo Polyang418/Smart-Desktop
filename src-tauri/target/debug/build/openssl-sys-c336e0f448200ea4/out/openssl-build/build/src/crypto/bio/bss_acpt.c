@@ -2,6 +2,7 @@
                           * at least the "else" part will always be
                     b->num = (int)INVALID_SOCKET;
 
+        } else {
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
         break;

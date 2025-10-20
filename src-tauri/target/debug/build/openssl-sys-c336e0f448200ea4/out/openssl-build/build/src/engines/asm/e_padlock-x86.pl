@@ -5,4 +5,5 @@
 	&mov	("eax","ebp");
 
 	&mov	("edx","esp");			# put aside %esp
+	&and	("esp",-16);
 &data_word(0);

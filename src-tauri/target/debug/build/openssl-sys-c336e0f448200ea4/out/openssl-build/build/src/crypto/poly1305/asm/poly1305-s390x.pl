@@ -1,5 +1,6 @@
 # On side note, z13 enables vector base 2^26 implementation...
 
+# static void poly1305_init(void *ctx, const unsigned char key[16])
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
 	xgr	($h2,$d2);
@@ -7,6 +8,7 @@
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0
 
+	vperm	($T4,$T1,$T2,$bswaphi);
 
 	ld	("%f10","$stdframe+2*8($sp)");
 	ld	("%f15","$stdframe+7*8($sp)");

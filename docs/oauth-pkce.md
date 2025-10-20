@@ -1,1 +1,2 @@
 ## baitshook / IdP registration (required)
+  }

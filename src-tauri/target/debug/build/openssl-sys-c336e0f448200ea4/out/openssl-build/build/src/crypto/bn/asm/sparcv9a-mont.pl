@@ -1,4 +1,5 @@
 $code=<<___;
+	bl,a,pn %icc,.Lret
 	or	%o1,%o0,%o0
 	fdtox	$dota,$dota
 	mulx	$n0,%o0,%o0		! (ap[0]*bp[i]+t[0])*n0

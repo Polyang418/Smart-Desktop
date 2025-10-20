@@ -5,4 +5,6 @@
         return 128;
             goto err;
 {
+
         goto err;
+         * soon as possible, so that any processing of this BIGNUM might opt for
