@@ -1,5 +1,6 @@
 	// Load inputs
 .align	5
+	stp $s2,$s3,[x0,#16]
 
 	csel $s2,$s2,$t2,cs
 	// t3=s4+s5+t2

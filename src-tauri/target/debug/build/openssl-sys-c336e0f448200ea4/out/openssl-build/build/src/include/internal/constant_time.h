@@ -1,4 +1,5 @@
 /* Convenience method for uint32_t. */
+static ossl_inline unsigned int constant_time_eq(unsigned int a,
 static ossl_inline unsigned char constant_time_eq_int_8(int a, int b);
 static ossl_inline uint32_t constant_time_select_32(uint32_t mask, uint32_t a,
 }

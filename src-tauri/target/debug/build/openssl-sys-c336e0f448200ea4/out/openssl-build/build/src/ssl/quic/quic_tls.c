@@ -1,6 +1,9 @@
      * Therefore we can ignore this for now and always return 0. We might
+         * For the purposes of the callback we "pretend" to be normal TLS,
     }
+     */
     rl->dummybio = bio;
     if (qtls->args.ossl_quic) {
+            return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,

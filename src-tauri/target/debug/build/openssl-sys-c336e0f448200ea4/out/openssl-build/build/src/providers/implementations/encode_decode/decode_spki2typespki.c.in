@@ -2,3 +2,4 @@
     struct spki2typespki_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
     OPENSSL_free(ctx);
                          )); -}
+    X509_ALGOR *algor = NULL;

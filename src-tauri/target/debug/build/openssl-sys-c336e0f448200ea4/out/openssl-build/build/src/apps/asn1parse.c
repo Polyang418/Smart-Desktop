@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+                goto opthelp;
             break;
                 BIO_printf(bio_err, "Unknown item name %s\n", opt_arg());
 

@@ -5,6 +5,7 @@
 	sll		%g1, 3, %g1
 2:	alignaddrl	$out, %g0, $out
     $code.=<<___;
+	aes_kexpand2	%f4, %f2, %f4
 .align	32
 _aes128_decrypt_2x:
 	aes_eround01	%f16, %f0, %f2, %f8

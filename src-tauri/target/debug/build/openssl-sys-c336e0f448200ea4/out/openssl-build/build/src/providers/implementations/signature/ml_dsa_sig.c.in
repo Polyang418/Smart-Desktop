@@ -1,3 +1,4 @@
+{-
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
      * anything that needs an AlgorithmIdentifier.
 

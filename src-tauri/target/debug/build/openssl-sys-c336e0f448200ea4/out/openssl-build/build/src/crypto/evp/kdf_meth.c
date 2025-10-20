@@ -1,0 +1,1 @@
+            if (kdf->derive != NULL)

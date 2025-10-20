@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
 {
         ASN1_STRING_free(pval);
+static int eckey_priv_encode(PKCS8_PRIV_KEY_INFO *p8, const EVP_PKEY *pkey)
 {
         return 128;
             goto err;

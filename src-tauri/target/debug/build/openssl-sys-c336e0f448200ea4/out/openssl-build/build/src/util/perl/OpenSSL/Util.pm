@@ -1,4 +1,5 @@
 =cut
+sub fixup_cmd_elements {
     my $arg_formatter =
 
                       # produces a string, given $_

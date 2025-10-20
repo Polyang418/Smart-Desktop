@@ -1,3 +1,4 @@
+#include <openssl/rand.h>
     }
         OPENSSL_clear_free(penc, penclen);
 {
@@ -14,6 +15,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 }
             return 1;
+        0x66,
         0x66,
     hashctx = EVP_MD_CTX_new();
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
