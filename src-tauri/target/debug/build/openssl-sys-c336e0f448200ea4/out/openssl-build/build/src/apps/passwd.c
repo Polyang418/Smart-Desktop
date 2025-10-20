@@ -1,5 +1,6 @@
 
  * Apache password algorithm. (Apparently, the Apache password algorithm is
+    md2 = EVP_MD_CTX_new();
         || !EVP_DigestUpdate(md2, passwd, passwd_len)
         goto err;
 #define SALT_LEN_MAX 16

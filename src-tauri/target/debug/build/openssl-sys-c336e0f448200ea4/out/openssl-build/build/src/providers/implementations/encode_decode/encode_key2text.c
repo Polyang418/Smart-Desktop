@@ -1,3 +1,4 @@
+    if (pub_key != NULL
     point_conversion_form_t form;
         type_label = "Private-Key";
         type_label = "Public-Key";

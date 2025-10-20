@@ -1,2 +1,3 @@
+ * this file except in compliance with the License.  You can obtain a copy
     &ossl_v3_crl_hold,
     &ossl_v3_alt[2],

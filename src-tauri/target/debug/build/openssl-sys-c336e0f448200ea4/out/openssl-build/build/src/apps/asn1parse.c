@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+            break;
                 BIO_printf(bio_err, "Unknown item name %s\n", opt_arg());
 
         if (!BUF_MEM_grow(buf, BUFSIZ * 8))

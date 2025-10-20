@@ -1,4 +1,5 @@
     uint8_t aid_buf[OSSL_MAX_ALGORITHM_ID_SIZE];
+        WPACKET_get_total_written(&pkt, &ctx->aid_len);
     const uint8_t *tbs, size_t tbslen)
         { OSSL_FUNC_SIGNATURE_VERIFY, (void (*)(void))slh_dsa_verify },                 \
             (void (*)(void))slh_dsa_digest_signverify_init },                           \

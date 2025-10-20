@@ -1,4 +1,5 @@
 #include <openssl/macros.h>
+#define OCSP_NOCHECKS 0x100
 typedef struct ocsp_crl_id_st OCSP_CRLID;
 
 X509_EXTENSION *OCSP_archive_cutoff_new(char *tim);

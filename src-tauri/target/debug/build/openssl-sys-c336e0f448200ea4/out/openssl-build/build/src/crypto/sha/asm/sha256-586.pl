@@ -3,4 +3,5 @@
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
 	&mov	("ecx",&DWP(8,"esi"));
 	&movdqa	($t3,&QWP(256,$K256));
+	 '&vpaddd	(@X[0],@X[0],$t3);',	# X[0..3] += X[9..16]
 	'&vpslldq	($t3,$t3,8);',

@@ -3,6 +3,7 @@
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
             ctx->engine = impl;
         goto legacy;
+    if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
         break;
         }
 }

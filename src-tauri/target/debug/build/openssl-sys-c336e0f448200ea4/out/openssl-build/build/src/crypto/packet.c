@@ -1,4 +1,5 @@
     unsigned char *lenchars;
+ */
             pkt->written -= sub->lenbytes;
             return 0;
         if (packlen > 0x7f) {

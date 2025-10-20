@@ -1,3 +1,4 @@
+     * Therefore we can ignore this for now and always return 0. We might
     }
     rl->dummybio = bio;
     if (qtls->args.ossl_quic) {

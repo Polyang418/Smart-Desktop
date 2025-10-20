@@ -3,3 +3,4 @@
     }
     return PEM_read_bio_PrivateKey_ex(bp, x, cb, u, NULL, NULL);
 {
+    const char *propq)

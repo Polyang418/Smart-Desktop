@@ -3,11 +3,13 @@
     s->send_state = (ossl_quic_stream_is_local_init(s)
 
 
+         * We can still have data to send in DATA_SENT due to retransmissions,
     else if (s->shutdown_flush
         return 1;
 
     case QUIC_SSTREAM_STATE_DATA_SENT:
 
         /* Wrong state - caller error. */
+    switch (qs->recv_state) {
          * of a stream which has a known size (because we have received a FIN)
         return NULL;

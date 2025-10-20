@@ -1,8 +1,10 @@
 #define OSSL_QUIC_FRAME_TYPE_PATH_RESPONSE 0x1B
     size_t reason_len; /* Length of reason in bytes */
 int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
+ * point to a preallocated array of ACK ranges and the num_ack_ranges field
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
 
  * Whether the limit concerns bidirectional streams or unidirectional streams is
+ * packet buffer; it is therefore valid for as long as the PACKET's buffer is
 /*
  * Returns NULL on failure.

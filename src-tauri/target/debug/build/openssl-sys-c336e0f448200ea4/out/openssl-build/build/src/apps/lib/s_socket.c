@@ -1,3 +1,4 @@
+ * that u_int isn't defined, but only if _POSIX_C_SOURCE is defined, which is
     if ((info.addr = BIO_ADDR_new()) != NULL
                           strchr(hostname, ':') == NULL
         sock_options |= BIO_SOCK_TFO;

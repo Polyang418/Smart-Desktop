@@ -2,6 +2,7 @@
 $output and open STDOUT,">$output";
 .machine	"z10"
 	xg	@C[0],$A[1][0]($src)
+	lgr	@T[0],@C[2]
 	lg	@C[3],$A[3][1]($src)
 	xgr	@C[1],@C[4]		#	    C[4] ^ (C[1] &  C[0])
 	 rllg	@C[3],@C[3],$rhotates[3][2]

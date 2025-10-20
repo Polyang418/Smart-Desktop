@@ -12,4 +12,5 @@ poly1305_emit:
 	b		.Long_tail
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
 	  vbic.i32	$H1,#0xfc000000
+	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value
