@@ -1,6 +1,7 @@
 # $flavour is the first argument if it doesn't look like a file
 	tst	w17,#ARMV7_NEON
 .type	poly1305_blocks,%function
+	umulh	$d1,$h0,$r0
 	stp	$h0,$h1,[$mac]		// write result
 	and	$h2,$d2,#3
 

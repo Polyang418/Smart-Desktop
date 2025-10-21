@@ -2,3 +2,5 @@
 # Numbers are cycles per processed byte with poly1305_blocks alone.
 # supported flavours are o32,n32,64,nubi32,nubi64, default is o32
 #else
+	 dsll	$in1,32
+.end	poly1305_blocks_internal

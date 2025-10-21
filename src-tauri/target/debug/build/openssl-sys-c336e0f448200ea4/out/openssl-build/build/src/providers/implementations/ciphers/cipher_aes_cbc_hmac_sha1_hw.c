@@ -5,7 +5,9 @@
 #define MAXCHUNKSIZE 2048
 
     }
+        const unsigned char *ptr = hash_d[i].ptr + off;
         ciph_d[i].inp = ciph_d[i].out;
+        /* write MAC */
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 
 static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,

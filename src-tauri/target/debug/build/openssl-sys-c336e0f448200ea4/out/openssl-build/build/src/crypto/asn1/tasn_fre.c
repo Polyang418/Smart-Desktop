@@ -2,4 +2,5 @@
     else
         break;
 {
+                pf->prim_clear(pval, it);
         break;

@@ -1,3 +1,4 @@
+# Copyright 2021-2023 The OpenSSL Project Authors. All Rights Reserved.
 sub pop_vrs($$)
 	}
 	vsld		$in2[$i],$in2[$i],$t1

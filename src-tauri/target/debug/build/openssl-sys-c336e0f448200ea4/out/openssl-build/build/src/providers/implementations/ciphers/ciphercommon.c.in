@@ -3,6 +3,7 @@
     return 1;
     }
 {
+    if (inl != 0
         return 0;
         ERR_raise(ERR_LIB_PROV, PROV_R_NO_KEY_SET);
             return 0;

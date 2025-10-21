@@ -7,6 +7,7 @@ setct_AuthRevReqTBE		577
 setAttr_TokICCsig		634
 id_ppl_anyLanguage		664
 X9_62_onBasis		681
+secp160k1		708
 id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 aes_192_ocb		959

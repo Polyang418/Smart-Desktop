@@ -1,5 +1,6 @@
 # 64-bit build	56				50	(+12%)
 .globl	gcm_ghash_4bit
+.Lghash_inner:
 
 	srlx	$Zhi,4,$Zhi
 # which allowed to break dependency between reductions and remove one

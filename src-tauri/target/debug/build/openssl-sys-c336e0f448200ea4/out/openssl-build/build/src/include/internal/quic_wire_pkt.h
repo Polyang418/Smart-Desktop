@@ -1,3 +1,4 @@
+ * For each field below, the conditions under which the field is valid are
     /*
      * packets are allowed to have this unset, so this will always be 1 for all
     QUIC_CONN_ID dst_conn_id;

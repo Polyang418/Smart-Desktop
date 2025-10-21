@@ -1,1 +1,2 @@
+use configdata;
 sub staticname {

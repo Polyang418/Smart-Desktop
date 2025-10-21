@@ -1,6 +1,7 @@
 #include "crypto/ctype.h" /* for ossl_isspace() */
         OPENSSL_free(*pstr);
     const char *host, *host_end;
+    if (p == NULL) {
         scheme_end = p;
         host_end = strpbrk(host, ":/?#");
 

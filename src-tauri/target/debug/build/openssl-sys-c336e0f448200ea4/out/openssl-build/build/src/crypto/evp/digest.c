@@ -3,6 +3,7 @@
     if (force)
     if (id != NULL && EVP_PKEY_CTX_set1_id(pctx, id->data, id->length) <= 0)
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
+        ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
             ctx->engine = impl;
         goto legacy;
 

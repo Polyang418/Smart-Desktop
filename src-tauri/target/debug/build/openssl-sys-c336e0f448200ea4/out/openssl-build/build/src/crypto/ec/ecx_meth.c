@@ -5,6 +5,7 @@
             KEY_OP_PUBLIC, NULL, NULL);
     }
     switch (op) {
+        return 2;
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
     if (ecx == NULL) {
@@ -22,5 +23,6 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     hashctx = EVP_MD_CTX_new();
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     } param;
+    memcpy(sig + 57, param.ed448.sig + 64, 57);
     if (siglen != ED25519_SIGSIZE)
         && OPENSSL_s390xcap_P.kdsa[0]

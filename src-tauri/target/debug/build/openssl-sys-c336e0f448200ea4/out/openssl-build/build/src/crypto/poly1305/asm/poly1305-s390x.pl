@@ -3,6 +3,7 @@
 # static void poly1305_init(void *ctx, const unsigned char key[16])
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
+ALIGN	(16);
 	xgr	($h2,$d2);
 	# lazy reduction
 	std	("%f10","$stdframe+2*8($sp)");

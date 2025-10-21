@@ -10,6 +10,7 @@ $code=<<___;
 	faddd	$alob,$nlob,$nlob
 		fmuld	$alo,$bc,$aloc
 	srlx	%o0,16,%o7
+	or	%o2,%o0,%o0
 	ba	.Linner
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
