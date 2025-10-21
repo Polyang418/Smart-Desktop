@@ -1,4 +1,5 @@
  */
+     * 2^-20.  H being the expected entropy per sample.  Refer SP 800-90B
             crngt->apt.b = 0;
 
             return 0;

@@ -1,3 +1,4 @@
+#define OSSL_RECORD_ROLE_SERVER 1
      * retry_write_records() returns success.
      */
     /*

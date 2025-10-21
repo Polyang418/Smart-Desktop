@@ -4,7 +4,10 @@
 }
     unsigned long i;
         *data = (size_t)i;
+
+ * done with a given PACKET).
  * Reads a variable-length vector prefixed with a one-byte length, and stores
+ * leftover bytes in |pkt|.
     const unsigned char *data;
     *pkt = tmp;
 

@@ -3,6 +3,7 @@
 }
 
     if (olen > ULONG_MAX)
+    int ocount; /* Amount of data in output buffer */
 
 static int bio_zlib_free(BIO *bi)
     BIO_clear_retry_flags(b);

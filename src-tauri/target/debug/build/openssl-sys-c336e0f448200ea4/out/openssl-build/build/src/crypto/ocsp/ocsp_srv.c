@@ -1,1 +1,2 @@
+int OCSP_RESPID_match_ex(OCSP_RESPID *respid, X509 *cert, OSSL_LIB_CTX *libctx,
         unsigned char md[SHA_DIGEST_LENGTH];

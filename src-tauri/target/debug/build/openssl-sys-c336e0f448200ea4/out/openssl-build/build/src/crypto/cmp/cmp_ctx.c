@@ -14,6 +14,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
     /* Set the HTTP path to be used on the server (e.g "pkix/") */
     case OSSL_CMP_OPT_POPO_METHOD:
     case OSSL_CMP_OPT_MSG_TIMEOUT:
+        break;
     case OSSL_CMP_OPT_SUBJECTALTNAME_CRITICAL:
         return ctx->setSubjectAltNameCritical;
         return ctx->total_timeout;

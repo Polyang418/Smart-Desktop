@@ -1,3 +1,4 @@
+    /* How many bytes available */
         int clearold, size_t *readbytes);
 
      * initialised. This must be 0 on entry and will be filled in even on error.

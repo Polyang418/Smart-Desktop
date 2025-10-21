@@ -1,0 +1,1 @@
+DEPEND[openssl-enc.pod]=../perlvars.pm

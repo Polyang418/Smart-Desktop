@@ -6,4 +6,5 @@
 	addq	$nhi,v0,$hi1
 	mov	$rp,$bp		# put rp aside
 
+
 	/*ldq	ra,0(sp)*/

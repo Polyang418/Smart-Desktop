@@ -1,0 +1,1 @@
+#define DER_P_OCTET_STRING 4

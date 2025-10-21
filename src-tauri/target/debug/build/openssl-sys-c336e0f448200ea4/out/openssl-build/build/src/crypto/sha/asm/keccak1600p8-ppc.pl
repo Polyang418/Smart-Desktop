@@ -7,6 +7,7 @@ ___
 	lvdx_u	v26,0,$inp
 .Lprocess_block:
 	stvx_4w	v1,r11,$A_jagged
+	${UCMP}i $len,8
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
 	.quad	0x000000000000800a,0
