@@ -2,3 +2,4 @@
      * that is set to 0.  However since CT didn't exist in 1970, no real
  * Does this SCT have the minimum fields populated to be usable?
 /*
+extern const X509V3_EXT_METHOD ossl_v3_ct_scts[3];

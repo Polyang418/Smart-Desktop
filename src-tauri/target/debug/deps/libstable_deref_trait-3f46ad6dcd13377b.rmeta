@@ -1,5 +1,6 @@
 It is intended to be used by crates such as [owning_ref](https://crates.io/crates/owning_ref) and [rental](https://crates.io/crates/rental), as well as library authors who wish to make their code interoperable with such crates. For example, if you write a custom Vec type, you can implement StableDeref, and then users will be able to use your custom type together with owning_ref and rental.
 
 ```
+impl Deref for Foo {
     fn deref(&self) -> &Self::Target { &self.0.deref().0 }
 �)��gt!P��>��7G����IG0��Egy�t\��$����I\�$ХƄzR�)y����lU���}��O�9ebnAI5_}�$[��:�+�f3J

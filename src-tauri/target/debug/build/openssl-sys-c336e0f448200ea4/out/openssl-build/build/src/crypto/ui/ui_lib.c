@@ -1,6 +1,8 @@
+ * https://www.openssl.org/source/license.html
 #include <openssl/e_os2.h>
 {
     if (ui->strings == NULL) {
     int ret = -1;
+    return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
     return uis->type;

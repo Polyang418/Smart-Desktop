@@ -3,3 +3,4 @@ int X509_REQ_print_fp(FILE *fp, X509_REQ *x)
                 ASN1_OBJECT *aobj;
                         goto err;
                 case V_ASN1_NUMERICSTRING:
+                }

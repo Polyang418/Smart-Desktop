@@ -2,6 +2,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
      * is not valid.
 
     ctx->verify_message = 1;
+            (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
     unsigned char digest[EVP_MAX_MD_SIZE];
     if (!ossl_prov_is_running()
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))

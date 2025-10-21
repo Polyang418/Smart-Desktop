@@ -1,0 +1,1 @@
+    SOURCE => "Hello {\$name#comment}");

@@ -5,3 +5,4 @@
 };
 #if defined(__GNUC__) && __GNUC__ >= 2
 #define mul(r, a, w, c)               \
+        (c) = high;                        \

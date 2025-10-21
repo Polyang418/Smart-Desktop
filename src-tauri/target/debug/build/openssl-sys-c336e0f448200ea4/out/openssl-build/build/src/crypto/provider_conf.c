@@ -1,3 +1,4 @@
+        for (i = 0; i < sk_OPENSSL_CSTRING_num(visited); i++) {
             if (sk_OPENSSL_CSTRING_value(visited, i) == value) {
         for (i = 0; i < sk_CONF_VALUE_num(sect); i++) {
             if (soft)

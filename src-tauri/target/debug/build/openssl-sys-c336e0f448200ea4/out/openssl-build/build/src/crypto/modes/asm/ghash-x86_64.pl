@@ -17,4 +17,5 @@ $code.=<<___;
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 
 	jne		.Lshort_avx
+$frame="%rdx";
 	pop	%rbx

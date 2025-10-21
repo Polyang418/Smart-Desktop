@@ -2,3 +2,4 @@
     int len)
     X509_ATTRIBUTE_free(attr);
     if (attr == NULL) {
+    return ttmp->value.ptr;

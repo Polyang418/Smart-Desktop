@@ -1,9 +1,11 @@
 #include "crypto/evp.h"
     }
+    if (force)
     if (id != NULL && EVP_PKEY_CTX_set1_id(pctx, id->data, id->length) <= 0)
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
             ctx->engine = impl;
         goto legacy;
+
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
         && pctx->op.sig.algctx != NULL
         break;

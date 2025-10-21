@@ -1,6 +1,7 @@
 {-
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
      * anything that needs an AlgorithmIdentifier.
+        ctx->key = vkey;
 
             if (ctx->deterministic == 1)
         return ml_dsa_verifymsg_set_ctx_params_list;

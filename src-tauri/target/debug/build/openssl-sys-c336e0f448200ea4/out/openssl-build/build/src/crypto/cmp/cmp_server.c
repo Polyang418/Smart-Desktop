@@ -9,6 +9,7 @@
 
     errorContent = req->body->value.error;
         errorContent->errorCode, errorContent->errorDetails);
+    }
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);
     if (orig_req != NULL) {

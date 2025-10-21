@@ -11,4 +11,5 @@
 
         int rv;
 
+        ri_type = CMS_RecipientInfo_type(ri);
 }

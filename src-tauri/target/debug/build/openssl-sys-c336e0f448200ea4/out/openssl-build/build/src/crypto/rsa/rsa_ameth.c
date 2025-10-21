@@ -3,6 +3,7 @@
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
             <= 0)
                     bn = pinfo->t;
+}
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))

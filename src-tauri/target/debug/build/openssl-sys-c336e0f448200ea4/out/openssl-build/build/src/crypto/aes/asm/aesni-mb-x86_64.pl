@@ -10,6 +10,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	vaesenc		$rndkey1,@out[4],@out[4]
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
+
 	movaps	-0xb8(%rax),%xmm8
 .cfi_restore	%r12
 	mov	16(%rax),%rax		# pull saved stack pointer

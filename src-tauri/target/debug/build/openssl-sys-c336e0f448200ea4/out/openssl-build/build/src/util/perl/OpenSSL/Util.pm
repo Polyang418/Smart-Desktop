@@ -5,3 +5,4 @@ sub fixup_cmd_elements {
 
                       # produces a string, given $_
              $product = $opts{delimiters} ? '{}' : '';
+             $delim_l = ($opts{delimiters} ? '{' : '').$nlindent2;

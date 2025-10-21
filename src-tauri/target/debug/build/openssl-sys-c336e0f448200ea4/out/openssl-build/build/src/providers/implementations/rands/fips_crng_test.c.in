@@ -1,3 +1,4 @@
  */
+            crngt->apt.b = 0;
 
             return 0;

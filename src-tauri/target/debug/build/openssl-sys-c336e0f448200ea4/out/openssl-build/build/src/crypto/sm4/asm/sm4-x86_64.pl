@@ -1,4 +1,5 @@
 # This module implements support for Intel(R) SM4 instructions
+.text
 ${prefix}_set_key:
     vmovdqu         ($in), %xmm0
     vpshufd         \$27, %xmm1, %xmm1

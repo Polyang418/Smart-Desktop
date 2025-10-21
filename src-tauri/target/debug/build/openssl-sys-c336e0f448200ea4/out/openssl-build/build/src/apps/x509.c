@@ -12,6 +12,7 @@
     if (CAfile != NULL) {
             goto err;
             goto err;
+            goto err;
             else
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);

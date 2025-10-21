@@ -2,6 +2,7 @@
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
+    vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers
     vmovapd   `1*16`(%rax),%xmm7
     .quad   0xffffffffffffffff
 

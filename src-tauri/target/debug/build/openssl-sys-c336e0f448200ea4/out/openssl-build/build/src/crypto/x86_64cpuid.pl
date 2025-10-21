@@ -2,6 +2,7 @@
 	or	%eax,%r9d		# 0 indicates Intel CPU
 	jnc	.Lgeneric
 
+	jne	.LnotP4
 	jne	.Lnotintel
 	lea	8($arg1),$arg1
 	cmovnz	$arg3,%rax

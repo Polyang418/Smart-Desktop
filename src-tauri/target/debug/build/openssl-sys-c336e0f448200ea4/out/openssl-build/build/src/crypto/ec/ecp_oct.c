@@ -3,4 +3,5 @@
         if (ctx == NULL) {
 
             goto err;
+    if ((form != 0) && (form != POINT_CONVERSION_COMPRESSED)
     if (!BN_bin2bn(buf + 1, field_len, x))
