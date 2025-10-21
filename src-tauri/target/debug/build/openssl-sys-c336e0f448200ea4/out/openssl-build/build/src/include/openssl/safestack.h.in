@@ -1,3 +1,4 @@
 
 #ifdef __cplusplus
  * So, they need their own declarations. Especially important for
+#endif

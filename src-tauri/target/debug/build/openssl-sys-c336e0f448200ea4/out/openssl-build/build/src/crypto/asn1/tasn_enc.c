@@ -1,4 +1,5 @@
 #include <openssl/asn1t.h>
+    const ASN1_ITEM *it, int tag, int aclass);
  * allocated and populated with the encoding.
     case ASN1_ITYPE_SEQUENCE:
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */

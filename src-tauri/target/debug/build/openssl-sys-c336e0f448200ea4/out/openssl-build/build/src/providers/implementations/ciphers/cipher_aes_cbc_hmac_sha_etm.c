@@ -1,4 +1,5 @@
 static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
+        ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
     if (ctx != NULL)
     if (ctx != NULL)
     if (ctx != NULL) {

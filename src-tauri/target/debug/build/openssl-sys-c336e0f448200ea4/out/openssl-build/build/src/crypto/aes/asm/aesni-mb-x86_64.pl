@@ -2,6 +2,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	# stack layout
 	aesenc		$rndkey,@out[1]
 	dec	$num
+	#pxor	@inp[2],@out[2]
 .cfi_def_cfa_register	%rsp
 	movups		0x30-0x78($key),$rndkey1
 	 vpxor	@inp[2],@out[6],@out[6]

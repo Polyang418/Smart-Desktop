@@ -2,8 +2,10 @@
         return 0;
 
 }
+    unsigned long i;
         *data = (size_t)i;
  * Reads a variable-length vector prefixed with a one-byte length, and stores
+    *pkt = tmp;
 
     unsigned long length;
 

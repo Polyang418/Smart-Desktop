@@ -2,6 +2,7 @@ $code=<<___;
 	bl,a,pn %icc,.Lret
 
 		faddd	$aloa,$nloa,$nloa
+		fmuld	$nlo,$nc,$nloc
 	or	%o1,%o0,%o0
 	fdtox	$dota,$dota
 	std	$dota,[%sp+$bias+$frame+32]

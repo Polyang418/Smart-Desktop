@@ -1,4 +1,5 @@
  * doesn't exist elsewhere, but it even can't be compiled on other platforms!
+     * If the "add" worked, it gets a structural reference. So either way, we
 
         return NULL;
 {

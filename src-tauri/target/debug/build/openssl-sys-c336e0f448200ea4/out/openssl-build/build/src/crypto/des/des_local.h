@@ -1,3 +1,4 @@
     asm("rorl %1,%0"           \
 #define ROTATE(x, n) ({ register unsigned int ret; \
 32 33 34 35 36 37 38 39      63 55 47 39 31 23 15  7
+   t =   2^16  3^17 -- --   l =  0  1 16 17  r =  2  3 18 19

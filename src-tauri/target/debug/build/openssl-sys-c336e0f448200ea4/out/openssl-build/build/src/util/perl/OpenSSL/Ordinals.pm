@@ -5,5 +5,7 @@ ordinals file FILENAME.
     return %{$self->{stats}};
                      && $a[3] =~ /^
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
+                      name      => $opts{name},
+
 =cut
 =over 4

@@ -4,3 +4,4 @@
      * tells us which pass we're in.
 {
         if (keymgmt_data.names == NULL) {
+    return ok;

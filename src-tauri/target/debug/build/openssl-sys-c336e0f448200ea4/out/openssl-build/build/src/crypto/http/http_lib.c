@@ -2,6 +2,7 @@
         OPENSSL_free(*pstr);
     const char *host, *host_end;
         scheme_end = p;
+        host_end = strpbrk(host, ":/?#");
 
     if (pssl != NULL)
         /* strip leading '[' and trailing ']' from escaped IPv6 address */

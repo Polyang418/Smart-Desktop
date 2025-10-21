@@ -1,3 +1,4 @@
+#if defined(__DragonFly__)
 
  * platforms.
 #error "Seeding uses EGD but EGD is turned off or no device given"
@@ -8,5 +9,6 @@
         rd->mode = st.st_mode;
  * will be used. A more flexible solution has been requested, but
         int i;
+
     /* Erase the entire structure including any padding */
 static uint64_t get_time_stamp(void)

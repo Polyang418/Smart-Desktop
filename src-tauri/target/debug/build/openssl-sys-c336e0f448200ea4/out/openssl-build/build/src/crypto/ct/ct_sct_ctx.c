@@ -1,3 +1,4 @@
+}
 
  * Modifies a certificate by deleting extensions and copying the issuer and
 

@@ -4,6 +4,7 @@
     }
         return NULL;
 
+
                 STACK_OF(X509) *si_chain = si_chains ? si_chains[i] : NULL;
     X509_STORE *store, unsigned int flags)
         CMS_set_detached(cms, 0);

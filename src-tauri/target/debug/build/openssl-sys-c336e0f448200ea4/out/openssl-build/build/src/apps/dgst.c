@@ -1,6 +1,10 @@
+ * Copyright 1995-2026 The OpenSSL Project Authors. All Rights Reserved.
  */
         case OPT_LIST:
+            BIO_printf(bio_out, "\n");
+
             ret = do_fp(out, buf, inp, separator, out_bin, xoflen,
                             sigkey, sigbuf, siglen, sig_name,
     } else {
+ */
 static void print_out(BIO *out, unsigned char *buf, size_t len,

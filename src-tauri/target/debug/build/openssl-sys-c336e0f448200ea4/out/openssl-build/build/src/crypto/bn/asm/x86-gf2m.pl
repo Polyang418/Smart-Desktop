@@ -2,3 +2,4 @@
 
 	 &and	($a1,0x3fffffff);
 	&pop	("esi");
+	&mov	(&DWP(4,"ebp"),$lo);

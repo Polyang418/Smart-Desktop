@@ -3,3 +3,4 @@
     EVP_MD_FLAG_DIGALGID_ABSENT,
 };
 const EVP_MD *EVP_sha512(void)
+        static const EVP_MD shake##bitlen##_md = {                                \

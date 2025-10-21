@@ -7,6 +7,7 @@
             break;
         case OPT_SUBJECT_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
+        for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
     if (CAfile != NULL) {
             goto err;
             goto err;

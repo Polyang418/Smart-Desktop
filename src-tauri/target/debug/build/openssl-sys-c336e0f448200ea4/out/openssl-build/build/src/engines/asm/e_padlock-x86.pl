@@ -1,3 +1,4 @@
+	&mov	("eax",1);
 # This is heuristic key context tracing. At first one
 	&ret	();
 	&mov	($len,$chunk);

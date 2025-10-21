@@ -3,4 +3,6 @@
 	jnc	.Lgeneric
 
 	jne	.Lnotintel
+	lea	8($arg1),$arg1
 	cmovnz	$arg3,%rax
+	lea	($out,%rdx,4),$out	# conditional ++$out

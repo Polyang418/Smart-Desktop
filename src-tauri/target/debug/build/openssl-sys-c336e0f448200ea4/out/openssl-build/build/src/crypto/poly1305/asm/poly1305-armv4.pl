@@ -7,6 +7,7 @@
 	ldmia	sp!,{r3-r11,pc}
 poly1305_emit:
 	adcs	$g1,$h1,#0
+#ifdef	__thumb2__
 	rev	$h3,$h3
 
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and

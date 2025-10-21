@@ -5,6 +5,7 @@
 	fxor		$r0lo, %f2, %f2
 
 	sub		$len, 1, $len
+
 	ldd		[%sp + LOCALS + 0], $in0
 	ldd		[$end + 0], %f6
 	ldx		[$inp - 16], %o0

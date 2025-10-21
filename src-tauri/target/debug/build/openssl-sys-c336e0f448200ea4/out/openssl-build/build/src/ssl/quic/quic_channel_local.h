@@ -1,3 +1,4 @@
+    const OSSL_CC_METHOD *cc_method;
     QUIC_CONN_ID odcid;
      */
 
