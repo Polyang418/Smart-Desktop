@@ -2,6 +2,7 @@
  */
         case OPT_LIST:
             BIO_printf(bio_out, "\n");
+            break;
 
             ret = do_fp(out, buf, inp, separator, out_bin, xoflen,
                             sigkey, sigbuf, siglen, sig_name,

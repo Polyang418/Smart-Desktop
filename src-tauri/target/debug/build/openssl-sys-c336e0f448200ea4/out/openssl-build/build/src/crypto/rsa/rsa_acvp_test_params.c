@@ -2,3 +2,4 @@
         alloc = NULL;
 
 {
+    if (t != NULL) {

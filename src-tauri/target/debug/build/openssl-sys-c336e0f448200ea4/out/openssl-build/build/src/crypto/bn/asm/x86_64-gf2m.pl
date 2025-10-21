@@ -2,3 +2,4 @@
 .cfi_adjust_cfa_offset	-128-8
 .cfi_adjust_cfa_offset	8*17
 	mov	\$154,%ecx		# sizeof(CONTEXT)
+	mov	16(%rsi),%r9		# arg4, disp->FunctionEntry

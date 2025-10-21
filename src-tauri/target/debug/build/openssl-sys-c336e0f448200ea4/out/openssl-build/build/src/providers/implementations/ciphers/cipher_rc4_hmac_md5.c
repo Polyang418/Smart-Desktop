@@ -1,3 +1,4 @@
  */
+static OSSL_FUNC_cipher_freectx_fn rc4_hmac_md5_freectx;
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
     if (p != NULL) {

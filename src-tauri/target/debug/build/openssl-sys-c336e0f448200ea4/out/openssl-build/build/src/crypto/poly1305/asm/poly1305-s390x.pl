@@ -8,6 +8,7 @@
 	std	("%f10","$stdframe+2*8($sp)");
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0
+	vperm	($R1,$R1,$H1,$I0);
 
 
 	vperm	($T4,$T1,$T2,$bswaphi);

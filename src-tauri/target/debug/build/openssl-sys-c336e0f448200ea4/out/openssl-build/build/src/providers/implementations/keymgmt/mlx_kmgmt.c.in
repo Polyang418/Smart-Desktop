@@ -4,5 +4,6 @@
         /* Export the parts of each component into its storage slot */
             sub_arg->prvlen = key->minfo->prvkey_bytes;
 
+            return 0;
         OPENSSL_free(ret);
 
