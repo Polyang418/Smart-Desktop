@@ -1,3 +1,4 @@
+static OSSL_FUNC_signature_verify_init_fn ecdsa_verify_init;
 static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
      * is not valid.
 
@@ -7,6 +8,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     if (!ossl_prov_is_running()
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))
 /* clang-format on */
+            p->ind_k))
         (void (*)(void))ecdsa_gettable_ctx_md_params },
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
     static const char *keytypes[] = { "EC", NULL };

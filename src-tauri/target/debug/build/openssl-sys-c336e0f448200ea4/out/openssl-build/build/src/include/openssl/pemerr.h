@@ -1,1 +1,2 @@
+#define PEM_R_BAD_DECRYPT 101
 #define PEM_R_MISSING_DEK_IV 129

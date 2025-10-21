@@ -2,6 +2,7 @@
 	#  |  |  |  |a2*a1|  |  |  |
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
+	xor	$zero,$zero,$zero
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 
 	and	$a4,$h4lo,$mask

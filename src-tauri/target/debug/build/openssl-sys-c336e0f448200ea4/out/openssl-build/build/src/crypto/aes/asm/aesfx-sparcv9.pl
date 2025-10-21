@@ -8,6 +8,7 @@
 	sub		$len, 1, $len
 
 	ldd		[%sp + LOCALS + 0], $in0
+.Lcbc_dec:
 	ldd		[$end + 0], %f6
 	ldx		[$inp - 16], %o0
 	faesdeclx	%f4, %f8, %f2

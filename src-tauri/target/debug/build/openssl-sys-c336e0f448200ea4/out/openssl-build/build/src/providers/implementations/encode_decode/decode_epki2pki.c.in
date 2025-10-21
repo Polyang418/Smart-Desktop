@@ -2,5 +2,6 @@ use OpenSSL::paramnames qw(produce_param_decoder);
 #include <openssl/core.h>
 #include <openssl/core_object.h>
         ctx->provctx = provctx;
+    struct epki2pki_ctx_st *ctx = vctx;
     BIO_free(in);
         ERR_pop_to_mark();

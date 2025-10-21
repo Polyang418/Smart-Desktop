@@ -7,4 +7,5 @@
 {
         if (!frame_path_response(bio, pkt))
         break;
+            return 0;
     const void *buf, size_t msglen, SSL *ssl, void *arg)

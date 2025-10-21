@@ -2,4 +2,6 @@
  * Step numbers are included here but not in the constant time inverse below
     if (RAND_bytes_ex(libctx, seed, mdlen, 0) <= 0)
     rv = 1;
+int RSA_padding_check_PKCS1_OAEP(unsigned char *to, int tlen,
+/*
     return rv;

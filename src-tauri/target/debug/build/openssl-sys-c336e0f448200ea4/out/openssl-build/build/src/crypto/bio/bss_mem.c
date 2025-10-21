@@ -1,3 +1,4 @@
+ *
     BIO_BUF_MEM *bb;
 
     long ret = 1;

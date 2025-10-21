@@ -4,6 +4,7 @@
     int hash = 0, issuer = 0, lastupdate = 0, nextupdate = 0, noout = 0;
 
             goto end;
+            goto end;
     }
         goto end;
         ret = 0;

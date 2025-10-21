@@ -3,6 +3,7 @@
 __attribute__((visibility("hidden")))
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
         /*.pcc    = */ { 0ULL, 0ULL },
+     */
         /*.kma    = */ { 0ULL, 0ULL },
             S390X_CAPBIT(S390X_MSA3)
                 /* CPU model tokens */

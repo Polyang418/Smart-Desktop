@@ -9,5 +9,6 @@ static int bio_zlib_free(BIO *bi)
     BIO_clear_retry_flags(b);
             if (ret <= 0) {
                 BIO_copy_next_retry(b);
+            return 1;
     case BIO_CTRL_FLUSH:
             obs = ibs;

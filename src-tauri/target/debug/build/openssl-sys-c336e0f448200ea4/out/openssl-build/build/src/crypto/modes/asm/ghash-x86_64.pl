@@ -8,6 +8,7 @@
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)
 
+$code.=<<___;
 ___
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);

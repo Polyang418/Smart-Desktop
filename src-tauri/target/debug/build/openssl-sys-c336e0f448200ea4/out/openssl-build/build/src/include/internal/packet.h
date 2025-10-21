@@ -2,6 +2,7 @@
         return 0;
 
 }
+/* Get 4 bytes in network order from |pkt| and store the value in |*data| */
     unsigned long i;
         *data = (size_t)i;
 

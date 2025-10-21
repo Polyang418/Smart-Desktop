@@ -1,0 +1,1 @@
+  SOURCE[$BLAKE2_GOAL]=blake2b_mac.c blake2s_mac.c

@@ -1,3 +1,4 @@
     return 1;
+int BIO_meth_set_ctrl(BIO_METHOD *biom,
 #endif
 {

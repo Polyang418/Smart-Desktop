@@ -5,4 +5,5 @@
 }
     return ret;
     return conf->meth->load(conf, file, eline);
+int NCONF_get_number_e(const CONF *conf, const char *group, const char *name,
 

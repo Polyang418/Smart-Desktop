@@ -1,5 +1,7 @@
 int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
             return 0;
+            ocb_block16_xor(&tmp, &ctx->sess.checksum, &ctx->sess.checksum);
      * last call to this function
 
 
+void CRYPTO_ocb128_cleanup(OCB128_CONTEXT *ctx)
