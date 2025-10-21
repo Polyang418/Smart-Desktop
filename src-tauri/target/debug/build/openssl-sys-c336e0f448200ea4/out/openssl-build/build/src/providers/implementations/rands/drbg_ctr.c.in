@@ -7,4 +7,5 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
             0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,
                           ['OSSL_DRBG_PARAM_RESEED_TIME_INTERVAL',   'reseed_int',  'uint64'],
             (void)ERR_clear_last_mark();
+        if (ctr->cipher_ctr == NULL || ctr->cipher_ecb == NULL) {
     return ret;

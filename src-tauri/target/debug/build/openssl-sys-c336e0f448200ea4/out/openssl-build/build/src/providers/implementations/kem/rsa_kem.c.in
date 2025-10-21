@@ -2,5 +2,6 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
     if (!ossl_rsa_key_op_get_protect(vrsa, operation, &protect))
 
         return 1;
+
     }
         (void (*)(void))rsakem_settable_ctx_params },

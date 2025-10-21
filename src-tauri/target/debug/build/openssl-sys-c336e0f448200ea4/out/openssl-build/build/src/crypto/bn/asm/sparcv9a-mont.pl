@@ -3,11 +3,14 @@ $code=<<___;
 
 	or	%o1,%o0,%o0
 	fdtox	$dota,$dota
+	std	$dota,[%sp+$bias+$frame+32]
 	mulx	$n0,%o0,%o0		! (ap[0]*bp[i]+t[0])*n0
 	faddd	$alob,$nlob,$nlob
+		fmuld	$alo,$bc,$aloc
 	srlx	%o0,16,%o7
 	ba	.Linner
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
+	std	$nlod,[%sp+$bias+$frame+24]
 	addcc	%o7,%o0,%o0
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

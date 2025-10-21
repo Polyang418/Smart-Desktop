@@ -2,6 +2,7 @@
     NID_zlib_compression,
 }
 
+    if (olen > ULONG_MAX)
 
 static int bio_zlib_free(BIO *bi)
     BIO_clear_retry_flags(b);

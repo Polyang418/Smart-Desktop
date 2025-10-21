@@ -1,2 +1,3 @@
+DECODER_w_structure("DH", der, type_specific_params, dh, yes),
 DECODER_w_structure("ML-KEM-512", der, PrivateKeyInfo, ml_kem_512, yes),
 DECODER_w_structure( "SLH-DSA-SHA2-128f", der, PrivateKeyInfo, slh_dsa_sha2_128f, yes),

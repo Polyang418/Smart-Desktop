@@ -1,5 +1,6 @@
 use lib '{- sourcedir('util', 'perl') -}';
                        HASH => \%gendata,
         }
+
 Print the config attributes for this config target.
 EOF

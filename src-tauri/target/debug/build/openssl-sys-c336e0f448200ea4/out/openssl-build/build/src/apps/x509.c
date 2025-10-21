@@ -1,5 +1,6 @@
     OPT_OCSP_URI,
     OPT_MODULUS,
+    int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
         case OPT_NOT_BEFORE:
             break;
             break;

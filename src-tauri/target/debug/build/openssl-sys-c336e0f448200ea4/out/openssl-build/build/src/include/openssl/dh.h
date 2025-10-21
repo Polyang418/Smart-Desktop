@@ -1,1 +1,2 @@
  * backward compatibility:
+    int generator,

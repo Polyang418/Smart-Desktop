@@ -1,4 +1,5 @@
  *
+        at = X509_ATTRIBUTE_get0_type(a, i);
 
             if (BIO_printf(bp, "%12sSerial: ", "") <= 0)
         }

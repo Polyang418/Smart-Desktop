@@ -9,6 +9,7 @@ poly1305_emit:
 	rev	$h3,$h3
 
 	vmovn.i64	$D3#lo,$D3
+	vmovn.i64	$D4#lo,$D4
 
 	orr	r5,r5,r7,lsl#18
 	b		.Long_tail

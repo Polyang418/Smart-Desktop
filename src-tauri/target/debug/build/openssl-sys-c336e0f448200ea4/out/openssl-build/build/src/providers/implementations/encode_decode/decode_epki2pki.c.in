@@ -3,3 +3,4 @@ use OpenSSL::paramnames qw(produce_param_decoder);
 #include <openssl/core_object.h>
         ctx->provctx = provctx;
     BIO_free(in);
+        ERR_pop_to_mark();

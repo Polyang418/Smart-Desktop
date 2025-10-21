@@ -2,3 +2,4 @@
     return &sha1_md;
     EVP_MD_FLAG_DIGALGID_ABSENT,
 };
+const EVP_MD *EVP_sha512(void)

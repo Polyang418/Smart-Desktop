@@ -4,7 +4,9 @@
 	ldp	$A[3][3],$A[3][4],[$C[0],#16*9]
 $code.=<<___;
 	beq	.Lprocess_block
+	ldp	x19,x20,[x29,#16]
 
 	xar	$D[3],   $A[3][3],$D[3],#64-$rhotates[3][3] // D[3]=A[0][3]
 
 
+	ldp	d$i,d$j,[x0,#8*$i]

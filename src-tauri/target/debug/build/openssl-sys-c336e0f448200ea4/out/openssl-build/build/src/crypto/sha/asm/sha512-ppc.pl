@@ -2,8 +2,10 @@
 } elsif ($flavour =~ /32/) {
 	$func="sha256_block_ppc";
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
+	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 
 	srwi	$s1,$ehi,$Sigma1[0]
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
+	 srwi	$a1,$t2,$sigma1[1]-32
 }

@@ -8,6 +8,7 @@
     li $T0, 10
 
 $code .= <<___;
+.size L_ecb_dec_256,.-L_ecb_dec_256
     addi $KEYP, $KEYP, 16
     li a0, 1
 .globl rv64i_zvkned_encrypt

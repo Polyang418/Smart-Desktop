@@ -5,3 +5,4 @@
             goto end;
     }
         goto end;
+        ret = 0;

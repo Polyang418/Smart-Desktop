@@ -2,6 +2,7 @@
  * platforms.
 #error "Seeding uses EGD but EGD is turned off or no device given"
 #define __NR_getrandom 355
+     * Do runtime detection to find getentropy().
  * So the handle might have been closed or even reused for opening
         rd->mode = st.st_mode;
         int i;

@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+    if (ossl_prov_is_running())
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == OSSL_KEYMGMT_SELECT_KEYPAIR)
     size_t len;
      */

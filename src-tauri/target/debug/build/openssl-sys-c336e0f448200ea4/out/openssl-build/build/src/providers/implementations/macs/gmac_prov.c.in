@@ -2,5 +2,6 @@
     if (!ossl_prov_is_running())
         return 0;
 /* clang-format on */
+        return 0;
             return 0;
 

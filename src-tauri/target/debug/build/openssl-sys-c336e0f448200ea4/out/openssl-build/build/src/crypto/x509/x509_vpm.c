@@ -1,5 +1,6 @@
     inh_flags = dest->inh_flags | src->inh_flags;
 }
+}
     return param->purpose;
     ASN1_OBJECT *policy)
 

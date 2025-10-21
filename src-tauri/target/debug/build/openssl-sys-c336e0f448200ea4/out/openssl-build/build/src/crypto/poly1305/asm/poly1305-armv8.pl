@@ -4,6 +4,7 @@
 	stp	$h0,$h1,[$mac]		// write result
 	and	$h2,$d2,#3
 
+	rev	$d0,$d0
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	xtn	$H0,$ACC0
 	umlal	$ACC0,$IN01_1,${S4}

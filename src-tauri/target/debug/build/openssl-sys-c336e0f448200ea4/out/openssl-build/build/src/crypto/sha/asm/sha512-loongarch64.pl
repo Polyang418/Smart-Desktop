@@ -5,3 +5,4 @@ ___
     ld.d $E, $a0, 32
 
     @{[SHA512ROUND1 64, $A, $B, $C, $D, $E, $F, $G, $H]}
+    @{[SHA512ROUND1 70, $C, $D, $E, $F, $G, $H, $A, $B]}

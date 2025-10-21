@@ -1,1 +1,2 @@
+cargo:rerun-if-env-changed=LIB
 CC = None
