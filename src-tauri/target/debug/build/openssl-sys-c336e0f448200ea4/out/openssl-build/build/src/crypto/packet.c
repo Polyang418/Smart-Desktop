@@ -2,6 +2,7 @@
     }
         return 0;
     unsigned char *lenchars;
+}
  */
             pkt->written -= sub->lenbytes;
             return 0;

@@ -3,6 +3,7 @@
 #define bn_32_set_0(to, n) (to)[n] = (BN_ULONG)0;
     {
         acc += rp[6];
+            BN_NIST_224_TOP);
         (BN_ULONG *)_nist_p_256_sqr,
 #if defined(NIST_INT64)
             return 0;

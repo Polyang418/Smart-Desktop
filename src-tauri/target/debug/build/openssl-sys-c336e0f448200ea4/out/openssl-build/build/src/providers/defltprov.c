@@ -9,3 +9,4 @@
     { "SecP256r1MLKEM768", "provider=default", ossl_mlx_kem_asym_kem_functions },
     case OSSL_OP_STORE:
 int ossl_default_provider_init(const OSSL_CORE_HANDLE *handle,
+        ossl_prov_ctx_free(*provctx);

@@ -9,3 +9,4 @@
 void evp_keymgmt_gen_cleanup(const EVP_KEYMGMT *keymgmt, void *genctx)
 const OSSL_PARAM *EVP_KEYMGMT_settable_params(const EVP_KEYMGMT *keymgmt)
     return keymgmt->validate(keydata, selection, checktype);
+        return NULL;

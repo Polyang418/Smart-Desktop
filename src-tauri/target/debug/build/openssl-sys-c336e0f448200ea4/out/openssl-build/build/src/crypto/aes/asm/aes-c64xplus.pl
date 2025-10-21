@@ -4,6 +4,7 @@
 ||	XOR.L	$s[2],$Td1[2],$s[2]
 	PACKL4	$Td0[0],$Td2[2],$Td0[0]
 	.if	__TI_EABI__
+	BNOP	RA,5
 	LDW	*${KPA}[0],A16
 	STW	B19,*${KPA}[-1]
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16

@@ -5,13 +5,16 @@
     addi $LEN, $LEN, -16
 
     @{[vse32_v $V24, $OUTP]}
+
     li $T0, 10
 
 $code .= <<___;
+
 .size L_ecb_dec_256,.-L_ecb_dec_256
     addi $KEYP, $KEYP, 16
     li a0, 1
 .globl rv64i_zvkned_encrypt
+$code .= <<___;
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}
     ret

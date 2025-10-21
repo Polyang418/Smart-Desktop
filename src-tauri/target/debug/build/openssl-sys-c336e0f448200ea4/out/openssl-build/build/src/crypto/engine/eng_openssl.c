@@ -1,3 +1,4 @@
         || !ENGINE_set_DSA(e, DSA_get_default_method())
+}
     return 1;
 static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)

@@ -1,5 +1,7 @@
+.align	32
 	mov		%o7, %g1
 	ldd		[$key + 16], %f10
+	std		%f2, [$out + 8]
 	fxor		$r0lo, %f2, %f2
 
 	sub		$len, 1, $len

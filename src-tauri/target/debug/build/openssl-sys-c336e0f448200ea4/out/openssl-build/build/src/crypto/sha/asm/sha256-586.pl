@@ -1,4 +1,5 @@
 # Performance in clock cycles per processed byte (less is better):
+			# fully unrolled loop was measured to run about
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]

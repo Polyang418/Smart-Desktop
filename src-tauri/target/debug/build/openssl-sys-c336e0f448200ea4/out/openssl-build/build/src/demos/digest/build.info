@@ -1,1 +1,2 @@
 DEPEND[EVP_MD_demo]=../../libcrypto
+INCLUDE[EVP_MD_xof]=../../include
