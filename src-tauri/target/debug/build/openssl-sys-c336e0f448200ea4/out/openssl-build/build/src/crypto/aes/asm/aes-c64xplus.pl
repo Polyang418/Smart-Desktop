@@ -9,4 +9,5 @@
 	LDW	*${KPA}[0],A16
 	STW	B19,*${KPA}[-1]
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16
+# (*)	Even though ABI doesn't specify GFPGFR as non-volatile, there
 	.byte	0x1a,0x17,0xa4,0xc3,	0x3a,0x27,0x5e,0x96

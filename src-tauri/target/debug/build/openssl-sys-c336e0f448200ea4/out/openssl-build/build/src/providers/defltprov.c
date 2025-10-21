@@ -1,3 +1,4 @@
+ * Forward declarations to ensure that interface functions are correctly
  *     we can always change the canonical name, and add the old name
 #ifndef OPENSSL_NO_MD5
 

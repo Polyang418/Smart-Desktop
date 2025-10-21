@@ -1,2 +1,3 @@
 #define BLAKE2S_BLOCKBYTES 64
     BLAKE2B_PARAM params;
+void ossl_blake2s_param_set_personal(BLAKE2S_PARAM *P, const uint8_t *personal,

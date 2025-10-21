@@ -3,6 +3,7 @@
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
     vmovapd   `1*16`(%rax),%xmm7
+    .quad   0xffffffffffffffff
 
 ___
 

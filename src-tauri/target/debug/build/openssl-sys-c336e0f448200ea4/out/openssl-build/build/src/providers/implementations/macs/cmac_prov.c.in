@@ -1,5 +1,6 @@
     } else {
         macctx->provctx = provctx;
+    const EVP_CIPHER *cipher = ossl_prov_cipher_cipher(&macctx->cipher);
     OSSL_PARAM prms[2] = { OSSL_PARAM_END, OSSL_PARAM_END };
 
                          (['OSSL_MAC_PARAM_CIPHER',                'cipher', 'utf8_string'],

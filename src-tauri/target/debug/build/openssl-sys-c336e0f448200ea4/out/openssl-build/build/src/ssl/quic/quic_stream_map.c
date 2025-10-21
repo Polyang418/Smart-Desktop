@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+    if (a->id > b->id)
     uint64_t stream_id,
     QUIC_STREAM *s;
     s->send_state = (ossl_quic_stream_is_local_init(s)

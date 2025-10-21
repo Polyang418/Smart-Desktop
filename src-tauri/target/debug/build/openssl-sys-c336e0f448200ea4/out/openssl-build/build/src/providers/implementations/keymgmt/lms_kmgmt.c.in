@@ -1,2 +1,3 @@
+static OSSL_FUNC_keymgmt_match_fn lms_match;
     struct lms_import_st p;
         return 1; /* nothing to validate */

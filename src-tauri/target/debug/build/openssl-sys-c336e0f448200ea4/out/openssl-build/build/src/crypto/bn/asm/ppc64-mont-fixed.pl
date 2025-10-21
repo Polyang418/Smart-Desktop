@@ -3,6 +3,7 @@
 	my ($self, $l) = @_;
 	$self->add_code(<<___);
 sub mul_add($$$$$$)
+	mulld		$lo,$a,$w
 	maddld		$lo,$a,$w,$r_in
 $code .= $mont->get_code();
 $mont = new Mont::GPR_300(6);

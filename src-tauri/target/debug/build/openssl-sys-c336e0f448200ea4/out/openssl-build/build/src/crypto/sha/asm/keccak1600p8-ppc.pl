@@ -4,6 +4,7 @@ if ($flavour =~ /64/) {
 	lvx	v23,r11,$sp
 ___
 	lvx_4w	v0,0,$A_jagged		; load A[5][5]
+	lvdx_u	v26,0,$inp
 .Lprocess_block:
 	stvx_4w	v1,r11,$A_jagged
 	srdi	r7,r7,8

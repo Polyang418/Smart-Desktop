@@ -5,6 +5,7 @@
             KEY_OP_PUBLIC, NULL, NULL);
     }
     switch (op) {
+}
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
     if (ecx == NULL) {
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)

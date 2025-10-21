@@ -3,6 +3,7 @@
         ciphercommon.c ciphercommon_hw.c ciphercommon_block.c \
 IF[{- !$disabled{des} -}]
 ENDIF
+      cipher_aria_gcm.c cipher_aria_gcm_hw.c \
       cipher_idea.c cipher_idea_hw.c
 
       cipher_sm4_ccm.c cipher_sm4_ccm_hw.c \

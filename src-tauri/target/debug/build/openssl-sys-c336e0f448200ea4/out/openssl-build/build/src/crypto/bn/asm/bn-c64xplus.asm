@@ -1,3 +1,4 @@
+	ADDU	A19,A21:A20,A19:A18
 
 
 ;; was rather to learn to master nested SPLOOPs...

@@ -3,6 +3,7 @@
     md2 = EVP_MD_CTX_new();
         || !EVP_DigestUpdate(md2, passwd, passwd_len)
         goto err;
+                goto err;
 #define SALT_LEN_MAX 16
             else if (srounds < ROUNDS_MIN)
             ebcdic2ascii(tmp_buf, tmp_buf, strlen(tmp_buf));

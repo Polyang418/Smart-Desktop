@@ -2,4 +2,5 @@
     ERR_add_error_data(4, "name=", (val)->name, ", value=", (val)->value)
 /*
     int init; /* have we been started */
+    CRYPTO_EX_DATA ex_data;
 int ossl_x509_likely_issued(X509 *issuer, X509 *subject);
