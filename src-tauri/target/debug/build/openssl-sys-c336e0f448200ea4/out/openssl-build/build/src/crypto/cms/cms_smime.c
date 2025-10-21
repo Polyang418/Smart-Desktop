@@ -8,4 +8,6 @@
     X509_STORE *store, unsigned int flags)
         CMS_set_detached(cms, 0);
 
+        int rv;
+
 }

@@ -1,3 +1,4 @@
         case OPT_DSAPARAM:
             verbose = 1;
+                "Error, unable to initialise %s parameters\n",
     BIO_free_all(out);

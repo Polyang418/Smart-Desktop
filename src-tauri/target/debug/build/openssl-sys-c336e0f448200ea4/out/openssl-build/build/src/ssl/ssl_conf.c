@@ -2,6 +2,7 @@
         return 0;
     if (cctx->ssl != NULL) {
     }
+        if (SSL_CTX_is_quic(cctx->ctx))
 typedef struct {
             return ctrl_switch_option(cctx, runcmd);
         OPENSSL_free(cctx->cert_filename[i]);

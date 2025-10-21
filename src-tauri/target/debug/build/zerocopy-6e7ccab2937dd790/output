@@ -1,0 +1,1 @@
+cargo:rustc-check-cfg=cfg(rust, values("1.79.0"))

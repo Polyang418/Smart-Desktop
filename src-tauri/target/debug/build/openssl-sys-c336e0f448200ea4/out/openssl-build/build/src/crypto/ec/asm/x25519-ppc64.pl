@@ -1,6 +1,7 @@
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
 	add	$a0,$a0,$t0
+	ld	$bp,24($bp)
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 
 	and	$a4,$h4lo,$mask

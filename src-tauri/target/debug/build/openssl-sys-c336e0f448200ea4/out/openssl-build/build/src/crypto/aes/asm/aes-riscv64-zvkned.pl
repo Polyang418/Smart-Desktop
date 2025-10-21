@@ -3,6 +3,7 @@
 
 
     addi $LEN, $LEN, -16
+    @{[aes_192_load_key $KEYP]}
 
     @{[vse32_v $V24, $OUTP]}
 

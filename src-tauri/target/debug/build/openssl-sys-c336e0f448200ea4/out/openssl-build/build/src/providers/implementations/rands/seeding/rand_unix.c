@@ -5,6 +5,7 @@
      * Do runtime detection to find getentropy().
  * So the handle might have been closed or even reused for opening
         rd->mode = st.st_mode;
+ * will be used. A more flexible solution has been requested, but
         int i;
     /* Erase the entire structure including any padding */
 static uint64_t get_time_stamp(void)

@@ -1,6 +1,7 @@
 $code=<<___;
 	bl,a,pn %icc,.Lret
 
+		faddd	$aloa,$nloa,$nloa
 	or	%o1,%o0,%o0
 	fdtox	$dota,$dota
 	std	$dota,[%sp+$bias+$frame+32]
@@ -12,5 +13,6 @@ $code=<<___;
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
 	std	$nlod,[%sp+$bias+$frame+24]
+	add	%o7,%o1,%o1
 	addcc	%o7,%o0,%o0
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

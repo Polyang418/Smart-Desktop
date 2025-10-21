@@ -9,5 +9,6 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
  * or the certificate to be revoked in RR, respectively.
     /*
     case OSSL_CMP_OPT_POPO_METHOD:
+    case OSSL_CMP_OPT_MSG_TIMEOUT:
     case OSSL_CMP_OPT_SUBJECTALTNAME_CRITICAL:
         return ctx->setSubjectAltNameCritical;

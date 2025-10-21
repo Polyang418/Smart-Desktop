@@ -5,6 +5,7 @@
 }
  */
             pkt->written -= sub->lenbytes;
+#endif
             return 0;
         if (packlen > 0x7f) {
      * Internal API, so should not fail - but we do negative testing of this

@@ -10,6 +10,7 @@ poly1305_emit:
 
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
 	vmovn.i64	$D3#lo,$D3
+	vadd.i64	$D4,$D4,$T0		@ h3 -> h4
 	vmovn.i64	$D4#lo,$D4
 
 	orr	r5,r5,r7,lsl#18

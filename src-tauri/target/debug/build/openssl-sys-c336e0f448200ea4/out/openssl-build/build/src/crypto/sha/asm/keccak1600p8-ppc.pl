@@ -5,6 +5,7 @@ if ($flavour =~ /64/) {
 ___
 	lvx_4w	v0,0,$A_jagged		; load A[5][5]
 .Lprocess_block:
+	stvx_4w	v1,r11,$A_jagged
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
 	.quad	0x000000000000800a,0

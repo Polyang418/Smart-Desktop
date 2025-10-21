@@ -1,6 +1,7 @@
 #
 		die "Can't unroll for BN length ${n} (maximum 10)"
 	my ($self, $l) = @_;
+	$self->add_code(<<___);
 sub mul_add($$$$$$)
 	maddld		$lo,$a,$w,$r_in
 $code .= $mont->get_code();

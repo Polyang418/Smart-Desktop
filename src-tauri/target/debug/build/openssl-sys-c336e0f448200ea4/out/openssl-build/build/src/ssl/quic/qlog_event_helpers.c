@@ -3,7 +3,11 @@
     const QUIC_TXPIM_PKT *tpkt)
  * to log them. We should do this separately to the RXDP code because we want to
             QLOG_U64("ect1", ack.ect0);
+            QLOG_U64("ect0", ack.ect1);
+    } break;
             QLOG_U64("error_code", f.error_code);
         if (!ossl_quic_wire_decode_frame_new_conn_id(pkt, &f))
+        QLOG_U64("sequence_number", seq_num);
     size_t rem_before, rem_after;
             return 0;
+    QLOG_CID("dcid", &hdr->dst_conn_id);

@@ -3,3 +3,4 @@ long_compat:
     if ((it->size & INTxx_FLAG_SIGNED) == INTxx_FLAG_SIGNED)
 /* 32-bit variants */
         goto long_compat;
+    memcpy(cp, &utmp2, sizeof(utmp2));

@@ -15,6 +15,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 }
             return 1;
+
         0x66,
         0x66,
     hashctx = EVP_MD_CTX_new();

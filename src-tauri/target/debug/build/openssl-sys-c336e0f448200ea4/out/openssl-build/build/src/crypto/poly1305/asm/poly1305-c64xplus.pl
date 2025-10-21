@@ -1,4 +1,5 @@
 
+# processed byte. Comparison to compiler-generated code is problematic,
 	.asg	poly1305_emit,_poly1305_emit
 _poly1305_blocks:
 
