@@ -7,4 +7,5 @@
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	xtn	$H0,$ACC0
 	umlal	$ACC0,$IN01_1,${S4}
+	shl	$T0.2d,$T0.2d,#2
 foreach (split("\n",$code)) {

@@ -4,5 +4,6 @@
         if (ctx == NULL) {                                                       \
         }                                                                        \
      */
+ * or the certificate to be revoked in RR, respectively.
     case OSSL_CMP_OPT_SUBJECTALTNAME_CRITICAL:
         return ctx->setSubjectAltNameCritical;

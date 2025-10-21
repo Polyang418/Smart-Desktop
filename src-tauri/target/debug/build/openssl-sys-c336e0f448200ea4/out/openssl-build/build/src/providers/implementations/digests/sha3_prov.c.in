@@ -2,6 +2,7 @@
 
     if (!ossl_prov_is_running())
     } else {                                 \
+    }
         ctx->meth = sha3_ARMSHA3_md;                          \
         SHAKE_SET_MD(uname, typ)                                                    \
 IMPLEMENT_SHA3_functions(512)

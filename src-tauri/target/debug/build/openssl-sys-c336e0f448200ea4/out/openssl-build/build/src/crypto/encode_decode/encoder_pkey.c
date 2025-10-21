@@ -1,4 +1,5 @@
 #include <openssl/core_names.h>
+    pem_password_cb *cb, void *cbarg)
     OSSL_PASSPHRASE_CALLBACK *cb,
      * tells us which pass we're in.
 {

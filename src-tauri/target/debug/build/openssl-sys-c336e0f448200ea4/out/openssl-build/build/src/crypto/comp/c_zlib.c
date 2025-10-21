@@ -2,6 +2,8 @@
     NID_zlib_compression,
 }
 
+
+static int bio_zlib_free(BIO *bi)
     BIO_clear_retry_flags(b);
             if (ret <= 0) {
                 BIO_copy_next_retry(b);

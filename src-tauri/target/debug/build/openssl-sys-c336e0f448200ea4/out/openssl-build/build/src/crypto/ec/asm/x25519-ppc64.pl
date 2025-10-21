@@ -5,3 +5,4 @@
 	and	$a4,$h4lo,$mask
 	std	r21,`$FRAME-8*11`($sp)
 	mulld	$h4lo,$a4,$bi
+	mulld	$t0,$a3,$bi

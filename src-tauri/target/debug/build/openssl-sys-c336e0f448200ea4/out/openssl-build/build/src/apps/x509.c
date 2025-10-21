@@ -2,6 +2,7 @@
     OPT_MODULUS,
         case OPT_NOT_BEFORE:
             break;
+            break;
         case OPT_SUBJECT_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
     if (CAfile != NULL) {
@@ -13,4 +14,5 @@
         return 1;
 {
         if (*q != ',' && *q != '\0') {
+        BIO_printf(bio_err, "No extensions in certificate\n");
         ret = 1;
