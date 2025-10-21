@@ -1,5 +1,6 @@
     int idx = 0;
     const ENGINE_CMD_DEFN *cdp;
+
         return cdp->cmd_flags;
 
     case ENGINE_CTRL_HAS_CTRL_FUNCTION:

@@ -1,1 +1,2 @@
 cargo:rerun-if-env-changed=TAURI_CONFIG
+cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_PREFIX=com_smartshare

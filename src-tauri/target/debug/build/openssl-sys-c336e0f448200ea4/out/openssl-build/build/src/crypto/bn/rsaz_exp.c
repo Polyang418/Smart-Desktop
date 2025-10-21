@@ -3,5 +3,6 @@
     rsaz_1024_sqr_avx2(result, result, m, k0, 1);
     rsaz_1024_mul_avx2(result, result, a_inv, m, k0);
     /* table[26] */
+
         rsaz_512_mul_gather4(temp, temp, table, m, k0, wvalue & 0x0f);
 

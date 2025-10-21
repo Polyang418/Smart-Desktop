@@ -1,3 +1,4 @@
+    { "text", OPT_TEXT, '-', "Print the ec parameters in text form" },
     { "name", OPT_NAME, 's',
 {
                 goto opthelp;

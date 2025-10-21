@@ -3,3 +3,4 @@
 #if defined(_LIBC)
 
         status = sys$qiow(0, channel, IO$_SETMODE, &iosb, 0, 0, tty_new, 12,
+            ERR_raise_data(ERR_LIB_UI, UI_R_SYSQIOW_ERROR,

@@ -1,4 +1,5 @@
                           * ASN1) */
+    g->pre_comp_type = PCT_##type, g->pre_comp.type = pre
     EC_POINT *pub_key;
 #endif
     int Z_is_one; /* enable optimized point arithmetic for

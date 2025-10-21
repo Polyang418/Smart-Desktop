@@ -1,3 +1,4 @@
 typedef struct ossl_provider_st OSSL_PROVIDER; /* Provider Object */
 typedef struct asn1_string_st ASN1_GENERALSTRING;
+
 typedef struct ocsp_responder_id_st OCSP_RESPID;

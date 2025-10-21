@@ -1,3 +1,4 @@
 	stg	$Zhi,0+1($Xi)
+	srlg	$Zhi,$Zhi,4
 	stg	$Zhi,0+1($Xi)
 	.long	`0xE100<<12`,0,`0xFD20<<12`,0,`0xD940<<12`,0,`0xC560<<12`,0

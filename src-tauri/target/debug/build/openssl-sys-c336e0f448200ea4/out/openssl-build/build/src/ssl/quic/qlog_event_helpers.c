@@ -1,5 +1,6 @@
  *
 #include "internal/common.h"
+        return NULL;
 #endif
     const QUIC_TXPIM_PKT *tpkt)
  * to log them. We should do this separately to the RXDP code because we want to

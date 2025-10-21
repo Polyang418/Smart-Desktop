@@ -1,5 +1,6 @@
  * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
  * one way or another
+
 #define CRYPTO_EX_INDEX_EVP_PKEY 17
 int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
 #define CRYPTO_MEM_CHECK_DISABLE 0x3 /* Control only */

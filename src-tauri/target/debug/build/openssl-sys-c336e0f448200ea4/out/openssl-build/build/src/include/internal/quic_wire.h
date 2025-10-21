@@ -1,4 +1,5 @@
 #define OSSL_QUIC_FRAME_TYPE_PATH_RESPONSE 0x1B
+#define QUIC_TPARAM_INITIAL_SCID 0x0F
     size_t reason_len; /* Length of reason in bytes */
  *
 int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
@@ -10,4 +11,5 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * Whether the limit concerns bidirectional streams or unidirectional streams is
  * packet buffer; it is therefore valid for as long as the PACKET's buffer is
 /*
+int ossl_quic_wire_decode_frame_ping(PACKET *pkt);
  * Returns NULL on failure.

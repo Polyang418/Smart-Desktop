@@ -5,4 +5,5 @@
 
     d->libctx = libctx;
     return -1;
+{
 const BIGNUM *DH_get0_g(const DH *dh)

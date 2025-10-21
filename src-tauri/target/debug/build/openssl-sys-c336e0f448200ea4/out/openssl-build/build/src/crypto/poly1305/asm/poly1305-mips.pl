@@ -4,3 +4,4 @@
 #else
 	 dsll	$in1,32
 .end	poly1305_blocks_internal
+	or	$in0,$tmp0
