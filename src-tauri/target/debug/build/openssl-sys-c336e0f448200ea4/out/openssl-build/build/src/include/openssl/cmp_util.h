@@ -1,0 +1,1 @@
+#define OSSL_CMP_LOG_NOTICE 5

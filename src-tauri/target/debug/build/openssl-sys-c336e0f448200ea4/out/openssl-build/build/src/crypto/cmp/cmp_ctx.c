@@ -6,6 +6,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         if (ctx == NULL) {                                                       \
         }                                                                        \
      */
+    /* Set the ASN1_INTEGER serial to be placed in the certTemplate for rr */
  * or the certificate to be revoked in RR, respectively.
     /*
     case OSSL_CMP_OPT_POPO_METHOD:

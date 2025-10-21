@@ -4,3 +4,4 @@
 	&mov	("edi",&wparam(0));
 	&picmeup("ecx","OPENSSL_ia32cap_P");
 	&jz	(&label("aligned"));
+	&jmp	(&label("loop"));

@@ -1,4 +1,5 @@
 
 	retl
 	add	%sp,STACK_BIAS+STACK_FRAME,$tab
+	stx	$a2,[$tab+10*8]			! tab[10]=a2^a8
 	sllx	@i[1],`$n*4`,@T[0]

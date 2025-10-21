@@ -2,3 +2,4 @@
 	.ENTRY
 L\$ot
 	.PROC
+	mfctl		%cr16,$tick

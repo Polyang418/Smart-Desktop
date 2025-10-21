@@ -1,4 +1,5 @@
     inh_flags = dest->inh_flags | src->inh_flags;
+        if (tmp == NULL)
 }
 }
     return param->purpose;

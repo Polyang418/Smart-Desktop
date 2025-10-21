@@ -3,6 +3,7 @@
         return NULL;
 {
 #endif
+
         }
         break;
         *cipher = padlock_aes_128_cbc();

@@ -5,4 +5,5 @@ use lib "$Bin/../../perlasm";
 {
 ___
     addi $KEYP, $KEYP, 16
+    sub $LEN32, $LEN32, $VL
     @{[vle32_v $V20, $INP]}

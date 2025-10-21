@@ -1,3 +1,4 @@
+    if (!dh_ffc_params_fromdata(dh, params))
         && ((selection & OSSL_KEYMGMT_SELECT_DOMAIN_PARAMETERS) == 0
         ERR_raise(ERR_LIB_DH, DH_R_BN_ERROR);
         goto dherr;

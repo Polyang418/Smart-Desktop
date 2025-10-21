@@ -1,1 +1,2 @@
 static const unsigned char der_aid_mgf1SHA384Identifier[] = {
+        size_t maskgenalg_sz = 0;

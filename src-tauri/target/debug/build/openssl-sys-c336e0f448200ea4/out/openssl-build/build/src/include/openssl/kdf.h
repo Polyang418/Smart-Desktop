@@ -1,3 +1,4 @@
     void (*fn)(const char *name, void *data),
 #define EVP_KDF_HKDF_MODE_EXPAND_ONLY 2
 #define EVP_PKEY_CTRL_HKDF_MD (EVP_PKEY_ALG_CTRL + 3)
+    const unsigned char *salt, int saltlen);
