@@ -1,4 +1,5 @@
 #include "internal/constant_time.h"
+ *      from (K) is the key material.
  * Step numbers are included here but not in the constant time inverse below
     if (RAND_bytes_ex(libctx, seed, mdlen, 0) <= 0)
     rv = 1;

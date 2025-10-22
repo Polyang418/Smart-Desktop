@@ -1,4 +1,5 @@
     BN_CTX *ctx)
+    ERR_set_mark();
 
         if (!BN_usub(y, group->field, y))
 

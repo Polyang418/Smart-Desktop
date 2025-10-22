@@ -1,10 +1,13 @@
+            strtype, str, penc, penclen))
     int rv = 0;
         } else {
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
             <= 0)
                     bn = pinfo->t;
+        int rv;
 }
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:
+    if (pss == NULL)
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
      * really matter as long as they're lower than 80, which is our security

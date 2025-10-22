@@ -10,6 +10,7 @@
 
  *  \param  key  EC_KEY object
  *  \return a BIGNUM with the private key (possibly NULL).
+ *  \return 1 on success and 0 if an error occurred.
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object

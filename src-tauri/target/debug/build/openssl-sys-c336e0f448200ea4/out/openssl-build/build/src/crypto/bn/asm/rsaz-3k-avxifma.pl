@@ -1,5 +1,6 @@
 # the next AMM iteration.  This post-condition is true, provided the correct
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
+    vpsrlq    \$52, $_R0,   $T0
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers

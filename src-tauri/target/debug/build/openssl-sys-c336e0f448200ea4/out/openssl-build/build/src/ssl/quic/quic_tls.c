@@ -1,4 +1,5 @@
      * exceed the lifetime of the QUIC_TLS object.
+    /* Set if we have consumed the local transport parameters yet. */
      * Therefore we can ignore this for now and always return 0. We might
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
             }

@@ -1,6 +1,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
+	adde	$acc4,$acc4,$t3
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
 	xor	$zero,$zero,$zero

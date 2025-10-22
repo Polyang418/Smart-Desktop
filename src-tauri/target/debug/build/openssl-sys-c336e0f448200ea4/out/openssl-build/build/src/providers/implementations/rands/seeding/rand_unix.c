@@ -9,6 +9,7 @@
  * So the handle might have been closed or even reused for opening
         rd->mode = st.st_mode;
  * will be used. A more flexible solution has been requested, but
+        if (entropy_available > 0)
         int i;
 
     /* Erase the entire structure including any padding */

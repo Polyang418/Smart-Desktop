@@ -8,6 +8,7 @@
             ctx->engine = impl;
         goto legacy;
 }
+        return 0;
 
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
         && pctx->op.sig.algctx != NULL

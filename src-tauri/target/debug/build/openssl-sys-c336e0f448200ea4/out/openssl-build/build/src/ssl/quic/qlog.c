@@ -1,3 +1,4 @@
+#include "internal/json_enc.h"
         goto err;
     size_t i, l, strl;
         BIO_free_all(bio);

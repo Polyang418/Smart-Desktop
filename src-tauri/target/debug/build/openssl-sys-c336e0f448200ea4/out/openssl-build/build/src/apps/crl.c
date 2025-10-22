@@ -5,6 +5,7 @@
 
             goto end;
             goto end;
+        } else {
     }
         goto end;
         ret = 0;

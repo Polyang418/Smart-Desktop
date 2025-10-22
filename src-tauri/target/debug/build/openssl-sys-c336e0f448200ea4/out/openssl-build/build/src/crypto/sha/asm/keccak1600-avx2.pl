@@ -1,4 +1,5 @@
 # We also need to map the magic order into offsets within structure:
+#vpermq([1][4] [2][3] [3][2] [4][1], 0b01110010) = 0b00011011
 	vpsrlvq		2*32-96(%r9),$A31,$A31
 
 	vpsrlvq		5*32-96(%r9),$A11,@T[1]

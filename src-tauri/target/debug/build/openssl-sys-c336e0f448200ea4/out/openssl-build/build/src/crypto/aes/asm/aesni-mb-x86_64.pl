@@ -6,6 +6,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	#pxor	@inp[2],@out[2]
 .cfi_def_cfa_register	%rsp
 	mov	0xf0-0x78($key),$rounds
+	movdqa	32(%rsp),$counters		# load counters
 	aesdec		$rndkey1,@out[1]
 	movups		0x30-0x78($key),$rndkey1
 	push	%r14

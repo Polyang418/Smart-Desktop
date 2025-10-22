@@ -3,6 +3,8 @@
 
     ctx->polling = 0;
         return NULL;
+ */
+                ossl_cmp_hdr_has_implicitConfirm(hdr)
     return msg;
     const OSSL_CMP_MSG *req)
     OSSL_CMP_MSG *msg = NULL;

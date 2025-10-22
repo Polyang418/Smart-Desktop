@@ -1,3 +1,4 @@
+ * Copyright 1995-2026 The OpenSSL Project Authors. All Rights Reserved.
 static int linebuffer_read(BIO *h, char *buf, int size);
 
 };

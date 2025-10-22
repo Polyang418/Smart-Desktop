@@ -16,6 +16,7 @@ ___
 	&reduction_avx	($Xhi,$Xi);
 .cfi_endproc
 $code.=<<___;
+	 vpunpckhqdq	$Ii,$Ii,$T2
 	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6

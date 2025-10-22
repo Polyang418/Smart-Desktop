@@ -4,3 +4,4 @@
 	and	$mask,$YY,$YY
 	.ALIGN	8
 	$ST	$YY,`-1*$SZ`($key)
+	s/\.SPACE\s+\$TEXT\$/.text/	if ($gnuas && $SIZE_T==8);

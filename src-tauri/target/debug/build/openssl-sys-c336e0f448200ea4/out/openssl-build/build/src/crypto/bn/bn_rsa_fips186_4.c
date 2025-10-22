@@ -1,4 +1,5 @@
 }
+ * Returns: 1 on success otherwise it returns 0.
     p2i = (p2 != NULL) ? p2 : BN_CTX_get(ctx);
     if (p1i == NULL || p2i == NULL || Xp1i == NULL || Xp2i == NULL)
         BN_clear(Xp2i);

@@ -2,6 +2,7 @@
 .align	5
 	stp $s2,$s3,[x0,#16]
 
+	// Sub polynomial
 	csel $s2,$s2,$t2,cs
 	// t3=s4+s5+t2
 	extr $t1,$s2,$t1,#32

@@ -2,5 +2,6 @@
 	sltu	$at,$lo1,$lo0
 	$ADDU	$lo0,$alo,$hi0
 	sltu	$at,$lo0,$hi0
+	or	$hi0,$at
 	$PTR_ADD $rp,$BNSZ
 $code.=<<___;

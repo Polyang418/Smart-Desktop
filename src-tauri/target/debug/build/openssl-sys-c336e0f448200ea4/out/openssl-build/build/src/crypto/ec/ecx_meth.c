@@ -16,6 +16,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 }
     ed448_import_from,
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
+static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 }
             return 1;
 
@@ -26,4 +27,5 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     } param;
     memcpy(sig + 57, param.ed448.sig + 64, 57);
     if (siglen != ED25519_SIGSIZE)
+    s390x_pkey_ecx_derive25519,
         && OPENSSL_s390xcap_P.kdsa[0]

@@ -1,5 +1,6 @@
 my $verbose = 0;
     chdir $pwd;
+    }
         if (!open($fh, "-|", @_)) {
 
             print STDERR "WARNING: Skipping duplicate $what $fname\n";

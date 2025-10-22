@@ -6,6 +6,7 @@
 ALIGN	(16);
 	xgr	($h2,$d2);
 	# lazy reduction
+
 	std	("%f10","$stdframe+2*8($sp)");
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0

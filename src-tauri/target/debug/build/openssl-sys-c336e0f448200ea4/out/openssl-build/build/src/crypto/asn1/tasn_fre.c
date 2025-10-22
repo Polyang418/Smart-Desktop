@@ -1,6 +1,7 @@
     ASN1_aux_cb *asn1_cb;
     else
         break;
+            ASN1_VALUE **pseqval;
 {
                 pf->prim_clear(pval, it);
         break;

@@ -4,4 +4,5 @@
         break;
             if (num & BIO_FP_TEXT)
         break;
+            : fflush((FILE *)b->ptr);
     return -1;

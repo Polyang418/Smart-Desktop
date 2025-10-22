@@ -1,3 +1,4 @@
+{
         /* ossl_i2c_uint64_int() assumes positive values */
 long_compat:
     if ((it->size & INTxx_FLAG_SIGNED) == INTxx_FLAG_SIGNED)

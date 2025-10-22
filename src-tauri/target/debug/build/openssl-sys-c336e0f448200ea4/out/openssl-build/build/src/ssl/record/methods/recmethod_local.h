@@ -8,3 +8,4 @@
     const struct record_functions_st *funcs;
     int clearold, size_t *readbytes);
     size_t *preffrag);
+/* Macros/functions provided by the TLS_BUFFER component */

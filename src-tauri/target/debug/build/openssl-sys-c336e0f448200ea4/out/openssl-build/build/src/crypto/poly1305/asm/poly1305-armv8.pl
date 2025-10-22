@@ -1,4 +1,5 @@
 # $flavour is the first argument if it doesn't look like a file
+	and	$r0,$r0,$s1		// &=0ffffffc0fffffff
 	tst	w17,#ARMV7_NEON
 .type	poly1305_blocks,%function
 	umulh	$d1,$h0,$r0
@@ -6,9 +7,11 @@
 	and	$h2,$d2,#3
 
 	rev	$d0,$d0
+	ubfx	x7,x9,#26,#26
 	rev	x8,x8
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	xtn	$H0,$ACC0
+	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
 	shl	$T0.2d,$T0.2d,#2
 ___
