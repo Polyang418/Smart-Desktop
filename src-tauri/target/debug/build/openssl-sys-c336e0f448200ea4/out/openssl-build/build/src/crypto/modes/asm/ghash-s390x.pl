@@ -1,3 +1,4 @@
+# almost 40% better than gcc-generated code. It should be noted that
 	stg	$Zhi,0+1($Xi)
 	srlg	$Zhi,$Zhi,4
 	stg	$Zhi,0+1($Xi)

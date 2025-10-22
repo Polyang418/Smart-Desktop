@@ -4,5 +4,6 @@
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }
 $idx="edx";
+# all-round performance, we detect P4 at run-time and set up compressed
 	&jnc	(&label("c1stloop"));
 &asciz	("rc4(4x,int)");

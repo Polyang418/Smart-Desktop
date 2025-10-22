@@ -1,4 +1,5 @@
 }
+        *is_duplicated = ret >= 0 && X509_get_ext_by_NID(cert, nid, ret) >= 0;
 
  * Modifies a certificate by deleting extensions and copying the issuer and
         &cert_akid_ext_is_dup);

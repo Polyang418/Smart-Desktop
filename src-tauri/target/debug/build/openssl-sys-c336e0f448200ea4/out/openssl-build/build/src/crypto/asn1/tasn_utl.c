@@ -1,1 +1,2 @@
 /*
+    aux = it->funcs;

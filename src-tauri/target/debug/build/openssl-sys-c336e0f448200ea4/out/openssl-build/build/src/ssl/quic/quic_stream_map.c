@@ -6,6 +6,7 @@
 
 
          * We can still have data to send in DATA_SENT due to retransmissions,
+    }
     else if (s->shutdown_flush
         return 1;
 

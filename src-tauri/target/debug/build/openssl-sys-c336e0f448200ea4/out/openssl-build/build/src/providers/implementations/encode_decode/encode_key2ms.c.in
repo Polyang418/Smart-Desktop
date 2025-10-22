@@ -1,3 +1,4 @@
 #include "internal/passphrase.h"
 
     }                                                                         \
+            (void (*)(void))key2ms_does_selection },                          \

@@ -7,6 +7,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	addccc	$h1,0,$r1
 	addccc	$h3,0,$r3
 
+	fsubd	$h3lo,$two96,$h3lo		! r3
 	std	$h2lo,[$ctx+8*8] 		! r2lo
 	std	$s1lo,[$ctx+8*12]
 	add	$step,$inp,$inp			! conditional advance

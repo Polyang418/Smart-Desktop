@@ -1,1 +1,2 @@
 
+    unsigned int num;

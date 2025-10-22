@@ -1,4 +1,5 @@
 struct CMS_SignerInfo_st {
+    int type;
         CMS_KeyTransRecipientInfo *ktri;
     CMS_OtherKeyAttribute *other;
     const CMS_CTX *cms_ctx;

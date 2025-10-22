@@ -1,5 +1,6 @@
     if (!bn_from_montgomery_word(r, tmp, mont))
     BN_CTX_end(ctx);
+    carry -= bn_sub_words(rp, ap, np, nl);
     bn_correct_top(ret);
         goto err;
 void BN_MONT_CTX_init(BN_MONT_CTX *ctx)

@@ -1,6 +1,7 @@
 	shr	\$4,$Zlo
 	bswap	$Zhi
 	  }
+
 	&xor	($Zhi,"($Htbl,$nlo)");
 
   my $HK="%xmm6";
@@ -15,6 +16,7 @@ ___
 	&reduction_avx	($Xhi,$Xi);
 .cfi_endproc
 $code.=<<___;
+	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 

@@ -1,6 +1,8 @@
+#include <stdlib.h>
 #ifndef OPENSSL_NO_SSL3
     { "no-CAstore", OPT_NOCASTORE, '-',
     OPT_PROV_OPTIONS,
+
             if (buf_len <= 0 || SSL_write(scon, buf, buf_len) <= 0)
     printf("starting\n");
  * doConnection - make a connection

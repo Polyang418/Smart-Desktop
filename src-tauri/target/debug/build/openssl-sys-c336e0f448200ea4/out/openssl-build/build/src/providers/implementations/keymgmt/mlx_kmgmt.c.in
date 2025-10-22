@@ -5,5 +5,6 @@
             sub_arg->prvlen = key->minfo->prvkey_bytes;
 
             return 0;
+    if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)
         OPENSSL_free(ret);
 

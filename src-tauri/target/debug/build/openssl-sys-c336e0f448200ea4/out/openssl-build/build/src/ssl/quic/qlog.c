@@ -1,5 +1,7 @@
+        goto err;
     size_t i, l, strl;
         BIO_free_all(bio);
+        ossl_json_object_end(&qlog->json);
 static void qlog_event_prologue(QLOG *qlog)
 }
 

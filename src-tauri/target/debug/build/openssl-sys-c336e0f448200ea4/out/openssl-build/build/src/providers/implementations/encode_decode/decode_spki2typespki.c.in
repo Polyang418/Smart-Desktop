@@ -3,3 +3,4 @@
     OPENSSL_free(ctx);
                          )); -}
     X509_ALGOR *algor = NULL;
+    { OSSL_FUNC_DECODER_SET_CTX_PARAMS,

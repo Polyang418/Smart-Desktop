@@ -5,3 +5,4 @@
  * implementations backwards to handle deletions without affecting indexing.
 #endif
         size_t size;
+}

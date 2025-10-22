@@ -5,6 +5,7 @@
 
             return -1;
         else if (HAS_PREFIX(vstart, "HEX"))
+        ASN1_GEN_STR("UTCTIME", V_ASN1_UTCTIME),
         ASN1_GEN_STR("GENSTR", V_ASN1_GENERALSTRING),
         /* Special cases */
     int no_unused = 1;

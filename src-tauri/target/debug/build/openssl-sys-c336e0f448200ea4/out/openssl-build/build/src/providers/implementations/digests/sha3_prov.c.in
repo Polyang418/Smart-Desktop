@@ -4,5 +4,6 @@
     } else {                                 \
     }
         ctx->meth = sha3_ARMSHA3_md;                          \
+        SHA3_SET_MD(uname, typ)                                                     \
         SHAKE_SET_MD(uname, typ)                                                    \
 IMPLEMENT_SHA3_functions(512)

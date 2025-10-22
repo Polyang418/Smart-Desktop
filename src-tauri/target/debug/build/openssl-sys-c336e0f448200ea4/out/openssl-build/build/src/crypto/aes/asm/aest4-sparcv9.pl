@@ -1,4 +1,5 @@
 # AES for SPARC T4.
+# performance of parallelizable modes by interleaving round
 # underutilized. It should be noted that T4 out-of-order execution
 #ifndef __ASSEMBLER__
 	ldx		[$inp + 0], %o4

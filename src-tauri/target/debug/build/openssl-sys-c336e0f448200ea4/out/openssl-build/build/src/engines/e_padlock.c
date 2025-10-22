@@ -5,6 +5,7 @@
 {
 #endif
 
+            padlock_reload_key();
         }
         break;
         *cipher = padlock_aes_128_cbc();

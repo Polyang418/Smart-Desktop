@@ -4,6 +4,7 @@
     if (cctx->ssl != NULL) {
     }
     if (cctx->canames == NULL)
+{
         if (SSL_CTX_is_quic(cctx->ctx))
 typedef struct {
             return ctrl_switch_option(cctx, runcmd);

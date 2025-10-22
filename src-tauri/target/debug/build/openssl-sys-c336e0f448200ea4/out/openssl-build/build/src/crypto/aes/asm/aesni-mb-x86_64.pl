@@ -8,6 +8,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	mov	0xf0-0x78($key),$rounds
 	aesdec		$rndkey1,@out[1]
 	movups		0x30-0x78($key),$rndkey1
+	push	%r14
 	vmovups	0x20-0x78($key),$rndkey0
 	 vpxor	@inp[2],@out[6],@out[6]
 	je	.Lenc8x_tail

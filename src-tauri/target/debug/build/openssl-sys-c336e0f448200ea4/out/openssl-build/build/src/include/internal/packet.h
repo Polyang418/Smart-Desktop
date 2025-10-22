@@ -2,6 +2,7 @@
         return 0;
 
 }
+    *data |= ((uint64_t)(*(pkt->curr + 1))) << 48;
 /* Get 4 bytes in network order from |pkt| and store the value in |*data| */
     unsigned long i;
         *data = (size_t)i;
@@ -11,6 +12,7 @@
  * leftover bytes in |pkt|.
     const unsigned char *data;
     *pkt = tmp;
+ */
 
     unsigned long length;
 

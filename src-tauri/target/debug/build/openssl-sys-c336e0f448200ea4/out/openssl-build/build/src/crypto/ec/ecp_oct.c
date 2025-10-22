@@ -1,3 +1,4 @@
+    BN_CTX *ctx)
 
         if (!BN_usub(y, group->field, y))
 

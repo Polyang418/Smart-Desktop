@@ -2,5 +2,6 @@
                 ll = (c)->h[nn];                                    \
 #ifndef sigma1
             T1 = X[5] = W[5];
+
             (void)HOST_c2l(data, l);
             ROUND_00_15(13, d, e, f, g, h, a, b, c);

@@ -1,4 +1,5 @@
         NULL,                                                                         \
+{
         return 1;
             memcpy(gctx->iv, ptr, gctx->ivlen);
 

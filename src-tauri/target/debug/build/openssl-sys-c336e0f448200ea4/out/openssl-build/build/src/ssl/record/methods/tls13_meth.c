@@ -5,3 +5,4 @@
     /*
     /* Nothing to be done in the case of a plaintext alert */
         if (rl->padding != NULL) {
+};

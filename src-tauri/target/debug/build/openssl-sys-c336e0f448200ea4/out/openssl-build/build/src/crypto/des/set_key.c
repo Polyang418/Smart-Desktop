@@ -15,3 +15,4 @@
         0x04002000L,
         0x00040800L,
         0x04000822L,
+ * return 0 if key parity is odd (correct),

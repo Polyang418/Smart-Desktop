@@ -4,5 +4,6 @@ sub fixup_cmd_elements {
     my $arg_formatter =
 
                       # produces a string, given $_
+    my @items;        # Items to iterate over
              $product = $opts{delimiters} ? '{}' : '';
              $delim_l = ($opts{delimiters} ? '{' : '').$nlindent2;
