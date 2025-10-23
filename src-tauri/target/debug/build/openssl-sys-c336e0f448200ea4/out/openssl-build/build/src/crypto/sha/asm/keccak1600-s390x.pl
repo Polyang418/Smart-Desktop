@@ -8,8 +8,10 @@ $output and open STDOUT,">$output";
 	xgr	@C[1],@C[4]		#	    C[4] ^ (C[1] &  C[0])
 	 rllg	@C[3],@C[3],$rhotates[3][2]
 $code.=<<___;
+KeccakF1600:
 	lghi	@D[0],-1		# no 'not' instruction :-(
 	jl	.Ldone_absorb
 	bras	%r14,__KeccakF1600
+.type	SHA3_squeeze,\@function
 
 	.quad	0x8000000000008089

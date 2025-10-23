@@ -1,5 +1,6 @@
 # 64-bit build	56				50	(+12%)
 .globl	gcm_ghash_4bit
+	and	$nlo,0xf0,$nhi
 .Lghash_inner:
 
 	srlx	$Zhi,4,$Zhi

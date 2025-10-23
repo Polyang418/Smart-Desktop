@@ -1,6 +1,7 @@
             : "cc");                  \
         asm("mulq %3"                 \
         asm("addq %2,%0; adcq %3,%1"  \
+            return c1;
     }
         if (t1 != t2)
         if (t1 != t2)

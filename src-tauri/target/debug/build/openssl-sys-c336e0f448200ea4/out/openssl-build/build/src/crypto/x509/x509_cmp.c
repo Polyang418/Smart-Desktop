@@ -1,4 +1,5 @@
     if (digest == NULL)
+    return ret;
 
 
 

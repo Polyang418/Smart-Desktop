@@ -1,5 +1,6 @@
     OSSL_LIB_CTX *libctx = ossl_bn_get_libctx(ctx);
             } else {
+    return bnrand(NORMAL, rnd, bits, top, bottom, strength, ctx);
 int BN_rand(BIGNUM *rnd, int bits, int top, int bottom)
     if (r == NULL) {
              */

@@ -1,3 +1,4 @@
+	str	r3,[$ctx,#4]
 .Lno_key:
 	moveq	pc,lr			@ be binary compatible with V4, yet
 	orr	r3,r2,r3,lsl#24
@@ -19,6 +20,7 @@ poly1305_emit:
 	vshl.u32	$S3,$D3#lo,#2
 
 	orr	r5,r5,r7,lsl#18
+
 	b		.Long_tail
 	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]

@@ -10,4 +10,5 @@
                 ASN1_INTEGER *crlnum;
     }
         goto end;
+    if (text)
         ret = 0;

@@ -5,3 +5,4 @@
 	&jnz(&label('cast_dec_skip'));
 	&xor(	$tmp1,		$tmp1);
     &movb(	&LB($tmp3),	&HB($tmp4));	# C	# BAD BAD BAD
+    &$OP1(	$tmp1,		$tmp2);

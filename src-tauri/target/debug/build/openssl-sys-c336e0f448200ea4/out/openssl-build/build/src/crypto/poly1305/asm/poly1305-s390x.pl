@@ -13,6 +13,7 @@ ALIGN	(16);
 	vl	($I0,"0(%r1)");			# borrow $I0
 	vperm	($R1,$R1,$H1,$I0);
 	vgmg	($mask26,6,31);
+	 vlm		($T1,$T4,"0x00($inp)");	# load next input block
 
 	vmalof	($ACC1,$H0,$R1,$ACC1);
 

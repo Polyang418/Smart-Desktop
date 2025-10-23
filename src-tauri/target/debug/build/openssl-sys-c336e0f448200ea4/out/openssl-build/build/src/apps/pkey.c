@@ -1,4 +1,5 @@
     OPT_SECTION("Output"),
+    { "ec_conv_form", OPT_EC_CONV_FORM, 's',
 };
     int informat = FORMAT_UNDEF, outformat = FORMAT_PEM;
     opt_set_unknown_name("cipher");

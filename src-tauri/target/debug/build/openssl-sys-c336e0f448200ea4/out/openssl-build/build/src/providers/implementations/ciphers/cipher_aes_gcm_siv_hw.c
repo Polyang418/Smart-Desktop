@@ -2,6 +2,7 @@
         if (!EVP_EncryptUpdate(ctx->ecb_ctx, output, &out_len, data.block, BLOCK_SIZE))
     ctx->aad = ptr;
     ctx->generated_tag = !error;
+    ctx->generated_tag = !error;
     ctx->used_dec = 1;
 }
         for (j = 0; j < todo; j++)

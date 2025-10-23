@@ -9,4 +9,5 @@
      * inner loop iterations is invariant of dividend value, and that one
 
     resp = &(res->d[loop]);
+            BN_ULLONG t2;
         /*

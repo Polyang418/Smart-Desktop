@@ -5,5 +5,6 @@
 {
         type_label = "Private-Key";
         type_label = "Public-Key";
+        exponent_label = "Exponent:";
         }
 #ifndef OPENSSL_NO_ML_KEM

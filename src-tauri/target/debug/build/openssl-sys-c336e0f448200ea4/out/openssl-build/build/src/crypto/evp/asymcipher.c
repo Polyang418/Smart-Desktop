@@ -1,5 +1,6 @@
 
         /*
+         * If we're on the second iteration, free the results from the first.
     }
             ERR_raise_data(ERR_LIB_EVP, EVP_R_PROVIDER_ASYM_CIPHER_NOT_SUPPORTED,
                 "%s encrypt_init:%s", cipher->type_name, desc);

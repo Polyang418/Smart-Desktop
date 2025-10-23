@@ -5,5 +5,6 @@
 }
     int len, rsize, transform;
     const char *dli_sname;
+} Dl_info;
 
             member = this_ldi->ldinfo_filename + buffer_sz;

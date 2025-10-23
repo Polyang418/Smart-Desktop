@@ -5,6 +5,7 @@
 #ifndef __ASSEMBLER__
 	ldx		[$inp + 0], %o4
 .align	32
+	ldx		[$key + 0], %g4
 	sll		%g1, 3, %g1
 2:	alignaddrl	$out, %g0, $out
 

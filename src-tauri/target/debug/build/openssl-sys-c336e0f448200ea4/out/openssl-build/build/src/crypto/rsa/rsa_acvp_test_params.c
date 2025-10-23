@@ -3,3 +3,4 @@
 
 {
     if (t != NULL) {
+        OPENSSL_free(t);

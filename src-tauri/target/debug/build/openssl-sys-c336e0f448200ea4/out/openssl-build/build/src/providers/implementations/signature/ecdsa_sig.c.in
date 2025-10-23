@@ -1,13 +1,16 @@
 static OSSL_FUNC_signature_verify_init_fn ecdsa_verify_init;
 static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     OSSL_LIB_CTX *libctx;
+
      * is not valid.
 
     ctx->verify_message = 1;
         if (!EC_KEY_up_ref(ec))
             (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
+#ifdef FIPS_MODULE
     if (ctx == NULL)
     unsigned char digest[EVP_MAX_MD_SIZE];
+     * The digests used here are all known (see ecdsa_get_md_nid()), so they
     if (!ossl_prov_is_running()
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))
 /* clang-format on */
@@ -24,3 +27,4 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
         const OSSL_PARAM params[])                                      \
         static const char desc[] = "ECDSA-" MD " Verify Message Init";  \
+        { OSSL_FUNC_SIGNATURE_QUERY_KEY_TYPES,                          \

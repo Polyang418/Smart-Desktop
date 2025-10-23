@@ -5,6 +5,7 @@
 
         } else {
                 outl -= buf_len;
+        }
             return i;
     BIO_copy_next_retry(b);
         break;

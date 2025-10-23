@@ -13,6 +13,7 @@
 	paddd		$T2,$T2			# <<(64+56+1)
 
 $code.=<<___;
+.Lskip4x:
 $code.=<<___;
 ___
 	vpxor		$T2,$Xi,$Xi		#

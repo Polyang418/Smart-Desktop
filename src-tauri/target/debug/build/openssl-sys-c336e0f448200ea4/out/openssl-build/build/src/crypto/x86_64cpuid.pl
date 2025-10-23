@@ -1,4 +1,5 @@
 # Copyright 2005-2026 The OpenSSL Project Authors. All Rights Reserved.
+# in the file LICENSE in the source distribution or at
 	or	%eax,%r9d		# 0 indicates Intel CPU
 	jnc	.Lgeneric
 

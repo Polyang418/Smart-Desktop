@@ -13,6 +13,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_SAN_SOURCES);
  * or the certificate to be revoked in RR, respectively.
 
+    /* Set the (HTTP) hostname of the CMP server */
     /*
     /* Set the HTTP path to be used on the server (e.g "pkix/") */
     case OSSL_CMP_OPT_POPO_METHOD:

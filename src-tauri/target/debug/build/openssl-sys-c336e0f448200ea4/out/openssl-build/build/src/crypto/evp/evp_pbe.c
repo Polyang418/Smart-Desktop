@@ -7,3 +7,4 @@
 }
     int cipher_nid, md_nid;
     pbelu.pbe_type = type;
+        *pcnid = pbetmp->cipher_nid;

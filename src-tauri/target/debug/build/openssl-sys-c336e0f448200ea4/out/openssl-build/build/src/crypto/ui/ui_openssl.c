@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 
 #if defined(_LIBC)
+
         if ((ok = read_string_inner(ui, uis,
 
         goto error;

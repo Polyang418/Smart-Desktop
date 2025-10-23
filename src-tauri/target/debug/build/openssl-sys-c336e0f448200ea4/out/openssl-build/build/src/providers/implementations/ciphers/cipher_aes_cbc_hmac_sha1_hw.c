@@ -19,5 +19,6 @@ static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,
     if (aad_len != EVP_AEAD_TLS1_AAD_LEN)
         if ((ctx->aux.tls_ver = p[aad_len - 4] << 8 | p[aad_len - 3]) >= TLS1_1_VERSION) {
 {
+                n4x = 2; /* AVX2 */
         param->interleave / 4);
         aesni_cbc_hmac_sha1_cipher },

@@ -2,6 +2,7 @@
                 /*
     *pp += ret;
     if (ret > INT_MAX) {
+    if (neg) {
     long len)
     else
          * expected result even on ones' complement. This is because

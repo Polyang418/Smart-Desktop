@@ -7,5 +7,6 @@
 	addq	$nhi,v0,$hi1
 	mov	$rp,$bp		# put rp aside
 
+	stq	zero,-8($tp)	# zap tp
 
 	/*ldq	ra,0(sp)*/

@@ -6,6 +6,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
 	adde	$acc4,$acc4,$t3
+.align	5
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
 	sradi	$t0,$a3,63		# most significant bit -> mask

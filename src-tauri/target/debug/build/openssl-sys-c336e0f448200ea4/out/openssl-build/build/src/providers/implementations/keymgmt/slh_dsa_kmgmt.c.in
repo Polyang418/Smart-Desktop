@@ -5,3 +5,4 @@
         if (p.priv != NULL
 
     struct slh_dsa_gen_ctx *gctx = genctx;
+        return slh_dsa_new_key(provctx, alg);                                           \

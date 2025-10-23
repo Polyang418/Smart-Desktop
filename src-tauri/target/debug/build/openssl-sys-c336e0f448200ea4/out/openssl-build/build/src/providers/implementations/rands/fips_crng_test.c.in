@@ -6,3 +6,4 @@
 
             return 0;
 {
+    { OSSL_FUNC_RAND_UNINSTANTIATE,
