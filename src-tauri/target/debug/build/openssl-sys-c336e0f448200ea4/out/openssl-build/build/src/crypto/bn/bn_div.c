@@ -4,6 +4,7 @@
     BN_CTX_end(ctx);
 #define BN_DIV3W
 #define bn_div_words(n0, n1, d0)        \
+/*
     bn_check_top(num);
      * inner loop iterations is invariant of dividend value, and that one
 

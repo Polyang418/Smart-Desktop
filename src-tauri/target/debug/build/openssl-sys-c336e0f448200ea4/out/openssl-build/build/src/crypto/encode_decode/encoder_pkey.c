@@ -3,6 +3,7 @@
     OSSL_PASSPHRASE_CALLBACK *cb,
  */
      * tells us which pass we're in.
+                continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))
 {
         if (keymgmt_data.names == NULL) {

@@ -3,6 +3,7 @@
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 
 	&mov	("ecx",$Hoff);
+    # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
 

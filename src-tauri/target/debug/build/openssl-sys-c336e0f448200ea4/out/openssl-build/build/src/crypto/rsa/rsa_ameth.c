@@ -11,6 +11,7 @@
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
 
+{
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
      * really matter as long as they're lower than 80, which is our security
 {

@@ -1,3 +1,4 @@
     KDF_HMAC_DRBG *ctx;
 
     if (p.ent != NULL) {
+    return hmac_drbg_kdf_set_ctx_params_list;

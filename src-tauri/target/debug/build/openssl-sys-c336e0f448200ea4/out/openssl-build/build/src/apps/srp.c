@@ -5,5 +5,6 @@ static int get_index(CA_DB *db, char *id, char type)
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },
     }
+                                irow ? irow[DB_srpverifier] : NULL, passin,
                     if (!(gNid = srp_create_user(user, &(row[DB_srpverifier]),
     if (verbose)

@@ -3,5 +3,6 @@
         break;
     EVP_PKEY *pk = NULL;
             if (pk == NULL)
+                /*
                     store_info_new = OSSL_STORE_INFO_new_PUBKEY;
 }

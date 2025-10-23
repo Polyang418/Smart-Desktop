@@ -1,3 +1,4 @@
+     * QUIC_PORT keeps the channels which belong to it on a list for bookkeeping
     OSSL_CC_DATA *cc_data;
     const OSSL_CC_METHOD *cc_method;
     QUIC_CONN_ID odcid;

@@ -10,6 +10,7 @@
         libctx = ossl_provider_libctx(EVP_KEYMGMT_get0_provider(pkey->keymgmt));
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
+    OSSL_FUNC_keymgmt_import_fn *importer,
         pctx->propquery);
     if (ecx == NULL) {
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)

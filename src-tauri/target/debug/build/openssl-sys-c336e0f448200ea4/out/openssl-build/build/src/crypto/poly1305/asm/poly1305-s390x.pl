@@ -12,8 +12,11 @@ ALIGN	(16);
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0
 	vperm	($R1,$R1,$H1,$I0);
+	vgmg	($mask26,6,31);
+	vmalof	($ACC1,$H0,$R1,$ACC1);
 
 
+	vn	($H0,$ACC0,$mask26);
 	vperm	($T4,$T1,$T2,$bswaphi);
 
 	ld	("%f10","$stdframe+2*8($sp)");

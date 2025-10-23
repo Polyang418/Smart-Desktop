@@ -6,6 +6,7 @@
             goto end;
             goto end;
         } else {
+                ASN1_INTEGER *crlnum;
     }
         goto end;
         ret = 0;

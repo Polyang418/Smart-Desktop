@@ -1,3 +1,4 @@
+#ifdef FIPS_MODULE
         case OSSL_FUNC_GET_NONCE:
 {
 

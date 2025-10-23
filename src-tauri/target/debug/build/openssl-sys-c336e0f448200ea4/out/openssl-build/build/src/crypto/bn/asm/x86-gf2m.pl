@@ -2,6 +2,7 @@
 
 &function_begin_B("_mul_1x1_mmx");
 	 &and	($a1,0x3fffffff);
+	 &mov	(&DWP(4*4,"esp"),$a4);	# a4
 	&push	("esi");
 	&psrlq	($A,32);
 	&pop	("esi");

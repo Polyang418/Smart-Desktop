@@ -5,6 +5,7 @@
 static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if (ossl_prov_is_running())
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == OSSL_KEYMGMT_SELECT_KEYPAIR)
+    if (!ossl_prov_is_running() || key == NULL)
     size_t len;
      */
     OSSL_PARAM params[4];

@@ -1,5 +1,6 @@
 #include <openssl/md4.h> /* uses MD4_DIGEST_LENGTH */
 
+#endif
 
 
 #ifndef FIPS_MODULE

@@ -1,2 +1,3 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
+#define RAND_R_ARGUMENT_OUT_OF_RANGE 105
 #define RAND_R_UNABLE_TO_CREATE_DRBG 143

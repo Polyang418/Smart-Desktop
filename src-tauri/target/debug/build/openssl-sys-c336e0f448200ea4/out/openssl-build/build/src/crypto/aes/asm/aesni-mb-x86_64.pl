@@ -22,6 +22,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 
 	#mov	24(%rsp),$num
 	movaps	-0xb8(%rax),%xmm8
+$code.=<<___;
 .cfi_restore	%r12
 	mov	16(%rax),%rax		# pull saved stack pointer
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER

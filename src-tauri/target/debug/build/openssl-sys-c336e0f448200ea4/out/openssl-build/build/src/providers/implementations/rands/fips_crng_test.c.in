@@ -5,3 +5,4 @@
     int entropy, size_t min_len,
 
             return 0;
+{

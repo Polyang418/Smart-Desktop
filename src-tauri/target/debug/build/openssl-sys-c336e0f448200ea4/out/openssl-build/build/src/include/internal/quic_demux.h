@@ -4,4 +4,5 @@
  * unprocessed (i.e., encrypted, unvalidated) data received from the network.
  *
  * future (this need not be before the callback returns).
+ * immediately.
  * URXE.

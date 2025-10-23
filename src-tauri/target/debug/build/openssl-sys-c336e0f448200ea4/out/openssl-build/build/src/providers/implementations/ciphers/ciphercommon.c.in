@@ -8,6 +8,7 @@
         ERR_raise(ERR_LIB_PROV, PROV_R_NO_KEY_SET);
             return 0;
         return 0;
+    if (!ctx->hw->cipher(ctx, out, in, inl)) {
 
 int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,
 

@@ -1,1 +1,2 @@
   $ECASM_s390x=ecp_s390x_nistp.c
+        ec2_smpl.c \

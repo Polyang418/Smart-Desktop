@@ -1,6 +1,7 @@
 
 ||	MVKL	(AES_Te-__encrypt),$TEA
 ||	ADDKPC	__decrypt,B0
+||	MV	B8,$s[2]
 	LDW	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
 ||	XOR.L	$s[2],$Td1[2],$s[2]
 	PACKL4	$Td0[0],$Td2[2],$Td0[0]

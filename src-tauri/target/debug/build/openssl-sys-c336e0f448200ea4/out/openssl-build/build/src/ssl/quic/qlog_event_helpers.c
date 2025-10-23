@@ -1,6 +1,7 @@
  *
 #include "internal/common.h"
         return NULL;
+#ifndef OPENSSL_NO_QLOG
 #endif
     const QUIC_TXPIM_PKT *tpkt)
  * to log them. We should do this separately to the RXDP code because we want to

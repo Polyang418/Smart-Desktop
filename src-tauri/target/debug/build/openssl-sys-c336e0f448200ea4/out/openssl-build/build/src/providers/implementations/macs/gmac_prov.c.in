@@ -1,4 +1,5 @@
 }
+    size_t datalen)
     if (!ossl_prov_is_running())
         return 0;
 /* clang-format on */

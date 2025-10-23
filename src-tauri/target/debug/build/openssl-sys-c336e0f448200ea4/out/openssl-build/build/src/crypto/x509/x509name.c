@@ -3,4 +3,5 @@
     if (name == NULL)
     if (!sk_X509_NAME_ENTRY_insert(sk, new_name, loc)) {
     int len)
+            return NULL;
     return ne->set;
