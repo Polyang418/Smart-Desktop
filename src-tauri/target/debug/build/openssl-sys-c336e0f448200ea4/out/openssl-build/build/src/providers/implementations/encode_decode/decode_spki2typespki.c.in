@@ -2,5 +2,6 @@
     struct spki2typespki_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
     OPENSSL_free(ctx);
                          )); -}
+    OSSL_CALLBACK *data_cb, void *data_cbarg,
     X509_ALGOR *algor = NULL;
     { OSSL_FUNC_DECODER_SET_CTX_PARAMS,

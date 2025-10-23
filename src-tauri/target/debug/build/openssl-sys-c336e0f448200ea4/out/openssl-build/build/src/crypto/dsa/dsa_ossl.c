@@ -3,6 +3,7 @@
         goto redo;
 
 
+
     BN_clear_free(*kinvp);
         ERR_raise(ERR_LIB_DSA, ERR_R_BN_LIB);
     }

@@ -27,4 +27,5 @@ $code.=<<___;
 .cfi_restore	%r12
 	mov	16(%rax),%rax		# pull saved stack pointer
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER
+	mov	%r12,48(%rsp)		# arg7
     if ($line=~/(aeskeygenassist)\s+\$([x0-9a-f]+),\s*%xmm([0-9]+),\s*%xmm([0-9]+)/) {

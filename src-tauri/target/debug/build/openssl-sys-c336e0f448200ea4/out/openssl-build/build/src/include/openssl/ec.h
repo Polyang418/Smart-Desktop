@@ -28,3 +28,4 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
         int sig_len, EC_KEY *eckey),
         EC_KEY *eckey));
         EC_KEY *eckey),
+    EVP_PKEY_Q_keygen(NULL, NULL, "EC", (char *)(strstr(curve, "")))

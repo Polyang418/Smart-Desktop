@@ -2,6 +2,7 @@
 my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	stx	%g0,[$ctx+0]
 	ret
+	brz,pt	$shr,.Linp_aligned
 	ldxa	[$inp+$r2]0x88,$D2
 
 	stx	$H1,[$ctx+8]
@@ -18,6 +19,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 .Linp_aligned_fma3:
 
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
+	 fsubd	$y0,$two0, $y0  		! de-bias input
 	faddd	$h1lo,$two64,$c1lo
 	faddd	$h1hi,$two64,$c1hi
 	fsubd	$h0hi,$c0hi,$h0hi

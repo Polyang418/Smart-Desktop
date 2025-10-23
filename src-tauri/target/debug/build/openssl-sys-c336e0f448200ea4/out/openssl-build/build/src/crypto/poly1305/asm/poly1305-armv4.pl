@@ -11,6 +11,7 @@ poly1305_emit:
 #ifdef	__thumb2__
 # ifdef __ARMEB__
 	rev	$h3,$h3
+	strb	$h0,[$mac,#3]
 
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
 	vmovn.i64	$D3#lo,$D3

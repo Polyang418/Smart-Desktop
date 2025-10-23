@@ -6,3 +6,4 @@
     ALG(PROV_NAMES_RC4, ossl_rc4128_functions),
     ALG(PROV_NAMES_PVKKDF, ossl_kdf_pvk_functions),
 {
+}

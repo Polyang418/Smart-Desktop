@@ -3,6 +3,7 @@ ordinals file FILENAME.
 # If there's just one item, just put it in the slot of its number
 sub _parse_platforms {
 
+
     my $self = shift;
 ordinal numbers and versions.
     return %{$self->{stats}};

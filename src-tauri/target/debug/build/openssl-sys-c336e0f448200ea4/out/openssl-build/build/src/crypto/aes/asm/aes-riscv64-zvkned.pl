@@ -17,6 +17,7 @@ $code .= <<___;
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
 
 
+    @{[vle32_v $V24, $INP]}
 .size L_ecb_dec_256,.-L_ecb_dec_256
     @{[vse32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16

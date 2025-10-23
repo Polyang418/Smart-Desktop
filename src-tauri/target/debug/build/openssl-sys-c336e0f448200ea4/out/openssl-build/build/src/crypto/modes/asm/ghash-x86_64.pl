@@ -8,6 +8,7 @@
 	&xor	($Zhi,"($Htbl,$nlo)");
 
   my $HK="%xmm6";
+$code.=<<___;
 .L_gmult_clmul:
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)

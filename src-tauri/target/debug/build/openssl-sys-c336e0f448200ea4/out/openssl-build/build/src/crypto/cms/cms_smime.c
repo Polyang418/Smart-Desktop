@@ -14,5 +14,6 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
 
         int rv;
 
+        debug = ec->debug;
         ri_type = CMS_RecipientInfo_type(ri);
 }

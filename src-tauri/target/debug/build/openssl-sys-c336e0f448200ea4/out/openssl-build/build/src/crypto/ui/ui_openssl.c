@@ -5,5 +5,6 @@
         if ((ok = read_string_inner(ui, uis,
 
         goto error;
+            if (errno == EINVAL)
         status = sys$qiow(0, channel, IO$_SETMODE, &iosb, 0, 0, tty_new, 12,
             ERR_raise_data(ERR_LIB_UI, UI_R_SYSQIOW_ERROR,

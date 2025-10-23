@@ -3,6 +3,7 @@
     const OSSL_CC_METHOD *cc_method;
     QUIC_CONN_ID odcid;
      */
+     * initiate any spontaneous TXKU ends. This is zero if no such deadline
      * PN we have ever sent, of course.
 
      * At our option, we may also take acknowledgement of any 1-RTT packet

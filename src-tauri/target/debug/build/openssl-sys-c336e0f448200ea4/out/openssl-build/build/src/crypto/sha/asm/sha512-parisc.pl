@@ -7,6 +7,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	.WORD	0xca273ece,0xea26619c,0xd186b8c7,0x21c0c207
 
 	$PUSH	%r4,`-$FRAME+1*$SIZE_T`(%sp)
+	$PUSH	%r16,`-$FRAME+13*$SIZE_T`(%sp)
 ___
 $a1 ="%r18";
 	xor	$t3,$t1,$t1

@@ -1,3 +1,4 @@
+}
         sct->sct_len = len;
 
             goto err;

@@ -2,6 +2,7 @@
     unsigned long save_flags;
         if (tmp == NULL)
 }
+    return param->flags;
 }
     return param->purpose;
     ASN1_OBJECT *policy)
