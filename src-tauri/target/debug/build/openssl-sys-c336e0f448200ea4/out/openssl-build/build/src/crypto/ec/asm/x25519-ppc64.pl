@@ -1,6 +1,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 ( $xlate="${dir}ppc-xlate.pl" and -f $xlate ) or
 my ($rp,$ap,$bp) = map("r$_",3..5);
+	mulld	$acc0,$a0,$bi		# a[0]*b[0]
 	mulhdu	$t1,$a1,$bi
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |

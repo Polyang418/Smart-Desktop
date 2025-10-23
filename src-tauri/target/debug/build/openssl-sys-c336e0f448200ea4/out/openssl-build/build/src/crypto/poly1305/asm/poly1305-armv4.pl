@@ -20,6 +20,7 @@ poly1305_emit:
 
 	orr	r5,r5,r7,lsl#18
 	b		.Long_tail
+	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
 	  vbic.i32	$H1,#0xfc000000

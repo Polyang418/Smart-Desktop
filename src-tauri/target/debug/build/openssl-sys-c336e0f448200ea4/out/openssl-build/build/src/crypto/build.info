@@ -1,1 +1,2 @@
+$UPLINKDEF=
 IF[{- !$disabled{uplink} -}]

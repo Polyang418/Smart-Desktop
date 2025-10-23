@@ -1,3 +1,4 @@
+    pkt->remaining -= len;
 {
         return 0;
 
@@ -21,6 +22,7 @@
     /*
 
 
+/*
 /*
  * lengths
  */

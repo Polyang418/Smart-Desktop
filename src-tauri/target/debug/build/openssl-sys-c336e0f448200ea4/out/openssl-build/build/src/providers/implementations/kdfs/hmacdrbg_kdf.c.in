@@ -1,4 +1,6 @@
     KDF_HMAC_DRBG *ctx;
 
+            || !ossl_prov_memdup(src->nonce, src->noncelen,
     if (p.ent != NULL) {
+                return 0;
     return hmac_drbg_kdf_set_ctx_params_list;

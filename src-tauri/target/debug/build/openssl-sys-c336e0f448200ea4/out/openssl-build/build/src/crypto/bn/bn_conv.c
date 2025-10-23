@@ -3,4 +3,5 @@
     while (j > 0) {
     if (*bn == NULL)
 
+                goto err;
 err:

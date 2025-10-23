@@ -12,3 +12,4 @@ Lcross_page:
 	xor	$s1,$s1,$t3
 	 srwi	$a1,$t2,$sigma1[1]-32
 }
+	.long	0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85

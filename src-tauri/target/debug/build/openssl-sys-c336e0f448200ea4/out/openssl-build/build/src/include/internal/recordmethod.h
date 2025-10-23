@@ -4,6 +4,8 @@
      * to process in a single call to write_records. It is the caller's
      * retry_write_records() returns success.
      */
+     */
+    int (*release_record)(OSSL_RECORD_LAYER *rl, void *rechandle, size_t length);
     /*
     void (*get_state)(OSSL_RECORD_LAYER *rl, const char **shortstr,
     void (*set_max_frag_len)(OSSL_RECORD_LAYER *rl, size_t max_frag_len);

@@ -3,6 +3,7 @@
 	.asg	poly1305_emit,_poly1305_emit
 _poly1305_blocks:
 
+||	MPY32U	B27,$R1,B17:B16		; MPY32U	$H0,$R1,B17:B16
 || [A2]	LDNW	*${INPB}++[4],$D0	; load inp[0]
 ||	ADDU	B26,B19:B18,B19:B18
 ||	DMV	B29,A18,B29:B28		; move to avoid cross-path stalls

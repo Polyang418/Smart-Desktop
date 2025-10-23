@@ -10,6 +10,7 @@
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
             sha_off = 0;
+            unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
                 pmac->u[1] |= sctx->md.h1 & mask;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 
@@ -18,4 +19,5 @@ static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,
     if (aad_len != EVP_AEAD_TLS1_AAD_LEN)
         if ((ctx->aux.tls_ver = p[aad_len - 4] << 8 | p[aad_len - 3]) >= TLS1_1_VERSION) {
 {
+        param->interleave / 4);
         aesni_cbc_hmac_sha1_cipher },

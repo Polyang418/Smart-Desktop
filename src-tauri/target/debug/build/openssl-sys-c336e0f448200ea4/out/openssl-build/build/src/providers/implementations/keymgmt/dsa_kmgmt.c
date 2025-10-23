@@ -2,9 +2,11 @@
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {
 
+        return 0;
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)
     /* If the whole key is selected, we do a pairwise validation */
+        dsa_gen_cleanup(gctx);
         return 0;
         return 0;
     return 1;

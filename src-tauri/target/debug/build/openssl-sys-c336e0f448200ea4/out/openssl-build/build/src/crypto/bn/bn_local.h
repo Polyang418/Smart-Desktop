@@ -6,3 +6,5 @@
 #if defined(__GNUC__) && __GNUC__ >= 2
 #define mul(r, a, w, c)               \
         (c) = high;                        \
+#define LBITS(a) ((a) & BN_MASK2l)
+void bn_mul_comba4(BN_ULONG *r, BN_ULONG *a, BN_ULONG *b);

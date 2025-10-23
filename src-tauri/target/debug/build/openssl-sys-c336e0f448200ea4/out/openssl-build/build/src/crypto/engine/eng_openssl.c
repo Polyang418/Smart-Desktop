@@ -1,4 +1,5 @@
         || !ENGINE_set_DSA(e, DSA_get_default_method())
+                        "nid %d\n",
 
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))
 }

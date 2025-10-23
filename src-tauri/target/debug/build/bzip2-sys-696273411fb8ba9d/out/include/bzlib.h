@@ -1,6 +1,7 @@
 /*--- Public header file for the library.                   ---*/
    README file.
 #   define BZ_API(func) func
+#define BZ_MAX_UNUSED 5000
       int*  bzerror,   
       int*          bzerror, 
       int           blockSize100k, 

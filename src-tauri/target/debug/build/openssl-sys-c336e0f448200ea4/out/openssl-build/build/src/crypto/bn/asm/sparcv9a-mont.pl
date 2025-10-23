@@ -1,5 +1,7 @@
+
 $code=<<___;
 	bl,a,pn %icc,.Lret
+	fdtox	$nlod,$nlod
 
 		faddd	$aloa,$nloa,$nloa
 		fmuld	$nlo,$nc,$nloc

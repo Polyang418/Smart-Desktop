@@ -7,6 +7,7 @@
 }
 
 
+        return 0;
         if (found_newline || size == 0) {
      * multiple times and need to read the next available block when using
             break;

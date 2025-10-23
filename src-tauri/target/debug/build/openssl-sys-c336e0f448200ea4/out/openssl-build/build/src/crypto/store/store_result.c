@@ -6,3 +6,4 @@
                 /*
                     store_info_new = OSSL_STORE_INFO_new_PUBKEY;
 }
+            char *pass = NULL;

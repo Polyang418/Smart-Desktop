@@ -2,5 +2,6 @@
     ASN1_ITEM_ref(PROXY_CERT_INFO_EXTENSION),
 };
                 (*policy)->data = NULL;
+                    BIO_free_all(b);
                 OPENSSL_free((*policy)->data);
         if (*cnf->name == '@') {

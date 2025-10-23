@@ -3,5 +3,6 @@
         RotLeft128(s0, s1, s2, s3, 30); /* KA <<< 45 */
         k[56] = s1, k[57] = s2, k[58] = s3, k[59] = s0;
         s0 = k[0], s1 = k[1], s2 = k[2], s3 = k[3];
+        s1 ^= LeftRotate(s0 & k[0], 1);
     s2 = GETU32(ciphertext + 8) ^ k[2];
          * This is the same function as the diffusion function D of the

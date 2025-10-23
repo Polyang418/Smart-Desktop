@@ -17,6 +17,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	vaesenc		$rndkey1,@out[4],@out[4]
 	vaesenc		$rndkey1,@out[6],@out[6]
 	 sub		$offset,@ptr[0]			# switch to input
+.cfi_push	%r14
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
 

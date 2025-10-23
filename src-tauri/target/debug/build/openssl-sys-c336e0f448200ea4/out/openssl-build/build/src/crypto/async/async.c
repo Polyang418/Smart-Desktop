@@ -2,6 +2,8 @@
 
     pool = (async_pool *)CRYPTO_THREAD_get_local_ex(CRYPTO_THREAD_LOCAL_ASYNC_POOL_KEY,
 void async_start_func(void)
+        /* Check for size > 0 to avoid malloc(0) */
         }
         }
+    async_ctx_free();
 

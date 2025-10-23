@@ -8,4 +8,5 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 
 	$PUSH	%r4,`-$FRAME+1*$SIZE_T`(%sp)
 ___
+$a1 ="%r18";
 	xor	$t3,$t1,$t1

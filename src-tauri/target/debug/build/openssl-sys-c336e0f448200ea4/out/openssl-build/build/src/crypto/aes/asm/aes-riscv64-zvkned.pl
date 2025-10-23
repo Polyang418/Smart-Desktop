@@ -22,6 +22,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     li a0, 1
+
 .globl rv64i_zvkned_encrypt
 $code .= <<___;
     @{[vse32_v $V1, $OUTP]}

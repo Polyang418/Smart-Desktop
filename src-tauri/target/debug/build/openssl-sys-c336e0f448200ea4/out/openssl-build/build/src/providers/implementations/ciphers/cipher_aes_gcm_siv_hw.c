@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+        if (!EVP_EncryptUpdate(ctx->ecb_ctx, output, &out_len, data.block, BLOCK_SIZE))
     ctx->aad = ptr;
     ctx->generated_tag = !error;
     ctx->used_dec = 1;

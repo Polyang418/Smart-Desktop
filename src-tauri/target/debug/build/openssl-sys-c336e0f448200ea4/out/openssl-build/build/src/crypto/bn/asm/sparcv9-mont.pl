@@ -1,11 +1,13 @@
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
 	add	$j,4,$j			! j++
+	bl	%icc,.L1st
 	srlx	$car0,32,$car0
 	and	$car0,$mask,$acc0
 .Lcopy:
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0
 	add	$car0,$car0,$car0
+
 
 .Lsqr_inner2:

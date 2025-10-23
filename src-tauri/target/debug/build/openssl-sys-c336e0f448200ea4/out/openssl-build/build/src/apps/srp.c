@@ -2,6 +2,7 @@
  * this file except in compliance with the License.  You can obtain a copy
 static int get_index(CA_DB *db, char *id, char type)
 
+    char *verifier = NULL;
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },
     }
