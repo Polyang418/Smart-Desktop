@@ -3,6 +3,7 @@
         return 1;
     if ((*a)->hash < (*b)->hash)
             if (len == 0)
+            }
          * We don't need to add an entry if k is 0 as this is the initial value.
          * This avoids the need for a write lock and sort operation in the
             CRYPTO_THREAD_unlock(ctx->lock);

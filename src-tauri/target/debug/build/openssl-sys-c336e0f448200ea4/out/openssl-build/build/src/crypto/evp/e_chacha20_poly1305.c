@@ -4,6 +4,7 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
         ctr += i + tail;
         actx->key.counter[0] = 1;
                 return -1;
+        actx->aad = 0;
         }
             = CHACHA_U8TOU32((unsigned char *)ptr);
         return -1;

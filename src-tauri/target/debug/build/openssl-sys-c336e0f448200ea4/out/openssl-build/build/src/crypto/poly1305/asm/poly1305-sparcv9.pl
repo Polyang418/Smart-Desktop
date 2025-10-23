@@ -21,4 +21,5 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	fsubd	$h0hi,$c0hi,$h0hi
 $code.=<<___;
 	sethi	%hi(0xfff00000),$mask
+	andn	$d0,$mask,$d0			! mask exponent
 	andn	$d2,$mask,$d2

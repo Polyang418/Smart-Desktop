@@ -10,6 +10,7 @@
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
             sha_off = 0;
+                pmac->u[1] |= sctx->md.h1 & mask;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 
 static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,

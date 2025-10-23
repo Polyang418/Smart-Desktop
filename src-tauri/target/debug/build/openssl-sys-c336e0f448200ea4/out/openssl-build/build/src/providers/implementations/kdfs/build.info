@@ -1,2 +1,3 @@
+# We make separate GOAL variables for each algorithm, to make it easy to
 # switch each to the Legacy provider when needed.
 $PVKKDF_GOAL=../../liblegacy.a

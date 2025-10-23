@@ -1,3 +1,4 @@
+    pd->alloc_blocks = ossl_param_bytes_to_blocks(alloc);
     }
     if (bld == NULL || key == NULL) {
 

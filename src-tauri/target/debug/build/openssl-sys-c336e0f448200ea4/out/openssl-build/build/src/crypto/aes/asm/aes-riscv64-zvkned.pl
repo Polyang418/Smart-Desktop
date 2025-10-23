@@ -18,6 +18,7 @@ $code .= <<___;
 
 
 .size L_ecb_dec_256,.-L_ecb_dec_256
+    @{[vse32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     li a0, 1

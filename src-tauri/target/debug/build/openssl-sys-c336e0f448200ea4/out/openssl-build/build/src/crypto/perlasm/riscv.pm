@@ -1,4 +1,5 @@
 # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+}
 
     if (!exists($vreglookup{$vreg})) {
             my $trace = "";

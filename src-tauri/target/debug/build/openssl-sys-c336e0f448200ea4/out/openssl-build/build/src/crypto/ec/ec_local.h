@@ -14,5 +14,6 @@ int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
 #define EC_KEY_METHOD_DYNAMIC 1
 ECDSA_SIG *ossl_ecdsa_sign_sig(const unsigned char *dgst, int dgst_len,
 /*-
+ * This functions computes a single point multiplication over the EC group,
  *
     return 1;

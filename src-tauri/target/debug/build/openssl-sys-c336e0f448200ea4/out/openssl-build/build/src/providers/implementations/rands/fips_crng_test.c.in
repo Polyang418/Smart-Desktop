@@ -1,4 +1,5 @@
  */
+ * Implementation of SP 800-90B section 4.4.1: Repetition Count Test
      * 2^-20.  H being the expected entropy per sample.  Refer SP 800-90B
             crngt->apt.b = 0;
     int entropy, size_t min_len,

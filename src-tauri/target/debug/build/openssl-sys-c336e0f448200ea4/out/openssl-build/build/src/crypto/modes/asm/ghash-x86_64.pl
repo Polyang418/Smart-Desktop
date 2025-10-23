@@ -19,10 +19,12 @@ ___
 .cfi_endproc
 $code.=<<___;
 	 vpunpckhqdq	$Ii,$Ii,$T2
+	 vpshufb	$bswap,$Ii,$Ii
 	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 
 	jne		.Lshort_avx
+	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
 $frame="%rdx";
 	pop	%rbx

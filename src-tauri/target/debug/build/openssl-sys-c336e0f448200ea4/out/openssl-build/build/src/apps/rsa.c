@@ -6,5 +6,6 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
             if (!opt_format(opt_arg(), OPT_FMT_ANY, &outformat))
         goto opthelp;
         ERR_print_errors(bio_err);
+
         } else if (r == 0) {
                 (const unsigned char *)passout,

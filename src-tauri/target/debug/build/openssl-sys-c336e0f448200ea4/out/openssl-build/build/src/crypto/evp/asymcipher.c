@@ -5,6 +5,7 @@
                 "%s encrypt_init:%s", cipher->type_name, desc);
     default:
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
+    cipher->description = algodef->algorithm_description;
 
     if (ctxfncnt != 2
 const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)

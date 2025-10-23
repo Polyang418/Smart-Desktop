@@ -1,3 +1,4 @@
 # libcommon.a           Contains common building blocks and other routines,
+#     -o {modulename}.so {object files...} lib{modulename}.a libcommon.a
 # up depending on libfips.a, liblegacy.a or libdefault.a
 

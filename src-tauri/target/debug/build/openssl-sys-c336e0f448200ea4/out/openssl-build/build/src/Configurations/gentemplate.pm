@@ -1,7 +1,9 @@
+# collectdepends, expanddepends and reducedepends work together to make
     my @newlist = ();
                 # been done on purpose.
 }
 
     my $section = shift;
     # libraries, because we contain their respective object files in
+# obj2dso, and also makes sure all object files for the library
     }

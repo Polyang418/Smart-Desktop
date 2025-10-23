@@ -1,3 +1,4 @@
+    if (digest == NULL)
 
 
  * Although "cmp" operations are generally prototyped to take "const"

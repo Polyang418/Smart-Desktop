@@ -1,4 +1,6 @@
 static void expected_print(BIO *channel,
+     */
+
  *
      * node.
         }

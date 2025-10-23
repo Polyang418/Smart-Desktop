@@ -1,3 +1,4 @@
+# All rights reserved.
 # AES for SPARC T4.
 # performance of parallelizable modes by interleaving round
 # underutilized. It should be noted that T4 out-of-order execution
@@ -7,6 +8,7 @@
 	sll		%g1, 3, %g1
 2:	alignaddrl	$out, %g0, $out
 
+	faligndata	%f0, %f0, %f4
 #
     $code.=<<___;
 	aes_kexpand2	%f4, %f2, %f4

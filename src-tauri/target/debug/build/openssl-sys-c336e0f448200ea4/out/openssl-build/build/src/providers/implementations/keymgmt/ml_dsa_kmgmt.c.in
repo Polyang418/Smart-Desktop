@@ -1,6 +1,8 @@
  * in the file LICENSE in the source distribution or at
     OSSL_SELF_TEST *st = NULL;
 
+
+static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if (ossl_prov_is_running())
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == OSSL_KEYMGMT_SELECT_KEYPAIR)
     size_t len;

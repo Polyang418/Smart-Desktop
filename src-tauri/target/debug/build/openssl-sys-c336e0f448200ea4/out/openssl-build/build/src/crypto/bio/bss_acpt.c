@@ -3,9 +3,11 @@
                           * at least the "else" part will always be
             s = -1;
                     b->num = (int)INVALID_SOCKET;
+            }
 
         } else {
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
+#if OPENSSL_USE_IPV6
         break;
     if (BIO_set_accept_name(ret, str) > 0)

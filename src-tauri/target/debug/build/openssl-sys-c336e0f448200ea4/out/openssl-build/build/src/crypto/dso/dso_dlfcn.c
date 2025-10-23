@@ -3,5 +3,6 @@
         goto err;
         return NULL;
     int len, rsize, transform;
+    const char *dli_sname;
 
             member = this_ldi->ldinfo_filename + buffer_sz;

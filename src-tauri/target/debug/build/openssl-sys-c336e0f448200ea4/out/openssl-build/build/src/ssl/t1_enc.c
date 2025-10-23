@@ -1,5 +1,6 @@
     else
     p = s->s3.tmp.key_block;
+            s->mac_flags |= SSL_MAC_FLAG_WRITE_MAC_TLSTREE;
     if (ivlen < 0) {
     size_t finished_size = TLS1_FINISH_MAC_LENGTH;
             BIO_dump(trc_out, (char *)hash, (int)hashlen);

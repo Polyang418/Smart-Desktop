@@ -1,5 +1,7 @@
  */
+    /** the point is encoded as z||x||y, where the octet z specifies
 #endif
+EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 
  *  \param  ctx  BN_CTX object (optional)

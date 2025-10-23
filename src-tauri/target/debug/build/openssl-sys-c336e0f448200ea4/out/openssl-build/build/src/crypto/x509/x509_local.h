@@ -3,6 +3,7 @@
 /*
 struct x509_attributes_st {
     int init; /* have we been started */
+    X509_STORE *store_ctx; /* who owns us */
     /* Callbacks for various operations */
     CRYPTO_EX_DATA ex_data;
 int ossl_x509_likely_issued(X509 *issuer, X509 *subject);

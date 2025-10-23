@@ -4,6 +4,7 @@
 	&xor($tmp2,	$d);
 		{
 			  # that the top of the stack gets fairly
+		&mov($D,		&DWP( $z*4,$tmp1,"",0));
 	&RIP4($C,$D,$E,$A,$B,$wl[48],$sl[48],$KL3,-1);
 	&RIP4($C,$D,$E,$A,$B,$wl[63],$sl[63],$KL3,1);
 	&RIP5($E,$A,$B,$C,$D,$wl[71],$sl[71],$KL4,0);

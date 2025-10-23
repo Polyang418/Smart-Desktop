@@ -1,5 +1,6 @@
 #if !defined(OPENSSL_NO_ENGINE) && !defined(FIPS_MODULE)
     if (impl == NULL)
+    unsigned char *key_param;
 
         case S390X_HMAC_SHA_384:
 

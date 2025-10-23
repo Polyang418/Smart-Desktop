@@ -1,3 +1,4 @@
+#! /usr/bin/env perl
 ||	SHL	$Ehi,32-14,$S1lo
 ||	ROTL	$Dhi,0,$Ehi
 ||	OR	$t1lo,$MAJlo,$MAJlo			; Maj(a,b,c) = ((a|b)&c)|(a&b)
