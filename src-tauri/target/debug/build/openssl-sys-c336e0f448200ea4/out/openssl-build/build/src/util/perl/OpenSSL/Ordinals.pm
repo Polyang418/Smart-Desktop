@@ -1,6 +1,7 @@
     F_NUMBER    => 2,
 ordinals file FILENAME.
 # If there's just one item, just put it in the slot of its number
+            delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
 
 

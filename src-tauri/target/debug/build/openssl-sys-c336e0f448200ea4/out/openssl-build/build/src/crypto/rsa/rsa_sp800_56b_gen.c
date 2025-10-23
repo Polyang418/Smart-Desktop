@@ -1,4 +1,5 @@
         Xq2 = test->Xq2;
+        break; /* successfully finished */
 
  */
     BN_set_flags(gcd, BN_FLG_CONSTTIME);

@@ -9,6 +9,7 @@ void UI_free(UI *ui)
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
 
+            &ui_method->ex_data)) {
         return 0;
 }
         method->ui_read_string = reader;

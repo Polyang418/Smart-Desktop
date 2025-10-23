@@ -1,4 +1,5 @@
 /*
+    int atype;
     BN_free(bnpub);
     int rv = 0;
         goto err;

@@ -2,3 +2,4 @@
         || HASH_NOT_MATCHED(lparams, sig_params)
  *
         return 0;
+    /* Fail if there are trailing bytes */

@@ -4,4 +4,5 @@ $len="%rcx";
 	mov	\$1,$len
 	mov	%r8,%rbx
 	mov	-4($ctx),%eax		# pull 32-bit counter
+.Lpadlock_saved_context:
 $code =~ s/\`([^\`]*)\`/eval($1)/gem;

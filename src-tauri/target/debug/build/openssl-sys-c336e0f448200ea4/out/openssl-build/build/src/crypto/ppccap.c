@@ -5,4 +5,5 @@ __attribute__((constructor))
 #if defined(__APPLE__) && defined(__MACH__)
         }
         len = sizeof(val);
+        if (hwcap & HWCAP_FPU) {
 

@@ -3,4 +3,5 @@ const STACK_OF(X509_NAME) *get_ca_names(SSL_CONNECTION *s);
     PACKET *pkt);
     size_t binderoffset, const unsigned char *binderin,
     X509 *x, size_t chainidx);
+EXT_RETURN tls_construct_stoc_cryptopro_bug(SSL_CONNECTION *s, WPACKET *pkt,
     unsigned int context,

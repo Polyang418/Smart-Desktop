@@ -10,9 +10,11 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	aesdec		$rndkey1,@out[1]
 	movups		0x30-0x78($key),$rndkey1
 	aesdec		$rndkey0,@out[2]
+	push	%r13
 	push	%r14
 	vmovups	0x20-0x78($key),$rndkey0
 	 vpxor	@inp[2],@out[6],@out[6]
+	vaesenc		$rndkey0,@out[3],@out[3]
 	je	.Lenc8x_tail
 	vaesenc		$rndkey1,@out[4],@out[4]
 	vaesenc		$rndkey1,@out[6],@out[6]

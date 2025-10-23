@@ -1,5 +1,6 @@
 {
 
     while ((digit = todigit(*str++)) < base)
+                 * do it in x86_64 case, but we can safely assume that
     }
 

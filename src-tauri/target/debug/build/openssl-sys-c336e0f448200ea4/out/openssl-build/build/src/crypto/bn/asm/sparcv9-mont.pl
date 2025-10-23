@@ -7,6 +7,7 @@
 .Lcopy:
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0
+	add	$acc1,$car1,$car1
 	add	$car0,$car0,$car0
 
 

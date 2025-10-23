@@ -2,5 +2,6 @@
  * an object abstraction, leaving it to the callback to figure out what it
     BIO_free(in);
     struct any2obj_ctx_st *ctx = vctx;
+    ERR_set_mark();
         mem = NULL;
     /* any2obj_decode_final() frees |mem| for us */

@@ -1,3 +1,4 @@
+# Licensed under the Apache License 2.0 (the "License").  You may not use
 # the next AMM iteration.  This post-condition is true, provided the correct
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0
@@ -14,4 +15,5 @@ ___
     vmovapd   %xmm8, `16*2`(%rsp)
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
     $code.="vmovdqu   $t[$_], `${_}*32`($out) \n";
+.Lones:
 

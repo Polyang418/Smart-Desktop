@@ -16,3 +16,4 @@
     size_t rem_before, rem_after;
             return 0;
     QLOG_CID("dcid", &hdr->dst_conn_id);
+    uint64_t datagram_id)

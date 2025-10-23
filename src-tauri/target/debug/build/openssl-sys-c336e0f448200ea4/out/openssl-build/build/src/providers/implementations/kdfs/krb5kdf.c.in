@@ -5,3 +5,4 @@ static void *krb5kdf_new(void *provctx)
     const unsigned char *constant, unsigned int constant_len)
         carry >>= 8;
     ret = EVP_CIPHER_CTX_set_padding(ctx, 0);
+static int KRB5KDF(const EVP_CIPHER *cipher, ENGINE *engine,

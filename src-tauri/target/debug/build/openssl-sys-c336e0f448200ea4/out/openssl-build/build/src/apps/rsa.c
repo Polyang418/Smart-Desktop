@@ -5,6 +5,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
     EVP_CIPHER *enc = NULL;
             if (!opt_format(opt_arg(), OPT_FMT_ANY, &outformat))
         goto opthelp;
+        pkey = load_pubkey(infile, tmpformat, 1, passin, e, "public key");
         ERR_print_errors(bio_err);
 
         } else if (r == 0) {

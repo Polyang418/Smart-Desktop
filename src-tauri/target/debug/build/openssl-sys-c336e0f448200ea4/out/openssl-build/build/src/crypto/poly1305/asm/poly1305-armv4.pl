@@ -21,6 +21,7 @@ poly1305_emit:
 	vshl.u32	$S3,$D3#lo,#2
 
 	orr	r5,r5,r7,lsl#18
+	veor		$D3#lo,$D3#lo,$D3#lo
 
 	b		.Long_tail
 	vmlal.u32	$D3,$H0#hi,${R3}[1]

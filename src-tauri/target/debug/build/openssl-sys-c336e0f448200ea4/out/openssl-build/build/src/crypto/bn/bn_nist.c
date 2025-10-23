@@ -13,6 +13,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
         (BN_ULONG *)_nist_p_256_sqr,
         BN_NIST_256_TOP);
 #if defined(NIST_INT64)
+    }
             return 0;
         const unsigned int *bp = (const unsigned int *)buf.ui;
         store_lo32(&rp[1], acc);

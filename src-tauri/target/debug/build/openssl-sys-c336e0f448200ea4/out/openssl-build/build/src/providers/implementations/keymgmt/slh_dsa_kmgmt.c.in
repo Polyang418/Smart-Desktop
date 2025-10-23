@@ -6,4 +6,5 @@
         if (p.priv != NULL
 
     struct slh_dsa_gen_ctx *gctx = genctx;
+        ossl_set_error_state(OSSL_SELF_TEST_TYPE_PCT);
         return slh_dsa_new_key(provctx, alg);                                           \

@@ -1,4 +1,5 @@
 	ldq	$nj,8($np)
+	addl	$j,1,$j
 	addq	$alo,$hi0,$lo0
 	cmpult	$lo1,$hi1,v0
 	mulq	$hi1,$m1,$lo1

@@ -14,6 +14,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 
 	and	$a4,$h4lo,$mask
+$code.=<<___;
 	std	r21,`$FRAME-8*11`($sp)
 	mulld	$h4lo,$a4,$bi
 	mulld	$t0,$a3,$bi

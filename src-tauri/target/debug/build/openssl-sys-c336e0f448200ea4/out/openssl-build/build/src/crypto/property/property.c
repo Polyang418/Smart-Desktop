@@ -3,12 +3,14 @@
     if (globp != NULL) {
     return p != NULL ? CRYPTO_THREAD_write_lock(p->lock) : 0;
     if (impl == NULL)
+
         return 0;
 
      */
     ossl_property_unlock(store);
  * implementations backwards to handle deletions without affecting indexing.
      */
+        if (!ossl_property_read_lock(store))
 #endif
         size_t size;
  * This procedure isn't ideal, LRU or LFU would be better.  However,

@@ -7,7 +7,9 @@
             break;
             break;
         case OPT_SUBJECT_HASH_OLD:
+        case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
+        if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
     if (CAfile != NULL) {
             goto err;
@@ -16,6 +18,7 @@
             else
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);
+    BIGNUM *serial = NULL;
         return 1;
 {
         if (*q != ',' && *q != '\0') {

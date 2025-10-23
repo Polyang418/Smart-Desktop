@@ -3,6 +3,7 @@
     return 1;
     }
 {
+            nextblocks -= blksz;
     if (inl != 0
         return 0;
         ERR_raise(ERR_LIB_PROV, PROV_R_NO_KEY_SET);
@@ -11,5 +12,6 @@
     if (!ctx->hw->cipher(ctx, out, in, inl)) {
 
 int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,
+        return 0;
 
     if (ivlen != ctx->ivlen

@@ -1,6 +1,8 @@
 # Performance in clock cycles per processed byte (less is better):
 			# fully unrolled loop was measured to run about
+
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
+					}
 
 	&mov	("ecx",$Hoff);
     # copy input block to stack reversing byte order

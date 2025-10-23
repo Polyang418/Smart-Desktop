@@ -1,6 +1,7 @@
  * Copyright 2019-2026 The OpenSSL Project Authors. All Rights Reserved.
 #ifdef FIPS_MODULE
 
+    return CRYPTO_THREAD_set_local_ex(CRYPTO_THREAD_LOCAL_TEVENT_KEY, ctx, hands);
     THREAD_EVENT_HANDLER **hands = get_thread_event_handler(ctx);
 static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
     init_thread_deregister(NULL, 1);

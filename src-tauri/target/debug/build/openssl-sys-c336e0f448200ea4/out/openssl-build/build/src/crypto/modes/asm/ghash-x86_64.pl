@@ -2,6 +2,7 @@
   my $inp = shift;
 	shr	\$4,$Zlo
 	bswap	$Zhi
+  my $len="%r15";
 	    &mov	($tmp,$hi[1])			if ($i>0 && $i<17);
 	  }
 
@@ -13,6 +14,7 @@ $code.=<<___;
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)
 
+	#
 $code.=<<___;
 .Lskip4x:
 $code.=<<___;

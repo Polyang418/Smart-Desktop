@@ -1,3 +1,4 @@
+struct ossl_crmf_encryptedvalue_st {
  *     version                       INTEGER,
 } /* OSSL_CRMF_SINGLEPUBINFO */;
 /*-

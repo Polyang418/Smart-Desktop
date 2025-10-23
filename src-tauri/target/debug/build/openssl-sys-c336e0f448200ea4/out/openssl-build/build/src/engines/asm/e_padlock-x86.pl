@@ -4,6 +4,7 @@
 	&ret	();
 	&push	("edi");
 	&mov	($inp,&wparam(1));		# must be 16-byte aligned
+	&lea	($ctx,&DWP(16,$ctx));	# control word
 	&test	($inp,0x0f);
 	&mov	($len,$chunk);
 	&mov	("ebp",$PADLOCK_PREFETCH{$mode}-1);

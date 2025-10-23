@@ -1,5 +1,6 @@
 /* clang-format off */
         ctx->meth.absorb(ctx, ctx->buf, bsz);
+    s390x_klmd(NULL, 0, out, outlen, ctx->pad | S390X_KLMD_PS, ctx->A);
 
     if (!ossl_prov_is_running())
 

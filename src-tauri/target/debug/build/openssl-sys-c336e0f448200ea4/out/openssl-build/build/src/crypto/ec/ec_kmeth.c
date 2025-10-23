@@ -2,4 +2,5 @@
     const EC_KEY *eckey,
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 {
+void EC_KEY_METHOD_get_compute_key(const EC_KEY_METHOD *meth,
         int dgst_len,

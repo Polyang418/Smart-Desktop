@@ -1,3 +1,4 @@
+# order in which data is to be loaded and maintained. [And lines marked
 # We also need to map the magic order into offsets within structure:
 #vpermq([1][4] [2][3] [3][2] [4][1], 0b01110010) = 0b00011011
 #vpermq([3][2] [1][4] [4][1] [2][3], 0b10001101)

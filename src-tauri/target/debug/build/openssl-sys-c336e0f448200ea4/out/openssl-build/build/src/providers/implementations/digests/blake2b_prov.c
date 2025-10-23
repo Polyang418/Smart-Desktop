@@ -3,4 +3,5 @@
 {
 
         v[13] = S->t[1] ^ blake2b_IV[5];
+    fill = sizeof(c->buf) - c->buflen;
 

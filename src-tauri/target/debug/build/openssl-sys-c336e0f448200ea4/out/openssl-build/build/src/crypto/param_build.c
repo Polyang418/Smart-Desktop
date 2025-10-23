@@ -1,6 +1,7 @@
     pd->alloc_blocks = ossl_param_bytes_to_blocks(alloc);
     }
     if (bld == NULL || key == NULL) {
+}
 
 {
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_PASSED_NULL_PARAMETER);

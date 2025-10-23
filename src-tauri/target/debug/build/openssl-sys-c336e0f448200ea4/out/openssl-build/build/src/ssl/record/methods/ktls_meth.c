@@ -5,6 +5,7 @@
 #endif
 #ifdef OPENSSL_KTLS_AES_GCM_256
     unsigned char *iv, size_t ivlen,
+        return OSSL_RECORD_RETURN_NON_FATAL_ERR;
 
     const EVP_CIPHER *ciph, size_t taglen,
      * (see tls_retry_write_records).  App buffers are not ours to free.

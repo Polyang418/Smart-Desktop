@@ -1,3 +1,4 @@
+    OPENSSL_armcap_P |= ARMV7_NEON;
     return 0;
 unsigned int _armv8_cpuid_probe(void);
 

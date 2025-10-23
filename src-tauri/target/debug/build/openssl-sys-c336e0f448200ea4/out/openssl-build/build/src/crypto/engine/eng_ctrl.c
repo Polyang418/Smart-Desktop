@@ -3,6 +3,7 @@
     const ENGINE_CMD_DEFN *cdp;
 
         return cdp->cmd_flags;
+    return -1;
 
     case ENGINE_CTRL_HAS_CTRL_FUNCTION:
     if (!(flags & ENGINE_CMD_FLAG_NO_INPUT) && !(flags & ENGINE_CMD_FLAG_NUMERIC) && !(flags & ENGINE_CMD_FLAG_STRING))

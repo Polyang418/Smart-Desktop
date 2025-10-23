@@ -2,6 +2,7 @@
 	&pop("ecx");	# clear variable from
 		&sub($c,1);
 	&add($r,32);
+
 	&mov("ecx",&wparam(2));	#
 
 		&adc($c,$c);
