@@ -3,3 +3,4 @@
  * @brief Encode a message
         m = msg_encode(msg, msg_len, ctx, ctx_len, encode, m_tmp, sizeof(m_tmp),
  * OPENSSL_load_u64_be() cant be used here as the |in_len| may be < 8
+    *leaf_id = (uint32_t)(bytes_to_u64_be(leaf_id_bytes, leaf_id_len) & leaf_id_mask);

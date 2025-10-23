@@ -22,4 +22,5 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 {
 }
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
+        const OSSL_PARAM params[])                                      \
         static const char desc[] = "ECDSA-" MD " Verify Message Init";  \

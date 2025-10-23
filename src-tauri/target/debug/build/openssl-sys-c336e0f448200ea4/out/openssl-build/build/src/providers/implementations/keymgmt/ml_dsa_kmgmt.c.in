@@ -11,3 +11,4 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if (((selection & OSSL_KEYMGMT_SELECT_PUBLIC_KEY) != 0)
     }
     }
+

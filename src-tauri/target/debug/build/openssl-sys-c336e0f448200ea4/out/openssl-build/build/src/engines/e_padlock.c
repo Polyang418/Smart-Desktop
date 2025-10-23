@@ -2,6 +2,7 @@
      * If the "add" worked, it gets a structural reference. So either way, we
 
         return NULL;
+/* Check availability of the engine */
 {
 #endif
 

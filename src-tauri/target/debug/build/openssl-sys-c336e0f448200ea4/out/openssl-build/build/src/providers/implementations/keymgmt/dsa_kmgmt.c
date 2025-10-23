@@ -1,5 +1,6 @@
 
 
+    if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {
 
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)

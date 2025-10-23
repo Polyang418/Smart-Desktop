@@ -4,6 +4,7 @@
 	return $self->{code};
 	my ($self, $l) = @_;
 	$self->add_code(<<___);
+	subfe		$c1,$bpj,$tp[$j]
 	$self->add_code(<<___);
 sub mul_add($$$$$$)
 	mulld		$lo,$a,$w

@@ -1,4 +1,5 @@
 #define ASN1_GEN_FLAG 0x10000
+    ASN1_TYPE *ret = generate_v3(str, cnf, 0, &err);
 }
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);
         /*

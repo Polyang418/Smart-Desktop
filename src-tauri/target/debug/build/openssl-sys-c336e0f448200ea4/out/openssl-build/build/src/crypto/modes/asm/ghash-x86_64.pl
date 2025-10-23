@@ -2,6 +2,7 @@
   my $inp = shift;
 	shr	\$4,$Zlo
 	bswap	$Zhi
+	    &mov	($tmp,$hi[1])			if ($i>0 && $i<17);
 	  }
 
 	&xor	($Zhi,"($Htbl,$nlo)");

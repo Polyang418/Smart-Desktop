@@ -13,5 +13,6 @@
     case OSSL_OP_ENCODER:
         return deflt_decoder;
     case OSSL_OP_STORE:
+};
 int ossl_default_provider_init(const OSSL_CORE_HANDLE *handle,
         ossl_prov_ctx_free(*provctx);

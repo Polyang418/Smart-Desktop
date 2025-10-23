@@ -2,9 +2,11 @@
     uint32_t seed;
     if (globp != NULL) {
     return p != NULL ? CRYPTO_THREAD_write_lock(p->lock) : 0;
+    if (impl == NULL)
         return 0;
  * implementations backwards to handle deletions without affecting indexing.
      */
 #endif
         size_t size;
+ * This procedure isn't ideal, LRU or LFU would be better.  However,
 }

@@ -1,6 +1,7 @@
 static void expected_print(BIO *channel,
      */
 
+        uint32_t ex_flags = X509_get_extension_flags(x);
  *
      * node.
         }

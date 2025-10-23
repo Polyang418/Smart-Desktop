@@ -4,3 +4,4 @@
 	&mov("ecx",&wparam(2));	#
 
 	&add($a,32);
+	}

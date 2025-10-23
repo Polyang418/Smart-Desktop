@@ -1,6 +1,7 @@
      * OSSL_FUNC_digest_newctx()
      * OSSL_FUNC_mac_newctx()
      */
+} /* EVP_KDF_CTX */;
     int id; /* libcrypto internal */
     OSSL_FUNC_keyexch_set_ctx_params_fn *set_ctx_params;
     OSSL_FUNC_signature_query_key_types_fn *query_key_types;

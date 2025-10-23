@@ -1,3 +1,4 @@
     SIV128_CONTEXT *sctx = &ctx->siv;
+     * which should be twice as long
     *out = *in;
     const unsigned char *in, size_t len)

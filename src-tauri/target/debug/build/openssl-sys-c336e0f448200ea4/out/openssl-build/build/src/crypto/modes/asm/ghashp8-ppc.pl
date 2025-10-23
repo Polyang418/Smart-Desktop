@@ -1,4 +1,5 @@
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 
+	 vpmsumd	$Xh3,$t1,$H21h		# H.hi·Xi+3.hi  +H^2.hi·Xi+2.hi
 	vperm		$t1,$zero,$IN1,$hiperm
 	.long		0

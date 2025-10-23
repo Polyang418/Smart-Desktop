@@ -7,9 +7,11 @@
 #define __NR_getrandom 355
 #endif
      * Do runtime detection to find getentropy().
+#if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
                 close(fd);
 }
  * So the handle might have been closed or even reused for opening
+/*
         rd->mode = st.st_mode;
 
  * will be used. A more flexible solution has been requested, but

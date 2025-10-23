@@ -1,3 +1,4 @@
 IF[{- !$disabled{asm} -}]
+  $AESASM_s390x=aes-s390x.S
 # separate module and it's dynamically linked with libcrypto.  Otherwise, it
 # added again.

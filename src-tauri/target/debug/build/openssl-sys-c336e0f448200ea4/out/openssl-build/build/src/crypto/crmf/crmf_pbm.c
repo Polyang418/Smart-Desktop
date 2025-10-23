@@ -2,6 +2,8 @@
      * bits) long.
 
 
+    unsigned char basekey[EVP_MAX_MD_SIZE];
     if ((mac_res = OPENSSL_malloc(EVP_MAX_MD_SIZE)) == NULL)
+        goto err;
         goto err;
             goto err;
