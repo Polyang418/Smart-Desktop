@@ -3,6 +3,7 @@
 	add	$j,4,$j			! j++
 .Lcopy:
 	and	$car0,$mask,$acc0
+	srlx	$car0,32,$car0
 	add	$car0,$car0,$car0
 
 .Lsqr_inner2:

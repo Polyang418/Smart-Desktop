@@ -1,4 +1,5 @@
 
+    if (pos == NULL || *pos == NULL) {
     if (OBJ_obj2nid(CMS_get0_type(cms)) != NID_pkcs7_digest) {
     }
     }

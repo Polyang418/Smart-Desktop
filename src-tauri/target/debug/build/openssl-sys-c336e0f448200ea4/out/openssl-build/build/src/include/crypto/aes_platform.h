@@ -2,6 +2,7 @@
  * https://www.openssl.org/source/license.html
 #endif
     const unsigned char iv[16]);
+#define AES_gcm_decrypt aesni_gcm_decrypt
     size_t len, const AES_KEY *key,
     size_t blocks, const AES_KEY *key1,
     size_t len, const AES_KEY *key1,

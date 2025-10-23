@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 }
+
     if (PKCS12_SAFEBAG_get_nid(bag) != NID_crlBag)
     /* Set up the safe bag */
     const EVP_CIPHER *pbe_ciph = NULL;

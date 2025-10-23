@@ -2,4 +2,5 @@
 
 $code.=<<___;
 	srl	$t1,$a,27
+___
 .globl	sha1_block_data_order

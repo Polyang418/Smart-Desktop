@@ -9,5 +9,6 @@
 typedef struct {
             return ctrl_switch_option(cctx, runcmd);
         OPENSSL_free(cctx->cert_filename[i]);
+    return cctx->flags;
     if (pre) {
         cctx->poptions = NULL;

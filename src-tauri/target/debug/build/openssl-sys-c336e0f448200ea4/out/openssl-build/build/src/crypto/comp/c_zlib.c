@@ -6,6 +6,7 @@
     int ocount; /* Amount of data in output buffer */
 
 static int bio_zlib_free(BIO *bi)
+static int bio_zlib_write(BIO *b, const char *in, int inl)
     BIO_clear_retry_flags(b);
             if (ret <= 0) {
                 BIO_copy_next_retry(b);

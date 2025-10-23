@@ -1,3 +1,4 @@
+    BIO_free(a->bio_chain);
             OPENSSL_free(c->cache_accepting_name);
                           * at least the "else" part will always be
             s = -1;

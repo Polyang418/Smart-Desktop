@@ -6,6 +6,7 @@
 #define __NR_getrandom 355
 #endif
      * Do runtime detection to find getentropy().
+                close(fd);
 }
  * So the handle might have been closed or even reused for opening
         rd->mode = st.st_mode;
@@ -13,5 +14,6 @@
         if (entropy_available > 0)
         int i;
 
+    || defined(__DJGPP__)
     /* Erase the entire structure including any padding */
 static uint64_t get_time_stamp(void)

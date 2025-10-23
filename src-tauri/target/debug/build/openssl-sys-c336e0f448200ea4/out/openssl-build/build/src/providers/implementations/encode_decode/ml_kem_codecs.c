@@ -2,6 +2,7 @@
 static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
         0,
         0,
+/* Indices of slots in the `codecs` table below */
     if ((ret = ossl_ml_kem_key_new(libctx, propq, evp_type)) == NULL)
         || (p8fmt->priv_length > 0 && p8fmt->priv_length != v->prvkey_bytes)
 

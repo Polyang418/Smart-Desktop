@@ -1,6 +1,7 @@
 #
     @{[vle32_v $V9, $KEYP]}
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
+    andi $T1, $LEN, 15
 
 
     addi $LEN, $LEN, -16

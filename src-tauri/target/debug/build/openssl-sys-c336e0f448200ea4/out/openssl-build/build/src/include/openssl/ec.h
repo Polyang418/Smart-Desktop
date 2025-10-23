@@ -13,6 +13,7 @@
  *  \param  key  EC_KEY object
  *  \return a BIGNUM with the private key (possibly NULL).
  *  \return 1 on success and 0 if an error occurred.
+ */
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object
@@ -21,5 +22,6 @@
  *  it is actually specified in ANSI X9.63.
  *  \param  dgstlen  length of the hash value
     int (*keygen)(EC_KEY *key));
+        int sig_len, EC_KEY *eckey),
         EC_KEY *eckey));
         EC_KEY *eckey),

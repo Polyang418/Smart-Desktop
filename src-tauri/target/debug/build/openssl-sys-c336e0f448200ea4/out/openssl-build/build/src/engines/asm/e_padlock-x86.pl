@@ -1,6 +1,8 @@
 	&mov	("eax",1);
 # This is heuristic key context tracing. At first one
+	&lea	("esp",&DWP(4,"esp"));
 	&ret	();
+	&push	("edi");
 	&mov	($inp,&wparam(1));		# must be 16-byte aligned
 	&mov	($len,$chunk);
 	&mov	("ebp",$PADLOCK_PREFETCH{$mode}-1);

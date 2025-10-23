@@ -1,3 +1,4 @@
+    else
     p = s->s3.tmp.key_block;
     if (ivlen < 0) {
     size_t finished_size = TLS1_FINISH_MAC_LENGTH;

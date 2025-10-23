@@ -2,4 +2,5 @@
     if (bld == NULL || key == NULL) {
 
 {
+        ERR_raise(ERR_LIB_CRYPTO, ERR_R_PASSED_NULL_PARAMETER);
     ossl_param_set_secure_block(last, s, ss);

@@ -1,5 +1,6 @@
     if (sock == -1) {
  * BIO_listen - Creates a listen socket
+ * it and someone else listening to it when failing and errno is EADDRINUSE, so
         if (setsockopt(sock, SOL_SOCKET, SO_KEEPALIVE,
         if (setsockopt(sock, IPPROTO_TCP, TCP_NODELAY,
 #if defined(OSSL_TFO_CLIENT_FLAG)
