@@ -1,5 +1,6 @@
 #
     @{[vle32_v $V9, $KEYP]}
+    @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
 
 
     addi $LEN, $LEN, -16
@@ -23,4 +24,5 @@ $code .= <<___;
     @{[vaesem_vs $V1, $V16]}
     ret
     @{[vle32_v $V20, $KEYP]}
+.size L_dec_256,.-L_dec_256
 

@@ -14,6 +14,8 @@ poly1305_emit:
 	vmovn.i64	$D3#lo,$D3
 	vadd.i64	$D4,$D4,$T0		@ h3 -> h4
 	vmovn.i64	$D4#lo,$D4
+	 vmovn.i64	$D1#lo,$D1
+	vshl.u32	$S3,$D3#lo,#2
 
 	orr	r5,r5,r7,lsl#18
 	b		.Long_tail

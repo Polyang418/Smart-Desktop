@@ -1,3 +1,4 @@
+cargo:rerun-if-env-changed=CC_FORCE_DISABLE
 stream_encoder.c
 WindowsSdkDir = None
 ARFLAGS_x86_64-pc-windows-msvc = None

@@ -1,3 +1,4 @@
+#include <stdbool.h>
 #include "internal/json_enc.h"
         goto err;
     size_t i, l, strl;

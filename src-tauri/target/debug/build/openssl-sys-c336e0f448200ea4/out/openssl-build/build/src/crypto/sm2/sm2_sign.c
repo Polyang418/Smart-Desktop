@@ -4,3 +4,4 @@
         if (BN_is_zero(s))
     t = BN_CTX_get(ctx);
     return ret;
+}

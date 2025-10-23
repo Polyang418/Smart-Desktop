@@ -1,4 +1,5 @@
  * default   : use Printable, IA5, T61, BMP, and UTF8 string types
+    else if (strcmp(p, "utf8only") == 0)
 
 static int table_cmp(const ASN1_STRING_TABLE *a, const ASN1_STRING_TABLE *b)
  * Return a string table pointer which can be modified: either directly from

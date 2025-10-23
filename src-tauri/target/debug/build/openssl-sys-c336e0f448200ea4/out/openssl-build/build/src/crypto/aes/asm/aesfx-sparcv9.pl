@@ -13,5 +13,6 @@
 	ldx		[$inp - 16], %o0
 	faesdeclx	%f4, %f8, %f2
 .align	32
+
 	fmovd		%f0, %f4
 	}

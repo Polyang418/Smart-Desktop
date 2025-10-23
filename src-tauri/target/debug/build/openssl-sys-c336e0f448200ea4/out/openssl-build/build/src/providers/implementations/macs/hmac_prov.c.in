@@ -5,6 +5,7 @@ static OSSL_FUNC_mac_final_fn hmac_final;
     }
 
 
+                return 0;
                           ['OSSL_MAC_PARAM_FIPS_KEY_CHECK', 'ind_k',   'int', 'fips'],
     ossl_unused void *provctx)
     struct hmac_set_ctx_params_st p;

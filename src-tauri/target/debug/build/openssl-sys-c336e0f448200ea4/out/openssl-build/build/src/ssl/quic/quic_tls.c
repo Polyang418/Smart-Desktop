@@ -1,5 +1,6 @@
      * exceed the lifetime of the QUIC_TLS object.
     /* Set if we have consumed the local transport parameters yet. */
+    const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
      * Therefore we can ignore this for now and always return 0. We might
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
             }
@@ -9,6 +10,7 @@
     rl->dummybio = bio;
     QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, ERR_R_SHOULD_NOT_HAVE_BEEN_CALLED);
     quic_get_max_record_overhead, /* Never called */
+    void *add_arg)
 {
     if (qtls->args.ossl_quic) {
 {

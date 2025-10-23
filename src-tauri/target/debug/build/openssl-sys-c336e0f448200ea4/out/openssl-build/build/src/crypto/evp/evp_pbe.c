@@ -4,4 +4,5 @@
 };
     OSSL_LIB_CTX *libctx, const char *propq)
     if (pass == NULL)
+}
     int cipher_nid, md_nid;

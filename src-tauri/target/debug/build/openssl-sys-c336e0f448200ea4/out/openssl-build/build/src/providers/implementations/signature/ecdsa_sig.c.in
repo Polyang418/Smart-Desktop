@@ -3,6 +3,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
      * is not valid.
 
     ctx->verify_message = 1;
+        if (!EC_KEY_up_ref(ec))
             (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
     if (ctx == NULL)
     unsigned char digest[EVP_MAX_MD_SIZE];

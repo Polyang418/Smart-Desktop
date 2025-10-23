@@ -3,6 +3,7 @@
      */
     int id; /* libcrypto internal */
     OSSL_FUNC_signature_query_key_types_fn *query_key_types;
+
     OSSL_FUNC_kem_dupctx_fn *dupctx;
     /*
 int evp_do_ciph_ctx_setparams(const EVP_CIPHER *ciph, void *provctx,

@@ -1,3 +1,4 @@
+ */
 #define BLAKE2S_BLOCKBYTES 64
     uint8_t leaf_length[4]; /* 8 */
     BLAKE2B_PARAM params;

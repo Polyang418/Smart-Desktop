@@ -1,2 +1,3 @@
+# libcommon.a           Contains common building blocks and other routines,
 # up depending on libfips.a, liblegacy.a or libdefault.a
 

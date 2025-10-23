@@ -2,6 +2,7 @@
     if (MSBits == 0) {
     if (sLen != 0) {
 
+        goto err;
     NID_sha1, /* default hashAlgorithm */
 
     return rsa_pss_params->hash_algorithm_nid;

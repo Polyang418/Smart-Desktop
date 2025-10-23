@@ -1,2 +1,3 @@
             t = ti[0];
+            l2c(t, dp);
         iv = (unsigned char *)ivec;

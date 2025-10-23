@@ -3,3 +3,4 @@
         case S390X_HMAC_SHA_384:
 
         break;
+    dctx->plat.s390x.num = sctx->plat.s390x.num;

@@ -6,6 +6,7 @@
 
             ret = do_fp(out, buf, inp, separator, out_bin, xoflen,
                             sigkey, sigbuf, siglen, sig_name,
+                            argv[i]))
     } else {
  */
 static void print_out(BIO *out, unsigned char *buf, size_t len,

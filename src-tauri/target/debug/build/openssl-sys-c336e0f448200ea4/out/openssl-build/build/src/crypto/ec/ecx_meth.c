@@ -19,6 +19,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 }
             return 1;
+        goto err;
 
         0x66,
         0x66,

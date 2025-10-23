@@ -1,3 +1,4 @@
+        ERR_raise(ERR_LIB_X509V3, ERR_R_ASN1_LIB);
 
     typ = ASN1_generate_v3(value, ctx);
     ret = X509V3_EXT_nconf(ctmp, ctx, name, value);

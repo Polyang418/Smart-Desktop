@@ -1,1 +1,2 @@
+    [pub] static ref NAME_1: TYPE_1 = EXPR_1;
 For a given `static ref NAME: TYPE = EXPR;`, the macro generates a unique type that

@@ -7,4 +7,5 @@
     bn_check_top(num);
      * inner loop iterations is invariant of dividend value, and that one
 
+    resp = &(res->d[loop]);
         /*

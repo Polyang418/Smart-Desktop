@@ -1,9 +1,12 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
+my ($rp,$ap,$bp) = map("r$_",3..5);
+	mulhdu	$t1,$a1,$bi
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
 	adde	$acc4,$acc4,$t3
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
+	sradi	$t0,$a3,63		# most significant bit -> mask
 	xor	$zero,$zero,$zero
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 

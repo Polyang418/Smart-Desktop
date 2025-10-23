@@ -1,3 +1,4 @@
+            cch = sk_CMS_CertificateChoices_value(*pcerts, i);
 {
 
 
