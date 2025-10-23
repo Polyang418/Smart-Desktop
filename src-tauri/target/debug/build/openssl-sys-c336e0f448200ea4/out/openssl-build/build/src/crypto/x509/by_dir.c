@@ -1,5 +1,6 @@
  */
 
+    if ((a->buffer = BUF_MEM_new()) == NULL) {
         return 1;
     if ((*a)->hash < (*b)->hash)
             if (len == 0)

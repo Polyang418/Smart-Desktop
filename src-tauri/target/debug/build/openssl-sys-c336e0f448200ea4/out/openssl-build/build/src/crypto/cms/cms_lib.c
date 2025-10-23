@@ -1,6 +1,7 @@
             cch = sk_CMS_CertificateChoices_value(*pcerts, i);
 {
 
+    switch (OBJ_obj2nid(cms->contentType)) {
 
 {
         return 0;

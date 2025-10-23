@@ -18,6 +18,7 @@ ___
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);
 .cfi_endproc
+.align	32
 $code.=<<___;
 	 vpunpckhqdq	$Ii,$Ii,$T2
 	 vpshufb	$bswap,$Ii,$Ii

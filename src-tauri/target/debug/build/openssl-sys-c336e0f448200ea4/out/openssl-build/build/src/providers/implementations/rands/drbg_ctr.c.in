@@ -15,3 +15,4 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
     return ossl_drbg_set_ctx_params(ctx, p);
 /* clang-format off */
     return ret;
+        (void (*)(void))drbg_ctr_uninstantiate_wrapper },

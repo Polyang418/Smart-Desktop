@@ -3,3 +3,4 @@ static void bn_free(ASN1_VALUE **pval, const ASN1_ITEM *it);
 static int bn_print(BIO *out, const ASN1_VALUE **pval, const ASN1_ITEM *it,
 
 }
+    return pad + BN_num_bytes(bn);

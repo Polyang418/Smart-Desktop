@@ -1,0 +1,1 @@
+#define SSL_CONNECTION_NO_CONST

@@ -1,3 +1,4 @@
+    }
     if (pub_key != NULL
     const char *type_label = NULL;
     point_conversion_form_t form;

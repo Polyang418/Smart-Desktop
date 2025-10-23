@@ -1,5 +1,6 @@
 #include <openssl/e_os2.h> /* For 'ossl_inline' */
         return a < 0 ? min : max;                                    \
+
     }
         type r;                                                      \
         *err |= 1;                                                   \

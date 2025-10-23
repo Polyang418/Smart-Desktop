@@ -1,4 +1,5 @@
 #ifdef FIPS_MODULE
+#define set_func(c, f)   \
         case OSSL_FUNC_GET_NONCE:
 {
 

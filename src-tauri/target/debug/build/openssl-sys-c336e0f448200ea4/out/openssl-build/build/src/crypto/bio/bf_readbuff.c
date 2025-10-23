@@ -1,3 +1,4 @@
+    BIO_TYPE_BUFFER,
 
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }

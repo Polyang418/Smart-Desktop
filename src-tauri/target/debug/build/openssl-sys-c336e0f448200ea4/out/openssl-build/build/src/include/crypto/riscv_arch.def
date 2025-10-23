@@ -1,1 +1,2 @@
+RISCV_DEFINE_CAP(ZBA, 0, 0, 4, (1 << 3))
 
