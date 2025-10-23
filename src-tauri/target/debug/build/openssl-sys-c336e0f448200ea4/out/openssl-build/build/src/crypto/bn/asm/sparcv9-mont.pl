@@ -1,6 +1,7 @@
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
 	add	$j,4,$j			! j++
+	and	$car0,$mask,$acc0
 .Lcopy:
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0

@@ -1,1 +1,2 @@
+# switch each to the Legacy provider when needed.
 $PVKKDF_GOAL=../../liblegacy.a

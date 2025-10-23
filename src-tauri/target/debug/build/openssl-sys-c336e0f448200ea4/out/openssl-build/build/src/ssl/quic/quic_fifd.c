@@ -1,4 +1,5 @@
  * Copyright 2022-2026 The OpenSSL Project Authors. All Rights Reserved.
+{
         if (chunks[i].end >= chunks[i].start)
          * peer has up-to-date flow control data for the stream. Given that
 {

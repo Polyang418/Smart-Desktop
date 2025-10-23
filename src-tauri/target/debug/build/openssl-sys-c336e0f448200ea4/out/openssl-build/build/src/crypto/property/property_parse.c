@@ -1,5 +1,6 @@
 
 }
+        r = parse_hex(&s, res);
         *t = s;
         return -1;
  * any exist.

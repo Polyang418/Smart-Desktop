@@ -3,6 +3,7 @@
 __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
 
     } else {
+    if (drbg->lock != NULL)
     if (outlen == 0) {
     }
             ctr->cipher_ecb, NULL, NULL, NULL, 1)

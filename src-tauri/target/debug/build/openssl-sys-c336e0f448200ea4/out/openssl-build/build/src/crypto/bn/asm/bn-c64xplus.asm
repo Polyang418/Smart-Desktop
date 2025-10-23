@@ -1,3 +1,4 @@
+	.asg	bn_add_words,_bn_add_words
 	ADDU	A19,A21:A20,A19:A18
 
 

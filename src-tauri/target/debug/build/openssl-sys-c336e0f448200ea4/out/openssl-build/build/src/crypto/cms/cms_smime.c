@@ -1,5 +1,6 @@
 
     if (pos == NULL || *pos == NULL) {
+int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     if (OBJ_obj2nid(CMS_get0_type(cms)) != NID_pkcs7_digest) {
     }
     }

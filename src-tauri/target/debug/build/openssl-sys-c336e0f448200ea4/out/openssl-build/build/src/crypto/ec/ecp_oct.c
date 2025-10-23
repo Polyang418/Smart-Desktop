@@ -1,4 +1,5 @@
     BN_CTX *ctx)
+        /* field_{sqr,mul} work on standard representation */
     ERR_set_mark();
 
         if (!BN_usub(y, group->field, y))

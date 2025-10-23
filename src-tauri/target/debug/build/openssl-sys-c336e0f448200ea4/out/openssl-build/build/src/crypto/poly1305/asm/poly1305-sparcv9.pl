@@ -13,6 +13,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	std	$s1lo,[$ctx+8*12]
 	add	$step,$inp,$inp			! conditional advance
 	sllx	$in2,$shl,$in1
+.Linp_aligned_fma3:
 
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
 	faddd	$h1lo,$two64,$c1lo
@@ -20,3 +21,4 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	fsubd	$h0hi,$c0hi,$h0hi
 $code.=<<___;
 	sethi	%hi(0xfff00000),$mask
+	andn	$d2,$mask,$d2

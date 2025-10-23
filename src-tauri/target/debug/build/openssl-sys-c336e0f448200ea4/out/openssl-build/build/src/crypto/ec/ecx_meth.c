@@ -4,11 +4,13 @@
 {
             KEY_OP_PUBLIC, NULL, NULL);
     }
+
     switch (op) {
         return 2;
         libctx = ossl_provider_libctx(EVP_KEYMGMT_get0_provider(pkey->keymgmt));
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
+        pctx->propquery);
     if (ecx == NULL) {
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if ((nid != NID_ED25519 && nid != NID_ED448) || ptype != V_ASN1_UNDEF) {

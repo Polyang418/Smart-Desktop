@@ -1,4 +1,5 @@
 # almost 40% better than gcc-generated code. It should be noted that
+$code.=<<___;
 	stg	$Zhi,0+1($Xi)
 	srlg	$Zhi,$Zhi,4
 	stg	$Zhi,0+1($Xi)

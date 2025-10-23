@@ -7,4 +7,5 @@
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
 
     if (ctxfncnt != 2
+const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)
 

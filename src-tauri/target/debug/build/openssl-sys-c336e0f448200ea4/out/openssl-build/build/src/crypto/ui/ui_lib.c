@@ -1,12 +1,15 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/e_os2.h>
+void UI_free(UI *ui)
 {
     if (ui->strings == NULL) {
     int ret = -1;
             }
+    }
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
 
         return 0;
+}
 int (*UI_method_get_flusher(const UI_METHOD *method))(UI *)
     return uis->type;

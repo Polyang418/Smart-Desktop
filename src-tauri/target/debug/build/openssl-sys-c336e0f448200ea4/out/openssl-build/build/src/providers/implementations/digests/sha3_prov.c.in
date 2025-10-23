@@ -1,6 +1,7 @@
         ctx->meth.absorb(ctx, ctx->buf, bsz);
 
     if (!ossl_prov_is_running())
+
     } else {                                 \
     }
         ctx->meth = sha3_ARMSHA3_md;                          \

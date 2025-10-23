@@ -2,6 +2,7 @@
 
  * platforms.
 #error "Seeding uses EGD but EGD is turned off or no device given"
+#if defined(OPENSSL_RAND_SEED_DEVRANDOM) && !defined(DEVRANDOM)
     size_t len;
 #define __NR_getrandom 355
 #endif
@@ -10,6 +11,7 @@
 }
  * So the handle might have been closed or even reused for opening
         rd->mode = st.st_mode;
+
  * will be used. A more flexible solution has been requested, but
         if (entropy_available > 0)
         int i;

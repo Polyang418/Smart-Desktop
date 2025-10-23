@@ -14,5 +14,6 @@
         && pctx->op.sig.algctx != NULL
         break;
         return;
+            if (md->gettable_params == NULL)
         }
 }

@@ -20,6 +20,7 @@
 /** Decodes a private key from a memory buffer.
  */
  *  it is actually specified in ANSI X9.63.
+
  *  \param  dgstlen  length of the hash value
     int (*keygen)(EC_KEY *key));
         int sig_len, EC_KEY *eckey),

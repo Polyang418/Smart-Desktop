@@ -1,3 +1,4 @@
+    int *type = arg;
             break;
             break;
                 keymgmt->dup = OSSL_FUNC_keymgmt_dup(fns);

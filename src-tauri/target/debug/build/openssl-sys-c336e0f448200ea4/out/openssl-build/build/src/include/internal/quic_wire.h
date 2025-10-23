@@ -8,6 +8,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * point to a preallocated array of ACK ranges and the num_ack_ranges field
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
 
+ * *max_data.
  * Whether the limit concerns bidirectional streams or unidirectional streams is
  * packet buffer; it is therefore valid for as long as the PACKET's buffer is
 /*

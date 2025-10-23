@@ -5,5 +5,6 @@ _poly1305_blocks:
 
 || [A2]	LDNW	*${INPB}++[4],$D0	; load inp[0]
 ||	ADDU	B26,B19:B18,B19:B18
+||	DMV	B29,A18,B29:B28		; move to avoid cross-path stalls
 ;;===== branch to loop? is taken here
 	LDDW	*FP[-3],A13:A12

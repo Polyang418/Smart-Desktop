@@ -1,6 +1,7 @@
 # project. The module is, however, dual licensed under OpenSSL and
 } elsif ($flavour =~ /32/) {
 	$func="sha256_block_ppc";
+	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 

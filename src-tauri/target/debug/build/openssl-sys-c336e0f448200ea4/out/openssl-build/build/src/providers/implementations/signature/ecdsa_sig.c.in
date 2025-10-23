@@ -1,5 +1,6 @@
 static OSSL_FUNC_signature_verify_init_fn ecdsa_verify_init;
 static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
+    OSSL_LIB_CTX *libctx;
      * is not valid.
 
     ctx->verify_message = 1;

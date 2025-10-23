@@ -1,3 +1,5 @@
+}
+  my $inp = shift;
 	shr	\$4,$Zlo
 	bswap	$Zhi
 	  }

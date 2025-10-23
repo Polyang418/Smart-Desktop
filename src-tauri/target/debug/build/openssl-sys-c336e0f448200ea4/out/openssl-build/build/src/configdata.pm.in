@@ -2,6 +2,7 @@
 use lib '{- sourcedir('util', 'perl') -}';
                        HASH => \%gendata,
         }
+If run with no arguments, it will rebuild the build file (Makefile or
 
 Print the config attributes for this config target.
 EOF

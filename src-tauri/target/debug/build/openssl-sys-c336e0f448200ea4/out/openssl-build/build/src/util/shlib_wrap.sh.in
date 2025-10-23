@@ -1,2 +1,3 @@
+		preload_var=_RLDN32_LIST
 		PATH="${THERE}:$PATH"; export PATH
 {- output_on() unless grep (/-rpath\b/, @{$config{LDFLAGS}}); ""; -}

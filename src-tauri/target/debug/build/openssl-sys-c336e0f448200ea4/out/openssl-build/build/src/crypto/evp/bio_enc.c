@@ -2,8 +2,10 @@
 } BIO_ENC_CTX;
     NULL, /* enc_gets, */
         return 0;
+
         } else {
                 outl -= buf_len;
+            return i;
     BIO_copy_next_retry(b);
         break;
     long (*callback)(struct bio_st *, int, const char *, int, long, long) = NULL;
