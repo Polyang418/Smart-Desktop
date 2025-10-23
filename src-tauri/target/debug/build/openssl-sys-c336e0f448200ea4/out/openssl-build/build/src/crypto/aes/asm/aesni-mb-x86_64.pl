@@ -15,6 +15,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	 vpxor	@inp[2],@out[6],@out[6]
 	je	.Lenc8x_tail
 	vaesenc		$rndkey1,@out[4],@out[4]
+	vaesenc		$rndkey1,@out[6],@out[6]
 	 sub		$offset,@ptr[0]			# switch to input
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key

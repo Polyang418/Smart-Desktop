@@ -2,3 +2,4 @@
     { "seeds", OPT_SEEDS, '-', "Seed sources" },
 {
             opt_help(info_options);
+        case OPT_MODULESDIR:

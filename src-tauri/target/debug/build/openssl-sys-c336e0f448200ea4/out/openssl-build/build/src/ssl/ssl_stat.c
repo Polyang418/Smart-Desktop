@@ -4,3 +4,4 @@
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:
+    case TLS1_AD_UNKNOWN_CA:

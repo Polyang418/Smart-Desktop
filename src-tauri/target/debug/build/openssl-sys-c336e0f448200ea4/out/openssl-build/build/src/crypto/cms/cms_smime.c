@@ -7,6 +7,7 @@
 
                 STACK_OF(X509) *si_chain = si_chains ? si_chains[i] : NULL;
     X509_STORE *store, unsigned int flags)
+    cms = (EVP_CIPHER_get_flags(cipher) & EVP_CIPH_FLAG_AEAD_CIPHER)
         CMS_set_detached(cms, 0);
 
         int rv;

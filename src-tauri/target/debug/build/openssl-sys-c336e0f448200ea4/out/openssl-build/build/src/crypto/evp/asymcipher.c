@@ -6,4 +6,5 @@
     default:
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
 
+    if (ctxfncnt != 2
 

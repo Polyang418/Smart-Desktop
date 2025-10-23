@@ -18,3 +18,4 @@
          * of a stream which has a known size (because we have received a FIN)
         return NULL;
 {
+

@@ -2,6 +2,7 @@
  * context and property query string is used.
 
  * Sets the time to evaluate SCTs against, in milliseconds since the Unix epoch.
+ * Creates a new SCT from some base64-encoded strings.
     const char *extensions_base64,
  * Set the timestamp of an SCT (epoch time in milliseconds).
 

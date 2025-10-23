@@ -2,6 +2,7 @@
 
 &function_begin_B("_mul_1x1_mmx");
 	 &and	($a1,0x3fffffff);
+	&push	("esi");
 	&psrlq	($A,32);
 	&pop	("esi");
 	&xor	($lo,$hi);

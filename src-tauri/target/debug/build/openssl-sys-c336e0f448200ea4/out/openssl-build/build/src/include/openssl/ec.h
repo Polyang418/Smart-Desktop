@@ -1,3 +1,4 @@
+ */
 #endif
     const BIGNUM *order, const BIGNUM *cofactor);
 

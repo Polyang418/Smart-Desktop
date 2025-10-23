@@ -4,6 +4,7 @@
 ${prefix}_set_key:
     vmovdqu         ($in), %xmm0
     vpshufd         \$27, %xmm1, %xmm1
+.globl    ${prefix}_encrypt
     ret
 if ($avx2_sm4_ni_native > 0) { # SM4 instructions are supported in asm
     }

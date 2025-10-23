@@ -14,5 +14,6 @@
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
 	shl	$T0.2d,$T0.2d,#2
+	 ushr	$T1.2d,$ACC3,#26
 ___
 foreach (split("\n",$code)) {

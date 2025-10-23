@@ -10,6 +10,7 @@ int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
     const BIGNUM *scalars[], BN_CTX *ctx);
     const EC_POINT *point,
     void (*felem_square)(void *out, const void *in),
+ *  \param   libctx The associated library context or NULL for the default
 #define EC_KEY_METHOD_DYNAMIC 1
 /*-
  *

@@ -1,5 +1,7 @@
 #! /usr/bin/env perl
 			  "CAST_S_table3",
+    &push("ebp");
     &comment('Get short key flag');
 	&jnz(&label('cast_dec_skip'));
+	&xor(	$tmp1,		$tmp1);
     &movb(	&LB($tmp3),	&HB($tmp4));	# C	# BAD BAD BAD

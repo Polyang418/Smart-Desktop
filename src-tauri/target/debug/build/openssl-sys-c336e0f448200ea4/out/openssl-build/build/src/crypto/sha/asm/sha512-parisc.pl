@@ -1,4 +1,5 @@
 $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
+	$FRAME_MARKER	=80;
 	$SIZE_T		=4;
 	xor	$a1,$a0,$a0		; sigma0(X[(i+1)&0x0f])
 	.WORD	0x923f82a4,0xaf194f9b,0xab1c5ed5,0xda6d8118

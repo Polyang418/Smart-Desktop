@@ -12,6 +12,7 @@ $code=<<___;
 	srlx	%o0,16,%o7
 	or	%o2,%o0,%o0
 	ba	.Linner
+	ldx	[%sp+$bias+$frame+0],%o0
 	ldx	[%sp+$bias+$frame+8],%o1
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
