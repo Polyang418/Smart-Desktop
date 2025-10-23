@@ -2,6 +2,7 @@
 #include <openssl/dh.h>
 {
                 bp, cb, u)) {
+            goto p8err;
         && (slen = ossl_pem_check_suffix(nm, "PARAMETERS")) > 0) {
     int pos;
         libctx, propq, selection);

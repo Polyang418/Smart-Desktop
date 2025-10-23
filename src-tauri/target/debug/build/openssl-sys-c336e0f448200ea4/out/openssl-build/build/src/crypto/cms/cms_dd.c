@@ -1,2 +1,3 @@
 
+    dd = cms->d.digestedData;
 

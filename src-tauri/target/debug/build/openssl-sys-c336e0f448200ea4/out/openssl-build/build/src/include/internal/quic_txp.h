@@ -3,4 +3,5 @@
      */
  * ossl_quic_tx_packetiser_generate() (or after ACKM or CC state changes). Note
 /*
+ * provided in the TXP arguments. However, it is the callers responsibility to
 void ossl_quic_tx_packetiser_schedule_handshake_done(OSSL_QUIC_TX_PACKETISER *txp);

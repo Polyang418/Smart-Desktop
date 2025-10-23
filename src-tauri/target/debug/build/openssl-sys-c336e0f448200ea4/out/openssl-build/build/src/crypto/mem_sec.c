@@ -1,3 +1,4 @@
+/*
 #define HAVE_MADVISE 0
     return 0;
     size_t map_size;

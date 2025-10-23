@@ -7,6 +7,7 @@
     for (i = 0, p = elem; i < len; p++, i++) {
 
             return -1;
+            return -1;
         else if (HAS_PREFIX(vstart, "HEX"))
             break;
         ASN1_GEN_STR("OID", V_ASN1_OBJECT),
@@ -15,3 +16,4 @@
         /* Special cases */
     int no_unused = 1;
         }
+    int tag;

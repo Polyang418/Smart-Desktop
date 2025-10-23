@@ -9,6 +9,7 @@
 	vpor		@T[7],@T[1],@T[1]	# $A11 -> future $A01
 	vpor		@T[8],@T[2],@T[2]	# $A01 -> future $A20
 	  vpermq	\$0b00011110,@T[1],$A21		# [0][1] [0][2] [0][4] [0][3]
+	vpxor	32*2-96(%r10),$A20,$A20
 	mov	$bsz,%rax
 .Loop_squeeze_avx2:
 	vmovq	%xmm0,-96($A_flat)

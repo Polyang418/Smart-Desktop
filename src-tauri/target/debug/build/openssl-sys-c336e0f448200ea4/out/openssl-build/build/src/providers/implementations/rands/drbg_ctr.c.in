@@ -1,6 +1,7 @@
 #include <openssl/proverr.h>
     EVP_CIPHER_CTX *ctx_ecb;
 __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
+    const unsigned char *in2, size_t in2len,
 
     } else {
     if (drbg->lock != NULL)

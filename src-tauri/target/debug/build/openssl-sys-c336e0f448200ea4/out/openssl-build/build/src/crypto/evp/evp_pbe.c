@@ -7,6 +7,7 @@
     if (pass == NULL)
 }
         ERR_raise(ERR_LIB_EVP, ERR_R_CRYPTO_LIB);
+    OPENSSL_free(pbe_tmp);
     int cipher_nid, md_nid;
     pbelu.pbe_type = type;
         *pcnid = pbetmp->cipher_nid;

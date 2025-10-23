@@ -1,6 +1,7 @@
 {-
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
+     * still valid, just as long as it's not used to construct
      * anything that needs an AlgorithmIdentifier.
         ctx->key = vkey;
 

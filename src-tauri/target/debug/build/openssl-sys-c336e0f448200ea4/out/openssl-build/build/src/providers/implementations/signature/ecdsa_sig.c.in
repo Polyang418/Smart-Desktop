@@ -9,6 +9,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
             (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
 #ifdef FIPS_MODULE
     if (ctx == NULL)
+     */
     unsigned char digest[EVP_MAX_MD_SIZE];
      * The digests used here are all known (see ecdsa_get_md_nid()), so they
     if (!ossl_prov_is_running()

@@ -4,6 +4,7 @@
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
 ALIGN	(16);
+	mlgr	($d0hi,$r0);			# h0*r0	  -> $d0hi:$d0lo
 	algr	($h1,$d1lo);
 	xgr	($h2,$d2);
 	# lazy reduction

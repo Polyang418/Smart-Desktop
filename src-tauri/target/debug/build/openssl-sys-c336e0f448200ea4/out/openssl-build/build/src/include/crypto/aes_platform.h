@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
 #define VPAES_CAPABLE (OPENSSL_armcap_P & ARMV7_NEON)
+    uint64_t *Xi, unsigned char ivec[16], const void *key);
 #endif
     const unsigned char iv[16]);
 #define AES_gcm_decrypt aesni_gcm_decrypt

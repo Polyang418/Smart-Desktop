@@ -1,3 +1,4 @@
 VCToolsVersion = None
+ext/vswhom.cpp(213): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
 ARFLAGS_x86_64-pc-windows-msvc = None
 cargo:rerun-if-env-changed=CXXSTDLIB_x86_64-pc-windows-msvc

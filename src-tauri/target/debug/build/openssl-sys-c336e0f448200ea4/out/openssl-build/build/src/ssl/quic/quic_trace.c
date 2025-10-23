@@ -7,6 +7,7 @@
 
 {
 
+    if (!ossl_quic_wire_decode_frame_conn_close(pkt, &frame_data))
 
         if (!frame_path_response(bio, pkt))
         break;

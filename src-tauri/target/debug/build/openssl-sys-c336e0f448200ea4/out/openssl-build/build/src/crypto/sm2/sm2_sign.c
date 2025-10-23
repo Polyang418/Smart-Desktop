@@ -1,6 +1,7 @@
         ERR_raise(ERR_LIB_SM2, ERR_R_BN_LIB);
         ERR_raise(ERR_LIB_SM2, ERR_R_EC_LIB);
         goto done;
+        || BN_bn2binpad(b, buf, p_bytes) < 0
         || !EVP_DigestUpdate(hash, buf, p_bytes)
     BN_CTX_end(ctx);
         goto done;

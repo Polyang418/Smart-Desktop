@@ -9,3 +9,4 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	lghi	%r2,0
 .size	OPENSSL_instrument_bus2,.-OPENSSL_instrument_bus2
 my ($in,$len,$fc,$param) = map("%r$_",(2..5));
+	lr	%r0,$fc

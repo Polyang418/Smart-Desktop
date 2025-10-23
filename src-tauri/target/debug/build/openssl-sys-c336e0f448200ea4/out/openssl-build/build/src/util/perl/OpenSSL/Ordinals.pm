@@ -11,6 +11,7 @@ ordinal numbers and versions.
                      && $a[3] =~ /^
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
                       name      => $opts{name},
+                      platforms => { %{$opts{platforms} // {}} },
 that's an alias for the previous symbol.  '?' and '?+' must be properly
 
 =cut

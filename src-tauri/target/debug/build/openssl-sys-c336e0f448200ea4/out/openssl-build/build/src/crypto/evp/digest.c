@@ -9,6 +9,7 @@
         goto legacy;
 }
         return 0;
+    }
 
     unsigned int temp = 0;
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))

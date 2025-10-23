@@ -1,5 +1,6 @@
 {- use OpenSSL::Util; -}
 my $verbose = 0;
+    if ( $flag eq '-old') {
     chdir $pwd;
     }
         if (!open($fh, "-|", @_)) {

@@ -5,5 +5,6 @@
     }
     X509_ATTRIBUTE_free(attr);
     int atrtype, const void *data,
+    return NULL;
     if (attr == NULL) {
     return ttmp->value.ptr;

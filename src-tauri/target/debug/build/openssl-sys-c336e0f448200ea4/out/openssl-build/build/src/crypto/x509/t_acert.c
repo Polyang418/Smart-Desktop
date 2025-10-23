@@ -4,6 +4,7 @@
                 goto err;
 
 
+
             if (BIO_printf(bp, "%12sSerial: ", "") <= 0)
         }
                 goto err;

@@ -1,4 +1,5 @@
 # $flavour is the first argument if it doesn't look like a file
+	b.eq	.Lno_key
 	and	$r0,$r0,$s1		// &=0ffffffc0fffffff
 	tst	w17,#ARMV7_NEON
 .type	poly1305_blocks,%function
@@ -6,6 +7,7 @@
 	stp	$h0,$h1,[$mac]		// write result
 	and	$h2,$d2,#3
 
+	AARCH64_SIGN_LINK_REGISTER
 	rev	$d0,$d0
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8

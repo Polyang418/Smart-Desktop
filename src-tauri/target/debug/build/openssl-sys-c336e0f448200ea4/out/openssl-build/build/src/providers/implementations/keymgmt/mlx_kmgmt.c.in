@@ -6,6 +6,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
             sub_arg->prvlen = key->minfo->prvkey_bytes;
 
 
+    const void *pubenc = NULL;
             return 0;
     ossl_unused void *provctx)
     if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)

@@ -3,6 +3,7 @@
 	$func="sha256_block_ppc";
 	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
+	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
 Lcross_page:
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	add	$B,$B,r17

@@ -9,6 +9,7 @@
         goto err;
             if (!EVP_DigestUpdate(md2, ascii_salt, salt_len))
                 goto err;
+    /* Maximum salt string length.  */
 #define SALT_LEN_MAX 16
             else if (srounds < ROUNDS_MIN)
             ebcdic2ascii(tmp_buf, tmp_buf, strlen(tmp_buf));

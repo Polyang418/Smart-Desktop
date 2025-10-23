@@ -5,6 +5,7 @@
 	std		%f2, [$out + 8]
 	fxor		$r0lo, %f2, %f2
 
+	nop
 	sub		$len, 1, $len
 
 	ldd		[%sp + LOCALS + 0], $in0
