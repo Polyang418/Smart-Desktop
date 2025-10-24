@@ -11,3 +11,4 @@
         ERR_raise(ERR_LIB_ENGINE, ERR_R_PASSED_NULL_PARAMETER);
     /* If it takes string input, that's easy */
      * should never happen though, because ENGINE_cmd_is_executable() was
+     */

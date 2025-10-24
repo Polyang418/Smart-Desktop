@@ -4,6 +4,7 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
     const unsigned char *in2, size_t in2len,
 
     } else {
+    if (!EVP_CipherInit_ex(ctr->ctx_ecb, NULL, NULL, ctr->K, NULL, -1)
     if (drbg->lock != NULL)
     if (outlen == 0) {
     }

@@ -3,6 +3,7 @@ ordinals file FILENAME.
 # If there's just one item, just put it in the slot of its number
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
+in LIST that are expected to be defined or undefined to use this symbol, if any.
 
 
     my $self = shift;
@@ -18,3 +19,4 @@ that's an alias for the previous symbol.  '?' and '?+' must be properly
 comparators based on specific data:
         return cmp_versions($_[0]->version(), $_[1]->version());
 =over 4
+    my $name = shift;

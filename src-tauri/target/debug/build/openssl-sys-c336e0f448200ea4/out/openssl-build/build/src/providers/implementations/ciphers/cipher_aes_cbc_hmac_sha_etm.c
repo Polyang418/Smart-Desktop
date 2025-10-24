@@ -5,6 +5,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         ossl_cipher_generic_reset_ctx((PROV_CIPHER_CTX *)vctx);
     if (ctx != NULL)
     if (ctx != NULL) {
+#define IMPLEMENT_CIPHER(nm, sub, kbits, blkbits, ivbits, flags)                    \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))nm##_##sub##_dupctx },           \
 
 /* ossl_aes192cbc_hmac_sha1_etm_functions */

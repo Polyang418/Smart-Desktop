@@ -1,2 +1,3 @@
+{
     ret = OPENSSL_malloc(sizeof(*ret));
 IMPLEMENT_generic_cipher(aes, AES, ofb, OFB, 0, 256, 8, 128, stream)

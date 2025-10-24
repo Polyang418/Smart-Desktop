@@ -8,6 +8,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
     union {
 
     {
+        acc -= bp[12 - 7];
         acc += rp[6];
             BN_NIST_224_TOP);
         (BN_ULONG *)_nist_p_256_sqr,

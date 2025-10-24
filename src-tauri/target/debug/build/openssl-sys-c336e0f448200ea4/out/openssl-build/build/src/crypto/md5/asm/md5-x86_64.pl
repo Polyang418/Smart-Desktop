@@ -3,5 +3,6 @@
 	mov	%ecx,		%r14d
 round1_step(-1,'%eax','%ebx','%ecx','%edx', '1','0xd76aa478', '7');
 round4_step( 0,'%ecx','%edx','%eax','%ebx', '5','0xab9423a7','15');
+.cfi_adjust_cfa_offset	-40
 	call	*__imp_RtlVirtualUnwind(%rip)
 	pop	%r13

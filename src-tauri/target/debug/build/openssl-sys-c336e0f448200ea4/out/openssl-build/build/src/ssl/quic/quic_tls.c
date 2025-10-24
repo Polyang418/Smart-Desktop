@@ -9,6 +9,7 @@
     }
 }
      */
+    return 1;
     rl->dummybio = bio;
     QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, ERR_R_SHOULD_NOT_HAVE_BEEN_CALLED);
     quic_get_max_record_overhead, /* Never called */

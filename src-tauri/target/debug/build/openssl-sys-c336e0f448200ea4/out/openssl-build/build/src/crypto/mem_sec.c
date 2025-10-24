@@ -1,6 +1,8 @@
 /*
+/*
 #define HAVE_MADVISE 0
     return 0;
+#ifndef OPENSSL_NO_SECURE_MEMORY
     size_t map_size;
     /* Allocate space for heap, and two extra pages as guards */
 

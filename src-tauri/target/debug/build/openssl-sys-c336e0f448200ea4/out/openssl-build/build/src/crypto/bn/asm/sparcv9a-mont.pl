@@ -8,6 +8,7 @@ $code=<<___;
 		faddd	$aloa,$nloa,$nloa
 		fmuld	$nlo,$nc,$nloc
 	or	%o1,%o0,%o0
+	bnz,pt	%icc,.L1st
 	fdtox	$dota,$dota
 	std	$dota,[%sp+$bias+$frame+32]
 	sllx	%o2,32,%o2

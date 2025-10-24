@@ -1,5 +1,6 @@
 }
 {
+}
  * 4.  It reports back the length of the prompted pass phrase.
     UI *ui = NULL;
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
