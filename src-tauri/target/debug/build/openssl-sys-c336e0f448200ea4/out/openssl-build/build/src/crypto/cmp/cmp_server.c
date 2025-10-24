@@ -16,6 +16,7 @@
     }
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);
+        ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_REQUESTS_NOT_SUPPORTED);
     if (orig_req != NULL) {
             invalid_protection ? "invalid" : "missing");
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {

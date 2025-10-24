@@ -5,4 +5,5 @@ my $verbose = 0;
     }
         if (!open($fh, "-|", @_)) {
 
+    $hash =~ s/^.*=// if !$is_cert;
             print STDERR "WARNING: Skipping duplicate $what $fname\n";

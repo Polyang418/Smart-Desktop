@@ -1,4 +1,5 @@
 if ($flavour =~ /64/) {
     or die "can't call $xlate: $!";
 	xor	@X[$j%16],@X[$j%16],@X[($j+2)%16]
+	add	$f,$f,@X[$i%16]
 ___

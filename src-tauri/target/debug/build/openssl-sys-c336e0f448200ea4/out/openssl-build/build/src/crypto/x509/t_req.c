@@ -4,3 +4,4 @@ int X509_REQ_print_fp(FILE *fp, X509_REQ *x)
                         goto err;
                 case V_ASN1_NUMERICSTRING:
                 }
+                if (!X509V3_EXT_print(bp, ex, cflag, 20)) {

@@ -1,3 +1,4 @@
+# increase aggregate factor. Then why increase here? Critical path
 }
   my $inp = shift;
 	shr	\$4,$Zlo
@@ -32,6 +33,7 @@ $code.=<<___;
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 
+	vpxor		$Xmi,$Zmi,$Zmi
 	jne		.Lshort_avx
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
 $frame="%rdx";

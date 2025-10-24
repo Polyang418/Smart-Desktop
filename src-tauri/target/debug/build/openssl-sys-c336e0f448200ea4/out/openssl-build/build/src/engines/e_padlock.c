@@ -2,6 +2,7 @@
      * If the "add" worked, it gets a structural reference. So either way, we
 
         return NULL;
+#endif
 /* Check availability of the engine */
 void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 {
@@ -13,4 +14,5 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         break;
         *cipher = padlock_aes_128_cbc();
         if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)
+        cdata->cword.b.keygen = 1;
         if ((eax & 0x1F) != 8)

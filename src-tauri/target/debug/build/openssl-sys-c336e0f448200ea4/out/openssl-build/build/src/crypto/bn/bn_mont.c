@@ -3,6 +3,7 @@
     carry -= bn_sub_words(rp, ap, np, nl);
     bn_correct_top(ret);
         goto err;
+    if (!BN_mul(t2, t1, &mont->Ni, ctx))
 void BN_MONT_CTX_init(BN_MONT_CTX *ctx)
         goto err;
 err:

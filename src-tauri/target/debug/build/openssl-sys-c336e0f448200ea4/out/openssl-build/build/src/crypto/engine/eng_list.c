@@ -5,6 +5,7 @@
         return 0;
     while (iterator && (iterator != e))
     }
+void engine_remove_dynamic_id(ENGINE *e, int not_locked)
             CRYPTO_THREAD_unlock(global_engine_lock);
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
     dest->load_privkey = src->load_privkey;

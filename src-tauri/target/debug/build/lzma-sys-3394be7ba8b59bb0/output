@@ -1,5 +1,6 @@
 cargo:rerun-if-env-changed=CC_FORCE_DISABLE
 stream_encoder.c
+xz-5.2/src/liblzma/lzma\lzma2_encoder.c(85): warning C4267: '+=': conversion from 'size_t' to 'uint8_t', possible loss of data
 WindowsSdkDir = None
 CC_x86_64_pc_windows_msvc = None
 CC_x86_64-pc-windows-msvc = None

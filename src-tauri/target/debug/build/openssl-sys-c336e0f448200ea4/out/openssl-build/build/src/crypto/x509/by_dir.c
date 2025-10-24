@@ -7,6 +7,7 @@
             }
          * We don't need to add an entry if k is 0 as this is the initial value.
          * This avoids the need for a write lock and sort operation in the
+         * simple case where no CRL is present for a hash.
             CRYPTO_THREAD_unlock(ctx->lock);
 
         X509_STORE_unlock(xl->store_ctx);

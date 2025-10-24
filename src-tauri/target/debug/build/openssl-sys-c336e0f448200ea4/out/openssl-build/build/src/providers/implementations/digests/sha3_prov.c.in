@@ -3,10 +3,12 @@
     s390x_klmd(NULL, 0, out, outlen, ctx->pad | S390X_KLMD_PS, ctx->A);
 
     if (!ossl_prov_is_running())
+        fc |= ctx->xof_state == XOF_STATE_INIT ? S390X_KIMD_NIP : 0;
 
     } else {                                 \
     }
         ctx->meth = sha3_ARMSHA3_md;                          \
         SHA3_SET_MD(uname, typ)                                                     \
         SHAKE_SET_MD(uname, typ)                                                    \
+        0 /* no default md length */, '\x1f')                   \
 IMPLEMENT_SHA3_functions(512)

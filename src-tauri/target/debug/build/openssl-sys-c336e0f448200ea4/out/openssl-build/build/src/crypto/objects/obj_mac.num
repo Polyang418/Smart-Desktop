@@ -16,10 +16,12 @@ id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 aes_192_ocb		959
 auth_gost01		1050
+sha512_256		1095
 hmacWithDstu34311		1156
 modp_4096		1215
 modp_6144		1216
 id_mod_cmp2021_88		1252
 tcg_at_cryptographicAnchors		1362
+tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_ISO9000		1444
 SLH_DSA_SHAKE_256s		1470

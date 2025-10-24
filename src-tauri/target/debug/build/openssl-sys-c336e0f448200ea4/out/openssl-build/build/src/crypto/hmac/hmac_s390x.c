@@ -3,6 +3,7 @@
     unsigned char *key_param;
 
         case S390X_HMAC_SHA_384:
+            return 0;
 
     if (!ossl_assert(len <= ctx->plat.s390x.size))
         break;

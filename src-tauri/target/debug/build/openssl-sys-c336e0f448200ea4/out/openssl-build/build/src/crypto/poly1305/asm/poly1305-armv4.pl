@@ -14,6 +14,7 @@ poly1305_emit:
 	strb	$h0,[$mac,#3]
 
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
+	vshr.u64	$T0,$D3,#26
 	vmovn.i64	$D3#lo,$D3
 	vadd.i64	$D4,$D4,$T0		@ h3 -> h4
 	vmovn.i64	$D4#lo,$D4
@@ -28,5 +29,6 @@ poly1305_emit:
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
 	  vbic.i32	$H1,#0xfc000000
+
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value

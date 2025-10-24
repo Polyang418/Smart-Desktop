@@ -1,4 +1,5 @@
 
+    /*
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */
     g->pre_comp_type = PCT_##type, g->pre_comp.type = pre

@@ -6,6 +6,8 @@
                 continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))
 {
+        }
+
         if (keymgmt_data.names == NULL) {
             sk_OPENSSL_CSTRING_free(keymgmt_data.names);
     return ok;

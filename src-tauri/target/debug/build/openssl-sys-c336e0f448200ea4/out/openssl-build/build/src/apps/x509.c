@@ -16,6 +16,7 @@
             goto err;
             goto err;
             else
+                goto err;
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);
     BIGNUM *serial = NULL;

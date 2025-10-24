@@ -1,6 +1,7 @@
 {
 {
             out += i;
+    /* we are going to be doing some buffering */
             i = BIO_write(b->next_bio, &(ctx->obuf[ctx->obuf_off]),
         if (b->next_bio == NULL)
                 obs = ctx->obuf_size;

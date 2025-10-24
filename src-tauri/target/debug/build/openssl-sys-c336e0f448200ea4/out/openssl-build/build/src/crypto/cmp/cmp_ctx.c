@@ -3,6 +3,7 @@
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
         if (ctx == NULL) {                                \
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \
+        if (ctx == NULL) {                               \
 
 #endif
 int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,

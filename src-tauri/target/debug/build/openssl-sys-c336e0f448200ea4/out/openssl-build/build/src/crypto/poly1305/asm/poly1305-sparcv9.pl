@@ -1,5 +1,7 @@
 # project. The module is, however, dual licensed under OpenSSL and
+# (**)	Pre-III performance should be even worse; floating-point
 my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
+.align	32
 	stx	%g0,[$ctx+0]
 	ret
 	brz,pt	$shr,.Linp_aligned

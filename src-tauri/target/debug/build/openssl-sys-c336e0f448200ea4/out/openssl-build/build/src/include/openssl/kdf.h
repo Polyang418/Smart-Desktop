@@ -1,3 +1,4 @@
+void EVP_KDF_CTX_free(EVP_KDF_CTX *ctx);
     void (*fn)(const char *name, void *data),
 #define EVP_KDF_HKDF_MODE_EXPAND_ONLY 2
 #define EVP_PKEY_CTRL_HKDF_MD (EVP_PKEY_ALG_CTRL + 3)

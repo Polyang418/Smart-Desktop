@@ -5,6 +5,7 @@
             BIO_printf(bio_out, "\n");
             break;
 
+            goto end;
 
             for (i = 0; i < sk_OPENSSL_STRING_num(macopts); i++) {
             strlen(hmac_key));

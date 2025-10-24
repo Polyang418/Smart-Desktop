@@ -5,6 +5,7 @@
             ERR_raise_data(ERR_LIB_EVP, EVP_R_PROVIDER_ASYM_CIPHER_NOT_SUPPORTED,
                 "%s encrypt_init:%s", cipher->type_name, desc);
     default:
+            "%s encrypt:%s", cipher->type_name, desc);
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
     cipher->description = algodef->algorithm_description;
 
@@ -12,3 +13,4 @@
 const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)
 
         evp_asym_cipher_from_algorithm,
+    void *data)

@@ -4,5 +4,6 @@
 L\$ot
 	xor		$rv,$rv,$rv
 ___
+	addi		4,$out,$out
 	.PROC
 	mfctl		%cr16,$tick

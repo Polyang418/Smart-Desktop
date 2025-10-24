@@ -1,5 +1,6 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/e_os2.h>
+{
 void UI_free(UI *ui)
 {
     if (ui->strings == NULL) {

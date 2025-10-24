@@ -1,5 +1,6 @@
 #include "s390x_arch.h"
     }
+        && !strcmp(tok[0], #NAME))               \
 __attribute__((visibility("hidden")))
         return;
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];

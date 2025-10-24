@@ -12,6 +12,7 @@
 #ifndef OPENSSL_NO_SLH_DSA
     { "SecP256r1MLKEM768", "provider=default", ossl_mlx_kem_asym_kem_functions },
 #endif
+{
     case OSSL_OP_ENCODER:
         return deflt_decoder;
     case OSSL_OP_STORE:

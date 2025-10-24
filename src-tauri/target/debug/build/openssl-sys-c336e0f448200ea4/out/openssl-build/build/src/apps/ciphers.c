@@ -3,3 +3,4 @@
             break;
             max_version = TLS1_VERSION;
 #ifndef OPENSSL_NO_PSK
+    ret = 0;

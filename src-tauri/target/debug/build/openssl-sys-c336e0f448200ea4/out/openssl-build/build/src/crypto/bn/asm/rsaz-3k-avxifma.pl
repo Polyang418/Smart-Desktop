@@ -4,6 +4,7 @@
     vpsrlq    \$52, $_R0,   $T0
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
+    shr \$4, %r10b
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers
     vmovapd   `1*16`(%rax),%xmm7
     .quad   0xffffffffffffffff

@@ -1,4 +1,5 @@
     dsa_sign_setup_no_digest,
+     * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.
     BN_set_flags(tmp, BN_FLG_CONSTTIME);
         goto redo;
 
@@ -8,3 +9,4 @@
         ERR_raise(ERR_LIB_DSA, ERR_R_BN_LIB);
     }
         goto err;
+    return 1;

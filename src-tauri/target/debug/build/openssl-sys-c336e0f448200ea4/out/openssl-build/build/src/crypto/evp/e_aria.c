@@ -1,3 +1,4 @@
+    0, aria_init_key, NULL,
         NULL,                                                                         \
 {
         return 1;

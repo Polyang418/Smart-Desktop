@@ -9,6 +9,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 .align	5
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
+	ld	$bi,16($bp)
 	sradi	$t0,$a3,63		# most significant bit -> mask
 	xor	$zero,$zero,$zero
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
