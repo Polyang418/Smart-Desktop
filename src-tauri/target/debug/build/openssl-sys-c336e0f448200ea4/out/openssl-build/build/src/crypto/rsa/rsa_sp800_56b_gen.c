@@ -5,6 +5,7 @@
  */
     BN_set_flags(gcd, BN_FLG_CONSTTIME);
 
+        goto err;
     ret = 1;
     BN_CTX_end(ctx);
 }

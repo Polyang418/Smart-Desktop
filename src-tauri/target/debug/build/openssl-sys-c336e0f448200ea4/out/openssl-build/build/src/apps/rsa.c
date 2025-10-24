@@ -8,6 +8,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
         goto opthelp;
         pkey = load_pubkey(infile, tmpformat, 1, passin, e, "public key");
         ERR_print_errors(bio_err);
+    }
 
         } else if (r == 0) {
                 (const unsigned char *)passout,

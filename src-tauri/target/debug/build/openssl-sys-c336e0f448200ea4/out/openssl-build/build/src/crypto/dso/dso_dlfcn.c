@@ -9,3 +9,4 @@
 } Dl_info;
 
             member = this_ldi->ldinfo_filename + buffer_sz;
+        memcpy(path, dli.dli_fname, len);

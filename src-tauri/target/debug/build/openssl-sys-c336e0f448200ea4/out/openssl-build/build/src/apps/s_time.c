@@ -3,6 +3,7 @@
     { "no-CAstore", OPT_NOCASTORE, '-',
     OPT_PROV_OPTIONS,
 
+{
         goto end;
             if (buf_len <= 0 || SSL_write(scon, buf, buf_len) <= 0)
     printf("starting\n");

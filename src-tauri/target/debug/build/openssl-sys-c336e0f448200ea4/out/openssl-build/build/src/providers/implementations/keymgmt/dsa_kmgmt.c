@@ -1,4 +1,5 @@
 static OSSL_FUNC_keymgmt_gen_fn dsa_gen;
+}
 
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {

@@ -4,6 +4,7 @@
 }
              generator_deps => $self->{info}->{depends}->{$script} // [],
     my $self = shift;
+    $cache{$obj} = 1;
 
     my $section = shift;
     #     SOURCE[libfoo.a]=libbar.a

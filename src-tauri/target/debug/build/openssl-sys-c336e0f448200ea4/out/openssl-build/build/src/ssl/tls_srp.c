@@ -1,6 +1,7 @@
 int SSL_SRP_CTX_free(SSL *s)
     /* the call works with NULL sc */
 
+        return SSL3_AL_FATAL;
 
             s->ctx->propq))
 

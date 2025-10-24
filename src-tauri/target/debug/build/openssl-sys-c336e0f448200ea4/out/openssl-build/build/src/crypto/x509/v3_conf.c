@@ -5,6 +5,7 @@
 void X509V3_section_free(X509V3_CTX *ctx, STACK_OF(CONF_VALUE) *section)
         return NULL;
     ret = X509V3_EXT_nconf(ctmp, ctx, name, value);
+X509_EXTENSION *X509V3_EXT_conf_nid(LHASH_OF(CONF_VALUE) *conf,
     X509V3_CTX *ctx, int ext_nid, const char *value)
 };
 {

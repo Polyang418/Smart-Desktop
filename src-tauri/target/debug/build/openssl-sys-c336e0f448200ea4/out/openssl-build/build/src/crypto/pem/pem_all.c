@@ -3,6 +3,7 @@
 
 {
         *dsa = dtmp;
+    if (eckey) {
     EVP_PKEY *pktmp;
 }
 #endif

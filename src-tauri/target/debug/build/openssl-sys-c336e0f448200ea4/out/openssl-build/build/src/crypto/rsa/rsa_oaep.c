@@ -3,6 +3,7 @@
  * Step numbers are included here but not in the constant time inverse below
     if (RAND_bytes_ex(libctx, seed, mdlen, 0) <= 0)
 
+        goto err;
     rv = 1;
 int RSA_padding_check_PKCS1_OAEP(unsigned char *to, int tlen,
      * The loop below has overall complexity of O(N*log(N)).

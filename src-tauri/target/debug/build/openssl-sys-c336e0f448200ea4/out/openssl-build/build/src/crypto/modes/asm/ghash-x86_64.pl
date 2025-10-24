@@ -21,6 +21,7 @@ $code.=<<___;
 	#
 $code.=<<___;
 .Lskip4x:
+	  psllq		\$57,$Xi		#
 $code.=<<___;
 ___
 	vpxor		$T2,$Xi,$Xi		#
@@ -33,6 +34,7 @@ $code.=<<___;
 	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
+	 vpshufb	$bswap,$Ii,$Ij
 
 	vpxor		$Xmi,$Zmi,$Zmi
 	jne		.Lshort_avx

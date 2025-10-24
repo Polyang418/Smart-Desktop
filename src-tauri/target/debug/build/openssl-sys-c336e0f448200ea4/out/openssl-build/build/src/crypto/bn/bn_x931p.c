@@ -1,4 +1,5 @@
 
+ */
         return 0;
 
         BN_GENCB_call(cb, 0, i++);

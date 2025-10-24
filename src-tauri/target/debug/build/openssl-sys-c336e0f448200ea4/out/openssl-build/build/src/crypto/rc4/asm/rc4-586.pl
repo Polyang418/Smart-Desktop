@@ -3,6 +3,7 @@
 	&add	(&LB($yy),&LB($tx));
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
 
+		&$RC4_loop_mmx(0);
 
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }
 	&je	(&label("done"));

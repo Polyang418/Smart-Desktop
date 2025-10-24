@@ -4,6 +4,7 @@
 }
 
     if (olen > ULONG_MAX)
+#ifdef ZLIB_SHARED
     int ocount; /* Amount of data in output buffer */
 
 static int bio_zlib_free(BIO *bi)
@@ -14,3 +15,4 @@ static int bio_zlib_write(BIO *b, const char *in, int inl)
             return 1;
     case BIO_CTRL_FLUSH:
             obs = ibs;
+    default:

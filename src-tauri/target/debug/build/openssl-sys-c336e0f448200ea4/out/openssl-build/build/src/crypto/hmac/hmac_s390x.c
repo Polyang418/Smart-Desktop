@@ -7,4 +7,5 @@
 
     if (!ossl_assert(len <= ctx->plat.s390x.size))
         break;
+        break;
     dctx->plat.s390x.num = sctx->plat.s390x.num;

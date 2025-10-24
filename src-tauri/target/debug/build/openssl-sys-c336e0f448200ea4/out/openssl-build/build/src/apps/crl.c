@@ -3,6 +3,7 @@
         "Do not load certificates from the default certificates store" },
     int hash = 0, issuer = 0, lastupdate = 0, nextupdate = 0, noout = 0;
 
+                 CAstore, noCAstore))
             goto end;
         if (xobj == NULL) {
             goto end;

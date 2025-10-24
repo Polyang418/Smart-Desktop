@@ -3,3 +3,4 @@
  *     policy                       TSAPolicyId,
 };
     STACK_OF(EVP_MD) *mds; /* Acceptable message digests. */
+struct TS_verify_ctx {

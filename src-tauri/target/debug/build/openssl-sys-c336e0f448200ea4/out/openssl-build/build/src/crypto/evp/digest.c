@@ -10,15 +10,18 @@
             ctx->engine = impl;
         goto legacy;
 }
+
         return 0;
         return 0;
     }
 
+        out->update = in->update;
 
     unsigned int temp = 0;
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
         && pctx->op.sig.algctx != NULL
         break;
+
         return;
             if (md->gettable_params == NULL)
         }

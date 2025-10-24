@@ -13,6 +13,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
         CMS_set_detached(cms, 0);
 
 }
+{
         int rv;
 
         debug = ec->debug;

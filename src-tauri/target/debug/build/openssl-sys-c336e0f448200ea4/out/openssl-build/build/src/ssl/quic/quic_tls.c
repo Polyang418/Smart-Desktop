@@ -21,5 +21,6 @@
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
 
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
+        *error_msg = qtls->error_msg;
 
         sc->max_early_data = 0;

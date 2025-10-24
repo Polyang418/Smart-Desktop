@@ -7,6 +7,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     ctx->verify_message = 1;
     }
         if (!EC_KEY_up_ref(ec))
+
     if (!ossl_fips_ind_ec_key_check(OSSL_FIPS_IND_GET(ctx),
             (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
 #ifdef FIPS_MODULE
@@ -31,6 +32,8 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 {
 }
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
+            params, MD,                                                 \
         const OSSL_PARAM params[])                                      \
         static const char desc[] = "ECDSA-" MD " Verify Message Init";  \
+                                                                        \
         { OSSL_FUNC_SIGNATURE_QUERY_KEY_TYPES,                          \

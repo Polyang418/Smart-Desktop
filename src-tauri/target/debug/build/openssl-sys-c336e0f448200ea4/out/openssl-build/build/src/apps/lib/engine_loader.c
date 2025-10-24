@@ -3,4 +3,5 @@
  * Note 2: This scheme has a precedent in code in PKIX-SSH. for exactly
 {
     if (expected == 0
+        || expected == OSSL_STORE_INFO_PKEY) {
     }

@@ -7,3 +7,4 @@
 
                          (['OSSL_MAC_PARAM_CIPHER',                'cipher', 'utf8_string'],
                 && !EVP_CIPHER_is_a(cipher, "AES-192-CBC")
+    { OSSL_FUNC_MAC_GETTABLE_CTX_PARAMS,

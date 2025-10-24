@@ -1,12 +1,15 @@
 
  * latter is a computational optimization and only points to something that
+static ENGINE *engine_list_tail = NULL;
 {
         e->prev = engine_list_tail;
         return 0;
     while (iterator && (iterator != e))
             || engine_dyn_list_tail->next_dyn != NULL)
     }
+    result = 1;
 void engine_remove_dynamic_id(ENGINE *e, int not_locked)
+        int ref;
             CRYPTO_THREAD_unlock(global_engine_lock);
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
     dest->load_privkey = src->load_privkey;

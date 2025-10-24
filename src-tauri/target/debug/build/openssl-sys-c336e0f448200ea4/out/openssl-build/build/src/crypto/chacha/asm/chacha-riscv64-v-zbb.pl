@@ -6,3 +6,4 @@ my ( $KEY0, $KEY1, $KEY2, $KEY3, $KEY4, $KEY5, $KEY6, $KEY7, $COUNTER0,
     srli $T0, $LEN, 6
     @{[vmv_v_x $V4, $KEY0]}
     lw $KEY6, 24($KEY)
+    li $T0, 64
