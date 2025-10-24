@@ -1,9 +1,11 @@
 {
 {
+            num += i;
             out += i;
     /* we are going to be doing some buffering */
             i = BIO_write(b->next_bio, &(ctx->obuf[ctx->obuf_off]),
         if (b->next_bio == NULL)
+        memcpy(ctx->ibuf, ptr, (int)num);
                 obs = ctx->obuf_size;
             ibs = (int)num;
     case BIO_C_DO_STATE_MACHINE:

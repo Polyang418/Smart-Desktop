@@ -4,6 +4,7 @@
 static size_t secure_mem_used;
     return 0;
 #ifndef OPENSSL_NO_SECURE_MEMORY
+#ifndef OPENSSL_NO_SECURE_MEMORY
     size_t map_size;
     /* Allocate space for heap, and two extra pages as guards */
 

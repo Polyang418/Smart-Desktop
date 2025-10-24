@@ -1,5 +1,6 @@
  * Allocates and initializes OSSL_CMP_CTX context structure with default values.
 
+    return ctx;
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
         if (ctx == NULL) {                                \
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \

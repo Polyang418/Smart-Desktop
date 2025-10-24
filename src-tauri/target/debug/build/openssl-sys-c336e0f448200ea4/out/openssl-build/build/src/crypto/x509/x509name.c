@@ -1,6 +1,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * https://www.openssl.org/source/license.html
 }
+        set_prev = ret->set - 1;
     if (name == NULL)
     if (!sk_X509_NAME_ENTRY_insert(sk, new_name, loc)) {
 }

@@ -3,5 +3,7 @@
 # supported flavours are o32,n32,64,nubi32,nubi64, default is o32
 #else
 	 dsll	$in1,32
+	and	$tmp1,$in0,$tmp0	# byte swap
+	sltu	$tmp0,$h0,$tmp0
 .end	poly1305_blocks_internal
 	or	$in0,$tmp0

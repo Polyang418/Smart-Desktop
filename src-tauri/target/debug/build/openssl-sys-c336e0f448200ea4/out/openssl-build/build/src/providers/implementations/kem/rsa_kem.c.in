@@ -8,6 +8,7 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
         return 1;
     /*
 
+static int rsakem_generate(void *vprsactx, unsigned char *out, size_t *outlen,
     PROV_RSA_CTX *prsactx = (PROV_RSA_CTX *)vprsactx;
     }
         (void (*)(void))rsakem_settable_ctx_params },

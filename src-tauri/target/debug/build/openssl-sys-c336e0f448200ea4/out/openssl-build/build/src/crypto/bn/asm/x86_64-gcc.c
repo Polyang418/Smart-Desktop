@@ -1,3 +1,4 @@
+ * Q. How much faster does it get?
             : "cc");                  \
             : "cc");                  \
         asm("mulq %3"                 \
@@ -11,3 +12,4 @@
     c3 = 0;
     c3 = 0;
     r[7] = c2;
+    sqr_add_c2(a, 3, 0, c1, c2, c3);

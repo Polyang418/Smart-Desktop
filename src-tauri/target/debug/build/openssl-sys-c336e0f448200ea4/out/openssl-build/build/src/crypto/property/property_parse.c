@@ -1,4 +1,5 @@
 
+    int64_t v = 0;
 }
         r = parse_hex(&s, res);
         *t = s;

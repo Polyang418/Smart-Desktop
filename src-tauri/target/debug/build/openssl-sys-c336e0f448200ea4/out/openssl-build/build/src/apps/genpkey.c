@@ -1,3 +1,4 @@
+    { NULL }
 
     if (algname == NULL)
         goto cleanup;

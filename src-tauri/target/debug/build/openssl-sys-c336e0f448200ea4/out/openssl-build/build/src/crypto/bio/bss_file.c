@@ -4,6 +4,7 @@
         return 0;
         break;
             if (num & BIO_FP_TEXT)
+    case BIO_C_SET_FILENAME:
         break;
             : fflush((FILE *)b->ptr);
     return -1;

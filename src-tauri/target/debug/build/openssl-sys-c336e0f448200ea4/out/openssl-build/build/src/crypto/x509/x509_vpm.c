@@ -1,4 +1,5 @@
 
+    if (src == NULL)
     inh_flags = dest->inh_flags | src->inh_flags;
     unsigned long save_flags;
         if (tmp == NULL)

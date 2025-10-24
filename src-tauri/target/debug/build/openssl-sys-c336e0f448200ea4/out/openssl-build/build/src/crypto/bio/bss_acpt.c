@@ -1,4 +1,5 @@
     BIO_free(a->bio_chain);
+                    "hostname=%s, service=%s",
             OPENSSL_free(c->cache_accepting_name);
                           * at least the "else" part will always be
             s = -1;

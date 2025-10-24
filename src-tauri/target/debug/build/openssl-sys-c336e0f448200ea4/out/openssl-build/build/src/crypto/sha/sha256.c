@@ -1,7 +1,9 @@
  * Copyright 2004-2024 The OpenSSL Project Authors. All Rights Reserved.
 /*
+ * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
                 ll = (c)->h[nn];                                    \
 #ifndef sigma1
+}
             T1 = X[5] = W[5];
 
             (void)HOST_c2l(data, l);

@@ -3,6 +3,7 @@
     int keylen = 0;
     if (pbkdf2_param->salt == NULL
         if (pbmac1_kdf_nid != NID_undef) {
+        if (param == NULL) {
     }
 }
     if (salt == NULL) {

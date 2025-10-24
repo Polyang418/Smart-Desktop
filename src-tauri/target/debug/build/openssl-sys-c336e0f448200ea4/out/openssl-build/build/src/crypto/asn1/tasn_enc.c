@@ -2,6 +2,7 @@
     const ASN1_ITEM *it, int tag, int aclass);
  * allocated and populated with the encoding.
     case ASN1_ITYPE_SEQUENCE:
+        /* An error occurred */
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */
 
                 ASN1_put_eoc(out);

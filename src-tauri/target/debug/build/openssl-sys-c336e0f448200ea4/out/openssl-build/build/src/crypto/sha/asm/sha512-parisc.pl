@@ -8,9 +8,11 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 
 	$PUSH	%r4,`-$FRAME+1*$SIZE_T`(%sp)
 	$PUSH	%r16,`-$FRAME+13*$SIZE_T`(%sp)
+	extru	$inp,31,`log($SZ)/log(2)`,$t0
 ___
 $a1 ="%r18";
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
 
+	ldw	`1*4`($ctx),$t0
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18

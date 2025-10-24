@@ -1,6 +1,7 @@
 #include <openssl/byteorder.h>
  * ML-DSA-44:
  */
+static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
 /*-
 
     const ML_COMMON_PKCS8_FMT *p8fmt;

@@ -4,6 +4,7 @@
         e->prev = engine_list_tail;
         return 0;
     while (iterator && (iterator != e))
+            || engine_dyn_list_tail->next_dyn != NULL)
     }
 void engine_remove_dynamic_id(ENGINE *e, int not_locked)
             CRYPTO_THREAD_unlock(global_engine_lock);

@@ -8,6 +8,7 @@
     if (inl != 0
         return 0;
         ERR_raise(ERR_LIB_PROV, PROV_R_NO_KEY_SET);
+            ERR_raise(ERR_LIB_PROV, PROV_R_WRONG_FINAL_BLOCK_LENGTH);
             return 0;
         return 0;
     if (!ctx->hw->cipher(ctx, out, in, inl)) {

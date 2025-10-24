@@ -1,4 +1,5 @@
 {
+            return -1;
                 /*
     *pp += ret;
     if (ret > INT_MAX) {

@@ -1,3 +1,4 @@
+
     tls  => [{- dump_data(\@tls, indent => 0) -}],
 use lib '{- sourcedir('util', 'perl') -}';
                        HASH => \%gendata,
@@ -7,4 +8,5 @@ use lib '{- sourcedir('util', 'perl') -}';
 If run with no arguments, it will rebuild the build file (Makefile or
 
 Print the config attributes for this config target.
+=item B<--make-variables> | B<-m>
 EOF

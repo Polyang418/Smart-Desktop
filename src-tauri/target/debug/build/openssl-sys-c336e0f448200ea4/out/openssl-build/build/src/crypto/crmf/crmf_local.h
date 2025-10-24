@@ -1,6 +1,7 @@
  * encValue      BIT STRING
 struct ossl_crmf_encryptedvalue_st {
  *     version                       INTEGER,
+DECLARE_ASN1_FUNCTIONS(OSSL_CRMF_ENCKEYWITHID)
 } /* OSSL_CRMF_SINGLEPUBINFO */;
 /*-
     OSSL_CRMF_PUBINFOS *pubInfos;

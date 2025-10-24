@@ -14,6 +14,7 @@
  * So the handle might have been closed or even reused for opening
 /*
         rd->mode = st.st_mode;
+    if (check_random_device(rd))
 
  * will be used. A more flexible solution has been requested, but
         }

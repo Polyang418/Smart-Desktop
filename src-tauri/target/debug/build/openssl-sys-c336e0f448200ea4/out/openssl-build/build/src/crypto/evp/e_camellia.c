@@ -2,4 +2,5 @@ static int cmll_t4_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
     if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)
         ERR_raise(ERR_LIB_EVP, EVP_R_CAMELLIA_KEY_SETUP_FAILED);
 static int camellia_cbc_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
+    EVP_CIPHER_CTX_set_num(ctx, num);
 }

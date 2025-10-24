@@ -17,6 +17,7 @@ ALIGN	(16);
 	vgmg	($mask26,6,31);
 	 vlm		($T1,$T4,"0x00($inp)");	# load next input block
 
+	vmalef		($ACC3,$I3,$R0,$ACC3);
 	vmalof	($ACC1,$H0,$R1,$ACC1);
 
 

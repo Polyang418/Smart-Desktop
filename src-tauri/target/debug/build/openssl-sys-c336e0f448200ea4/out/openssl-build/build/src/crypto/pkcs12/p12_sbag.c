@@ -7,6 +7,7 @@
     PKCS12_BAGS *bag;
             goto err;
 
+    return bag;
     /* Set up the safe bag */
     const EVP_CIPHER *pbe_ciph = NULL;
 

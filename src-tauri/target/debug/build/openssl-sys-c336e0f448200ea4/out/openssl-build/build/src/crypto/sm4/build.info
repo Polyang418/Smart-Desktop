@@ -1,3 +1,4 @@
 
 ENDIF
+INCLUDE[vpsm4-armv8.o]=..
 GENERATE[sm4-x86_64.S]=asm/sm4-x86_64.pl

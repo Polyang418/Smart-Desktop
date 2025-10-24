@@ -7,11 +7,13 @@
     *data |= ((uint64_t)(*(pkt->curr + 1))) << 48;
 /* Get 4 bytes in network order from |pkt| and store the value in |*data| */
     unsigned long i;
+ *
         *data = (size_t)i;
 
  * done with a given PACKET).
  * Reads a variable-length vector prefixed with a one-byte length, and stores
  */
+
  * leftover bytes in |pkt|.
     const unsigned char *data;
     *pkt = tmp;

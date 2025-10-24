@@ -1,6 +1,7 @@
     0, aria_init_key, NULL,
         NULL,                                                                         \
 {
+        gctx->tls_aad_len = -1;
         return 1;
             memcpy(gctx->iv, ptr, gctx->ivlen);
 

@@ -3,6 +3,7 @@
 my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 .align	32
 	stx	%g0,[$ctx+0]
+	ldxa	[$inp+%g0]0x88,$h0	! load little-endian key
 	ret
 	brz,pt	$shr,.Linp_aligned
 	ldxa	[$inp+$r2]0x88,$D2
@@ -32,3 +33,4 @@ $code.=<<___;
 	andn	$d0,$mask,$d0			! mask exponent
 	andn	$d2,$mask,$d2
 	or	$d2,$h2,$h2
+

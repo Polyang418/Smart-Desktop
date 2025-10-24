@@ -7,5 +7,6 @@
             pubin = pubout = 1;
         text = 0;
     }
+        else
             /*
         ERR_print_errors(bio_err);

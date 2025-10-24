@@ -16,6 +16,7 @@
         if (!ossl_quic_wire_decode_frame_new_conn_id(pkt, &f))
         QLOG_U64("sequence_number", seq_num);
     size_t rem_before, rem_after;
+
             return 0;
     QLOG_CID("dcid", &hdr->dst_conn_id);
     uint64_t datagram_id)

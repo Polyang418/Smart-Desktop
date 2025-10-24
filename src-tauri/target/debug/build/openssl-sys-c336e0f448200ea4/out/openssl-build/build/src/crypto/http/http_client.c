@@ -13,4 +13,5 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
 
     OSSL_HTTP_REQ_CTX_free(rctx);
     char *mbuf = NULL;
+        if (proxypass != NULL)
         OPENSSL_clear_free(proxyauth, len);

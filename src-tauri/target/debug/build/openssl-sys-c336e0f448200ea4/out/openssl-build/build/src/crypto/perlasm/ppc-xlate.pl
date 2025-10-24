@@ -1,3 +1,4 @@
+	".type	$name,$type";
 
     {	$arch =~ s/\"//g;
 	{  $hi=undef; $lo=$_; }

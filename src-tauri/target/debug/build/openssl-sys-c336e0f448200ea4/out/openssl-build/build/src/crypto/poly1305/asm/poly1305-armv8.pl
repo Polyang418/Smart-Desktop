@@ -12,6 +12,7 @@
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
 	umlal	$ACC3,$IN23_2,${R1}[2]
+	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	xtn	$H0,$ACC0
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
