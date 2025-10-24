@@ -2,6 +2,7 @@
 	ADDU	A19,A21:A20,A19:A18
 
 	BNOP	RA,5
+	NOP	3
 
 ;; was rather to learn to master nested SPLOOPs...
 	MV	ARG1,ARG2

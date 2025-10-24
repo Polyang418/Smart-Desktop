@@ -1,6 +1,7 @@
 # On side note, z13 enables vector base 2^26 implementation...
 
 # static void poly1305_init(void *ctx, const unsigned char key[16])
+#                             size_t len, u32 padbit)
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
 ALIGN	(16);

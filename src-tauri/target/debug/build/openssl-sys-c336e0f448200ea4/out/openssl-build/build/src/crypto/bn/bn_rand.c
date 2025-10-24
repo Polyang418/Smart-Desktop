@@ -4,6 +4,7 @@
 int BN_rand(BIGNUM *rnd, int bits, int top, int bottom)
     if (r == NULL) {
              */
+            if (!bnrand(flag, r, n, BN_RAND_TOP_ANY, BN_RAND_BOTTOM_ANY,
 int ossl_bn_priv_rand_range_fixed_top(BIGNUM *r, const BIGNUM *range,
     /* We generate |range|+1 bytes of random output. */
 

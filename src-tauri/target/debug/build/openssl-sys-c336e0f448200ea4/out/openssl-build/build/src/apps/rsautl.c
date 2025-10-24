@@ -1,4 +1,5 @@
     { "pkcs", OPT_PKCS, '-', "Use PKCS#1 v1.5 padding (default)" },
+    { "x931", OPT_X931, '-', "Use ANSI X9.31 padding" },
         case OPT_RSA_RAW:
             key_type = KEY_CERT;
     }

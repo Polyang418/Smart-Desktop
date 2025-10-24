@@ -21,6 +21,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 .Linp_aligned_fma3:
 
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
+	fmaddd	$x3,$r0hi,$h3hi,$h3hi
 	 fsubd	$y0,$two0, $y0  		! de-bias input
 	faddd	$h1lo,$two64,$c1lo
 	faddd	$h1hi,$two64,$c1hi
@@ -29,3 +30,4 @@ $code.=<<___;
 	sethi	%hi(0xfff00000),$mask
 	andn	$d0,$mask,$d0			! mask exponent
 	andn	$d2,$mask,$d2
+	or	$d2,$h2,$h2

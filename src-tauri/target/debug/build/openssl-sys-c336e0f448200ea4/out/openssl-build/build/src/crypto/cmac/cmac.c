@@ -6,3 +6,4 @@
     if (in->nlast_block == -1)
         if (EVP_Cipher(ctx->cctx, ctx->tbl, zero_iv, bl) <= 0)
         if (bl - lb > 1)
+{

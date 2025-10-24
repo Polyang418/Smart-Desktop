@@ -3,6 +3,7 @@
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }
             if (i > outl)
+            /* Exit if we have read the bytes required out of the buffer */
                 return num;
 }
 

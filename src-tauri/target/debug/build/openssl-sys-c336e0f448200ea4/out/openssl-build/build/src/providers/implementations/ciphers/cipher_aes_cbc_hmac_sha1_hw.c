@@ -7,6 +7,7 @@
 
     }
         const unsigned char *ptr = hash_d[i].ptr + off;
+        mctx->A[i] = sctx->tail.h0;
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
             sha_off = 0;

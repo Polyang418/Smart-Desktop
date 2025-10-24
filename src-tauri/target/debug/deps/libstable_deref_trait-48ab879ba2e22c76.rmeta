@@ -1,1 +1,2 @@
 �
+        let b = self.0.get();

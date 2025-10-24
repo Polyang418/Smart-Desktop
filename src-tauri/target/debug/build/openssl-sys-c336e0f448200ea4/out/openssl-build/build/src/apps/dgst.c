@@ -1,6 +1,7 @@
  * Copyright 1995-2026 The OpenSSL Project Authors. All Rights Reserved.
  */
 #include <string.h>
+            goto end;
         case OPT_LIST:
             BIO_printf(bio_out, "\n");
             break;

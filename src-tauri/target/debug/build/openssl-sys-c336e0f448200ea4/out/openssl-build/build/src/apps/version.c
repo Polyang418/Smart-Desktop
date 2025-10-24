@@ -1,3 +1,4 @@
+    OPT_C
 {
             goto end;
             break;

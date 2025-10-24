@@ -9,12 +9,14 @@
 	sub		$len, 1, $len
 
 	ldd		[%sp + LOCALS + 0], $in0
+	add		$key, 32, $end
 .Lcbc_dec:
 	ldd		[$end + 0], %f6
 	ldx		[$inp - 16], %o0
 	ldd		[$key + 16], %f10	! round[1]
 	faesdeclx	%f4, %f8, %f2
 .align	32
+.Loop_ctr32:
 
 	brz		$len, .Lctr32_unaligned_out_done
 	fmovd		%f0, %f4

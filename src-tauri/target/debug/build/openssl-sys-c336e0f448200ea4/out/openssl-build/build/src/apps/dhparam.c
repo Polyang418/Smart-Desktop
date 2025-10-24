@@ -4,3 +4,4 @@
                 "Error, unable to initialise %s parameters\n",
         }
     BIO_free_all(out);
+            bn_p)

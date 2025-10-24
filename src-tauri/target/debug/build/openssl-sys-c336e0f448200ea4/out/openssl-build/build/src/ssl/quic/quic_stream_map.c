@@ -6,7 +6,9 @@
 
 
          * We can still have data to send in DATA_SENT due to retransmissions,
+    assert(!qs->deleted
     }
+        ossl_quic_stream_map_notify_totally_acked(qsm, s);
     else if (s->shutdown_flush
         return 1;
 

@@ -1,5 +1,6 @@
         || !ENGINE_set_DSA(e, DSA_get_default_method())
      */
+            || !EVP_CIPHER_meth_set_impl_ctx_size(cipher, sizeof(TEST_RC4_KEY))) {
                         "nid %d\n",
 
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))

@@ -9,6 +9,7 @@
     OBJ_obj2txt(alg, sizeof(alg), digestoid, 0);
     }
 
+CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
         return 0;
     return certs;
     if (certs == NULL)

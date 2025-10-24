@@ -1,3 +1,4 @@
+# this file except in compliance with the License.  You can obtain a copy
 	or	$t2,$t3,$t2
 	xor	@X[($j+13)%16],@X[$j%16],@X[$j%16]
 ___

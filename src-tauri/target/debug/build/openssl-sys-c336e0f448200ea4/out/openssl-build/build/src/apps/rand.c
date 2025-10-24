@@ -3,3 +3,4 @@
     }
             /*
             if ((UINT64_MAX >> shift) < (size_t)num) {
+    OPENSSL_free(buf);

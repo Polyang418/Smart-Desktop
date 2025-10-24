@@ -5,7 +5,9 @@
 ___
     ld.d $E, $a0, 32
     @{[SHA512ROUND1 48, $A, $B, $C, $D, $E, $F, $G, $H]}
+    @{[SHA512ROUND1 55, $B, $C, $D, $E, $F, $G, $H, $A]}
 
     @{[SHA512ROUND1 64, $A, $B, $C, $D, $E, $F, $G, $H]}
     @{[SHA512ROUND1 70, $C, $D, $E, $F, $G, $H, $A, $B]}
+    @{[SHA512ROUND1 73, $H, $A, $B, $C, $D, $E, $F, $G]}
     .dword 0x5fcb6fab3ad6faec, 0x6c44198c4a475817

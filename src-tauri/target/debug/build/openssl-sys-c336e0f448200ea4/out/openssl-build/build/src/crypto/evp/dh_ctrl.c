@@ -7,3 +7,4 @@ int EVP_PKEY_CTX_set_dhx_rfc5114(EVP_PKEY_CTX *ctx, int gen)
  */
         /*
     if (ret != 1 || len > INT_MAX)
+        (size_t)len);

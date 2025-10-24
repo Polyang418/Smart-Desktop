@@ -10,6 +10,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	$PUSH	%r16,`-$FRAME+13*$SIZE_T`(%sp)
 ___
 $a1 ="%r18";
+	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
 
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18

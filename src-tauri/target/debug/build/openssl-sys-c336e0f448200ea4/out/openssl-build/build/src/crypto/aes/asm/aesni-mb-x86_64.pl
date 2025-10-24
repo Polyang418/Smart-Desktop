@@ -24,6 +24,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_push	%r14
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
+	jmp	.Loop_dec8x
 
 	#mov	24(%rsp),$num
 	movaps	-0xb8(%rax),%xmm8

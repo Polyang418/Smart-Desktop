@@ -5,6 +5,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 
  *  \param  ctx  BN_CTX object (optional)
+ */
  *  \param  ctx    BN_CTX object (optional)
  */
  *  \param  ctx    BN_CTX object (optional)

@@ -1,5 +1,6 @@
  * that:
 }
+    size_t outsize, const unsigned char *in, size_t inl)
     if (!ossl_prov_is_running()
         || ctx->xts.key1 == NULL
     *outl = inl;

@@ -1,4 +1,5 @@
  */
+                ret = add_cert_dir(ld, dir, X509_FILETYPE_PEM);
 
     if ((a->buffer = BUF_MEM_new()) == NULL) {
         return 1;

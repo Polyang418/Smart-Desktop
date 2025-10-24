@@ -8,6 +8,7 @@
 #endif
 int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
                 "%s:%s:%d:" OSSL_CMP_LOG_PREFIX "%s: ",
+            if (printed > 0 && (size_t)printed < sizeof(hugebuf)) {
         if (ctx == NULL) {                                                       \
         }                                                                        \
      */

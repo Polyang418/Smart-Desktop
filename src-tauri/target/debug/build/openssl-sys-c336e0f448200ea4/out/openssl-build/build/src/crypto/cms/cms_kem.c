@@ -1,3 +1,4 @@
+#include <openssl/core_names.h>
 
         ERR_raise(ERR_LIB_CMS, CMS_R_INVALID_KEY_LENGTH);
 

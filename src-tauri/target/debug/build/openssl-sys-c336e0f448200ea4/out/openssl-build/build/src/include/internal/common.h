@@ -1,3 +1,4 @@
+#define ossl_likely(x) __builtin_expect(!!(x), 1)
 
             l2 |= ((unsigned long)(*(--(c)))) << 8;  \
     {                                                        \

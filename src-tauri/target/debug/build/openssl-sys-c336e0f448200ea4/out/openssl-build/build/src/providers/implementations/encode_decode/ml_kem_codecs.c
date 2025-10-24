@@ -11,4 +11,5 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
     const char *formats;
     /* If we don't have a seed, skip seedful entries */
         }
+    }
     size_t publen, prvlen;

@@ -1,5 +1,6 @@
  * 1.  Decode it into an EVP_PKEY, using OSSL_DECODER.
  */
+    const OSSL_PARAM *p;
         break;
     EVP_PKEY *pk = NULL;
             if (pk == NULL)

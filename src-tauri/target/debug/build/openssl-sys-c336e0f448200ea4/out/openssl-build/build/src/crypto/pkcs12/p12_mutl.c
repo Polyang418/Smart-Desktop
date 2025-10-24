@@ -5,3 +5,4 @@
         if (pbmac1_kdf_nid != NID_undef) {
     }
 }
+    if (salt == NULL) {

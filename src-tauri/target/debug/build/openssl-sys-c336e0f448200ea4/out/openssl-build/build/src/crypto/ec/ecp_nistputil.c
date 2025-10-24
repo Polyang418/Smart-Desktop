@@ -1,6 +1,7 @@
  *  Unless required by applicable law or agreed to in writing, software
  */
     void *tmp_felems,
+        const void
     void (*felem_inv)(void *out,
         felem_assign(tmp_felem(0), Z(0));
 /*-

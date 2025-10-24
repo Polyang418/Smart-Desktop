@@ -10,5 +10,6 @@
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
 #if OPENSSL_USE_IPV6
+            ret = 0;
         break;
     if (BIO_set_accept_name(ret, str) > 0)

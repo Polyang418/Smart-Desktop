@@ -1,3 +1,4 @@
+
         if (X509_check_trust(x, NID_OCSP_sign, 0) != X509_TRUST_TRUSTED) {
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;
 
