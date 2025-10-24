@@ -6,6 +6,7 @@
     /* table[26] */
     /* from Montgomery */
     rsaz_1024_mul_avx2(result, result, one, m, k0);
+    /* table [1] = a_inv^1 */
 
         rsaz_512_mul_gather4(temp, temp, table, m, k0, wvalue & 0x0f);
 

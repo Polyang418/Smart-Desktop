@@ -10,4 +10,5 @@ static size_t secure_mem_used;
 
     OPENSSL_free(sh.freelist);
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);
+{
         list--;

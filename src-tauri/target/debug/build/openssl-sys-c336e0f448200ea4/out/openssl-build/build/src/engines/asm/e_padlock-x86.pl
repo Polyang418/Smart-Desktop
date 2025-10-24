@@ -13,6 +13,7 @@
 	&lea	("esp",&DWP(4,"esp"));		# popf
 
 	&mov	("edx","esp");			# put aside %esp
+	&mov	("esp","edx");			# restore %esp
 	&and	("esp",-16);
 	&movaps	(&QWP(16,"esp"),"xmm1");
 &data_word(0);

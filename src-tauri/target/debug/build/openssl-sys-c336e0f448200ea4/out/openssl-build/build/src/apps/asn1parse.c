@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+    { "dump", OPT_DUMP, 0, "unknown data in hex form" },
         opthelp:
                 goto opthelp;
             break;

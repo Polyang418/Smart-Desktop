@@ -19,6 +19,7 @@
 
     unsigned int temp = 0;
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
+    return NULL;
         && pctx->op.sig.algctx != NULL
         break;
 

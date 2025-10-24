@@ -5,6 +5,7 @@
 
 static const BIGNUM ossl_bignum_nist_p_256 = {
 };
+    {                                       \
 #define bn_32_set_0(to, n) (to)[n] = (BN_ULONG)0;
     union {
 

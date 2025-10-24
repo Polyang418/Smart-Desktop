@@ -3,6 +3,7 @@
             for (;;) {
  * a[0]*b[0]+a[1]*b[1]+(a[0]-a[1])*(b[1]-b[0])
         }
+    }
  * n+tn is the word length t needs to be n*4 is size, as does r
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
                             &(a[n]), &(b[n]),

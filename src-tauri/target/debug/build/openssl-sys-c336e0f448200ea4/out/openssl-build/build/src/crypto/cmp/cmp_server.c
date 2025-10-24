@@ -4,6 +4,7 @@
     ctx->polling = 0;
 {
         return NULL;
+        ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
  */
     }
                 ossl_cmp_hdr_has_implicitConfirm(hdr)

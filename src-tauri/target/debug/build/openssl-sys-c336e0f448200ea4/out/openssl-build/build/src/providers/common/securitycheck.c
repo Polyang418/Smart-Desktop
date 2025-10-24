@@ -3,4 +3,5 @@
 /*
  * https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf
         return 0;
+    /* Valid sizes for both sign and verify */
     size_t L, N;

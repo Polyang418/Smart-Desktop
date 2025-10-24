@@ -8,6 +8,7 @@
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15
 	extr $t1,$s2,$t1,#32
+	subs $s1,$s1,$t3
 	adcs $t6,$t6,$t1
 	mul $t0,$s2,$s5
 	adcs $t6,$t6,$t1

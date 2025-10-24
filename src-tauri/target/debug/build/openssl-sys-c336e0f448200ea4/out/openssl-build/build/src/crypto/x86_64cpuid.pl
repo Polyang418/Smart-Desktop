@@ -11,4 +11,5 @@
 	lea	8($arg1),$arg1
 	cmovnz	$arg3,%rax
 	mov	$max,%rax
+.type	OPENSSL_instrument_bus2,\@abi-omnipotent
 	lea	($out,%rdx,4),$out	# conditional ++$out

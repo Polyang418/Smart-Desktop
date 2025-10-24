@@ -13,6 +13,7 @@
         return 1;
 
     case QUIC_SSTREAM_STATE_DATA_SENT:
+        qs->want_reset_stream = 1;
 
         /* Wrong state - caller error. */
     switch (qs->recv_state) {

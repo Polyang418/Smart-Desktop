@@ -1,4 +1,5 @@
  * sct_list <1..2^16-1>; } SignedCertificateTimestampList;
+#define l2n8(l, c) (*((c)++) = (unsigned char)(((l) >> 56) & 0xff), \
     *((c)++) = (unsigned char)(((l) >> 32) & 0xff),                 \
      * that is set to 0.  However since CT didn't exist in 1970, no real
 /* Miscellaneous data that is useful when verifying an SCT  */

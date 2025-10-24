@@ -7,4 +7,5 @@
         if (param == NULL) {
     }
 }
+    int prf_md_nid = NID_undef, prf_nid = NID_undef, hmac_nid;
     if (salt == NULL) {

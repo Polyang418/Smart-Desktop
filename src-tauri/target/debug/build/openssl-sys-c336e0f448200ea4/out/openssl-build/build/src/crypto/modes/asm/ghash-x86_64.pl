@@ -14,6 +14,7 @@
   my $HK="%xmm6";
 .LSEH_begin_gcm_init_clmul:
 $code.=<<___;
+	movdqu		$T2,0x20($Htbl)		# save Karatsuba "salt"
 .L_gmult_clmul:
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)

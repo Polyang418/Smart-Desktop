@@ -4,3 +4,4 @@
     bs->type = V_ASN1_INTEGER;
                 bufp += 2;
             }
+        else

@@ -3,3 +3,4 @@
     X509_CRL **pcrl, STACK_OF(X509_CRL) **pcrls);
 
 #define DB_TYPE_SUSP 'S' /* Suspended  */
+
