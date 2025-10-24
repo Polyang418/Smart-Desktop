@@ -10,3 +10,4 @@
         else
             /*
         ERR_print_errors(bio_err);
+    release_engine(e);

@@ -9,6 +9,7 @@
 
 	AARCH64_SIGN_LINK_REGISTER
 	rev	$d0,$d0
+	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
 	umlal	$ACC3,$IN23_2,${R1}[2]

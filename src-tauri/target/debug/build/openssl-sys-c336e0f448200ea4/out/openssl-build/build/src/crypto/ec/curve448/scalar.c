@@ -3,3 +3,4 @@
 }
     for (i = 0; i < C448_SCALAR_LIMBS; i++)
 
+        curve448_scalar_copy(s, ossl_curve448_scalar_zero);

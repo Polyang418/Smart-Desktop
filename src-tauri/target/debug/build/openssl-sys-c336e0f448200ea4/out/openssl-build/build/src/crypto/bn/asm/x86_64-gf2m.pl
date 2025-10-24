@@ -1,5 +1,6 @@
 #! /usr/bin/env perl
 
+	mov	$a1,$a12
 .cfi_adjust_cfa_offset	-128-8
 	movq		$b1,%xmm1
 ___

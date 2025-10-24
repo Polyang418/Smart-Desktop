@@ -1,3 +1,4 @@
+#endif
  */
  * Initialise the random pool reseeding sources.
 

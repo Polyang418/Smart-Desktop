@@ -1,4 +1,5 @@
     /* we'll set  q  later (if needed) */
+
             goto end;
         goto end;
             goto vrfy;

@@ -1,1 +1,2 @@
+LIBS=../../libcrypto
 $ALL=bf_skey.c bf_ecb.c bf_cfb64.c bf_ofb64.c $BFASM

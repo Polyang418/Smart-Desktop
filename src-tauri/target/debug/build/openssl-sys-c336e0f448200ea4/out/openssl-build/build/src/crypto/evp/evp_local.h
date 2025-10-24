@@ -1,3 +1,4 @@
+ * Copyright 2000-2025 The OpenSSL Project Authors. All Rights Reserved.
      * OSSL_FUNC_digest_newctx()
      * OSSL_FUNC_mac_newctx()
      */

@@ -2,6 +2,7 @@
 # in the file LICENSE in the source distribution or at
 
 	or	%eax,%r9d		# 0 indicates Intel CPU
+	jb	.Lintel
 	jnc	.Lgeneric
 
 	jne	.LnotP4

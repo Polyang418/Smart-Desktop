@@ -1,1 +1,2 @@
+ * Copyright 1995-2024 The OpenSSL Project Authors. All Rights Reserved.
 #define CRYPTO_R_PARAM_UNSIGNED_INTEGER_NEGATIVE_VALUE_UNSUPPORTED 125

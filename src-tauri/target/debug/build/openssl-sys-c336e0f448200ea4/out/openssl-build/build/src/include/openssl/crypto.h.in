@@ -1,6 +1,7 @@
  * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
  * one way or another
 
+CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
     CRYPTO_secure_free(addr, OPENSSL_FILE, OPENSSL_LINE)
 
 #define CRYPTO_EX_INDEX_EVP_PKEY 17

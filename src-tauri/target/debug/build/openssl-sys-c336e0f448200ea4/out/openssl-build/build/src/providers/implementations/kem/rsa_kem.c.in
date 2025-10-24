@@ -1,4 +1,5 @@
 static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
+ * currently.
     for (i = 0; i < sz; ++i) {
     return name2id(name, rsakem_opname_id_map, OSSL_NELEM(rsakem_opname_id_map));
     if (!ossl_rsa_key_op_get_protect(vrsa, operation, &protect))

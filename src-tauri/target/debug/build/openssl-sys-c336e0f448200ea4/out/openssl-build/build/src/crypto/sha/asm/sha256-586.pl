@@ -13,6 +13,7 @@
 
 
 	&paddd		($Wi,@MSG[0]);
+	&paddd		(@MSG[0],$TMP);
 
 	&mov	("ecx",&DWP(8,"esi"));
 	&movdqa	($t3,&QWP(256,$K256));

@@ -6,6 +6,7 @@
         case OPT_NOT_BEFORE:
             break;
             break;
+            break;
         case OPT_SUBJECT_HASH_OLD:
         case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");

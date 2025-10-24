@@ -7,4 +7,5 @@
     case BIO_C_SET_FILENAME:
         break;
             : fflush((FILE *)b->ptr);
+{
     return -1;
