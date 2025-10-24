@@ -4,6 +4,7 @@
         return NULL;
 #endif
 /* Check availability of the engine */
+#define AES_set_encrypt_key padlock_aes_set_encrypt_key
 void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 {
 #endif

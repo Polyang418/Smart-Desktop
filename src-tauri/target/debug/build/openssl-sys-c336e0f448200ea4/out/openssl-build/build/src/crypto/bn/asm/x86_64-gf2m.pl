@@ -2,6 +2,7 @@
 
 .cfi_adjust_cfa_offset	-128-8
 	movq		$b1,%xmm1
+___
 	xorps		%xmm0,%xmm4
 .cfi_adjust_cfa_offset	8*17
 	mov	8*14(%rax),%rbx

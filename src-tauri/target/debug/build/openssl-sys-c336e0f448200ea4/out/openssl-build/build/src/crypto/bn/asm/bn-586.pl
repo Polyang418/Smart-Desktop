@@ -7,6 +7,7 @@
 
 	&mov("ecx",&wparam(2));	#
 
+
 		&adc($c,$c);
 	&add($a,32);
 	}

@@ -7,3 +7,4 @@ ___
 	addi		4,$out,$out
 	.PROC
 	mfctl		%cr16,$tick
+	ldi		1,$tick

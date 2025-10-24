@@ -1,3 +1,4 @@
+$DER_DIGESTS_GEN=der_digests_gen.c
 
 ENDIF
 IF[{- !$disabled{ecx} -}]

@@ -3,6 +3,7 @@
     u8 *IVs;
         return 0;
     /* populate descriptors with pointers and IVs */
+    memcpy(blocks[0].c, sctx->md.data, 8);
 #define MAXCHUNKSIZE 2048
 
     }

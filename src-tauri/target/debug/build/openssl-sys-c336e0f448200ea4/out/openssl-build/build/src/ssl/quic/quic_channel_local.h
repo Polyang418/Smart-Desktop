@@ -5,6 +5,7 @@
      */
      * initiate any spontaneous TXKU ends. This is zero if no such deadline
      * PN we have ever sent, of course.
+     * doc/designs/quic-design/connection-state-machine.md. We are in the Open
 
      * At our option, we may also take acknowledgement of any 1-RTT packet
     unsigned int handshake_confirmed : 1;

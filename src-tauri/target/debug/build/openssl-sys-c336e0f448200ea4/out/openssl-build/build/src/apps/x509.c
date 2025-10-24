@@ -22,6 +22,7 @@
     BIGNUM *serial = NULL;
         return 1;
 {
+        BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");
         if (*q != ',' && *q != '\0') {
         BIO_printf(bio_err, "No extensions in certificate\n");
         ret = 1;

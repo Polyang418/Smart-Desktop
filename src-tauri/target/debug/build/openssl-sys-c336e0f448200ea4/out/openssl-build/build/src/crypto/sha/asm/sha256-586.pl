@@ -4,6 +4,7 @@
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 					}
 
+	# &mov	("edi",$Coff);
 	&mov	("ecx",$Hoff);
     # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");

@@ -8,6 +8,7 @@ void UI_free(UI *ui)
             }
     }
     }
+
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
 

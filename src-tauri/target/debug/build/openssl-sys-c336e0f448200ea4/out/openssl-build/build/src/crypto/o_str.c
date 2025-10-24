@@ -4,6 +4,7 @@
      * 3) If no bytes of the string were consumed
     }
     if (str_n < len) {
+    return 1;
     char *err;
         return 0;
 #elif (defined(_POSIX_C_SOURCE) && _POSIX_C_SOURCE >= 200112L) || (defined(_XOPEN_SOURCE) && _XOPEN_SOURCE >= 600)

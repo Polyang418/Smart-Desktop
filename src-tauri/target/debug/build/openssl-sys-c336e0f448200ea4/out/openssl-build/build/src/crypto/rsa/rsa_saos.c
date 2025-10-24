@@ -1,1 +1,2 @@
+ *
     if (sig == NULL)

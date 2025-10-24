@@ -1,3 +1,4 @@
+#include <stdio.h>
 }
  *     Xp1, Xp2 Optional passed in values that are normally generated
  * Returns: 1 on success otherwise it returns 0.
