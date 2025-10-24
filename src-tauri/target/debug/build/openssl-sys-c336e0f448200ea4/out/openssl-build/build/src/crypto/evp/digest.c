@@ -5,6 +5,7 @@
     if (id != NULL && EVP_PKEY_CTX_set1_id(pctx, id->data, id->length) <= 0)
 {
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
+        /* We only do explicit fetches inside the FIPS module */
         ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
             ctx->engine = impl;
         goto legacy;
@@ -12,6 +13,7 @@
         return 0;
         return 0;
     }
+
 
     unsigned int temp = 0;
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))

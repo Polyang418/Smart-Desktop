@@ -1,4 +1,5 @@
  * Special internal param type to indicate the end of an allocate OSSL_PARAM
+
     pd->alloc_blocks = ossl_param_bytes_to_blocks(alloc);
     }
     if (bld == NULL || key == NULL) {

@@ -12,6 +12,7 @@
 	&xor	($Zhi,"($Htbl,$nlo)");
 
   my $HK="%xmm6";
+.LSEH_begin_gcm_init_clmul:
 $code.=<<___;
 .L_gmult_clmul:
 	movq		%rax,$T3

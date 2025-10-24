@@ -8,9 +8,11 @@ Lcross_page:
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	add	$B,$B,r17
 
+	$ehi,$elo,$fhi,$flo,$ghi,$glo,$hhi,$hlo)=@_;
 	srwi	$s1,$ehi,$Sigma1[0]
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
 	 srwi	$a1,$t2,$sigma1[1]-32
 }
 	.long	0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85
+	.long	0xd192e819,0xd6990624,0xf40e3585,0x106aa070

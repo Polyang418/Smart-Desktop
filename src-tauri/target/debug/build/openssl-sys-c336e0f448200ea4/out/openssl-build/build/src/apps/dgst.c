@@ -4,6 +4,7 @@
             goto end;
         case OPT_LIST:
             BIO_printf(bio_out, "\n");
+                sigopts = sk_OPENSSL_STRING_new_null();
             break;
 
             goto end;

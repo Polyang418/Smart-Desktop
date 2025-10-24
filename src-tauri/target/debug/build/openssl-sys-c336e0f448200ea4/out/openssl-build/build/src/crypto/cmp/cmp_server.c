@@ -2,6 +2,7 @@
     int certReqId; /* of ir/cr/kur, OSSL_CMP_CERTREQID_NONE for p10cr */
 
     ctx->polling = 0;
+{
         return NULL;
  */
     }

@@ -10,4 +10,5 @@ int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
     const char *file, int line);
 int OPENSSL_isservice(void);
  * contents of |a| and |b|. Unlike memcmp, it cannot be used to put elements
+#define OPENSSL_INIT_ENGINE_DYNAMIC 0x00000400L
 

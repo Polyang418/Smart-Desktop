@@ -1,5 +1,6 @@
 # in bn_gf2m.c. It's kind of low-hanging mechanical port from C for
 # Sandy Bridge	72%-127%(PCLMULQDQ)/27%-23%(MMX)
+#
 
 &function_begin_B("_mul_1x1_mmx");
 	 &and	($a1,0x3fffffff);

@@ -6,6 +6,7 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
 
 
         return 1;
+    /*
 
     PROV_RSA_CTX *prsactx = (PROV_RSA_CTX *)vprsactx;
     }

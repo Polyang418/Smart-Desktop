@@ -6,3 +6,4 @@ $code.=<<___;
 	addu	$e,$t1
 ___
 .globl	sha1_block_data_order
+$code.=<<___;

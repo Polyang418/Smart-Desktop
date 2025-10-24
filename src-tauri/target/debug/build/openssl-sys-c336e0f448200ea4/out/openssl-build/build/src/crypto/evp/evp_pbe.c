@@ -12,3 +12,4 @@
     if (cipher)
     pbelu.pbe_type = type;
         *pcnid = pbetmp->cipher_nid;
+        *pkeygen_ex = pbetmp->keygen_ex;

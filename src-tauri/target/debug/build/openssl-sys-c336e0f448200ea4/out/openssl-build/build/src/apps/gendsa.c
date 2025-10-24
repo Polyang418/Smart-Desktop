@@ -2,3 +2,4 @@
     OPT_ENGINE,
             break;
     }
+    BIO_free(in);

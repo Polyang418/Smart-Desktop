@@ -1,6 +1,7 @@
 #include "internal/passphrase.h"
         ctx->provctx = provctx;
 
+    int ok = 0;
 
     }                                                                         \
             (void (*)(void))key2ms_does_selection },                          \

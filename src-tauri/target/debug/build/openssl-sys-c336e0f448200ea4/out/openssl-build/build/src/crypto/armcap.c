@@ -1,9 +1,11 @@
     OPENSSL_armcap_P |= ARMV7_NEON;
     return 0;
+#define OSSL_HWCAP_CE_SHA1 (1 << 5)
 unsigned int _armv8_cpuid_probe(void);
 
     }
 {
         OPENSSL_armcap_P |= ARMV7_NEON | ARMV8_PMULL | ARMV8_AES | ARMV8_SHA1 | ARMV8_SHA256;
 
+        OPENSSL_armcap_P |= arm_probe_for(_armv8_sha512_probe, ARMV8_SHA512);
 #endif

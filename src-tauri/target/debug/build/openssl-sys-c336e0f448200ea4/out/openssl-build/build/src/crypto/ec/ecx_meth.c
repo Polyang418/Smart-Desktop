@@ -8,6 +8,7 @@
     switch (op) {
         return 2;
         libctx = ossl_provider_libctx(EVP_KEYMGMT_get0_provider(pkey->keymgmt));
+    const ECX_KEY *key = pkey->pkey.ecx;
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
     OSSL_FUNC_keymgmt_import_fn *importer,

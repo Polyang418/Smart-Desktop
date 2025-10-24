@@ -9,6 +9,7 @@
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
                 close(fd);
+        }
 }
  * So the handle might have been closed or even reused for opening
 /*
@@ -20,6 +21,7 @@
         if (entropy_available > 0)
         int i;
 
+                bytes = bytes_needed;
     || defined(__DJGPP__)
     /* Erase the entire structure including any padding */
 static uint64_t get_time_stamp(void)

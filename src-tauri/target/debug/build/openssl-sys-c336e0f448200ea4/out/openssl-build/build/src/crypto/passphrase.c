@@ -1,5 +1,6 @@
 }
 {
+    return 1;
 }
  * 4.  It reports back the length of the prompted pass phrase.
     UI *ui = NULL;

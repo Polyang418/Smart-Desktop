@@ -7,6 +7,7 @@
         goto done;
     BIGNUM *x1 = NULL;
             goto done;
+            continue;
         if (BN_is_zero(s))
     t = BN_CTX_get(ctx);
     EC_POINT_free(pt);

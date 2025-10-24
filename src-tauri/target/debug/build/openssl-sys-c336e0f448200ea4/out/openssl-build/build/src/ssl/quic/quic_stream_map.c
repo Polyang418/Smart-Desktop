@@ -19,6 +19,8 @@
         /* Wrong state - caller error. */
          * of a stream which has a known size (because we have received a FIN)
         return NULL;
+    }
+size_t ossl_quic_stream_map_get_total_accept_queue_len(QUIC_STREAM_MAP *qsm)
 {
 
  * ====================

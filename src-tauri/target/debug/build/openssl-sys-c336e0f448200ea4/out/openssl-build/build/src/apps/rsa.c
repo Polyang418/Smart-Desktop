@@ -1,4 +1,5 @@
 #include <openssl/encoder.h>
+
 };
 static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
             ret = i2d_RSAPublicKey_bio(out, rsa) > 0;

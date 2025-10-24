@@ -18,6 +18,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	std	$s1lo,[$ctx+8*12]
 	add	$step,$inp,$inp			! conditional advance
 	sllx	$in2,$shl,$in1
+	or	$in3,$in1,$in2
 .Linp_aligned_fma3:
 
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi

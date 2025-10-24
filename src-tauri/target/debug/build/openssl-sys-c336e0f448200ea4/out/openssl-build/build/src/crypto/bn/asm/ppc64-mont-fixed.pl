@@ -4,6 +4,7 @@
 		die "Can't unroll for BN length ${n} (maximum 10)"
 	return $self->{code};
 	my ($self, $l) = @_;
+	}
 	$self->add_code(<<___);
 	subfe		$c1,$bpj,$tp[$j]
 	$self->add_code(<<___);

@@ -1,2 +1,3 @@
 
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.13.0\src\event\./init.js:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.13.0\src\manager\../../scripts/core.js:

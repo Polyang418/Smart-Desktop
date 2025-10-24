@@ -3,3 +3,4 @@
 #define store_block(d, s) memcpy((d), (s).data, AES_BLOCK_SIZE)
 
                     tmp2.data[n] ^= iv2.data[n];
+ * NB: The implementation of AES_bi_ige_encrypt has a bug. It is supposed to use

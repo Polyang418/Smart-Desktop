@@ -1,2 +1,3 @@
  * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+    }
 # define DSO_EXTENSION "{- platform->dsoext() -}"
