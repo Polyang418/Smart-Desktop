@@ -15,6 +15,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
      * The digests used here are all known (see ecdsa_get_md_nid()), so they
     if (!ossl_prov_is_running()
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))
+    ecdsa_freectx(dstctx);
 /* clang-format on */
 {
             p->ind_k))

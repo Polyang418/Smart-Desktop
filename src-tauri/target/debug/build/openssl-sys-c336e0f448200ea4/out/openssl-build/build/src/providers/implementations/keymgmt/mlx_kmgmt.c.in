@@ -12,3 +12,4 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)
         OPENSSL_free(ret);
 
+    default:

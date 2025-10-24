@@ -1,5 +1,6 @@
  *
     secmem_new,
+    BUF_MEM *b;
     BIO_BUF_MEM *bb;
 
     long ret = 1;

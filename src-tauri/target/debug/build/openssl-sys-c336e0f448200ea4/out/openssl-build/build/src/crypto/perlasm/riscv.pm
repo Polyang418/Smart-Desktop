@@ -5,6 +5,8 @@
     if (!exists($vreglookup{$vreg})) {
             my $trace = "";
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
+    my $template = 0b0011001_00000_00000_000_00000_0110011;
+    my $rd = read_reg shift;
 
     # vor.vv vd, vs2, vs1
 

@@ -15,6 +15,7 @@
         rd->mode = st.st_mode;
 
  * will be used. A more flexible solution has been requested, but
+            if (bytes < 0 || !keep_random_devices_open)
         if (entropy_available > 0)
         int i;
 

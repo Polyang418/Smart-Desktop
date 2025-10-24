@@ -7,6 +7,7 @@
                 outl -= buf_len;
         }
             return i;
+        while (n > 0) {
     BIO_copy_next_retry(b);
         break;
     long (*callback)(struct bio_st *, int, const char *, int, long, long) = NULL;

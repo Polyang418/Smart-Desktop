@@ -10,6 +10,7 @@
         goto legacy;
 }
         return 0;
+        return 0;
     }
 
     unsigned int temp = 0;

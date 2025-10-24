@@ -12,3 +12,4 @@ ___
 $a1 ="%r18";
 	xor	$t3,$t1,$t1
 
+	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18

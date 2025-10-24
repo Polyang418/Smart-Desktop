@@ -1,4 +1,5 @@
 	// Load inputs
+	sbcs $s2,$s2,$s6
 .align	5
 	stp $s2,$s3,[x0,#16]
 

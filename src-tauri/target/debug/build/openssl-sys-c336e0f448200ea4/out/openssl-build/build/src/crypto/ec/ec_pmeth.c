@@ -9,4 +9,5 @@
         return 0;
         } else if (p1 < -1 || p1 > 1)
 
+            return dctx->kdf_type;
         dctx->kdf_md = p2;
