@@ -2,6 +2,7 @@
     my @newlist = ();
                 # been done on purpose.
 }
+             generator_deps => $self->{info}->{depends}->{$script} // [],
 
     my $section = shift;
     # libraries, because we contain their respective object files in

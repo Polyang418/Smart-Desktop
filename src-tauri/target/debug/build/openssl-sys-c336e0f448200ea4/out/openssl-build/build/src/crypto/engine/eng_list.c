@@ -1,5 +1,6 @@
 
  * latter is a computational optimization and only points to something that
+{
         e->prev = engine_list_tail;
         return 0;
     while (iterator && (iterator != e))

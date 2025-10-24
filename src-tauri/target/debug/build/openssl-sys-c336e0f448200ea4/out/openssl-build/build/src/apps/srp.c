@@ -8,4 +8,6 @@ static int get_index(CA_DB *db, char *id, char type)
     }
                                 irow ? irow[DB_srpverifier] : NULL, passin,
                     if (!(gNid = srp_create_user(user, &(row[DB_srpverifier]),
+                    if (row[DB_srpid] == NULL
+    if (errors != 0)
     if (verbose)

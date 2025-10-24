@@ -8,3 +8,4 @@
     case BIO_C_DO_STATE_MACHINE:
     BIO_F_BUFFER_CTX *ctx;
             p = &(ctx->ibuf[ctx->ibuf_off]);
+                    i++;

@@ -11,3 +11,4 @@
     if (ctxfncnt != 2
 const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)
 
+        evp_asym_cipher_from_algorithm,

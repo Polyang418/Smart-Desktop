@@ -1,5 +1,6 @@
     if (digest == NULL)
     return ret;
+    if ((a->flags & EXFLAG_NO_FINGERPRINT) == 0
 
 
 

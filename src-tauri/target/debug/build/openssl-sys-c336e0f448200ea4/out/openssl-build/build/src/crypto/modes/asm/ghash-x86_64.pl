@@ -7,6 +7,7 @@
 	    &mov	($tmp,$hi[1])			if ($i>0 && $i<17);
 	  }
 
+	    &xor	($Zhi,$rem[1])				if ($i>0);
 	&xor	($Zhi,"($Htbl,$nlo)");
 
   my $HK="%xmm6";

@@ -12,6 +12,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     cms = (EVP_CIPHER_get_flags(cipher) & EVP_CIPH_FLAG_AEAD_CIPHER)
         CMS_set_detached(cms, 0);
 
+}
         int rv;
 
         debug = ec->debug;

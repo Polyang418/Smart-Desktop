@@ -2,6 +2,7 @@
   # brings down Opteron by 25%, Atom and Sandy Bridge by 15%, yet
 	&add	(&LB($yy),&LB($tx));
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
+
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }
 	&je	(&label("done"));
 		&lea	($inp,&DWP(1,$inp));

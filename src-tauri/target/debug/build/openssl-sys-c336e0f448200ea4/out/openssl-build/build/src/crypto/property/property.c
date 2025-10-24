@@ -9,9 +9,11 @@
      */
     ossl_property_unlock(store);
  * implementations backwards to handle deletions without affecting indexing.
+ *
      */
         if (!ossl_property_read_lock(store))
 #endif
         size_t size;
  * This procedure isn't ideal, LRU or LFU would be better.  However,
 }
+        p->method.free = method_destruct;

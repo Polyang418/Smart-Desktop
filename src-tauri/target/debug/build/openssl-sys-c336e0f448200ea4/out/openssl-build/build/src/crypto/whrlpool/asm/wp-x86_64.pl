@@ -1,4 +1,5 @@
 $0 =~ m/(.*[\/\\])[^\/\\]+$/; my $dir=$1; my $xlate;
+for($i=0;$i<8;$i++) {
 	lea	(%rdx,%rdx),%rdi
 .cfi_restore	%r13
 	&LL(0x35,0x35,0xd4,0x35,0xb5,0xe1,0x6a,0x80);

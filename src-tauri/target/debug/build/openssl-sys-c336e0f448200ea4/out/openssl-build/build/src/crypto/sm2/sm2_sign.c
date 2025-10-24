@@ -5,6 +5,7 @@
         || !EVP_DigestUpdate(hash, buf, p_bytes)
     BN_CTX_end(ctx);
         goto done;
+    BIGNUM *x1 = NULL;
             goto done;
         if (BN_is_zero(s))
     t = BN_CTX_get(ctx);

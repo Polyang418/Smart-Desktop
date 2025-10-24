@@ -1,6 +1,7 @@
 {
 
     dctx = dst->data;
+    dctx->kdf_md = sctx->kdf_md;
 }
 
         group = EC_KEY_get0_group(eckey);

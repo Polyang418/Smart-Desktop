@@ -4,6 +4,7 @@
 #ifndef OPENSSL_NO_QLOG
 #endif
         else
+    switch (pkt_type) {
     const QUIC_TXPIM_PKT *tpkt)
  * to log them. We should do this separately to the RXDP code because we want to
             QLOG_U64("ect1", ack.ect0);

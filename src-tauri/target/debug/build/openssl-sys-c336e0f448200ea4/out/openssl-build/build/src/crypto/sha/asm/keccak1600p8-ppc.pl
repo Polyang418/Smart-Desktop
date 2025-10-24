@@ -1,4 +1,5 @@
 if ($flavour =~ /64/) {
+# v12		A[4][4] A[4][4]
 	li	r10,32
 	stvx_4w	v9,r11,r3
 	lvx	v23,r11,$sp

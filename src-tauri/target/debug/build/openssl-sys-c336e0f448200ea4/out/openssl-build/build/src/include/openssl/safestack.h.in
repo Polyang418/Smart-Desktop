@@ -1,5 +1,6 @@
 
 #ifdef __cplusplus
+        OPENSSL_sk_sort((OPENSSL_STACK *)sk);                                                                              \
     }                                                                                                                      \
  * So, they need their own declarations. Especially important for
 #endif

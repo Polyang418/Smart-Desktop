@@ -17,4 +17,5 @@ ECDSA_SIG *ossl_ecdsa_sign_sig(const unsigned char *dgst, int dgst_len,
 /*-
  * This functions computes a single point multiplication over the EC group,
  *
+
     return 1;

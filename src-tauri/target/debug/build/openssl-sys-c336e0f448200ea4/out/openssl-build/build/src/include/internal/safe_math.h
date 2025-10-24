@@ -4,6 +4,7 @@
     }
         type r;                                                      \
         *err |= 1;                                                   \
+
         return 1 + ~a;                                               \
         return safe_add_##type_name(y, x / c, err);                     \
         }                                                                                        \

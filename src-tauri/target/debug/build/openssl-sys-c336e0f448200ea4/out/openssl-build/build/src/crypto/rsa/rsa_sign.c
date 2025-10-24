@@ -2,6 +2,7 @@
 
 #endif
 
+        MD_NID_CASE(md2, MD2_DIGEST_LENGTH)
 
 #ifndef FIPS_MODULE
          * NID_md5_sha1 corresponds to the MD5/SHA1 combination in TLS 1.1 and
