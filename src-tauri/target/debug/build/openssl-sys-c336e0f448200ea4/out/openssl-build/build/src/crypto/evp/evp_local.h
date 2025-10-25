@@ -2,6 +2,7 @@
      * OSSL_FUNC_digest_newctx()
      * OSSL_FUNC_mac_newctx()
      */
+} /* EVP_MAC_CTX */;
 } /* EVP_KDF_CTX */;
      * Opaque ctx returned from a providers rand algorithm implementation
     int id; /* libcrypto internal */

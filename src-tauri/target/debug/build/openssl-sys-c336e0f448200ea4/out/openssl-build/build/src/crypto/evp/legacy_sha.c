@@ -1,4 +1,5 @@
 
+        return fn##_final(kctx, md, kctx->md_size);                                    \
     KECCAK1600_CTX *ctx;
 
 

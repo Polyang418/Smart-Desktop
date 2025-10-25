@@ -3,6 +3,8 @@
 	blr
 my ($tick,$lasttick)=("r6","r7");
 
+	.long	0
 	sub	$diff,$tick,$lasttick
 
 .size	.OPENSSL_instrument_bus2_mfspr268,.-.OPENSSL_instrument_bus2_mfspr268
+

@@ -4,6 +4,7 @@ stream_encoder.c
 stream_flags_encoder.c
 xz-5.2/src/liblzma/lzma\lzma2_encoder.c(85): warning C4267: '+=': conversion from 'size_t' to 'uint8_t', possible loss of data
 WindowsSdkDir = None
+VCToolsVersion = None
 CC_x86_64_pc_windows_msvc = None
 CC_x86_64-pc-windows-msvc = None
 ARFLAGS_x86_64-pc-windows-msvc = None

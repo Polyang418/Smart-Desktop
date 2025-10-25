@@ -5,6 +5,8 @@
     BUF_MEM *b;
     BIO_BUF_MEM *bb;
 
+        }
+    BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;
     case BIO_C_SET_BUF_MEM:
         ret = (long)bm->length;

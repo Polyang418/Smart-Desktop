@@ -1,8 +1,10 @@
  * this file except in compliance with the License.  You can obtain a copy
+#include "internal/quic_stream_map.h"
     if (a->id > b->id)
     uint64_t stream_id,
     QUIC_STREAM *s;
     s->send_state = (ossl_quic_stream_is_local_init(s)
+                        || ossl_quic_stream_is_bidi(s))
 
 
          * We can still have data to send in DATA_SENT due to retransmissions,

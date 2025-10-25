@@ -1,4 +1,5 @@
 # Licensed under the Apache License 2.0 (the "License").  You may not use
+#   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # the next AMM iteration.  This post-condition is true, provided the correct
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0

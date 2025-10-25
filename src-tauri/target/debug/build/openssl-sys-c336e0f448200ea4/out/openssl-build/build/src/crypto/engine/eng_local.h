@@ -4,3 +4,4 @@
     const ENGINE_CMD_DEFN *cmd_defns;
     /* A place to store per-ENGINE data */
     int res;
+}

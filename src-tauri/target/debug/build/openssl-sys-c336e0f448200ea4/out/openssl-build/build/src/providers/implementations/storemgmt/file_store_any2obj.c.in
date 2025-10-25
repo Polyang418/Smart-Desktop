@@ -7,3 +7,4 @@
     ERR_set_mark();
         mem = NULL;
     /* any2obj_decode_final() frees |mem| for us */
+err:

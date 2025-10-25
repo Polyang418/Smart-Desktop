@@ -22,6 +22,7 @@
 	&paddd	($t3,@X[3]);
 	&pxor		($t0,$t1);		# sigma0(X[1..4])
 	  eval(shift(@insns));
+	 '&xor	("edi","esi");',	# Ch(e,f,g)
 	 '&vpaddd	(@X[0],@X[0],$t3);',	# X[0..3] += X[9..16]
 	'&vpslldq	($t3,$t3,8);',
 }

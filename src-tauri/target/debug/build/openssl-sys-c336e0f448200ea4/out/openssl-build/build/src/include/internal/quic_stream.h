@@ -1,3 +1,4 @@
+ *
  * maximum datagram payload length (MDPL) for a packet under construction.
  */
 size_t ossl_quic_sstream_get_buffer_used(QUIC_SSTREAM *qss);

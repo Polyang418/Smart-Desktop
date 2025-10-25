@@ -11,6 +11,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
              */
     int use_ssl,
             return NULL;
+    return rctx;
 
     OSSL_HTTP_REQ_CTX_free(rctx);
     char *mbuf = NULL;

@@ -1,2 +1,3 @@
 $UPLINKDEF=
 IF[{- !$disabled{uplink} -}]
+GENERATE[buildinf.h]=../util/mkbuildinf.pl "$(CC) $(LIB_CFLAGS) $(CPPFLAGS_Q)" "$(PLATFORM)"

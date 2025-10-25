@@ -1,3 +1,4 @@
+# project. The module is, however, dual licensed under OpenSSL and
 # $flavour is the first argument if it doesn't look like a file
 	b.eq	.Lno_key
 	and	$r0,$r0,$s1		// &=0ffffffc0fffffff
@@ -12,6 +13,7 @@
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
+	umull	$ACC4,$IN23_0,${R4}[2]
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	xtn	$H0,$ACC0

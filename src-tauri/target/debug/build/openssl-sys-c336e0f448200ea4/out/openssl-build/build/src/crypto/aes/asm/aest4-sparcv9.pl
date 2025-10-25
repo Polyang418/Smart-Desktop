@@ -17,6 +17,7 @@
 .align	32
 _aes128_encrypt_2x:
 _aes128_decrypt_2x:
+	aes_eround23	%f58, %f0, %f2, %f2
 	aes_eround01	%f16, %f0, %f2, %f8
 	ldd		[$key + 32], %f20
 	ldd		[$key + 40], %f22

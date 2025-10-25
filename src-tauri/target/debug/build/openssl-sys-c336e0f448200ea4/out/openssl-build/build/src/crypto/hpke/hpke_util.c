@@ -1,4 +1,5 @@
 #include <openssl/kdf.h>
+    { OSSL_HPKE_AEAD_ID_AES_GCM_128, LN_aes_128_gcm, 16, 16,
         OSSL_HPKE_MAX_NONCELEN },
 #endif
     { OSSL_HPKE_AEAD_ID_AES_GCM_256,

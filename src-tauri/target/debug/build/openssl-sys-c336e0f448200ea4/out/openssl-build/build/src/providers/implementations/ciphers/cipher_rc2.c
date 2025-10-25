@@ -6,4 +6,5 @@
 
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_PARAM_RC2_KEYBITS);
         }
+        }
         CIPHER_DEFAULT_SETTABLE_CTX_PARAMS_START(rc2)

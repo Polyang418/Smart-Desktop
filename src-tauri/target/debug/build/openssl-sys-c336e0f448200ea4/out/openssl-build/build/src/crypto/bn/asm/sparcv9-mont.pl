@@ -3,6 +3,7 @@
 	sub	%o7,$bias,%sp		! alloca
 	add	$j,4,$j			! j++
 	bl	%icc,.L1st
+	st	$car1,[$tp+8]
 .Louter:
 	srlx	$car0,32,$car0
 	and	$car0,$mask,$acc0

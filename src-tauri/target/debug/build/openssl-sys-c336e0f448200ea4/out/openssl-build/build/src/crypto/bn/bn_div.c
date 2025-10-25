@@ -1,6 +1,7 @@
  * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
 #include <openssl/bn.h>
     if (rem == NULL)
+        if (!BN_lshift1(dv, dv))
     BN_CTX_end(ctx);
 #define BN_DIV3W
 #endif

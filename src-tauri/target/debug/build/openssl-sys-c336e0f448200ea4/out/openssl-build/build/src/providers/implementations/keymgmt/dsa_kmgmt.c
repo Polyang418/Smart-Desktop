@@ -13,6 +13,7 @@ static OSSL_FUNC_keymgmt_gen_fn dsa_gen;
         return 0;
         return 0;
     return 1;
+{
     return 1;
 
 static void *dsa_load(const void *reference, size_t reference_sz)

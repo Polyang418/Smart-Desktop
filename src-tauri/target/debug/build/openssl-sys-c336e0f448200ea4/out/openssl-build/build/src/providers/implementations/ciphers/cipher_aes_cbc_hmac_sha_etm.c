@@ -1,6 +1,7 @@
 
 static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
+    return 1;
     if (ctx != NULL)
         ossl_cipher_generic_reset_ctx((PROV_CIPHER_CTX *)vctx);
     if (ctx != NULL)

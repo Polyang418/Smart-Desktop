@@ -9,6 +9,7 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if (!ossl_prov_is_running() || key == NULL)
         }
     size_t len;
+            len = ossl_ml_dsa_key_get_priv_len(key);
      */
     OSSL_PARAM params[4];
     if (((selection & OSSL_KEYMGMT_SELECT_PUBLIC_KEY) != 0)

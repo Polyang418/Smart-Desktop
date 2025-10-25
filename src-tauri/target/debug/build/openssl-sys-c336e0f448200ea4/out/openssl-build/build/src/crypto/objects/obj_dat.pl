@@ -1,5 +1,6 @@
 #
 use strict;
+use OpenSSL::copyright;
 my $lvalues = 0;
     if ($ln eq "NULL") {
     $out .= "},\n";
