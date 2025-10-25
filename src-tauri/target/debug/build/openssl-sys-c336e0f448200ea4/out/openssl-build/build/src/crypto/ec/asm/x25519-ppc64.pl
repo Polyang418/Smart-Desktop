@@ -11,6 +11,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	ld	$bp,24($bp)
 	ld	$bi,16($bp)
 	.long	0
+	ld	$a2,16($ap)
 	sradi	$t0,$a3,63		# most significant bit -> mask
 	xor	$zero,$zero,$zero
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]

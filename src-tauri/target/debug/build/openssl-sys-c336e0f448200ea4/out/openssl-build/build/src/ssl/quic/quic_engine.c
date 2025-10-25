@@ -2,4 +2,5 @@
  * in the file LICENSE in the source distribution or at
 DEFINE_LIST_OF_IMPL(port, QUIC_PORT);
         && !ossl_time_is_infinite(tm)) {
+    res->net_read_desired = 0;
         ossl_quic_port_subtick(port, &subr, flags);

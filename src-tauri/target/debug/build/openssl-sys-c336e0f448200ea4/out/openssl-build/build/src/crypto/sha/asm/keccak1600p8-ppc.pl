@@ -10,6 +10,7 @@ ___
 	lvdx_u	v26,0,$inp
 	lvdx_u	v26,0,$inp
 .Lprocess_block:
+.align	4
 	stvx_4w	v1,r11,$A_jagged
 	addi	r11,r11,32
 	${UCMP}i $len,8

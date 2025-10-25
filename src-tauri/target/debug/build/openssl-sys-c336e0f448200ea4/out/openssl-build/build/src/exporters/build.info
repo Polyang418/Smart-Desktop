@@ -1,2 +1,3 @@
 
+GENERATE[libssl.pc]{exporter=pkg-config}=pkg-config/libssl.pc.in
     "PKGCONFIGDIR=$(PKGCONFIGDIR)" "CMAKECONFIGDIR=$(CMAKECONFIGDIR)" \

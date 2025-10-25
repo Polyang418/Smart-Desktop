@@ -28,6 +28,7 @@ poly1305_emit:
 	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
+# ifdef	__ARMEB__
 	  vbic.i32	$H1,#0xfc000000
 
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi

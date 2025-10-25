@@ -27,5 +27,6 @@ $code=<<___;
 	std	$nlod,[%sp+$bias+$frame+24]
 	add	%o7,%o1,%o1
 	addcc	%o7,%o0,%o0
+	st	%o2,[%g1+0]
 	brnz,pt	%o7,.Lzap
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

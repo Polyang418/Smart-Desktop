@@ -1,4 +1,5 @@
     inbuf.src = in;
+    inbuf.size = ilen;
 }
 static COMP_METHOD zstd_oneshot_method = {
 

@@ -1,6 +1,7 @@
 # March 2010
 # 64-bit build	56				50	(+12%)
 	.long	`0xE100<<16`,0,`0xFD20<<16`,0,`0xD940<<16`,0,`0xC560<<16`,0
+.size	rem_4bit,(.-rem_4bit)
 .globl	gcm_ghash_4bit
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:

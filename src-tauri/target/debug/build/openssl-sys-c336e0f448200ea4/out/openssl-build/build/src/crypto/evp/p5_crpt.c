@@ -4,3 +4,4 @@
 
     if (EVP_KDF_derive(kctx, md_tmp, mdsize, params) != 1)
 
+    ASN1_TYPE *param, const EVP_CIPHER *cipher,

@@ -1,6 +1,7 @@
 	add	%sp,	$bias,	%g4	! real top of stack
 	mulx	$nj,	$m1,	$nlo	! np[1]*m1
 	or	$t2,	$nj,	$nj
+
 .Linner:
 	addxc	%g0,	$hi1,	$hi1
 	addxc	%g0,	$hi1,	$hi1

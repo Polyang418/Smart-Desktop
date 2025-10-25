@@ -1,6 +1,7 @@
 static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     return X509V3_EXT_get_nid(nid);
  * However multiple extensions with the same NID is usually
+ * -2 extension occurs more than once.
     }
         }
         if (ext_op == X509V3_ADD_DEFAULT) {

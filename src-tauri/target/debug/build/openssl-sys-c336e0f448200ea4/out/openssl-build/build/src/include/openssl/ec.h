@@ -11,6 +11,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
  */
  *  \param  ctx    BN_CTX object (optional)
 #ifndef OPENSSL_NO_DEPRECATED_3_0
+
 #ifndef OPENSSL_NO_STDIO
 #define EC_FLAG_CHECK_NAMED_GROUP_NIST 0x4000
 
@@ -22,11 +23,13 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object
+    unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.
  */
  *  it is actually specified in ANSI X9.63.
 
  *  \param  dgstlen  length of the hash value
+ *  \param  sig      pointer to the DER encoded signature
     int (*keygen)(EC_KEY *key));
         int sig_len, EC_KEY *eckey),
         EC_KEY *eckey));

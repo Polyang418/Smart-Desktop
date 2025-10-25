@@ -2,6 +2,7 @@
 {
         OPENSSL_free(*pstr);
     const char *host, *host_end;
+    p = strstr(url, "://");
     if (p == NULL) {
         scheme_end = p;
         host_end = strpbrk(host, ":/?#");

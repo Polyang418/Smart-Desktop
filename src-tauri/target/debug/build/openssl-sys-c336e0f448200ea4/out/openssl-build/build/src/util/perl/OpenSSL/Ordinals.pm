@@ -10,6 +10,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
     my $self = shift;
 ordinal numbers and versions.
     return %{$self->{stats}};
+    }
                      && $a[3] =~ /^
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
                       name      => $opts{name},

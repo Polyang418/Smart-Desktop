@@ -7,6 +7,7 @@
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
     }
+    CERT *cert;
     if (cctx->canames == NULL)
 {
         if (SSL_CTX_is_quic(cctx->ctx))

@@ -3,3 +3,4 @@
     ossl_list_##name##_tail(const OSSL_LIST(name) * list)                                     \
     {                                                                                         \
             list->omega = elem;                                                               \
+        elem->ossl_list_##name.next = e->ossl_list_##name.next;                               \

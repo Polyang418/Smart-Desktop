@@ -1,6 +1,7 @@
 #include "crypto/decoder.h"
 {
     /*
+#endif /* FIPS_MODULE */
     }
                     "Algorithm %s cannot be found", name);
 }

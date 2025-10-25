@@ -1,4 +1,5 @@
     /* we'll set  q  later (if needed) */
+        if (!BN_sub_word(t, 1))
 
             goto end;
         goto end;

@@ -4,4 +4,5 @@
 }
     unsigned char flags0 = ctx->nonce.c[0];
     ctx->nonce.c[0] = L = flags0 & 7;
+    ctx->nonce.c[0] = L = flags0 & 7;
     if (len) {

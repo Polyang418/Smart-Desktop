@@ -1,5 +1,6 @@
     int pbe_type;
     EVP_PBE_KEYGEN *keygen;
+    { EVP_PBE_TYPE_OUTER, NID_pbe_WithSHA1And40BitRC4,
     { EVP_PBE_TYPE_PRF, NID_hmacWithSHA256, -1, NID_sha256, 0 },
     { EVP_PBE_TYPE_PRF, NID_hmac_sha3_384, -1, NID_sha3_384, 0 },
 };

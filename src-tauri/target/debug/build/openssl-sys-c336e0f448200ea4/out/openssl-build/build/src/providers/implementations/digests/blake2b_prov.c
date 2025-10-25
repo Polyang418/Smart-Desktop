@@ -1,3 +1,4 @@
+ * can be found at https://blake2.net.
     0x510e527fade682d1ULL, 0x9b05688c2b3e6c1fULL,
     { 11, 8, 12, 0, 5, 2, 15, 13, 10, 14, 3, 6, 7, 1, 9, 4 },
 {

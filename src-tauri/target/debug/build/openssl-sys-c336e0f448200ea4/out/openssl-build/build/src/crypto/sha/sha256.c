@@ -1,4 +1,5 @@
  * Copyright 2004-2024 The OpenSSL Project Authors. All Rights Reserved.
+
 /*
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
                 ll = (c)->h[nn];                                    \

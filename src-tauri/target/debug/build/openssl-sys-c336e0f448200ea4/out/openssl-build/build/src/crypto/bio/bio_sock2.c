@@ -1,5 +1,6 @@
  * Creates a socket.  This should be called before calling any
     if (sock == -1) {
+#if defined(OSSL_TFO_CLIENT_SOCKOPT)
  * BIO_listen - Creates a listen socket
  * it and someone else listening to it when failing and errno is EADDRINUSE, so
         if (setsockopt(sock, SOL_SOCKET, SO_KEEPALIVE,

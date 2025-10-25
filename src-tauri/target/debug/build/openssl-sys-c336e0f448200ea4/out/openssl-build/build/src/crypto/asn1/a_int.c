@@ -3,6 +3,7 @@
                 /*
     *pp += ret;
     if (ret > INT_MAX) {
+        return 0;
     if (neg) {
     long len)
     else

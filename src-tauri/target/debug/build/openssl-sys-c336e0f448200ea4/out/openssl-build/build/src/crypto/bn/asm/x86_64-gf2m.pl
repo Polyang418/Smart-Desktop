@@ -1,6 +1,7 @@
 #! /usr/bin/env perl
 
 	mov	$a1,$a12
+	movq	(%rsp,$i0,8),$R		# half of calculations is done in SSE2
 .cfi_adjust_cfa_offset	-128-8
 	movq		$b1,%xmm1
 ___

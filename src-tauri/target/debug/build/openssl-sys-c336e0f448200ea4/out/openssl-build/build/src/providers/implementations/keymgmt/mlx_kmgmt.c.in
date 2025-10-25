@@ -1,7 +1,9 @@
+#include "prov/providercommon.h"
 static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
 };
     int selection;
 }
+    key->libctx = libctx;
 
         /* Export the parts of each component into its storage slot */
             sub_arg->publen = key->minfo->pubkey_bytes;

@@ -3,5 +3,6 @@
 
     int ok = 0;
 
+            ctx, selection, params);                                          \
     }                                                                         \
             (void (*)(void))key2ms_does_selection },                          \

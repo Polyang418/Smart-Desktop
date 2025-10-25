@@ -1,5 +1,6 @@
  * doesn't exist elsewhere, but it even can't be compiled on other platforms!
      * If the "add" worked, it gets a structural reference. So either way, we
+    BIO_snprintf(padlock_name, sizeof(padlock_name),
 
         return NULL;
 #endif
@@ -12,6 +13,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         return 1;
             padlock_reload_key();
         }
+                    EVP_CIPHER_get_asn1_iv))) {                                                 \
         break;
         *cipher = padlock_aes_128_cbc();
         if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)

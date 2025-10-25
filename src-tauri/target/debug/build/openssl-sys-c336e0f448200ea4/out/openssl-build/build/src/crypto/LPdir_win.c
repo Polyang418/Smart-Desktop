@@ -2,4 +2,5 @@
     WIN32_FIND_DATA ctx;
 #ifdef CP_UTF8
             (*ctx)->handle = FindFirstFile(wdir, &(*ctx)->ctx);
+                if (buf[dirlen - 1] != '/' && buf[dirlen - 1] != '\\')
     if (ctx != NULL && *ctx != NULL) {

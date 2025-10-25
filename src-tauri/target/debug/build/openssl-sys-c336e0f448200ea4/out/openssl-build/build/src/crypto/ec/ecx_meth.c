@@ -19,6 +19,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if ((nid != NID_ED25519 && nid != NID_ED448) || ptype != V_ASN1_UNDEF) {
     /* Set algorithms identifiers */
 }
+
     ed448_import_from,
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
@@ -31,6 +32,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
         0x66,
         goto err;
     hashctx = EVP_MD_CTX_new();
+
         goto err;
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     } param;

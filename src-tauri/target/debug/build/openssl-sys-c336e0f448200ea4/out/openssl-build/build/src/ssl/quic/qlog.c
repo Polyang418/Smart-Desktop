@@ -3,6 +3,7 @@
         goto err;
     size_t i, l, strl;
         BIO_free_all(bio);
+        BIO_free_all(bio);
                     p = qlog->info.override_impl_name;
         ossl_json_object_end(&qlog->json);
 

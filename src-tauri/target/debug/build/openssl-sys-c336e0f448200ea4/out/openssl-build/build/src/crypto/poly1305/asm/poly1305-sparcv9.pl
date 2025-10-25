@@ -16,6 +16,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	fsubd	$h3lo,$two96,$h3lo		! r3
 	fsubd	$s3hi,$two64,$s3hi
 	std	$h2lo,[$ctx+8*8] 		! r2lo
+	std	$s1hi,[$ctx+8*13]
 	std	$s1lo,[$ctx+8*12]
 	add	$step,$inp,$inp			! conditional advance
 	sllx	$in2,$shl,$in1

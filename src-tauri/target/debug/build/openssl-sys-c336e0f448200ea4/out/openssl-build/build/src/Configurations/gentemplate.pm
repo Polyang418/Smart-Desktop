@@ -1,5 +1,6 @@
 # collectdepends, expanddepends and reducedepends work together to make
     my @newlist = ();
+        if $debug_resolvedepends;
                 # been done on purpose.
 }
              generator_deps => $self->{info}->{depends}->{$script} // [],

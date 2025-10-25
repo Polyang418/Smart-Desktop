@@ -4,6 +4,7 @@
     add.d $h, $T2, $T1
 ___
     ld.d $E, $a0, 32
+    ld.d $G, $a0, 48
     @{[SHA512ROUND1 48, $A, $B, $C, $D, $E, $F, $G, $H]}
     @{[SHA512ROUND1 55, $B, $C, $D, $E, $F, $G, $H, $A]}
 

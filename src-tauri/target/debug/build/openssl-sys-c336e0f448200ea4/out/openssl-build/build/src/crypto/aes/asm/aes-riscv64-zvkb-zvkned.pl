@@ -7,6 +7,7 @@ use lib "$Bin/../../perlasm";
 my ($VL) = ("t4");
 ___
     addi $KEYP, $KEYP, 16
+1:
     sub $LEN32, $LEN32, $VL
 
     @{[vle32_v $V10, $KEYP]}

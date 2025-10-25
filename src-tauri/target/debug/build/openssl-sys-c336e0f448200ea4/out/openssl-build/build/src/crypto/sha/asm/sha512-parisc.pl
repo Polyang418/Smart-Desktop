@@ -7,12 +7,14 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	.WORD	0x923f82a4,0xaf194f9b,0xab1c5ed5,0xda6d8118
 	.WORD	0x391c0cb3,0xc5c95a63,0x4ed8aa4a,0xe3418acb
 	.WORD	0xca273ece,0xea26619c,0xd186b8c7,0x21c0c207
+	.WORD	0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5
 
 	$PUSH	%r4,`-$FRAME+1*$SIZE_T`(%sp)
 	$PUSH	%r16,`-$FRAME+13*$SIZE_T`(%sp)
 	extru	$inp,31,`log($SZ)/log(2)`,$t0
 ___
 $a1 ="%r18";
+	and	$blo,$clo,$a2
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
 
