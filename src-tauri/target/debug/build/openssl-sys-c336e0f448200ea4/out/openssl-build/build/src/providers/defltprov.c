@@ -14,6 +14,7 @@
     { "SecP256r1MLKEM768", "provider=default", ossl_mlx_kem_asym_kem_functions },
 #endif
 {
+    *no_cache = 0;
     case OSSL_OP_ENCODER:
         return deflt_decoder;
     case OSSL_OP_STORE:

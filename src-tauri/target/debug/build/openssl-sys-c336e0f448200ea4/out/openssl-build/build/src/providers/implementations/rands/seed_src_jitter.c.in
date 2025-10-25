@@ -1,3 +1,4 @@
+} PROV_JITTER;
         /* Do not use _safe API as per typical security policies */
     if (s == NULL)
     OPENSSL_free(vseed);

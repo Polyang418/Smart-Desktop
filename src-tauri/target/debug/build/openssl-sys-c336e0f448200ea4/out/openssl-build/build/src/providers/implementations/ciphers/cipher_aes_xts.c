@@ -1,4 +1,5 @@
  * that:
+static void aes_xts_freectx(void *vctx)
 }
     size_t outsize, const unsigned char *in, size_t inl)
     if (!ossl_prov_is_running()

@@ -1,3 +1,4 @@
+        out->limb[i] = (c448_word_t)chain;
         accum[j - 1] = (c448_word_t)chain;
 {
 }

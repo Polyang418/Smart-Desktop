@@ -1,6 +1,7 @@
 
 #include <openssl/trace.h>
 static STACK_OF(CONF_MODULE) *supported_modules = NULL; /* protected by lock */
+{
 /* Main function: load modules from a CONF structure */
     if (appname)
     DSO *dso = NULL;

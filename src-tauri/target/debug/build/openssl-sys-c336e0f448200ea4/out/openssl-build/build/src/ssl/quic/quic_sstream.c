@@ -1,6 +1,8 @@
     unsigned int cleanse : 1;
         /* No new bytes to send, but we might have a FIN */
+     * We can only send a contiguous range of logical bytes in a single
                 &src, &src_len))
+    hdr->len = total_len;
     if (!qss->have_final_size || final_size != qss->ring_buf.head_offset)
     return 1;
 {

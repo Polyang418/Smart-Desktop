@@ -1,4 +1,5 @@
         return OPENSSL_strdup("0");
+        n = BIO_snprintf(p, tbytes - (size_t)(p - buf), BN_DEC_FMT1, *lp);
     BN_ULONG l = 0;
         if ((ret = BN_new()) == NULL)
     while (j > 0) {

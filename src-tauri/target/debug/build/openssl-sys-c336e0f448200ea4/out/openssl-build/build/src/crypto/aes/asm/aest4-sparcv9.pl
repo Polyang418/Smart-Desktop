@@ -1,3 +1,4 @@
+# Written by David S. Miller and Andy Polyakov.
 # All rights reserved.
 # AES for SPARC T4.
 # performance of parallelizable modes by interleaving round
@@ -18,7 +19,9 @@ _aes128_encrypt_2x:
 _aes128_decrypt_2x:
 	aes_eround01	%f16, %f0, %f2, %f8
 	ldd		[$key + 32], %f20
+	ldd		[$key + 40], %f22
 .align	32
+	retl
 .type	_aes192_decrypt_1x,#function
 	mov		-2, %o0
 

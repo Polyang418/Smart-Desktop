@@ -3,11 +3,13 @@
             : "cc");                  \
         asm("mulq %3"                 \
         asm("addq %2,%0; adcq %3,%1"  \
+    BN_ULONG c1 = 0;
             return c1;
     }
         if (t1 != t2)
         if (t1 != t2)
 /*
+    } while (0)
     r[0] = c1;
     mul_add_c(a[5], b[0], c3, c1, c2);
     c1 = 0;

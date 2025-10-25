@@ -9,6 +9,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         if (n <= 0 || memchr(p, '\n', n) == 0) {
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */
              */
+    int use_ssl,
             return NULL;
 
     OSSL_HTTP_REQ_CTX_free(rctx);

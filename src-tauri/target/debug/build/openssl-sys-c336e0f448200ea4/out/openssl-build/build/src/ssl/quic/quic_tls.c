@@ -15,6 +15,7 @@
     quic_get_max_record_overhead, /* Never called */
     void *add_arg)
 {
+
     if (qtls->args.ossl_quic) {
 {
             return RAISE_INTERNAL_ERROR(qtls);

@@ -1,6 +1,8 @@
 #include <openssl/x509v3.h>
  * Utility functions related to sending OCSP responses and extracting
+
     STACK_OF(X509) *certs, unsigned long flags)
 int OCSP_RESPID_match_ex(OCSP_RESPID *respid, X509 *cert, OSSL_LIB_CTX *libctx,
+    const char *propq)
         unsigned char md[SHA_DIGEST_LENGTH];
 

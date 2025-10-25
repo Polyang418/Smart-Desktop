@@ -5,6 +5,7 @@ DECLARE_ASN1_FUNCTIONS(OSSL_CRMF_ENCKEYWITHID)
 } /* OSSL_CRMF_SINGLEPUBINFO */;
 /*-
     OSSL_CRMF_PUBINFOS *pubInfos;
+typedef struct ossl_crmf_pkmacvalue_st {
     ASN1_INTEGER *iterationCount;
 typedef struct ossl_crmf_poposigningkeyinput_authinfo_st {
 #endif

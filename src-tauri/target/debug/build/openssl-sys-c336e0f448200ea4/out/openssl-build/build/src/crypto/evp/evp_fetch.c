@@ -4,6 +4,7 @@
 #endif /* FIPS_MODULE */
     }
                     "Algorithm %s cannot be found", name);
+         * If we never were in the constructor, the algorithm to be fetched
 }
     void *(*new_method)(int name_id,
 
@@ -12,3 +13,4 @@ char *evp_get_global_properties_str(OSSL_LIB_CTX *libctx, int loadconfig)
         return OPENSSL_strdup("");
 {
 {
+    if (prov == NULL)

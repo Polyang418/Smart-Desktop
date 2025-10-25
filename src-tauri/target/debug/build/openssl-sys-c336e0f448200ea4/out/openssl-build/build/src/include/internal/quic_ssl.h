@@ -1,3 +1,4 @@
+#ifndef OSSL_QUIC_SSL_H
 
     uint64_t *value);
     size_t args_len);

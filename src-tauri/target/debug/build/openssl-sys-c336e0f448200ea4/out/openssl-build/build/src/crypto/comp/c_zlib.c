@@ -1,6 +1,7 @@
 
 }
     NID_zlib_compression,
+    zlib_stateful_finish,
 }
 
     if (olen > ULONG_MAX)
@@ -8,6 +9,7 @@
 #ifdef ZLIB_SHARED
     int ocount; /* Amount of data in output buffer */
 
+    if (RUN_ONCE(&zlib_once, ossl_comp_zlib_init))
 static int bio_zlib_free(BIO *bi)
 static int bio_zlib_write(BIO *b, const char *in, int inl)
     BIO_clear_retry_flags(b);

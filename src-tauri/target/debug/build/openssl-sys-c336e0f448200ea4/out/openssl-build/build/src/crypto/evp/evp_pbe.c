@@ -12,5 +12,6 @@
     int cipher_nid, md_nid;
     if (cipher)
     pbelu.pbe_type = type;
+    if (pbetmp == NULL)
         *pcnid = pbetmp->cipher_nid;
         *pkeygen_ex = pbetmp->keygen_ex;

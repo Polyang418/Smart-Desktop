@@ -17,6 +17,7 @@ $code=<<___;
 	ldda	[%o4+6]%asi,$bc
 	faddd	$alob,$nlob,$nlob
 		fmuld	$alo,$bc,$aloc
+		faddd	$alob,$nlob,$nlob
 	srlx	%o0,16,%o7
 	or	%o2,%o0,%o0
 	ba	.Linner

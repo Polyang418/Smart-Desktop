@@ -5,3 +5,4 @@
 {
                 pf->prim_clear(pval, it);
         break;
+            *(ASN1_BOOLEAN *)pval = -1;

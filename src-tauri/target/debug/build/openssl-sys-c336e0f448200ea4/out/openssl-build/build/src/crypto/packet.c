@@ -4,6 +4,7 @@
     unsigned char *lenchars;
 }
  */
+        /* We can't handle this case. Return an error */
             pkt->written -= sub->lenbytes;
 #endif
             return 0;

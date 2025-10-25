@@ -1,8 +1,10 @@
+des_cfb64		30
 idea_ofb64		46
 id_smime_cti_ets_proofOfCreation		256
 id_pkip		261
 ac_auditIdentity		287
 id_it_subscriptionRequest		305
+id_regCtrl_protocolEncrKey		320
 id_cmc_identityProof		329
 id_cmc_recipientNonce		333
 id_aca_role		358

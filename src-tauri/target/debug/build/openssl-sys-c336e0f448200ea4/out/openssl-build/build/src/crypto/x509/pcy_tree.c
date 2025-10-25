@@ -6,8 +6,10 @@ static void expected_print(BIO *channel,
      * node.
     X509_POLICY_NODE *node, X509_POLICY_TREE *tree)
         }
+            /* If we zapped anyPolicy at top then tree is empty */
  * used as a store for the set of policy nodes used to calculate the user set.
 
         return TREE_CALC_OK_DOFREE;
+                return 0;
  *  X509_PCY_TREE_FAILURE:  Failure to satisfy explicit policy
 

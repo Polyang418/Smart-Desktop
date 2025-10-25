@@ -1,5 +1,6 @@
 
     BIO_printf(bp, "%*sHash Algorithm: ", indent, "");
+} OCSP_TBLSTR;
 static const char *do_table2string(long s, const OCSP_TBLSTR *ts, size_t len)
     if (BIO_printf(bp, "    OCSP Response Status: %s (0x%lx)\n",
     if (BIO_printf(bp, "\n    Produced At: ") <= 0)

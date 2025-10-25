@@ -5,4 +5,5 @@
 
 
     const unsigned char *data, size_t data_len,
+            key, key_len, data, data_len,
 

@@ -1,5 +1,6 @@
 {-
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
+static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
      * still valid, just as long as it's not used to construct
      * anything that needs an AlgorithmIdentifier.
@@ -8,6 +9,7 @@ static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
             if (ctx->deterministic == 1)
     ret = ossl_ml_dsa_sign(ctx->key, ctx->mu, msg, msg_len,
     const uint8_t *msg, size_t msg_len)
+    return ml_dsa_verify(vctx, sig, siglen, tbs, tbslen);
         return ml_dsa_verifymsg_set_ctx_params_list;
         return ml_dsa_set_ctx_params_list;
     {                                                                          \

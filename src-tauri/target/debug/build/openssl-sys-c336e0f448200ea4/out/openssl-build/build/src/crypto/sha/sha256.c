@@ -9,4 +9,5 @@
 
             (void)HOST_c2l(data, l);
             ROUND_00_15(13, d, e, f, g, h, a, b, c);
+            (void)HOST_c2l(data, l);
             ROUND_00_15(15, b, c, d, e, f, g, h, a);

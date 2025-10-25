@@ -19,6 +19,7 @@
 	faesdeclx	%f4, %f8, %f2
 .align	32
 .Loop_ctr32:
+	faesencx	%f2, %f6, %f0
 
 	brz		$len, .Lctr32_unaligned_out_done
 	fmovd		%f0, %f4

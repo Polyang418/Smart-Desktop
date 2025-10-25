@@ -3,6 +3,7 @@
 my ($i,$a,$b,$c,$d,$e)=@_;
 	xor	@X[($j+13)%16],@X[$j%16],@X[$j%16]
 ___
+	ldl	$E,16($ctx)
 ___
 for (;$i<60;$i++) { &BODY_40_59($i,@V); unshift(@V,pop(@V)); }
 	ldq	s2,24(sp)

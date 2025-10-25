@@ -1,3 +1,4 @@
+#include <stdio.h>
 
         /*
          * If we're on the second iteration, free the results from the first.
@@ -9,6 +10,7 @@
     default:
     }
             "%s encrypt:%s", cipher->type_name, desc);
+    }
     return ret;
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
     cipher->description = algodef->algorithm_description;

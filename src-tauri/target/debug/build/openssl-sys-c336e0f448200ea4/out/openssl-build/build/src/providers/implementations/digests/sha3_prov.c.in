@@ -1,4 +1,5 @@
 /* clang-format off */
+        inp += rem;
         ctx->meth.absorb(ctx, ctx->buf, bsz);
  */
 {

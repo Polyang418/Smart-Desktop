@@ -26,6 +26,7 @@ poly1305_emit:
 	veor		$D3#lo,$D3#lo,$D3#lo
 
 	b		.Long_tail
+	add		$inp,$inp,#64
 	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
 	vmlal.u32	$D4,$H3#lo,${R1}[0]

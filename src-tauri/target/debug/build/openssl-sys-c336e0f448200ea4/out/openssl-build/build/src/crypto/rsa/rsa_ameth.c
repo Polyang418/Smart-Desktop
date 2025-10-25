@@ -2,6 +2,7 @@
     int rv = 0;
         } else {
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
+    if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)
                     bn = pinfo->t;
         int rv;
@@ -13,6 +14,7 @@
 
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
+    secbits = md_size * 4;
      * really matter as long as they're lower than 80, which is our security
 {
     int selection = 0;

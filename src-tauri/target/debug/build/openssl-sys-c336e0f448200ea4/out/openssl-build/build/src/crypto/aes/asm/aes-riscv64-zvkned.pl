@@ -9,6 +9,7 @@
     @{[aes_192_load_key $KEYP]}
 
     @{[vse32_v $V24, $OUTP]}
+    # Load IV.
 
     li $T0, 10
 

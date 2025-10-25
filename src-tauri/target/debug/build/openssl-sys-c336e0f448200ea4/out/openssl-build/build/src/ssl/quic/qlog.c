@@ -2,6 +2,7 @@
 #include "internal/json_enc.h"
         goto err;
     size_t i, l, strl;
+}
         BIO_free_all(bio);
         BIO_free_all(bio);
                     p = qlog->info.override_impl_name;

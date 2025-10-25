@@ -8,4 +8,5 @@ int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
 
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));
 
+/*
 void CRYPTO_ocb128_cleanup(OCB128_CONTEXT *ctx)

@@ -1,6 +1,7 @@
 # ====================================================================
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 $len="%rcx";
+	jne	.Lnoluck
 	mov	\$1,$len
 	mov	%r8,%rbx
 	mov	-4($ctx),%eax		# pull 32-bit counter

@@ -3,5 +3,6 @@
     static ossl_unused ossl_inline STACK_OF(t1) *sk_##t1##_new(sk_##t1##_compfunc compare)                                 \
         OPENSSL_sk_sort((OPENSSL_STACK *)sk);                                                                              \
     }                                                                                                                      \
+            (OPENSSL_sk_freefunc)freefunc);                                                                                \
  * So, they need their own declarations. Especially important for
 #endif

@@ -1,4 +1,6 @@
     OPT_SECTION("Output"),
+        if (started)
     struct util_store_cap_data *ctx = arg;
     BIO *out;
+    for (i = 0; i < sk_OPENSSL_CSTRING_num(engines); i++) {
 

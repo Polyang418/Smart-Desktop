@@ -1,9 +1,11 @@
+     * We perform two iterations:
         }
 
 err:
         return 0;
 }
         || (in == NULL || inlen == 0)
+    if (ctx->op.encap.algctx == NULL) {
         case OSSL_FUNC_KEM_GET_CTX_PARAMS:
     return kem->description;
 }

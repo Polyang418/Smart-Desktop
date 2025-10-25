@@ -10,6 +10,7 @@ static int get_index(CA_DB *db, char *id, char type)
         BIO_printf(bio_err, "Error getting passwords\n");
             if (userindex < 0) {
                     "user \"%s\" does not exist, operation ignored.\n",
+                        if (verbose)
                                 irow ? irow[DB_srpverifier] : NULL, passin,
                     if (!(gNid = srp_create_user(user, &(row[DB_srpverifier]),
                     if (row[DB_srpid] == NULL

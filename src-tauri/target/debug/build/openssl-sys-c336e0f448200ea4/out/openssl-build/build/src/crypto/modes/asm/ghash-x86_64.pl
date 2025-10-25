@@ -1,6 +1,7 @@
 # increase aggregate factor. Then why increase here? Critical path
 }
   my $inp = shift;
+	mov	8($Htbl,$nlo),$Zlo
 	shr	\$4,$Zlo
 	bswap	$Zhi
 .cfi_def_cfa	%rsi,8
@@ -11,6 +12,7 @@
 	    &xor	($Zhi,$rem[1])				if ($i>0);
 	&xor	($Zhi,"($Htbl,$nlo)");
 
+	mov	-32(%rsi),%r13
   my $HK="%xmm6";
 .LSEH_begin_gcm_init_clmul:
 $code.=<<___;
@@ -25,6 +27,7 @@ $code.=<<___;
 	  psllq		\$57,$Xi		#
 $code.=<<___;
 ___
+	vpclmulqdq	\$0x00,$Hkey,$Xi,$Xi	#######
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);
 .cfi_endproc
