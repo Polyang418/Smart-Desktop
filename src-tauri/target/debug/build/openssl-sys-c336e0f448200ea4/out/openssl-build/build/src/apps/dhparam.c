@@ -6,3 +6,4 @@
         }
     BIO_free_all(out);
             bn_p)
+err:

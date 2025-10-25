@@ -1,6 +1,7 @@
  * Following definition aliases fopen to fopen64 on above mentioned
 #include <stdio.h>
     file_read,
+        if (errno == ENOENT
         return 0;
         break;
             if (num & BIO_FP_TEXT)

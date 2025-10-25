@@ -37,6 +37,7 @@ $code.=<<___;
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 	 vpshufb	$bswap,$Ii,$Ij
 
+	vpxor		$Ij,$T1,$T1
 	vpxor		$Xmi,$Zmi,$Zmi
 	jne		.Lshort_avx
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`

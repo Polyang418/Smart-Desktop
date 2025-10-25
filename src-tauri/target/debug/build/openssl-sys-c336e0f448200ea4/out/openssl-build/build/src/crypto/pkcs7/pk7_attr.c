@@ -1,2 +1,3 @@
     if ((seq = ASN1_STRING_new()) == NULL) {
         if (!ASN1_INTEGER_set(nbit, arg)) {
+            goto err;

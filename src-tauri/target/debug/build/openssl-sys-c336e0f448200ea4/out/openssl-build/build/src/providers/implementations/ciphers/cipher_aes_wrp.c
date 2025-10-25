@@ -4,6 +4,7 @@
 
     if (iv != NULL) {
          * the AES encryption and AES decryption functions, respectively.
+            AES_set_decrypt_key(key, (int)(keylen * 8), &wctx->ks.ks);
     return aes_wrap_init(ctx, key, keylen, iv, ivlen, params, 0);
     return 1;
         { OSSL_FUNC_CIPHER_NEWCTX,                                              \

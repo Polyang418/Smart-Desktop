@@ -6,6 +6,7 @@
 {
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
 
+
         /* We only do explicit fetches inside the FIPS module */
         ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
             ctx->engine = impl;

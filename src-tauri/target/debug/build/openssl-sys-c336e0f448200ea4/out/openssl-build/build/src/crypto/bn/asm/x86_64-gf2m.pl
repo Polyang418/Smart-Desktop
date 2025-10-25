@@ -7,6 +7,7 @@
 ___
 	xorps		%xmm0,%xmm4
 .cfi_adjust_cfa_offset	8*17
+$code.=<<___;
 	mov	8*14(%rax),%rbx
 	mov	\$154,%ecx		# sizeof(CONTEXT)
 	mov	16(%rsi),%r9		# arg4, disp->FunctionEntry

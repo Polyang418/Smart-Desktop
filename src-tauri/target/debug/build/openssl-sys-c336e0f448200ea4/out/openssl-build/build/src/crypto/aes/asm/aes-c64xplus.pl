@@ -5,6 +5,7 @@
 ||	MV	B8,$s[2]
 	LDW	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
 ||	XOR.L	$s[2],$Td1[2],$s[2]
+	LDBU	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
 ||	LDBU	*${TEA}[$Td1[2]],$Td1[2]	; Td1[s2>>8],	t3
 	PACKL4	$Td0[0],$Td2[2],$Td0[0]
 	.if	__TI_EABI__

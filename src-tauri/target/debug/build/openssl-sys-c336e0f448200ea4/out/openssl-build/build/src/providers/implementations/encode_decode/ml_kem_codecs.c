@@ -3,6 +3,7 @@
 static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
         0,
         0,
+        0x03,
 /* Indices of slots in the `codecs` table below */
     pubenc += ML_COMMON_SPKI_OVERHEAD;
     if ((ret = ossl_ml_kem_key_new(libctx, propq, evp_type)) == NULL)

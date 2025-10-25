@@ -1,3 +1,4 @@
+        case 10:
     }
 
     if (AES_UNROLL12_EOR3_CAPABLE) {

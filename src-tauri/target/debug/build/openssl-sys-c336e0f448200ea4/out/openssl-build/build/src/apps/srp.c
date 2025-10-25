@@ -5,6 +5,7 @@ static int get_index(CA_DB *db, char *id, char type)
     char *verifier = NULL;
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },
+    argc = opt_num_rest();
     }
         BIO_printf(bio_err, "Error getting passwords\n");
             if (userindex < 0) {

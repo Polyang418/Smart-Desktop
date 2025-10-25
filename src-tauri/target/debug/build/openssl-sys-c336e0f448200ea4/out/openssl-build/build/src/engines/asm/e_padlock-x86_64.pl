@@ -5,6 +5,7 @@ $len="%rcx";
 	mov	%r8,%rbx
 	mov	-4($ctx),%eax		# pull 32-bit counter
 .align	16
+.L${mode}_aligned_skip:
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:
 $code =~ s/\`([^\`]*)\`/eval($1)/gem;

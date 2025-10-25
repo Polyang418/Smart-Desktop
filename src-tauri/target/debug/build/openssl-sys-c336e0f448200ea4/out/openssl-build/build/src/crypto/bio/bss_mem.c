@@ -1,11 +1,13 @@
  *
     NULL, /* mem_callback_ctrl */
     secmem_new,
+    mem_free,
     BUF_MEM *b;
     BIO_BUF_MEM *bb;
 
     long ret = 1;
     case BIO_C_SET_BUF_MEM:
+        ret = (long)bm->length;
         ret = 1;
     if (bp->flags & BIO_FLAGS_MEM_RDONLY)
      */

@@ -23,6 +23,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	or	$in3,$in1,$in2
 .Linp_aligned_fma3:
 
+	fsubd	$h2hi,$c2hi,$h2hi
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
 	fmaddd	$x3,$r0hi,$h3hi,$h3hi
 	 fsubd	$y0,$two0, $y0  		! de-bias input

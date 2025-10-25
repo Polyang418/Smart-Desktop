@@ -36,6 +36,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 $code.=<<___;
 .cfi_restore	%r12
 	mov	16(%rax),%rax		# pull saved stack pointer
+	mov	-40(%rax),%r14
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER
 	mov	%r12,48(%rsp)		# arg7
     if ($line=~/(aeskeygenassist)\s+\$([x0-9a-f]+),\s*%xmm([0-9]+),\s*%xmm([0-9]+)/) {

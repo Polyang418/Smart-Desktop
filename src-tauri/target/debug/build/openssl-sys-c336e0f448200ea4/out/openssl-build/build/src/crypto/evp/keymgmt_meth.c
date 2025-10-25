@@ -1,4 +1,5 @@
     int *type = arg;
+        EVP_KEYMGMT_free(keymgmt);
             break;
             break;
                 keymgmt->dup = OSSL_FUNC_keymgmt_dup(fns);

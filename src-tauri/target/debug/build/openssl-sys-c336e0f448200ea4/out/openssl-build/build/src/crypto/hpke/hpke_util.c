@@ -7,3 +7,4 @@
         salt, saltlen, ikm, ikmlen, NULL, 0);
         NULL, 0, prk, prklen, info, infolen);
     return ret;
+ * @param synp is the synonyms labels array

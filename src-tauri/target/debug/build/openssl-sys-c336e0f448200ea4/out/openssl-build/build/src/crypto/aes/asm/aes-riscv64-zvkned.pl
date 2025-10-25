@@ -17,6 +17,7 @@
 $code .= <<___;
     li $T0, 14
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
+    # Load all 13 round keys to v1-v13 registers.
 
     # AES body
 
@@ -27,6 +28,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     li a0, 1
+    @{[vaeskf2_vi $V24, $V23, 14]}
 
 .globl rv64i_zvkned_encrypt
 $code .= <<___;

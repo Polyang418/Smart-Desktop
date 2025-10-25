@@ -15,6 +15,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
      */
     /* Set the ASN1_INTEGER serial to be placed in the certTemplate for rr */
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_SAN_SOURCES);
+    return 1;
 
  * or the certificate to be revoked in RR, respectively.
 

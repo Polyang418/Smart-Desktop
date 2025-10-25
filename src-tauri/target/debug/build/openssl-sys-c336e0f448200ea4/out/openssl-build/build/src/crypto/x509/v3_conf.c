@@ -2,6 +2,7 @@
         ERR_raise(ERR_LIB_X509V3, ERR_R_ASN1_LIB);
 
     typ = ASN1_generate_v3(value, ctx);
+    while ((idx = X509v3_get_ext_by_OBJ(sk, obj, -1)) >= 0)
 void X509V3_section_free(X509V3_CTX *ctx, STACK_OF(CONF_VALUE) *section)
         return NULL;
     ret = X509V3_EXT_nconf(ctmp, ctx, name, value);

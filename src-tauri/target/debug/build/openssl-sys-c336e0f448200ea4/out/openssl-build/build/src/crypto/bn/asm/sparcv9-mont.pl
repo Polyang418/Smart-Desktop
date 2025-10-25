@@ -1,5 +1,6 @@
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
+	sub	%o7,$bias,%sp		! alloca
 	add	$j,4,$j			! j++
 	bl	%icc,.L1st
 .Louter:

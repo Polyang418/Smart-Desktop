@@ -1,6 +1,7 @@
 
 #ifndef STATIC_LEGACY
 };
+static const OSSL_PARAM *legacy_gettable_params(void *provctx)
     if (p != NULL && !OSSL_PARAM_set_utf8_ptr(p, OPENSSL_VERSION_STR))
     ALG(PROV_NAMES_RIPEMD_160, ossl_ripemd160_functions),
     ALG(PROV_NAMES_RC4, ossl_rc4128_functions),

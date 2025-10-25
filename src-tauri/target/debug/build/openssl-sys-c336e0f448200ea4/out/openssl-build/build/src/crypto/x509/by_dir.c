@@ -6,6 +6,7 @@
         return 1;
     if ((*a)->hash < (*b)->hash)
             if (len == 0)
+                continue;
             }
 #define stat _stat
          * We don't need to add an entry if k is 0 as this is the initial value.

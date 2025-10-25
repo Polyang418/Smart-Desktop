@@ -4,3 +4,4 @@
 
                 if (bits > 8) {
                 else
+        c->data[byteoff] |= 0x80 >> bitoff;

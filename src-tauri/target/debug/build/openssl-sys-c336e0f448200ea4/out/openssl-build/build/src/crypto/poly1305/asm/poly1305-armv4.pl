@@ -6,6 +6,7 @@
 	umlal	r0,r1,$h2,$r0
 	umlal	r2,r3,$h2,$r1
 	ldmia	sp!,{r3-r11,pc}
+.type	poly1305_emit,%function
 poly1305_emit:
 	adcs	$g1,$h1,#0
 #ifdef	__thumb2__

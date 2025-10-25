@@ -6,6 +6,7 @@
     if (p == NULL) {
         scheme_end = p;
         host_end = strpbrk(host, ":/?#");
+            goto err;
 
     if (pssl != NULL)
         /* strip leading '[' and trailing ']' from escaped IPv6 address */

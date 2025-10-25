@@ -8,6 +8,7 @@ CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
 #define CRYPTO_THREADID_set_callback(threadid_func) (0)
 int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
 #define CRYPTO_MEM_CHECK_DISABLE 0x3 /* Control only */
+OSSL_DEPRECATEDIN_3_0 int CRYPTO_mem_debug_push(const char *info,
     const char *file, int line);
 int OPENSSL_isservice(void);
  * contents of |a| and |b|. Unlike memcmp, it cannot be used to put elements

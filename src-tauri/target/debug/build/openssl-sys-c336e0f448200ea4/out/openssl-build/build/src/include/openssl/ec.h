@@ -28,6 +28,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
  */
  *  it is actually specified in ANSI X9.63.
 
+ *  \param  dgst     pointer to the hash value to sign
  *  \param  dgstlen  length of the hash value
  *  \param  sig      pointer to the DER encoded signature
     int (*keygen)(EC_KEY *key));
