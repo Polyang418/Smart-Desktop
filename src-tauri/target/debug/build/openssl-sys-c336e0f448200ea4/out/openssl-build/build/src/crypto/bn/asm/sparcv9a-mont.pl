@@ -3,6 +3,7 @@
 $code=<<___;
 	bl,a,pn %icc,.Lret
 
+	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
 	fdtox	$nlod,$nlod
 
 		faddd	$aloa,$nloa,$nloa

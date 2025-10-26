@@ -11,3 +11,4 @@ static const char *suffixes[] = { "", "r" };
                     if (verbose)
             }
     } else {
+        errs += do_dir(X509_get_default_cert_dir(), h);

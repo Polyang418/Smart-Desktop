@@ -4,6 +4,7 @@
         gctx->tls_aad_len = -1;
         return 1;
             memcpy(gctx->iv, ptr, gctx->ivlen);
+        if (gctx->iv_gen == 0 || gctx->key_set == 0
         CRYPTO_gcm128_setiv(&gctx->gcm, gctx->iv, gctx->ivlen);
 
         || len < (EVP_GCM_TLS_EXPLICIT_IV_LEN + EVP_GCM_TLS_TAG_LEN))

@@ -4,6 +4,7 @@
     OPT_PROV_OPTIONS,
 
 {
+            break;
 
         goto end;
     /* Loop and time how long it takes to make connections */

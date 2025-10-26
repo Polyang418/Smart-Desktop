@@ -1,5 +1,6 @@
     unsigned int nonce_type, const char *digestname,
     dsa_sign_setup_no_digest,
+    dsa_init,
         goto err;
     tmp = BN_CTX_get(ctx);
          * 4.2

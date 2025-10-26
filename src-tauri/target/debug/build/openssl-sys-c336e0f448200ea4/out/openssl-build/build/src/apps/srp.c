@@ -3,6 +3,7 @@
 static int get_index(CA_DB *db, char *id, char type)
 
     char *verifier = NULL;
+    if (len > 0) {
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },
     argc = opt_num_rest();

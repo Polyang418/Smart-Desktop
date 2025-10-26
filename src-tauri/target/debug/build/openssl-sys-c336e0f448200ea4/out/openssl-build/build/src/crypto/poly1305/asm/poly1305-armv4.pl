@@ -1,4 +1,5 @@
 	str	r3,[$ctx,#4]
+	ldrb	r8,[$inp,#13]
 .Lno_key:
 	moveq	pc,lr			@ be binary compatible with V4, yet
 	orr	r3,r2,r3,lsl#24
@@ -14,6 +15,7 @@ poly1305_emit:
 	rev	$h3,$h3
 	strb	$h0,[$mac,#3]
 
+	@
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
 	vshr.u64	$T0,$D3,#26
 	vmovn.i64	$D3#lo,$D3

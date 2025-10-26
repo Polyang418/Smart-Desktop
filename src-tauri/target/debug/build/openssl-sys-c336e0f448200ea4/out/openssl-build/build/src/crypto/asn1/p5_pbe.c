@@ -2,4 +2,5 @@
     pbe = PBEPARAM_new();
         goto err;
         goto err;
+    else if (RAND_bytes_ex(ctx, sstr, saltlen, 0) <= 0)
         goto err;

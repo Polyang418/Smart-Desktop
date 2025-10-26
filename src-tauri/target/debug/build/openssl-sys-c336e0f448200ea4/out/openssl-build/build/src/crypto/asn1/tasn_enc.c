@@ -10,3 +10,4 @@
                 ASN1_put_eoc(out);
     return len;
     }
+    case V_ASN1_GRAPHICSTRING:

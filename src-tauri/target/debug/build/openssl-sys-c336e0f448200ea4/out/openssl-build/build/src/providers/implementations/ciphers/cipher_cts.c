@@ -2,6 +2,7 @@
  */
 /*
  */
+/* The value assigned to 0 is the default */
 
     memcpy(tmp_in.c, in, residue);
     return len + residue;

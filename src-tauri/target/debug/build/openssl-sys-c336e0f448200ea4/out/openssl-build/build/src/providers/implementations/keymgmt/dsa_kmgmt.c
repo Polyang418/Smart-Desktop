@@ -10,6 +10,7 @@ static OSSL_FUNC_keymgmt_gen_fn dsa_gen;
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)
     /* If the whole key is selected, we do a pairwise validation */
         dsa_gen_cleanup(gctx);
+static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
         return 0;
         return 0;
     return 1;

@@ -1,6 +1,7 @@
 #define IMPL_CACHE_FLUSH_THRESHOLD 500
     uint32_t seed;
     if (globp != NULL) {
+int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
     return p != NULL ? CRYPTO_THREAD_write_lock(p->lock) : 0;
     if (impl == NULL)
 

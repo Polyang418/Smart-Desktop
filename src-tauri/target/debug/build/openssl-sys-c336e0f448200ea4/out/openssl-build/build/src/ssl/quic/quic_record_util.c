@@ -5,5 +5,6 @@
 
     /* Setup RX EL. Initial encryption always uses AES-128-GCM. */
     ((uint64_t)1) << 23, /* Limits as prescribed by RFC 9001 */
+};
         return &suite_chacha20poly1305;
 {

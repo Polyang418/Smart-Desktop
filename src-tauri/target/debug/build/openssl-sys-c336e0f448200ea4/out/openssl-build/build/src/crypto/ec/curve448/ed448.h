@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
 /* EdDSA decoding ratio. */
  *
  * disambiguation.  For Ed448 it is safe.

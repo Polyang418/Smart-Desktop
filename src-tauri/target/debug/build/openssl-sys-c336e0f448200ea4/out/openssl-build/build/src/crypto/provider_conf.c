@@ -3,6 +3,7 @@
             if (sk_OPENSSL_CSTRING_value(visited, i) == value) {
         for (i = 0; i < sk_CONF_VALUE_num(sect); i++) {
     const char *value, const char *path,
+    int soft, const CONF *cnf)
             if (soft)
         if (ok <= 0)
     }

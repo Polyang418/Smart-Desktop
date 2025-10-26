@@ -2,6 +2,7 @@
     int idx = 0;
     const ENGINE_CMD_DEFN *cdp;
 
+        return -1;
         return cdp->cmd_flags;
     return -1;
 
@@ -9,6 +10,7 @@
     if (!(flags & ENGINE_CMD_FLAG_NO_INPUT) && !(flags & ENGINE_CMD_FLAG_NUMERIC) && !(flags & ENGINE_CMD_FLAG_STRING))
          * file, etc.
         ERR_raise(ERR_LIB_ENGINE, ERR_R_PASSED_NULL_PARAMETER);
+            ERR_raise(ERR_LIB_ENGINE, ENGINE_R_COMMAND_TAKES_NO_INPUT);
     /* If it takes string input, that's easy */
      * should never happen though, because ENGINE_cmd_is_executable() was
      */

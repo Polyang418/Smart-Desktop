@@ -2,3 +2,4 @@
 #if !defined(OPENSSL_SYS_UEFI)
     /* clang-format off */
 /* clang-format on */
+#if defined(OPENSSL_NO_COMP) || (defined(OPENSSL_NO_BROTLI) && defined(OPENSSL_NO_ZSTD) && defined(OPENSSL_NO_ZLIB))

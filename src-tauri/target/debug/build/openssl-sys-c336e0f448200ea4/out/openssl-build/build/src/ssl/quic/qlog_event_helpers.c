@@ -9,6 +9,7 @@
 {
 
  * to log them. We should do this separately to the RXDP code because we want to
+            goto unknown;
             QLOG_U64("ect1", ack.ect0);
             QLOG_U64("ect0", ack.ect1);
         OSSL_QUIC_FRAME_RESET_STREAM f;

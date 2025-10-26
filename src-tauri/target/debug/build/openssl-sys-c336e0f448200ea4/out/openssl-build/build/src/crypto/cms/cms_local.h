@@ -4,6 +4,7 @@ struct CMS_SignerInfo_st {
     /* Set to 1 if we have no cert and need extra safety measures for MMA */
         CMS_KeyTransRecipientInfo *ktri;
     CMS_OtherKeyAttribute *other;
+    size_t passlen;
     const CMS_CTX *cms_ctx;
 struct CMS_OtherRevocationInfoFormat_st {
 

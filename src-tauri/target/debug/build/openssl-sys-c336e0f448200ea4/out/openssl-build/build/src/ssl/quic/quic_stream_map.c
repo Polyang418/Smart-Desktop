@@ -20,6 +20,7 @@
         /* Wrong state - caller error. */
     switch (qs->recv_state) {
         /* Wrong state - caller error. */
+        return 0;
          * of a stream which has a known size (because we have received a FIN)
         return NULL;
     }

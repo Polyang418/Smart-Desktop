@@ -18,6 +18,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 
 	and	$a4,$h4lo,$mask
 $code.=<<___;
+.align	5
 	std	r21,`$FRAME-8*11`($sp)
 	mulld	$h4lo,$a4,$bi
 	mulld	$t0,$a3,$bi

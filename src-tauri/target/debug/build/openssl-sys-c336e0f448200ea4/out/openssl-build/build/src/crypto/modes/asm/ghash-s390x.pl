@@ -1,4 +1,5 @@
 # almost 40% better than gcc-generated code. It should be noted that
+$nhi="%r9";
 $code.=<<___;
 	stg	$Zhi,0+1($Xi)
 	ngr	$rem1,$x78

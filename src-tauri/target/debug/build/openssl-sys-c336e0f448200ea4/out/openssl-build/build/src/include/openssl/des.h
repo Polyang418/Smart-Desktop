@@ -6,4 +6,5 @@ OSSL_DEPRECATEDIN_3_0 const char *DES_options(void);
 #endif
 /* DES_cbc_encrypt does not update the IV!  Use DES_ncbc_encrypt instead. */
 #endif
+ * This functions is the same as DES_encrypt1() except that the DES initial
 #endif

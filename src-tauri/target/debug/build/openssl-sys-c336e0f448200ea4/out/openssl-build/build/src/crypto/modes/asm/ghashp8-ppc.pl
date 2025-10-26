@@ -1,6 +1,7 @@
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 
 	vxor		$Xl,$Xl,$t0
+	lvx_u		$IN0,0,$inp		# load input
 	blt		Ltail_4x
 	 vpmsumd	$Xh3,$t1,$H21h		# H.hi·Xi+3.hi  +H^2.hi·Xi+2.hi
 	vpmsumd		$Xh3,$t1,$H21h		# H^2.hi·Xi+1.hi+H.hi·Xi+2.hi

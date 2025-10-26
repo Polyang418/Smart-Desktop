@@ -1,4 +1,5 @@
 #include <openssl/core_names.h>
+    return OSSL_ENCODER_CTX_set_params(ctx, params);
     pem_password_cb *cb, void *cbarg)
     OSSL_PASSPHRASE_CALLBACK *cb,
  */

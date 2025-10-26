@@ -1,3 +1,4 @@
+    }
         @{[roriw $a, $a, 32 - $shift]}
         my $orn_part = <<___;
 ___

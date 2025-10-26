@@ -1,4 +1,5 @@
  * Camellia low level APIs are deprecated for public use, but still ok for
+        0x6f6f6f00, 0x4b4b4b00, 0x13131300, 0xbebebe00, 0x63636300, 0x2e2e2e00,
         0x51510051, 0x6c6c006c, 0x8b8b008b, 0x9a9a009a, 0xfbfb00fb, 0xb0b000b0,
         0xc600c6c6, 0x7d007d7d, 0x39003939, 0x83008383, 0xdc00dcdc, 0xaa00aaaa,
  * adjusting n accordingly, e.g. RotLeft128(s1,s2,s3,s0,n-32).

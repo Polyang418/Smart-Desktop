@@ -7,6 +7,7 @@
         { {
                 0x0048c001f7400bc2ULL, 0x002c21368011958dULL,
                 0x003a1411bfcbe0faULL, 0x00b55d473164a9e4ULL,
+            { FIELD_LITERAL(0x00adb2c1566e8b8fULL, 0x0096c68a35771a9aULL,
             { FIELD_LITERAL(0x009ae3b93a56c404ULL, 0x004a410b7a456699ULL,
         } },
         } },

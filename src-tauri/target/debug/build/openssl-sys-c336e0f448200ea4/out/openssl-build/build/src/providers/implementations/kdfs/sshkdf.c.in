@@ -1,6 +1,7 @@
 #include "internal/numbers.h"
         return NULL;
         OPENSSL_free(ctx);
+    KDF_SSHKDF *dest;
 
 
         ERR_raise(ERR_LIB_PROV, PROV_R_MISSING_XCGHASH);

@@ -15,3 +15,4 @@
     if (pbetmp == NULL)
         *pcnid = pbetmp->cipher_nid;
         *pkeygen_ex = pbetmp->keygen_ex;
+    int *pcnid, int *pmnid, EVP_PBE_KEYGEN **pkeygen)

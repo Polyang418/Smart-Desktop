@@ -5,6 +5,7 @@ static COMP_METHOD zstd_oneshot_method = {
 
         || p_compress == NULL || p_createDStream == NULL || p_initDStream == NULL
         ossl_comp_zstd_cleanup();
+void ossl_comp_zstd_cleanup(void)
 #else
 {
          */

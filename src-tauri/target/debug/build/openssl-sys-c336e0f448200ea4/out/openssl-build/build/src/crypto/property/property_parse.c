@@ -2,6 +2,7 @@
 
     int64_t v = 0;
 }
+    OSSL_PROPERTY_DEFINITION *res, int create)
         r = parse_hex(&s, res);
         *t = s;
         return -1;

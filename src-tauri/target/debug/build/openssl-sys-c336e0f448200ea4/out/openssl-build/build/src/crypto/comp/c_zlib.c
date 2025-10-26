@@ -12,6 +12,7 @@
 
     if (RUN_ONCE(&zlib_once, ossl_comp_zlib_init))
 static int bio_zlib_free(BIO *bi)
+        zin->avail_in = 0;
 static int bio_zlib_write(BIO *b, const char *in, int inl)
     BIO_clear_retry_flags(b);
             if (ret <= 0) {

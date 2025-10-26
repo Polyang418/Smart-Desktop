@@ -13,6 +13,7 @@
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
 
+
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
     secbits = md_size * 4;

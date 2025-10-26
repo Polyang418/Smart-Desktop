@@ -6,5 +6,6 @@
     EVP_MD_CTX_free(md_ctx);
     MATRIX a_ntt;
     size_t num_polys_sig = k + l;
+
 /**
 

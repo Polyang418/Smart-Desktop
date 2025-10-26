@@ -7,6 +7,7 @@
             }
          * For the purposes of the callback we "pretend" to be normal TLS,
     }
+    if (rl->recunreleased == length) {
 }
      */
     return 1;

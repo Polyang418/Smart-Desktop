@@ -12,6 +12,7 @@
         if (packlen > 0x7f) {
      * Internal API, so should not fail - but we do negative testing of this
     int ret;
+    if (!ossl_assert(size <= sizeof(uint64_t))
 }
 
 

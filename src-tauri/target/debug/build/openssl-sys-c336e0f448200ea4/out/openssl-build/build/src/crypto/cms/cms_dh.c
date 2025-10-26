@@ -1,5 +1,6 @@
 /*
     int atype;
+    /* Get public key */
      */
     BN_free(bnpub);
     int rv = 0;

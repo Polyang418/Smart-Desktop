@@ -31,6 +31,7 @@
 /*
  * lengths
  */
+    WPACKET_start_sub_packet_len__((pkt), 2)
     WPACKET_sub_allocate_bytes__((pkt), (len), (bytes), 2)
 #define WPACKET_sub_allocate_bytes_u32(pkt, len, bytes) \
 /*
