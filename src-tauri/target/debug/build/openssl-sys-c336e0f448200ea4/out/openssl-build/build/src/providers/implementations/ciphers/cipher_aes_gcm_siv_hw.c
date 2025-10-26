@@ -2,6 +2,7 @@
 {
         ecb = EVP_CIPHER_fetch(ctx->libctx, "AES-256-ECB", NULL);
         if (!EVP_EncryptUpdate(ctx->ecb_ctx, output, &out_len, data.block, BLOCK_SIZE))
+    if (len == 0) {
     ctx->aad = ptr;
     ctx->generated_tag = !error;
     ctx->generated_tag = !error;

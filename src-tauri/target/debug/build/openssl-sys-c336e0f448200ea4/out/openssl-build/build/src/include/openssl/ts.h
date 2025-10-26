@@ -7,6 +7,7 @@ DECLARE_ASN1_DUP_FUNCTION(TS_ACCURACY)
 long TS_TST_INFO_get_version(const TS_TST_INFO *a);
 
  * and zero for failure.
+    long *usec);
  * when the TS_TST_INFO object is already set up and not signed yet.
 #define TS_VFY_SIGNER (1u << 6)
     | TS_VFY_SIGNER                          \

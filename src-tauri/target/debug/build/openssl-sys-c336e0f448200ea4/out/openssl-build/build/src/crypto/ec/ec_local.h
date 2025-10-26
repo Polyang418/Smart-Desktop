@@ -6,6 +6,7 @@
     EC_POINT *pub_key;
 #endif
     int Z_is_one; /* enable optimized point arithmetic for
+NISTP521_PRE_COMP *EC_nistp521_pre_comp_dup(NISTP521_PRE_COMP *);
     BN_CTX *);
 int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
     EC_POINT *r, EC_POINT *s,

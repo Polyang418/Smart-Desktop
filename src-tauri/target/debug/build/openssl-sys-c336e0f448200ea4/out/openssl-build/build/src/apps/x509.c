@@ -12,11 +12,13 @@
             trustout = 1;
             break;
             break;
+            trustout = 1;
         case OPT_SUBJECT_HASH_OLD:
         case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
         if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
             goto err;
+        X509_alias_set1(x, (unsigned char *)alias, -1);
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
     if (CAfile != NULL) {
             goto err;

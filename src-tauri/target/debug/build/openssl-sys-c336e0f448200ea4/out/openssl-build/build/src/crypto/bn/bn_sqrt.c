@@ -1,3 +1,4 @@
+    /* now write  |p| - 1  as  2^e*q  where  q  is odd */
     /* we'll set  q  later (if needed) */
         if (!BN_sub_word(t, 1))
 

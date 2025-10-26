@@ -7,6 +7,7 @@
 .Louter:
 	srlx	$car0,32,$car0
 	add	$acc0,$car1,$car1
+	add	$tmp0,$car0,$car0
 	and	$car0,$mask,$acc0
 .Lcopy:
 	and	$car0,$mask,$acc0

@@ -7,5 +7,6 @@
 	&jz	(&label("aligned"));
 my $out = "edi";
 	&mov	("eax",&wparam(1));
+	&mov	($lastdiff,0);		# lastdiff = 0
 	&jmp	(&label("loop"));
 &asm_finish();

@@ -6,6 +6,7 @@
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,
     }
+    case OHS_FIRSTLINE:
         /* Attempt to read a line in */
         if (n <= 0 || memchr(p, '\n', n) == 0) {
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */

@@ -1,2 +1,3 @@
 
+  IF[$WPASM_{- $target{asm_arch} -}]
 GENERATE[wp-mmx.S]=asm/wp-mmx.pl

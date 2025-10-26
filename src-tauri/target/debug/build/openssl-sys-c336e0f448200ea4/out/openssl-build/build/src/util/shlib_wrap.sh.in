@@ -1,3 +1,4 @@
+	# .so lookup path embedded into application takes precedence
 		preload_var=_RLDN32_LIST
 		PATH="${THERE}:$PATH"; export PATH
 {- output_on() unless grep (/-rpath\b/, @{$config{LDFLAGS}}); ""; -}

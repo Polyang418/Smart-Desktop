@@ -7,6 +7,7 @@
                 continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))
 {
+                    &encoder_import_cb, data))
         }
 
         if (keymgmt_data.names == NULL) {

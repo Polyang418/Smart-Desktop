@@ -15,6 +15,7 @@
     if (pss == NULL)
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
+    }
 
 
 {

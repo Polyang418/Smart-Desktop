@@ -1,4 +1,5 @@
 	or	$x,		%r11d		/* x | ... */
+.cfi_push	%r14
 	mov	%ebx,		%r9d
 	mov	%ecx,		%r14d
 round1_step(-1,'%eax','%ebx','%ecx','%edx', '1','0xd76aa478', '7');

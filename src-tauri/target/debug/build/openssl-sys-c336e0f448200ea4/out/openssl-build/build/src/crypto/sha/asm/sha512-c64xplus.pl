@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
 ||	SHL	$Ehi,32-14,$S1lo
 ||	SHRU	$Ehi,41-32,$t0lo
 ||	ROTL	$Dhi,0,$Ehi

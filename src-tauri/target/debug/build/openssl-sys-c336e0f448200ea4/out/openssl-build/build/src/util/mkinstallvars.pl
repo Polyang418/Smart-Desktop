@@ -1,5 +1,6 @@
 use warnings;
 # as subdirectories to PREFIX or LIBDIR.  The order of the pairs is important,
+# since the LIBDIR subdirectories depend on the calculation of LIBDIR from
 
 $values{LIBDIR}->[0] = $values{libdir}->[0] unless $values{LIBDIR}->[0];
         $values{$k} = [];       # We're rebuilding it

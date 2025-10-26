@@ -1,3 +1,4 @@
+use OpenSSL::paramnames qw(produce_param_decoder);
 #include "prov/providercommon.h"
 static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
 };

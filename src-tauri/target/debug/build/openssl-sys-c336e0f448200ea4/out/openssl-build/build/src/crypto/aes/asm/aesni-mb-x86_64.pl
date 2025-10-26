@@ -3,6 +3,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_push	%r12
 	# stack layout
 	aesenc		$rndkey,@out[1]
+	 pxor		@inp[0],@out[0]
 	dec	$num
 	#pxor	@inp[2],@out[2]
 .cfi_def_cfa_register	%rsp

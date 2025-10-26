@@ -1,6 +1,7 @@
 #include <string.h>
 #ifdef __GNUC__
 #endif
+        return;
         ++c;
 }
     unsigned char flags0 = ctx->nonce.c[0];

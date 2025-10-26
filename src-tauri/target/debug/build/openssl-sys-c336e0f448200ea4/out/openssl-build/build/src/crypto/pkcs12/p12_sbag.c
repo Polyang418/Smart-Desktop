@@ -7,6 +7,7 @@
     if (PKCS12_SAFEBAG_get_nid(bag) != NID_crlBag)
     PKCS12_BAGS *bag;
             goto err;
+            ERR_raise(ERR_LIB_PKCS12, PKCS12_R_ENCODE_ERROR);
 
     return bag;
     /* Set up the safe bag */

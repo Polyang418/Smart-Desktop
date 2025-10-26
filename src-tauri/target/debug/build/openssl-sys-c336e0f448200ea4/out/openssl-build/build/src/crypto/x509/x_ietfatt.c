@@ -2,6 +2,7 @@
  * Section 4.4.2 states that all values in the sequence MUST use the
 
 IMPLEMENT_ASN1_ALLOC_FUNCTIONS(OSSL_IETF_ATTR_SYNTAX)
+    return ias;
     case OSSL_IETFAS_OCTETS:
         val->u.octets = data;
 }

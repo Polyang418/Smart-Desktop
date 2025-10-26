@@ -1,6 +1,7 @@
     BIO_ADDR peer; /* Current destination L4 address we use. */
 
     QUIC_STREAM_MAP *qsm; /* QUIC Streams Map */
+    void *now_arg;
      */
  * ossl_quic_tx_packetiser_generate() (or after ACKM or CC state changes). Note
     const unsigned char *token,

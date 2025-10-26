@@ -12,6 +12,7 @@
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");
 	 &mov	("edi",&off($g));
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
+	&xor	($E,$t1);
 
 
 	&paddd		($Wi,@MSG[0]);

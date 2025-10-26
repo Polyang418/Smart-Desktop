@@ -1,4 +1,5 @@
 #include <openssl/macros.h>
+ *        superseded              (4),
 #define OCSP_NOCHECKS 0x100
 /* clang-format off */
 typedef struct ocsp_crl_id_st OCSP_CRLID;

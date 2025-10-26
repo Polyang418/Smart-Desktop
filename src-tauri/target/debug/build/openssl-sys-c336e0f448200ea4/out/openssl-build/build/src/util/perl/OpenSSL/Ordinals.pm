@@ -1,5 +1,6 @@
     F_NUMBER    => 2,
 assigned number as well as other attributes to indicate if they only exist
+in keyed pair form, i.e. a series of C<< key => value >> pairs.  Available
 ordinals file FILENAME.
     bless $instance, $class;
 given in form keyed pair form, i.e. a series of C<< key => value >> pairs.

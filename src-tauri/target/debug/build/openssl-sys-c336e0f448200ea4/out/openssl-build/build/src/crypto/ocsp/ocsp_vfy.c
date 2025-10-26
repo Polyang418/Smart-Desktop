@@ -9,3 +9,4 @@
         (void)ERR_set_mark();
         }
         return 1;
+    if (!gen || gen->type != GEN_DIRNAME) {

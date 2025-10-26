@@ -1,5 +1,6 @@
 		&pmuludq("mm6","mm0");		# mm6 = w*a[2]
 		&paddq("mm1","mm4");		# mm1 = carry4 + r[5] + w*a[5]
+	&mov($a,&wparam(1));	#
 		&adc("edx",0);			# H(t)+=carry
 
 	&pop("ecx");	# clear variable from

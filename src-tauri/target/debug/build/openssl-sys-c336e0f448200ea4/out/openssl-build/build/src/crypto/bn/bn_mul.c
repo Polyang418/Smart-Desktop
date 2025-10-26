@@ -10,6 +10,7 @@
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
     if (n == 8) {
                             &(a[n]), &(b[n]),
+                *p = ln;
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;

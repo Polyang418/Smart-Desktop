@@ -1,4 +1,5 @@
 
+extern "C" {
 #define SCT_MIN_RSA_BITS 2048
  * context and property query string is used.
 

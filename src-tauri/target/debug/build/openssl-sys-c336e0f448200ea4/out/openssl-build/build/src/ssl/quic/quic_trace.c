@@ -2,6 +2,7 @@
 
             - ack.ack_ranges[0].start));
 {
+        (unsigned long long)frame_data.app_error_code);
     uint64_t max_data = 0;
     uint64_t stream_id = 0;
 

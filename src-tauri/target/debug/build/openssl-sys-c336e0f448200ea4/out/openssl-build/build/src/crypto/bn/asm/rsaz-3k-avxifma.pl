@@ -19,6 +19,9 @@ ___
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
+foreach (8..15) {
     $code.="vmovdqu   $t[$_], `${_}*32`($out) \n";
 .Lones:
+    mov     4(%r11),%r10d      # HandlerData[1]
+
 

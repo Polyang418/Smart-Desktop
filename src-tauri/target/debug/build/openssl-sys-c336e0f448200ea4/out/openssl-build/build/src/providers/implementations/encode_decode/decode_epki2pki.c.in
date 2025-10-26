@@ -6,3 +6,4 @@ use OpenSSL::paramnames qw(produce_param_decoder);
     BIO_free(in);
         }
         ERR_pop_to_mark();
+        int objtype = OSSL_OBJECT_PKEY;

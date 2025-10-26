@@ -20,6 +20,7 @@
 
  * leftover bytes in |pkt|.
     const unsigned char *data;
+
     *pkt = tmp;
  */
 

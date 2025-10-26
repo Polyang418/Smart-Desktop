@@ -14,6 +14,7 @@
 
 	AARCH64_SIGN_LINK_REGISTER
 	adds	$h1,$h1,x14,lsl#40
+	sub	$len,$len,#16
 
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26

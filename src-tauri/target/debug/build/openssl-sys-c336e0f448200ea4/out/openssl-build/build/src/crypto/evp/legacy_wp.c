@@ -1,0 +1,1 @@
+    return &whirlpool_md;

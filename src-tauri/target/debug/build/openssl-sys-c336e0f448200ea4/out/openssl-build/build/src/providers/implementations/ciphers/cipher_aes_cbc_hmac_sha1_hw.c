@@ -1,3 +1,4 @@
+const PROV_CIPHER_HW_AES_HMAC_SHA *ossl_prov_cipher_hw_aes_cbc_hmac_sha1(void)
 }
 #else
     u8 *IVs;
@@ -16,6 +17,7 @@
             sha_off = 0;
 
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
+             */
                 pmac->u[1] |= sctx->md.h1 & mask;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 

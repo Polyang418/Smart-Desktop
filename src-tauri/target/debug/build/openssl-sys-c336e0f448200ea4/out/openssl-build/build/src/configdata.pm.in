@@ -2,6 +2,7 @@
     tls  => [{- dump_data(\@tls, indent => 0) -}],
 use lib '{- sourcedir('util', 'perl') -}';
                        HASH => \%gendata,
+                # pretend like nothing happened
             $longest = length($what) if $longest < length($what);
         foreach my $what (@disablables) {
         }

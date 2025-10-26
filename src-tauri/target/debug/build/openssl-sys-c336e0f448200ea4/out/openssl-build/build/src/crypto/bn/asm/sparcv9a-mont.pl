@@ -15,6 +15,7 @@ $code=<<___;
 	std	$dota,[%sp+$bias+$frame+32]
 	sllx	%o2,32,%o2
 	srlx	%o5,48,%g1
+	add	$i,8,$i
 	mulx	$n0,%o0,%o0		! (ap[0]*bp[i]+t[0])*n0
 	ldda	[%o4+6]%asi,$bc
 		fmuld	$alo,$bd,$alod

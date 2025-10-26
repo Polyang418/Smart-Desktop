@@ -1,6 +1,7 @@
 .machine	"any"
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 
+
 	vxor		$Xl,$Xl,$t0
 	lvx_u		$IN0,0,$inp		# load input
 	blt		Ltail_4x
