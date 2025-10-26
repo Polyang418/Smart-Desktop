@@ -5,6 +5,7 @@
 	BNOP	RA,5
 	NOP	3
 
+	SPKERNEL 0,1		; leave slot for "return borrow flag"
 	.endasmfunc
 ;; was rather to learn to master nested SPLOOPs...
 	MV	ARG1,ARG2

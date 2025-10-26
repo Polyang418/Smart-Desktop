@@ -1,6 +1,7 @@
 #
     my $code=<<___;
     @{[vle32_v $V9, $KEYP]}
+    @{[vsetivli "zero", 4, "e32", "m1", "ta", "ma"]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]

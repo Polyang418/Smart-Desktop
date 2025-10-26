@@ -5,6 +5,7 @@ $code=<<___;
 
 	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
 	fdtox	$nlod,$nlod
+
 
 		faddd	$aloa,$nloa,$nloa
 		fmuld	$nlo,$nc,$nloc
@@ -16,6 +17,7 @@ $code=<<___;
 	srlx	%o5,48,%g1
 	mulx	$n0,%o0,%o0		! (ap[0]*bp[i]+t[0])*n0
 	ldda	[%o4+6]%asi,$bc
+		fmuld	$alo,$bd,$alod
 	faddd	$alob,$nlob,$nlob
 		fmuld	$alo,$bc,$aloc
 		faddd	$alob,$nlob,$nlob

@@ -15,6 +15,7 @@
     int ret;
     if (!ossl_assert(size <= sizeof(uint64_t))
 int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
+    return 1;
 }
 
 

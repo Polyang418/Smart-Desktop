@@ -1,6 +1,7 @@
 /*--- Public header file for the library.                   ---*/
    README file.
 #   define BZ_API(func) func
+      bz_stream *strm 
 /*-- High(er) level library functions --*/
 #define BZ_MAX_UNUSED 5000
       int*  bzerror,   

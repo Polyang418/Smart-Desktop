@@ -1,3 +1,4 @@
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
 
      *   (? bytes) select(entry_type) {
 

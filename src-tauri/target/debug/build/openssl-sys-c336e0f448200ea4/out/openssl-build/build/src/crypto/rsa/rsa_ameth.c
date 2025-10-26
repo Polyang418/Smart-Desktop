@@ -1,6 +1,7 @@
             strtype, str, penc, penclen))
         return 0;
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
+    return ret;
     int rv = 0;
         } else {
         indent += 2;
@@ -19,6 +20,7 @@
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
             /* Duplicate parameters if we have to */
+            return 3;
     secbits = md_size * 4;
      * really matter as long as they're lower than 80, which is our security
 {

@@ -1,5 +1,6 @@
  * Copyright 2007-2025 The OpenSSL Project Authors. All Rights Reserved.
  * |slen| SHOULD be at least 8 (16 is common)
+    OSSL_CRMF_PBMPARAMETER *pbm = NULL;
      * bits) long.
 
 

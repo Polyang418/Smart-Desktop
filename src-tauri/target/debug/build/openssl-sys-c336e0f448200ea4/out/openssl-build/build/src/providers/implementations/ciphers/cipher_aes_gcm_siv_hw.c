@@ -8,4 +8,5 @@
     ctx->used_dec = 1;
 }
     union {
+        error |= !EVP_EncryptUpdate(ctx->ecb_ctx, keystream, &out_len, (uint8_t *)&block, sizeof(block));
         for (j = 0; j < todo; j++)

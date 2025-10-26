@@ -12,4 +12,5 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 my ($in,$len,$fc,$param) = map("%r$_",(2..5));
 s390x_kmo:
 	lr	%r0,$fc
+s390x_flip_endian32:
 	lrvg	%r5,24($src)

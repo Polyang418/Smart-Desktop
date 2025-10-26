@@ -1,6 +1,7 @@
  * HMAC low level APIs are deprecated for public use, but still ok for internal
         if (!EVP_DigestInit_ex(ctx->o_ctx, md, impl)
         return 0;
+    if (!ctx->md)
     EVP_MD_CTX_reset(ctx->o_ctx);
 
 

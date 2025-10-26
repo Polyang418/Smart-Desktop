@@ -18,5 +18,6 @@
 int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,
     if (!ctx->key_set) {
         return 0;
+        }
 
     if (ivlen != ctx->ivlen

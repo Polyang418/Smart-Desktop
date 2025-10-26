@@ -7,6 +7,7 @@
                         || ossl_quic_stream_is_bidi(s))
 
 
+    QUIC_STREAM key;
          * We can still have data to send in DATA_SENT due to retransmissions,
     assert(!qs->deleted
     }

@@ -1,6 +1,7 @@
 
 TS_REQ *d2i_TS_REQ_fp(FILE *fp, TS_REQ **a);
 
+DECLARE_ASN1_DUP_FUNCTION(TS_ACCURACY)
 
 
 long TS_TST_INFO_get_version(const TS_TST_INFO *a);

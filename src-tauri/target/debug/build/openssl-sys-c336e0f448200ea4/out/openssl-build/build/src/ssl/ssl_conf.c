@@ -8,6 +8,7 @@
     if (cctx->ssl != NULL) {
     }
     CERT *cert;
+        ctx = cctx->ctx;
     if (cctx->canames == NULL)
 {
         if (BIO_read_filename(in, value) <= 0)

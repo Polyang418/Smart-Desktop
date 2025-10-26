@@ -3,6 +3,7 @@ assigned number as well as other attributes to indicate if they only exist
 ordinals file FILENAME.
 given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
 # If there's just one item, just put it in the slot of its number
+            $numbers{$_->intnum()} = 1;
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
 in LIST that are expected to be defined or undefined to use this symbol, if any.

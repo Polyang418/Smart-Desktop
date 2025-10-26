@@ -4,6 +4,7 @@
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);
         /*
 
+
     for (i = 0, p = elem; i < len; p++, i++) {
 
             return -1;

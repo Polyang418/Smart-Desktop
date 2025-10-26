@@ -8,3 +8,4 @@
    closer.  Note that if you want to prompt from a terminal or other command
 int UI_method_set_ex_data(UI_METHOD *method, int idx, void *data);
  * instruction)
+/* Set the result of a UI_STRING. */

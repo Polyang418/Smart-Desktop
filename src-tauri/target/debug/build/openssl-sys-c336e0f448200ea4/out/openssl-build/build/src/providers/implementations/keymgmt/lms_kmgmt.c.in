@@ -2,3 +2,4 @@ static OSSL_FUNC_keymgmt_match_fn lms_match;
     struct lms_import_st p;
     LMS_KEY *lmskey = keydata;
         return 1; /* nothing to validate */
+    { OSSL_FUNC_KEYMGMT_MATCH, (void (*)(void))lms_match },

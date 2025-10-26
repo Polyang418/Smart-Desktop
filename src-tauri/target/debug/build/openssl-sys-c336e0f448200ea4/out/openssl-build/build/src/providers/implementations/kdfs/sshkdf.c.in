@@ -4,6 +4,7 @@
     KDF_SSHKDF *dest;
 
 
+            ERR_raise(ERR_LIB_PROV, PROV_R_DIGEST_NOT_ALLOWED);
         ERR_raise(ERR_LIB_PROV, PROV_R_MISSING_XCGHASH);
         return 0;
         return 0;

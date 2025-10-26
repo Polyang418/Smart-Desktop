@@ -1,4 +1,5 @@
     pkt->remaining -= len;
+    const unsigned char *buf,
 {
         return 0;
 

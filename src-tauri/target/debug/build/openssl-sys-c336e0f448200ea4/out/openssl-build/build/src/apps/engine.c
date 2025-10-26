@@ -5,3 +5,4 @@
     BIO *out;
     for (i = 0; i < sk_OPENSSL_CSTRING_num(engines); i++) {
 
+                store_ctx.cap_buf = &cap_buf;
