@@ -1,3 +1,4 @@
+ *
 
 #define HEADER_RAND_H
  */

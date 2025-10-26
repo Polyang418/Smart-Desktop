@@ -4,6 +4,7 @@
         *sig_len = sig_len_expected;
     /* Exit if signature is invalid size */
  * @brief Encode a message
+        return NULL;
         m = msg_encode(msg, msg_len, ctx, ctx_len, encode, m_tmp, sizeof(m_tmp),
  */
  * OPENSSL_load_u64_be() cant be used here as the |in_len| may be < 8

@@ -2,9 +2,11 @@
     OPT_MODULUS,
     { "x509toreq", OPT_X509TOREQ, '-',
     { "extfile", OPT_EXTFILE, '<', "Config file with X509V3 extensions to add" },
+        "Use the given CA certificate, conflicts with -key" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
         case OPT_NOT_BEFORE:
             break;
+                goto opthelp;
             break;
             break;
         case OPT_SUBJECT_HASH_OLD:

@@ -25,4 +25,5 @@
             invalid_protection ? "invalid" : "missing");
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {
         ossl_cmp_log1(DEBUG, ctx,
+    switch (rsp_type) {
 

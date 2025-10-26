@@ -9,6 +9,7 @@
 }
     return param->purpose;
     ASN1_OBJECT *policy)
+    if (policies == NULL) {
 
 
 

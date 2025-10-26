@@ -1,5 +1,6 @@
 #if defined(BN_RAND_DEBUG) && !defined(BN_DEBUG)
  * produces code that is 2 times faster than system compilers for the big
+/*
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"
         if (_bnum1->top < _bnum1->dmax) {                                                   \

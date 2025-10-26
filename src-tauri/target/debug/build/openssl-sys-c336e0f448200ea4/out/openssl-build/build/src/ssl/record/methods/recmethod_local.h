@@ -9,5 +9,7 @@
 
     const struct record_functions_st *funcs;
     int clearold, size_t *readbytes);
+int dtls_get_more_records(OSSL_RECORD_LAYER *rl);
+void tls_set_plain_alerts(OSSL_RECORD_LAYER *rl, int allow);
     size_t *preffrag);
 /* Macros/functions provided by the TLS_BUFFER component */

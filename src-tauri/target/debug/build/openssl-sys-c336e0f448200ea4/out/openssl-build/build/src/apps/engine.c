@@ -1,4 +1,5 @@
     OPT_SECTION("Output"),
+        if (len > *size) {
         if (started)
     struct util_store_cap_data *ctx = arg;
     BIO *out;

@@ -37,6 +37,7 @@ $code.=<<___;
 	 vpshufb	$bswap,$Ii,$Ii
 	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
+	 vpclmulqdq	\$0x10,$HK,  $T1,$Zmi
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6
 	 vpshufb	$bswap,$Ii,$Ij
 

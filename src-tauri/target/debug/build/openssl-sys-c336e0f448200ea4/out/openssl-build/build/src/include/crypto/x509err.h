@@ -1,0 +1,1 @@
+#define OSSL_CRYPTO_X509ERR_H

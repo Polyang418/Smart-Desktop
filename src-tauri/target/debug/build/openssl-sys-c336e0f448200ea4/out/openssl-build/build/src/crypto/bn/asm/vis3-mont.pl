@@ -1,3 +1,4 @@
+#include "crypto/sparc_arch.h"
 	add	%sp,	$bias,	%g4	! real top of stack
 	mulx	$nj,	$m1,	$nlo	! np[1]*m1
 	or	$t2,	$nj,	$nj

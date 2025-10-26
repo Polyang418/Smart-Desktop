@@ -1,6 +1,8 @@
     unsigned int nonce_type, const char *digestname,
     dsa_sign_setup_no_digest,
         goto err;
+    tmp = BN_CTX_get(ctx);
+         * 4.2
      * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.
     BN_set_flags(tmp, BN_FLG_CONSTTIME);
         goto redo;

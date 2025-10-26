@@ -5,6 +5,7 @@
 # underutilized. It should be noted that T4 out-of-order execution
 #ifndef __ASSEMBLER__
 	ldx		[$inp + 0], %o4
+.type	aes_t4_encrypt,#function
 .align	32
 	ldx		[$key + 0], %g4
 	sll		%g1, 3, %g1

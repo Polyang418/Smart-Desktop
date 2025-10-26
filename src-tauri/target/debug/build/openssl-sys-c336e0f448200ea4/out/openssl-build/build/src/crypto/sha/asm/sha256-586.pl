@@ -19,6 +19,7 @@
 	&mov	("ecx",&DWP(8,"esi"));
 	&movdqa	($t3,&QWP(256,$K256));
 
+	# load input, reverse byte order, add K256[0..15], save to stack
 	&paddd	($t3,@X[3]);
 	&pxor		($t0,$t1);		# sigma0(X[1..4])
 	  eval(shift(@insns));

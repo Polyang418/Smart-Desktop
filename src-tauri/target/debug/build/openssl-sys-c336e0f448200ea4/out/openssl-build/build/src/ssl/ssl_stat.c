@@ -1,10 +1,12 @@
         return "SSLv3/TLS write next proto";
+    case TLS_ST_CW_CHANGE:
     case TLS_ST_SW_COMP_CERT:
     case TLS_ST_SW_SRVR_DONE:
     case TLS_ST_CR_ENCRYPTED_EXTENSIONS:
         return "TLSv1.3 pending early data end";
         return "unknown state";
 {
+        return "TWCKE";
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:

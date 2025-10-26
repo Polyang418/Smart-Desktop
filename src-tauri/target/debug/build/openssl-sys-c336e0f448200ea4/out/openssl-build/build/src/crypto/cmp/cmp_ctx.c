@@ -6,6 +6,7 @@
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \
         if (ctx == NULL) {                               \
 
+    DEFINE_OSSL_get(OSSL_CMP_CTX, certConf_cb_arg, void *, NULL)
 #endif
 int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
                 "%s:%s:%d:" OSSL_CMP_LOG_PREFIX "%s: ",

@@ -17,6 +17,7 @@
 	adds $t6,$t6,$t0
 	// ========================
 	//          s5 s5 s5 s5
+	umulh $s3,$s6,$s4
 	adcs $t2,$t2,$t1
 	mul $t7,$s7,$s7
 	mov $s0,$t5

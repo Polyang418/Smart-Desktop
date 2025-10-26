@@ -4,6 +4,7 @@
 	ldd		[$key + 16], %f10
 	faesdecx	%f4, %f8, %f2
 	std		%f2, [$out + 8]
+	mov		-1, $inc
 	fshiftorx	%f0, %f2, %f10, %f0
 	fxor		$r0lo, %f2, %f2
 

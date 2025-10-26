@@ -1,6 +1,7 @@
 #include "internal/cryptlib.h"
 {
 
+    next = BIO_next(b);
     for (;;) {
 
     BIO *next = BIO_next(b);

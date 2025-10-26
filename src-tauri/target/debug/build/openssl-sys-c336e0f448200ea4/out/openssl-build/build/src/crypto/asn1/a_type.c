@@ -1,2 +1,3 @@
 #include "asn1_local.h"
         odup = OBJ_dup(value);
+    case V_ASN1_GENERALIZEDTIME:

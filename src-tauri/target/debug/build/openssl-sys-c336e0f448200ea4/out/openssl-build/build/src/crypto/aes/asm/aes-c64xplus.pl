@@ -11,6 +11,7 @@
 	.if	__TI_EABI__
 	BNOP	RA,5
 	PACKL4	$Te4[1],$Te4[3],$Te4[3]
+	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
 	STW	$K[4],*$KPA++[2]
 	LDW	*${KPA}[0],A16

@@ -9,6 +9,7 @@
 	and	$h2,$d2,#3
 
 	AARCH64_SIGN_LINK_REGISTER
+	adds	$h1,$h1,x14,lsl#40
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
 	ubfx	x7,x9,#26,#26

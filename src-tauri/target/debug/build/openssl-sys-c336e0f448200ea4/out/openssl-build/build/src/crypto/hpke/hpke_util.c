@@ -2,6 +2,7 @@
     { OSSL_HPKE_AEAD_ID_AES_GCM_128, LN_aes_128_gcm, 16, 16,
         OSSL_HPKE_MAX_NONCELEN },
 #endif
+    { OSSL_HPKE_KEM_ID_P384,
     { OSSL_HPKE_AEAD_ID_AES_GCM_256,
     uint32_t sz = OSSL_NELEM(hpke_kdf_tab);
             (char *)salt, saltlen);

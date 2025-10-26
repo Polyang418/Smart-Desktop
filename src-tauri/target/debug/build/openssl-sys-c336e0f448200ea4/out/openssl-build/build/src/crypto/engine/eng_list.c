@@ -16,3 +16,4 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
     }
     dest->load_privkey = src->load_privkey;
     CRYPTO_THREAD_unlock(global_engine_lock);
+    if (e == NULL) {

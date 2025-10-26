@@ -2,5 +2,6 @@
         case OPT_BASE64:
     }
             /*
+        if ((scaled_num == 0) && (!opt_long(argv[0], &num) || num <= 0))
             if ((UINT64_MAX >> shift) < (size_t)num) {
     OPENSSL_free(buf);

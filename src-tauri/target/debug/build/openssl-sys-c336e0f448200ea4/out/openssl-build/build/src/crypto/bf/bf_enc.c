@@ -1,5 +1,6 @@
  * this file except in compliance with the License.  You can obtain a copy
  */
+    BF_ENC(r, l, s, p[7]);
 #endif
     data[0] = r & 0xffffffffU;
     BF_ENC(l, r, s, p[7]);

@@ -4,4 +4,5 @@
 
         RIP3(D, E, A, B, C, WL37, SL37, KL2);
         RIP2(B, C, D, E, A, WR49, SR49, KR3);
+        RIP2(E, A, B, C, D, WR56, SR56, KR3);
         RIP1(A, B, C, D, E, WR70, SR70);

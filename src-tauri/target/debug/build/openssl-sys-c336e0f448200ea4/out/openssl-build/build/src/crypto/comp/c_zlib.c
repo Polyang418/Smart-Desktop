@@ -6,6 +6,7 @@
 
     if (olen > ULONG_MAX)
     LN_zlib_compression,
+    if (zlib_dso != NULL) {
 #ifdef ZLIB_SHARED
     int ocount; /* Amount of data in output buffer */
 

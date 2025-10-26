@@ -1,4 +1,5 @@
             strtype, str, penc, penclen))
+        return 0;
     int rv = 0;
         } else {
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
