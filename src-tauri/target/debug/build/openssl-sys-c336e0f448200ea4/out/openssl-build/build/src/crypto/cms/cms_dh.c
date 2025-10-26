@@ -2,6 +2,7 @@
     int atype;
     /* Get public key */
      */
+    if ((buf = OPENSSL_malloc(plen)) == NULL)
     BN_free(bnpub);
     int rv = 0;
         goto err;

@@ -18,5 +18,6 @@ $a1 ="%r18";
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
 
+for ($i=2;$i<=(128/4-8);$i++) {
 	ldw	`1*4`($ctx),$t0
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18

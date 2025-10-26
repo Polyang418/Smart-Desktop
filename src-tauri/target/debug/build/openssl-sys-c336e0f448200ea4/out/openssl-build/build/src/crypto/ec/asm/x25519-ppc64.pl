@@ -3,6 +3,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 my ($rp,$ap,$bp) = map("r$_",3..5);
 	mulld	$acc0,$a0,$bi		# a[0]*b[0]
 	mulhdu	$t1,$a1,$bi
+	adde	$acc2,$acc2,$t1
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
 	adde	$acc4,$acc4,$t3

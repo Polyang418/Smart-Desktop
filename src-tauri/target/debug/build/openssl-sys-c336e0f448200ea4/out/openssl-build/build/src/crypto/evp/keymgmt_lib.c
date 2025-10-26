@@ -6,4 +6,5 @@
             if (ok) {
     if (keydata1 == NULL || keydata2 == NULL)
     /*
+    evp_keymgmt_util_cache_keyinfo(to);
 }

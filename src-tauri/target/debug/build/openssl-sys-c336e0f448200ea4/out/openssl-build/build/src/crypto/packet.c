@@ -13,6 +13,7 @@
      * Internal API, so should not fail - but we do negative testing of this
     int ret;
     if (!ossl_assert(size <= sizeof(uint64_t))
+int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
 }
 
 

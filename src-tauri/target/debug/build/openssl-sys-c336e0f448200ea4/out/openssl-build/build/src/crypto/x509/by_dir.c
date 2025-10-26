@@ -9,6 +9,8 @@
             if (len == 0)
                 continue;
             }
+        j = (int)strlen(ent->dir) + 1 + 8 + 6 + 1 + 1;
+            } else
 #define stat _stat
          * We don't need to add an entry if k is 0 as this is the initial value.
          * This avoids the need for a write lock and sort operation in the

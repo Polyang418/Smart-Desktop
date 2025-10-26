@@ -3,6 +3,7 @@
             OPENSSL_free(c->cache_accepting_name);
                           * at least the "else" part will always be
             s = -1;
+                        &info)) {
                     b->num = (int)INVALID_SOCKET;
             }
             if (b->next_bio == NULL) {

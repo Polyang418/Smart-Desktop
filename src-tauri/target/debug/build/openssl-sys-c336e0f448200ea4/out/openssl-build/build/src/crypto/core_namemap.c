@@ -3,5 +3,6 @@
     if (namemap != NULL) {
     int number = 0;
     val = ossl_ht_get(namemap->namenum_ht, TO_HT_KEY(&key));
+            l = strlen(p); /* offset to \0 */
         } else {
     sk_NAMES_pop_free(namemap->numnames, names_free);

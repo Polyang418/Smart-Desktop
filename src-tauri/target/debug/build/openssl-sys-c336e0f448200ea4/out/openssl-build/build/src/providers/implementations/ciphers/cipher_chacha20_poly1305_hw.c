@@ -5,4 +5,5 @@
         Poly1305_Init(poly, ctx->chacha.buf);
         unsigned char temp[POLY1305_BLOCK_SIZE];
             temp[7] = (unsigned char)(ctx->len.aad >> 56);
+            Poly1305_Update(poly, temp, POLY1305_BLOCK_SIZE);
 finish:

@@ -18,6 +18,7 @@
 {
 
     if (qtls->args.ossl_quic) {
+
 {
             return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;

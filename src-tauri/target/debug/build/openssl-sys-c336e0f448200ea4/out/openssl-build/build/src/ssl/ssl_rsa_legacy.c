@@ -4,4 +4,5 @@
 
     int j, ret = 0;
     if (file == NULL) {
+    } else {
         goto end;

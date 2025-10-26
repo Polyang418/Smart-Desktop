@@ -37,6 +37,7 @@ $code .= <<___;
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}
     ret
+.size L_dec_192,.-L_dec_192
     @{[vle32_v $V20, $KEYP]}
     @{[vaesdm_vs $V1, $V11]}   # with round key w[ 4, 7]
 .size L_dec_256,.-L_dec_256

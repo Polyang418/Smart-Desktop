@@ -1,3 +1,4 @@
+    max = 2 * al; /* Non-zero (from above) */
         goto err;
     }
     /* r=(a[0]-a[1])*(a[1]-a[0]) */

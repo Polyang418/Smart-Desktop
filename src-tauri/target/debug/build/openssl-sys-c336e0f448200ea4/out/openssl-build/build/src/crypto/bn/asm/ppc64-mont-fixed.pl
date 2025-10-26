@@ -6,6 +6,7 @@
 	my ($self, $l) = @_;
 	}
 	$self->add_code(<<___);
+___
 	subfe		$c1,$bpj,$tp[$j]
 	$self->add_code(<<___);
 	for (my $j = 0; $j <= $n+1; $j++) {

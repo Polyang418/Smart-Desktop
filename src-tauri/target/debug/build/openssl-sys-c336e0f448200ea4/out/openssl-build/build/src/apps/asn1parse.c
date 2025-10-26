@@ -3,6 +3,7 @@
         opthelp:
                 goto opthelp;
             break;
+        case OPT_STRICTPEM:
                 BIO_printf(bio_err, "Unknown item name %s\n", opt_arg());
 
 

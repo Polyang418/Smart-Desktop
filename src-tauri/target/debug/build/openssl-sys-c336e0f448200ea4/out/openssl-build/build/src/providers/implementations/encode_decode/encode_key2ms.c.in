@@ -1,4 +1,5 @@
 #include "internal/passphrase.h"
+
         ctx->provctx = provctx;
 
     int ok = 0;

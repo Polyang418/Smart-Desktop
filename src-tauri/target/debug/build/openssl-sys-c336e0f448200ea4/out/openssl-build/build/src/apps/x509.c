@@ -13,6 +13,7 @@
         case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
         if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
+            goto err;
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
     if (CAfile != NULL) {
             goto err;
@@ -27,5 +28,6 @@
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");
         if (*q != ',' && *q != '\0') {
+        }
         BIO_printf(bio_err, "No extensions in certificate\n");
         ret = 1;

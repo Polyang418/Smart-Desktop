@@ -11,3 +11,5 @@
     return 1;
 {
 static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
+    *siglen = l;
+    case EVP_PKEY_CTRL_SET_MAC_KEY:

@@ -1,8 +1,10 @@
 cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\lzma-sys-0.1.20\xz-5.2\src\liblzma\lz\lz_decoder.h(132): warning C4267: 'initializing': conversion from 'size_t' to 'uint32_t', possible loss of data
 stream_encoder.c
 stream_flags_encoder.c
 xz-5.2/src/liblzma/lzma\lzma2_encoder.c(85): warning C4267: '+=': conversion from 'size_t' to 'uint8_t', possible loss of data
+xz-5.2/src/liblzma/lzma\lzma2_encoder.c(170): warning C4267: 'initializing': conversion from 'size_t' to 'const uint32_t', possible loss of data
 WindowsSdkDir = None
 VCToolsVersion = None
 CC_x86_64_pc_windows_msvc = None

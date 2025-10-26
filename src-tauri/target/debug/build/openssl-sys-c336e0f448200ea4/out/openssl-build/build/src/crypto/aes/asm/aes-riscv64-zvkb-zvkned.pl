@@ -5,6 +5,7 @@
 use lib "$Bin/../../perlasm";
 {
 my ($VL) = ("t4");
+my ($CTR) = ("t6");
     $V16, $V17, $V18, $V19, $V20, $V21, $V22, $V23,
 $code .= <<___;
 ___

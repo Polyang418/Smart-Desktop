@@ -19,6 +19,7 @@
 	ldd		[$key + 16], %f10	! round[1]
 	faesdeclx	%f4, %f8, %f2
 .align	32
+	add		$rounds, $key, $end
 .Loop_ctr32:
 	faesencx	%f2, %f6, %f0
 

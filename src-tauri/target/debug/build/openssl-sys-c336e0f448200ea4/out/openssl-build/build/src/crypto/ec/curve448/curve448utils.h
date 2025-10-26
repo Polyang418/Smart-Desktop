@@ -3,3 +3,4 @@
  * alignment on a given platform to support dynamic linking, since even if you
 /* Signed word size for internal computations */
 typedef enum {
+}

@@ -3,9 +3,11 @@ struct CMS_SignerInfo_st {
     int type;
     /* Set to 1 if we have no cert and need extra safety measures for MMA */
         CMS_KeyTransRecipientInfo *ktri;
+    ASN1_GENERALIZEDTIME *date;
     CMS_OtherKeyAttribute *other;
     size_t passlen;
     const CMS_CTX *cms_ctx;
+
 struct CMS_OtherRevocationInfoFormat_st {
 
 const CMS_CTX *ossl_cms_get0_cmsctx(const CMS_ContentInfo *cms);

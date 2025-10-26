@@ -15,6 +15,7 @@ ALIGN	(16);
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
 	vl	($I0,"0(%r1)");			# borrow $I0
 	vperm	($R1,$R1,$H1,$I0);
+	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
 	vgmg	($mask26,6,31);
 	 vlm		($T1,$T4,"0x00($inp)");	# load next input block

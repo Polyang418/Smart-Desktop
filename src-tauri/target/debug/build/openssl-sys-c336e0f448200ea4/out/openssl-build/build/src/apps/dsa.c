@@ -2,4 +2,5 @@
     opt_set_unknown_name("cipher");
 
         }
+    } else if (outformat == FORMAT_MSBLOB) {
 end:

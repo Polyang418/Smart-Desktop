@@ -6,5 +6,6 @@ L\$ot
 ___
 	addi		4,$out,$out
 	.PROC
+	fdc		0($out)
 	mfctl		%cr16,$tick
 	ldi		1,$tick

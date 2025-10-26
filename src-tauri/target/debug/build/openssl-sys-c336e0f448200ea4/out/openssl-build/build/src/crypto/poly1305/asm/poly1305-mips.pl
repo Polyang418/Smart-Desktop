@@ -4,6 +4,7 @@
 #else
 	 dsll	$in1,32
 	and	$tmp1,$in0,$tmp0	# byte swap
+	mflo	($d0,$r0,$h0)
 	sltu	$tmp0,$h0,$tmp0
 .end	poly1305_blocks_internal
 	or	$in0,$tmp0

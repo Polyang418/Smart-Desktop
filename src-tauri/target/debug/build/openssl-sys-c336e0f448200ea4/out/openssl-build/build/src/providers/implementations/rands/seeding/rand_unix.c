@@ -16,6 +16,7 @@
         rd->mode = st.st_mode;
     if (check_random_device(rd))
 
+
  * will be used. A more flexible solution has been requested, but
         }
             if (bytes < 0 || !keep_random_devices_open)

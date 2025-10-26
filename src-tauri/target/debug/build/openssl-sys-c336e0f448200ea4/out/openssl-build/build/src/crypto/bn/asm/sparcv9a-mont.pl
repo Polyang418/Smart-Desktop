@@ -24,6 +24,7 @@ $code=<<___;
 	ba	.Linner
 	ldx	[%sp+$bias+$frame+0],%o0
 	ldx	[%sp+$bias+$frame+8],%o1
+		faddd	$ahia,$nhia,$nhia
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
 	std	$nlod,[%sp+$bias+$frame+24]

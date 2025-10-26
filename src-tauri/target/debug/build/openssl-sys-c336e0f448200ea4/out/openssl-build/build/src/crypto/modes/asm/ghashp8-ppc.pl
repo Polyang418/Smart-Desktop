@@ -7,3 +7,4 @@
 	vpmsumd		$Xh3,$t1,$H21h		# H^2.hi·Xi+1.hi+H.hi·Xi+2.hi
 	vperm		$t1,$zero,$IN1,$hiperm
 	.long		0
+

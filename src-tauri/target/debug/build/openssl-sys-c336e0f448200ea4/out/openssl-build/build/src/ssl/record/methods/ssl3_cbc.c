@@ -1,3 +1,4 @@
+    size_t mac_secret_length, char is_sslv3)
            len, max_mac_bytes, num_blocks,
     /* hmac_pad is the masked HMAC key. */
             return 0;

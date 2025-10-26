@@ -1,3 +1,4 @@
+    OPT_COMMON,
     OPT_PROV_ENUM
             break;
             goto end;

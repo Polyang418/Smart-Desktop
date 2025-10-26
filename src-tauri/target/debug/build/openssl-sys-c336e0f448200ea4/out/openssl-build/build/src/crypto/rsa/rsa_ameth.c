@@ -1,5 +1,6 @@
             strtype, str, penc, penclen))
         return 0;
+        RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
     int rv = 0;
         } else {
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
@@ -16,6 +17,7 @@
 
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
+            /* Duplicate parameters if we have to */
     secbits = md_size * 4;
      * really matter as long as they're lower than 80, which is our security
 {

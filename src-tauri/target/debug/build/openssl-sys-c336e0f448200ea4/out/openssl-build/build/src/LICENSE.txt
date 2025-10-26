@@ -1,4 +1,5 @@
       the original version of the Work and any modifications or additions
           attribution notices from the Source form of the Work,
 
+          as modifying the License.
       this License, without any additional terms or conditions.

@@ -1,4 +1,6 @@
 /*
+static OSSL_FUNC_cipher_final_fn aes_wrap_final;
+    union {
 
 }
 

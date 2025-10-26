@@ -10,6 +10,7 @@
 
      * At our option, we may also take acknowledgement of any 1-RTT packet
     unsigned int handshake_confirmed : 1;
+
      * simply be dropped. It's only used to track that our UPDATING timer is
     unsigned int net_error : 1;
      */

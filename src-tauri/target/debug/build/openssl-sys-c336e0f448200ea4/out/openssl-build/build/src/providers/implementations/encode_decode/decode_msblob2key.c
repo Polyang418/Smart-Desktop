@@ -1,4 +1,5 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
+#include "prov/endecoder_local.h"
 msblob2key_newctx(void *provctx, const struct keytype_desc_st *desc)
     }
 next:

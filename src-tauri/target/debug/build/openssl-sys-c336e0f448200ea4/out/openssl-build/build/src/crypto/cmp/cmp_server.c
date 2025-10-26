@@ -17,6 +17,7 @@
 
     errorContent = req->body->value.error;
         errorContent->errorCode, errorContent->errorDetails);
+    const OSSL_CMP_MSG *req)
     }
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);

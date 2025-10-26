@@ -2,6 +2,7 @@
     if (pub_key != NULL
     const char *type_label = NULL;
     point_conversion_form_t form;
+    if (ctx == NULL)
 {
         type_label = "Private-Key";
         type_label = "Public-Key";

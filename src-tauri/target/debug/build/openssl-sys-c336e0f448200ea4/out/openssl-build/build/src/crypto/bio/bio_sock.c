@@ -1,4 +1,5 @@
 
+            if (ossl_assert(l == 4))
     int j = 0, i;
 }
                     || len_out != sizeof(bio_WSARecvMsg))

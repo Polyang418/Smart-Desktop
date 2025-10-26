@@ -1,5 +1,6 @@
 	// Load inputs
 	sbcs $s2,$s2,$s6
+.rodata
 .align	5
 	stp $s2,$s3,[x0,#16]
 

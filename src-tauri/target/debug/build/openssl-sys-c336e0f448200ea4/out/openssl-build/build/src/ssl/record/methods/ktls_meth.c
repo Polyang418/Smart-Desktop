@@ -5,6 +5,7 @@
             return 0;
 #endif
 #ifdef OPENSSL_KTLS_AES_GCM_256
+            return 0;
     unsigned char *iv, size_t ivlen,
         return OSSL_RECORD_RETURN_NON_FATAL_ERR;
 

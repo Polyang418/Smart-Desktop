@@ -1,3 +1,4 @@
+    BIO_ADDR peer; /* Current destination L4 address we use. */
 
     QUIC_STREAM_MAP *qsm; /* QUIC Streams Map */
      */

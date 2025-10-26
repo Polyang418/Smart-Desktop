@@ -1,3 +1,4 @@
+# ECB mode, 20% in CBC. Difference in performance for aligned vs.
 	&mov	("eax",1);
 # This is heuristic key context tracing. At first one
 	&lea	("esp",&DWP(4,"esp"));

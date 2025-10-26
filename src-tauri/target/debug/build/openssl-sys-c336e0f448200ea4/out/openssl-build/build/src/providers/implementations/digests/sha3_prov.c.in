@@ -6,6 +6,7 @@
         if (ctx->bufsz == ctx->block_size)
     s390x_klmd(NULL, 0, out, outlen, ctx->pad | S390X_KLMD_PS, ctx->A);
     fc = ctx->pad;
+    ctx->xof_state = XOF_STATE_FINAL;
 
     if (!ossl_prov_is_running())
         fc |= ctx->xof_state == XOF_STATE_INIT ? S390X_KIMD_NIP : 0;

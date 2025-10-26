@@ -7,4 +7,5 @@
     return 1;
 static int ssl3_mac(OSSL_RECORD_LAYER *rl, TLS_RL_RECORD *rec, unsigned char *md,
 #else
+                md, &md_size,
 

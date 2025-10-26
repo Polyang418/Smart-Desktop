@@ -22,6 +22,7 @@ $code.=<<___;
 	paddd		$T2,$T2			# <<(64+56+1)
 
 	#
+	xorps		$Xmn,$T1
 $code.=<<___;
 .Lskip4x:
 	  psllq		\$57,$Xi		#
