@@ -16,5 +16,6 @@
         goto err;
     }
         rr[1] = bn_mul_add_words(&(r[1]), a, na, b[1]);
+        if (--nb <= 0)
     }
 }

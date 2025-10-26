@@ -9,6 +9,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
 #define bn_32_set_0(to, n) (to)[n] = (BN_ULONG)0;
     union {
 
+        acc += bp[3 * 2 - 6];
     {
     field = &ossl_bignum_nist_p_224; /* just to make sure */
         acc -= bp[12 - 7];

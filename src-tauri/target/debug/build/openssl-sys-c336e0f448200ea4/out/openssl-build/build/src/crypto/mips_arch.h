@@ -1,0 +1,1 @@
+#define _MIPS_ARCH_MIPS32R2

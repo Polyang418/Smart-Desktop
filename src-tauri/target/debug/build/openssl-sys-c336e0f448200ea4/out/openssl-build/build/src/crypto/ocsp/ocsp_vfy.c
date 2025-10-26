@@ -8,3 +8,4 @@
 
         (void)ERR_set_mark();
         }
+        return 1;

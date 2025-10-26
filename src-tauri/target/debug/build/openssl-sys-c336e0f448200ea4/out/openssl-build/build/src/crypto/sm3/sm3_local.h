@@ -1,5 +1,6 @@
 
 #include "internal/sm3.h"
+#define HASH_CTX SM3_CTX
 void ossl_hwsm3_block_data_order(SM3_CTX *c, const void *p, size_t num);
 #endif
 #if defined(HWSM3_CAPABLE)

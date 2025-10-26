@@ -2,6 +2,7 @@
 
 #endif
 
+#ifndef FIPS_MODULE
         MD_NID_CASE(md2, MD2_DIGEST_LENGTH)
 
 #ifndef FIPS_MODULE

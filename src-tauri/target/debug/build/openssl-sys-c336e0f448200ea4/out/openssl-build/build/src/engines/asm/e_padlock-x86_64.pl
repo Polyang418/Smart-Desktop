@@ -5,6 +5,7 @@ $len="%rcx";
 	mov	\$1,$len
 	mov	%r8,%rbx
 	mov	-4($ctx),%eax		# pull 32-bit counter
+	add	$chunk,$out
 .align	16
 .L${mode}_aligned_skip:
 &generate_mode("cbc",0xd0);

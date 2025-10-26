@@ -12,6 +12,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
  * implementations backwards to handle deletions without affecting indexing.
  *
      */
+
         if (!ossl_property_read_lock(store))
 #endif
         size_t size;

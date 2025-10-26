@@ -1,6 +1,7 @@
 #undef HAVE_DLINFO
  * send. There's a few different ways of doing this and it's a messy
     int saveerrno = get_last_sys_error();
+    if (filename == NULL) {
         goto err;
      */
         return NULL;

@@ -4,6 +4,7 @@ void ossl_bsaes_xts_encrypt(const unsigned char *inp, unsigned char *out,
 #define VPAES_CAPABLE (OPENSSL_armcap_P & ARMV7_NEON)
     uint64_t *Xi, unsigned char ivec[16], const void *key);
 #endif
+    AES_KEY *key);
     const unsigned char iv[16]);
 #define AES_gcm_decrypt aesni_gcm_decrypt
     size_t len, const AES_KEY *key,

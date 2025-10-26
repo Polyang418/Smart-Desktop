@@ -11,6 +11,7 @@
         while (n > 0) {
     BIO_copy_next_retry(b);
     int pend;
+            if (ret <= 0)
         break;
     long (*callback)(struct bio_st *, int, const char *, int, long, long) = NULL;
         return callback_ex(b, BIO_CB_CTRL | BIO_CB_RETURN, (const char *)c, 0,

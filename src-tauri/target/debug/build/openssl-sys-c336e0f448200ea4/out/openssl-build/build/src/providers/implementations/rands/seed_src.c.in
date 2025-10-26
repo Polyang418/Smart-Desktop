@@ -1,2 +1,3 @@
 static OSSL_FUNC_rand_uninstantiate_fn seed_src_uninstantiate;
 static OSSL_FUNC_rand_reseed_fn seed_src_reseed;
+        return 0;
