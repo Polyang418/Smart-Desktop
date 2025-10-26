@@ -24,6 +24,7 @@ id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 authorityRevocationList		882
 id_camellia192_wrap		908
+brainpoolP224t1		926
 aes_192_ocb		959
 gost89_ctr		1011
 auth_gost01		1050

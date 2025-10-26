@@ -5,11 +5,13 @@
         break;
         propq);
     EVP_PKEY *pk = NULL;
+        unsigned char *new_der = NULL;
             if (pk == NULL)
             OSSL_PASSPHRASE_CALLBACK *cb = ossl_pw_passphrase_callback_dec;
                 /*
                     store_info_new = OSSL_STORE_INFO_new_PUBKEY;
 }
             char *pass = NULL;
+                };
                     ERR_raise(ERR_LIB_OSSL_STORE,
         *v = sk_OSSL_STORE_INFO_shift(ctx->cached_info);

@@ -2,7 +2,9 @@
       (ossl_##_sym##_to_##_output##_encoder_functions) }
 #endif
 # ifndef OPENSSL_NO_ECX
+ *     OSSL_ENCODER_CTX_new_for_pkey(pkey, selection, "DER", "type-specific",
 ENCODER_w_structure("EC", ec, yes, pem, type_specific_no_pub),
+#endif
 ENCODER_w_structure("SLH-DSA-SHAKE-128f", slh_dsa_shake_128f, yes, der, EncryptedPrivateKeyInfo),
 ENCODER_w_structure( "SLH-DSA-SHA2-256f", slh_dsa_sha2_256f, yes, der, PrivateKeyInfo),
 ENCODER_w_structure("ML-KEM-768", ml_kem_768, yes, der, EncryptedPrivateKeyInfo),

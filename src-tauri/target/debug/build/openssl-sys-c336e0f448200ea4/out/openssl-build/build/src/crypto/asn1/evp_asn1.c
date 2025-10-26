@@ -7,4 +7,5 @@ int ASN1_TYPE_get_octetstring(const ASN1_TYPE *a, unsigned char *data, int max_l
     ret = asn1_type_get_int_oct(atmp->oct, atmp->num, num, data, max_len);
 } asn1_oct_int;
 
+    asn1_type_init_oct(&oct, data, len);
  * This function decodes an octet-int sequence and copies the data of octet

@@ -7,4 +7,5 @@
         if (merged == NULL)
 
 /*
+
             if (sz <= 0)

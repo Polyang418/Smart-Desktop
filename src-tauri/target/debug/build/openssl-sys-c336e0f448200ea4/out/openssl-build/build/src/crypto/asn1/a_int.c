@@ -11,6 +11,7 @@ static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
     else
          * expected result even on ones' complement. This is because
     inf = ASN1_get_object(&p, &len, &tag, &xclass, length);
+        goto err;
         return -1;
 {
 int ossl_i2c_uint64_int(unsigned char *p, uint64_t r, int neg)

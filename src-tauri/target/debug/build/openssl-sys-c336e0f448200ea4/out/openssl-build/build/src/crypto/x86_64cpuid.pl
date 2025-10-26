@@ -13,6 +13,7 @@
 					# ZMM state support even if one uses
 	lea	8($arg1),$arg1
 	cmovnz	$arg3,%rax
+	clflush	($out)
 	mov	$max,%rax
 	ret
 .type	OPENSSL_instrument_bus2,\@abi-omnipotent

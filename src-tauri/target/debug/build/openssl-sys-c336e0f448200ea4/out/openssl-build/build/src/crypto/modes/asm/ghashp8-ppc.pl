@@ -1,3 +1,4 @@
+# CRYPTOGAMS licenses depending on where you obtain it. For further
 .machine	"any"
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 	vsldoi		$t1,$Xl,$Xl,8		# 2nd reduction phase

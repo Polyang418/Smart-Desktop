@@ -5,4 +5,6 @@
     ret = evp_pkey_ctx_getset_ecdh_param_checks(ctx);
         &len);
 
+        ERR_raise(ERR_LIB_EVP, EVP_R_COMMAND_NOT_SUPPORTED);
+
         (void **)pukm, 0);

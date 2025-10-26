@@ -1,4 +1,5 @@
 static OSSL_FUNC_keymgmt_gen_fn dsa_gen;
+    OSSL_LIB_CTX *libctx;
 static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
     for (i = 0; i < OSSL_NELEM(dsatype2id); ++i) {
 }

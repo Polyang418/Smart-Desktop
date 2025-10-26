@@ -1,5 +1,6 @@
 
 
+     * representing the ASN1. Unfortunately X509_NAME uses a completely different
      */
 IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
         ERR_raise(ERR_LIB_ASN1, ERR_R_CRYPTO_LIB);

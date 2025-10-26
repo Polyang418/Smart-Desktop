@@ -1,3 +1,4 @@
+ */
 {
  * See FIPS 204, Algorithm 15, CoeffFromHalfByte() where eta = 4
  * @param md A pre-fetched SHAKE128 object.

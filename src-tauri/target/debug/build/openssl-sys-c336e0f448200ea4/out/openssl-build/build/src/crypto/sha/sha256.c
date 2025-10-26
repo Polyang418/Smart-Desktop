@@ -3,6 +3,7 @@
 #include <stdlib.h>
 /*
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
+ * Idea behind separate cases for pre-defined lengths is to let the
                 ll = (c)->h[nn];                                    \
 #ifndef sigma1
     }

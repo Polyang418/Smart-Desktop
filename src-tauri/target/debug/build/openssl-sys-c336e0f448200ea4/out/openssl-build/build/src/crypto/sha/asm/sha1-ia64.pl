@@ -1,5 +1,6 @@
 	andcm	tmp1=$d,$b
 
+{ .mmi;	or	tmp1=tmp1,tmp5		    // ROTATE(a,5)
 else {
 	add	$h3=$h3,$c		};; // wrap up
 

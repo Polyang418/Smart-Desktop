@@ -19,6 +19,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  */
  * Whether the limit concerns bidirectional streams or unidirectional streams is
  * packet buffer; it is therefore valid for as long as the PACKET's buffer is
+ */
     uint64_t *data);
 /*
 int ossl_quic_wire_decode_frame_ping(PACKET *pkt);

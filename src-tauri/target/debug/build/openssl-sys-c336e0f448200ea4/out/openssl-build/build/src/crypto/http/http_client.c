@@ -17,6 +17,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     if (bio_update_fn != NULL) {
     return rctx;
 
+            0 /* disconnect */, ok);
     OSSL_HTTP_REQ_CTX_free(rctx);
     char *mbuf = NULL;
         if (proxypass != NULL)

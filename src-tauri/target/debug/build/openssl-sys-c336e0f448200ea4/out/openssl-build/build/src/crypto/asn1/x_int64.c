@@ -1,5 +1,6 @@
 {
         /* ossl_i2c_uint64_int() assumes positive values */
+    uint64_t utmp = 0;
 long_compat:
     if ((it->size & INTxx_FLAG_SIGNED) == INTxx_FLAG_SIGNED)
 /* 32-bit variants */

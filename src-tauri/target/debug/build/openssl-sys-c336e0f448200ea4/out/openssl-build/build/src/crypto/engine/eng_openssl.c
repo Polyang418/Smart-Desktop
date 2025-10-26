@@ -12,6 +12,7 @@ static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
 }
     else {
     return 1;
+        HMAC_CTX_free(hctx->ctx);
 {
 static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
     *siglen = l;

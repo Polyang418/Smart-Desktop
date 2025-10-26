@@ -3,6 +3,7 @@
 #endif
 
 #ifndef FIPS_MODULE
+#ifndef OPENSSL_NO_MD2
         MD_NID_CASE(md2, MD2_DIGEST_LENGTH)
 
 #ifndef FIPS_MODULE

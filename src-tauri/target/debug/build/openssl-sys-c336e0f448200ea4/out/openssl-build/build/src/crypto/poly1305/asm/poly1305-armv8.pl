@@ -28,10 +28,12 @@
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	 add	$H3,$H3,$T1.2s		// h2 -> h3
 	xtn	$H0,$ACC0
+	b.hi	.Loop_neon
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
 	shl	$T0.2d,$T0.2d,#2
 	 ushr	$T1.2d,$ACC3,#26
+
 	adc	$h2,$h2,xzr
 ___
 foreach (split("\n",$code)) {

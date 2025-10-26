@@ -1,3 +1,4 @@
 
 GENERATE[libssl.pc]{exporter=pkg-config}=pkg-config/libssl.pc.in
+    INCLUDEDIR=include APPLINKDIR=include/openssl \
     "PKGCONFIGDIR=$(PKGCONFIGDIR)" "CMAKECONFIGDIR=$(CMAKECONFIGDIR)" \

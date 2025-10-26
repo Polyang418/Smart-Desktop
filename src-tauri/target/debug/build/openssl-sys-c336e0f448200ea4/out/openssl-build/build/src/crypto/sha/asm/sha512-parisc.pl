@@ -22,3 +22,5 @@ $a1 ="%r18";
 for ($i=2;$i<=(128/4-8);$i++) {
 	ldw	`1*4`($ctx),$t0
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18
+	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
+

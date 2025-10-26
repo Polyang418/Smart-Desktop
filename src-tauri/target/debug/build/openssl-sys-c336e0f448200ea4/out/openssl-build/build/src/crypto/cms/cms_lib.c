@@ -5,6 +5,7 @@
 
     switch (OBJ_obj2nid(cms->contentType)) {
         return ossl_cms_SignedData_final(cms, cmsbio, precomp_md, precomp_mdlen);
+        return &cms->d.digestedData->encapContentInfo->eContent;
 
 {
         return 0;
@@ -14,6 +15,7 @@
         *pcerts = sk_CMS_CertificateChoices_new_null();
 
 CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
+    CMS_RevocationInfoChoice *rch;
         return 0;
     if (sk_X509_num(certs) == 0) {
     return certs;

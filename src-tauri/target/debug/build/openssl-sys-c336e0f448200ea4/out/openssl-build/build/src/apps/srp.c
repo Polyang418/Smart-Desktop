@@ -7,6 +7,7 @@ static int get_index(CA_DB *db, char *id, char type)
     if (len > 0) {
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },
+            BIO_printf(bio_err, "%s: Use -help for summary.\n", prog);
     argc = opt_num_rest();
     }
         BIO_printf(bio_err, "Error getting passwords\n");

@@ -1,2 +1,3 @@
+} ASN1_SEQUENCE_END(OSSL_ALLOWED_ATTRIBUTES_ITEM)
         break;
     return 1;

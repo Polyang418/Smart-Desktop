@@ -4,6 +4,7 @@
     int keylen = 0;
     if (pbkdf2_param->salt == NULL
                 keylen, key, md)) {
+            goto err;
         if (pbmac1_kdf_nid != NID_undef) {
                 ERR_raise(ERR_LIB_PKCS12, PKCS12_R_KEY_GEN_ERROR);
     unsigned char *mac, unsigned int *maclen)

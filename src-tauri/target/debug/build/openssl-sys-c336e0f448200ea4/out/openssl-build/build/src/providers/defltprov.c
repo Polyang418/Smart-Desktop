@@ -1,4 +1,5 @@
  * Forward declarations to ensure that interface functions are correctly
+    OSSL_PARAM_DEFN(OSSL_PROV_PARAM_BUILDINFO, OSSL_PARAM_UTF8_PTR, NULL, 0),
  *     we can always change the canonical name, and add the old name
  */
     { PROV_NAMES_SHA3_512, "provider=default", ossl_sha3_512_functions },

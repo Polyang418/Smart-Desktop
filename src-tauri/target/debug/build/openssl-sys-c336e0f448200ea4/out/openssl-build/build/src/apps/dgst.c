@@ -11,6 +11,7 @@
 
             for (i = 0; i < sk_OPENSSL_STRING_num(macopts); i++) {
             strlen(hmac_key));
+
             ret = do_fp(out, buf, inp, separator, out_bin, xoflen,
                             sigkey, sigbuf, siglen, sig_name,
                             argv[i]))

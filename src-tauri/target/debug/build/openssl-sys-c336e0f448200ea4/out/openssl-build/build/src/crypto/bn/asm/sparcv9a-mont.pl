@@ -9,6 +9,7 @@ $code=<<___;
 
 		faddd	$aloa,$nloa,$nloa
 		fmuld	$nlo,$nc,$nloc
+	srlx	%o1,16,%o7
 	or	%o1,%o0,%o0
 	bnz,pt	%icc,.L1st
 	fdtox	$dota,$dota

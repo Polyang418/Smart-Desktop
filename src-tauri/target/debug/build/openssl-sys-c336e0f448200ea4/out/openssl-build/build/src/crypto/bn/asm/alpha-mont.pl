@@ -9,6 +9,7 @@
 	s8addq	$j,$ap,$aj
 	mulq	$aj,$bi,$alo	#U1
 	.set	reorder
+	cmpult	$lo0,$hi0,AT
 	addq	$nhi,v0,$hi1
 	mov	$rp,$bp		# put rp aside
 

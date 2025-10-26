@@ -5,6 +5,7 @@
 	sltu	$at,$lo0,$hi0
 	$LD	$tj,2*$BNSZ($tp)
 	sltu	$at,$lo0,$hi0
+	$PTR_ADD $np,$BNSZ
 	or	$hi0,$at
 	$PTR_ADD $rp,$BNSZ
 $code.=<<___;

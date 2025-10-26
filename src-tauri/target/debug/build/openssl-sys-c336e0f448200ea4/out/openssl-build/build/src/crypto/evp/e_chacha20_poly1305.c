@@ -12,3 +12,4 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
         actx->nonce[1] = actx->key.counter[2]
 
         return -1;
+    chacha20_poly1305_init_key,

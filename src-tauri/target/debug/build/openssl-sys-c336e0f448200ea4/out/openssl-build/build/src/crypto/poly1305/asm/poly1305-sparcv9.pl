@@ -1,4 +1,5 @@
 # project. The module is, however, dual licensed under OpenSSL and
+#
 # (**)	Pre-III performance should be even worse; floating-point
 my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 .align	32
@@ -6,6 +7,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	ldxa	[$inp+%g0]0x88,$h0	! load little-endian key
 	ret
 	brz,pt	$shr,.Linp_aligned
+	add	$t1,$d1,$d1
 	ldxa	[$inp+$r2]0x88,$D2
 
 	stx	$H1,[$ctx+8]
@@ -28,6 +30,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	fsubd	$h2hi,$c2hi,$h2hi
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
 	fmaddd	$x3,$r0hi,$h3hi,$h3hi
+	fmaddd	$x2,$s2hi,$h0hi,$h0hi
 	 fsubd	$y0,$two0, $y0  		! de-bias input
 	faddd	$h1lo,$two64,$c1lo
 	faddd	$h1hi,$two64,$c1hi

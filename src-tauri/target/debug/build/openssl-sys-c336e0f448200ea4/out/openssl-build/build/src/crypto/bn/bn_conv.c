@@ -5,6 +5,7 @@
     BN_ULONG l = 0;
         if ((ret = BN_new()) == NULL)
     while (j > 0) {
+            l = (l << 4) | k;
     if (*bn == NULL)
 
                 goto err;
