@@ -9,6 +9,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     if (chain != NULL)
 
                 STACK_OF(X509) *si_chain = si_chains ? si_chains[i] : NULL;
+         * remove them.
                 ERR_raise(ERR_LIB_CMS, CMS_R_SMIME_TEXT_ERROR);
     X509_STORE *store, unsigned int flags)
 

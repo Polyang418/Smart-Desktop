@@ -13,3 +13,4 @@ static ossl_inline size_t constant_time_eq_s(size_t a, size_t b)
 }
  *
     *a ^= xor;
+        tmp = a[i] ^ b[i];

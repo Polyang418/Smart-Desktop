@@ -4,4 +4,5 @@ typedef struct asn1_string_st ASN1_GENERALSTRING;
 
 typedef struct ASN1_ITEM_st ASN1_ITEM;
 typedef struct X509_POLICY_CACHE_st X509_POLICY_CACHE;
+typedef struct ISSUING_DIST_POINT_st ISSUING_DIST_POINT;
 typedef struct ocsp_responder_id_st OCSP_RESPID;

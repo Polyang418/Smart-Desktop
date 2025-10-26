@@ -1,5 +1,6 @@
     BIO_TYPE_BUFFER,
 
+static int readbuffer_new(BIO *bi)
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }
             if (i > outl)

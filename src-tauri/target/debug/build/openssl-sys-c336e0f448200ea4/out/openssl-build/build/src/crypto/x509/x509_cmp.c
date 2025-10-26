@@ -17,3 +17,4 @@ int X509_check_private_key(const X509 *cert, const EVP_PKEY *pkey)
     curve_nid = OBJ_txt2nid(curve_name);
         if (sign_nid != -1 && sign_nid != NID_ecdsa_with_SHA256)
  * count but it has the same effect by duping the STACK and upping the ref of
+}

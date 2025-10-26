@@ -8,6 +8,7 @@
 	&lea	($ctx,&DWP(16,$ctx));	# control word
 	&test	($inp,0x0f);
 	&mov	("eax",$inp);		# check if prefetch crosses page
+	&lea	($len,&DWP(16,$len));
 	&mov	($len,$chunk);
 	&mov	("ebp",$PADLOCK_PREFETCH{$mode}-1);
 	&mov	("eax","ebp");

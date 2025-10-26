@@ -10,6 +10,7 @@ struct CMS_SignerInfo_st {
 
 struct CMS_OtherRevocationInfoFormat_st {
 
+
 const CMS_CTX *ossl_cms_get0_cmsctx(const CMS_ContentInfo *cms);
 int ossl_cms_pkey_get_ri_type(EVP_PKEY *pk);
 DECLARE_ASN1_ITEM(CMS_Receipt)

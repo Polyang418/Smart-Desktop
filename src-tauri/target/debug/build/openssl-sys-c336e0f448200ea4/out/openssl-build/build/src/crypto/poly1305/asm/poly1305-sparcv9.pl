@@ -12,6 +12,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	ld	[$ctx+4],$h0
 	addccc	$h1,0,$r1
 	addccc	$h3,0,$r3
+	stb	$h3,[$mac+12]
 
 	fsubd	$h3lo,$two96,$h3lo		! r3
 	fsubd	$s3hi,$two64,$s3hi

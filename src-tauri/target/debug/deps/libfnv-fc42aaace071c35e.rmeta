@@ -1,2 +1,3 @@
 get the hasher is the next best option.
 Similarly, `FnvHashSet` is a type alias for the standard library’s `HashSet`
+set.insert(2);

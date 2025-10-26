@@ -1,3 +1,4 @@
+					unshift(@_,pop(@_));
 				  }
 	for($i=0;$i<8;$i++) { &pxor(@mm[$i],&QWP($i*8,"edi")); }    # L^=inp
 	&$func	(@mm[6],&QWP(&row(6),$tbl,"esi",8));

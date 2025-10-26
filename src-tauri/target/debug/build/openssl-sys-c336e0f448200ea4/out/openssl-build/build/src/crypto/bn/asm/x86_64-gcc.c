@@ -1,5 +1,6 @@
  * Q. How much faster does it get?
             : "cc");                  \
+        asm("addq %2,%0; adcq %3,%1"  \
             : "cc");                  \
         asm("mulq %3"                 \
         asm("addq %2,%0; adcq %3,%1"  \

@@ -4,4 +4,5 @@
  * https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf
         return 0;
     /* Valid sizes for both sign and verify */
+#ifndef OPENSSL_NO_DH
     size_t L, N;

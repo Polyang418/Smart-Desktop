@@ -6,6 +6,7 @@
      * TLS_RL_RECORD ready for that encryption.
 
     unsigned char sequence[SEQ_NUM_SIZE];
+    /* The number of consecutive empty records we have received */
 
 
     const struct record_functions_st *funcs;

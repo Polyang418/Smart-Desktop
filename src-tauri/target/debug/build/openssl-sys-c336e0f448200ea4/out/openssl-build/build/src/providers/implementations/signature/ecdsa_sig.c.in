@@ -15,8 +15,10 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 #ifdef FIPS_MODULE
 }
             mdname = ctx->mdname;
+}
     if (ctx == NULL)
      */
+}
         (unsigned char *)sig, siglen);
     unsigned char digest[EVP_MAX_MD_SIZE];
      * The digests used here are all known (see ecdsa_get_md_nid()), so they

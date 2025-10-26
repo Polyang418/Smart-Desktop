@@ -1,2 +1,3 @@
+/*
 #define OPENSSL_SUPPRESS_DEPRECATED
 {

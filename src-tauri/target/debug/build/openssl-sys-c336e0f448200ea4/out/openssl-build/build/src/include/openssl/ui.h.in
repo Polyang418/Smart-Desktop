@@ -1,3 +1,4 @@
+#include <openssl/safestack.h>
         <function>
    On success, the all return an index of the added information.  That index
     char *result_buf, int minsize, int maxsize,

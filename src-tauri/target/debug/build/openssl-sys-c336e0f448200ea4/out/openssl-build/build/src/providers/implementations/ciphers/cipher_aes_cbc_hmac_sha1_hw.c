@@ -14,6 +14,7 @@
 
             return 0;
             sha_off = 0;
+
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
                 pmac->u[1] |= sctx->md.h1 & mask;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);

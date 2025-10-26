@@ -1,6 +1,7 @@
  *
 
 #define HEADER_RAND_H
+
  */
 EVP_RAND_CTX *RAND_get0_public(OSSL_LIB_CTX *ctx);
 

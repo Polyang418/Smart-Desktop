@@ -2,6 +2,7 @@
 {
     if (cfq == NULL || ackm == NULL || txpim == NULL
         if (chunks[i].end >= chunks[i].start)
+        }
          * peer has up-to-date flow control data for the stream. Given that
 
 {

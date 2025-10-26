@@ -4,6 +4,7 @@
     if (sLen != 0) {
 
         sLenMax = hLen;
+    }
         goto err;
     NID_sha1, /* default hashAlgorithm */
 

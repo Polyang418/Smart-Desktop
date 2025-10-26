@@ -1,4 +1,5 @@
 
+#define WINDOWS
 
  * Most notably we ought to check for availability of each specific
 /*
