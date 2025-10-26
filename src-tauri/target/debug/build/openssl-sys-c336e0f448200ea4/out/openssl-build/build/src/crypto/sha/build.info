@@ -1,5 +1,6 @@
   $SHA1DEF_parisc11=SHA1_ASM SHA256_ASM SHA512_ASM
   $SHA1ASM_riscv64=sha_riscv.c sha256-riscv64.S sha256-riscv64-zbb.S sha256-riscv64-zvkb-zvknha_or_zvknhb.S sha512-riscv64-zbb.S sha512-riscv64-zvkb-zvknhb.S
 
+  $KECCAK1600ASM_x86=
 GENERATE[sha512p8-ppc.s]=asm/sha512p8-ppc.pl
 GENERATE[sha256-s390x.S]=asm/sha512-s390x.pl

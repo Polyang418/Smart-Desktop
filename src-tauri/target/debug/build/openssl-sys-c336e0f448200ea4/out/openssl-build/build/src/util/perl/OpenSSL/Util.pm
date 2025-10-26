@@ -3,6 +3,7 @@ $VERSION = "0.1";
 =cut
 sub fixup_cmd_elements {
     my $arg_formatter =
+            $_ = shift;
 
 
                       # produces a string, given $_

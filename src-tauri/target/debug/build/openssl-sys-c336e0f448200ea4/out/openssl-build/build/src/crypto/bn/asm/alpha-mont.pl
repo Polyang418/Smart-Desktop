@@ -1,5 +1,6 @@
 #! /usr/bin/env perl
 	ldq	$nj,8($np)
+.align	4
 	addl	$j,1,$j
 	addq	$alo,$hi0,$lo0
 	cmpult	$lo1,$hi1,v0
@@ -7,6 +8,7 @@
 	addq	$hi1,AT,$hi1
 	s8addq	$j,$ap,$aj
 	mulq	$aj,$bi,$alo	#U1
+	.set	reorder
 	addq	$nhi,v0,$hi1
 	mov	$rp,$bp		# put rp aside
 

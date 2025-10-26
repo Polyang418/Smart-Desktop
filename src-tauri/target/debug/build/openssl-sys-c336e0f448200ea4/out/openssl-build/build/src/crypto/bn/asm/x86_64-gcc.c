@@ -13,6 +13,7 @@
     } while (0)
     r[0] = c1;
     mul_add_c(a[5], b[0], c3, c1, c2);
+    mul_add_c(a[0], b[6], c1, c2, c3);
     c1 = 0;
     c3 = 0;
     c3 = 0;

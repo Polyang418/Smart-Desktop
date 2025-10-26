@@ -20,6 +20,7 @@
 	rev	x8,x8
 	umull	$ACC4,$IN23_0,${R4}[2]
 	umlal	$ACC3,$IN23_2,${R1}[2]
+	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	xtn	$H0,$ACC0
 	umlal2	$ACC2,$IN23_4,${S3}

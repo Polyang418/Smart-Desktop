@@ -9,4 +9,5 @@
         type_label = "Public-Key";
         exponent_label = "Exponent:";
         }
+        OSSL_DISPATCH_END                                             \
 #ifndef OPENSSL_NO_ML_KEM

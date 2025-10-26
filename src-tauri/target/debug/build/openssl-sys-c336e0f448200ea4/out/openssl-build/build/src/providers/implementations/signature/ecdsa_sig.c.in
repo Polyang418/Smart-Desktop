@@ -1,5 +1,6 @@
 static OSSL_FUNC_signature_verify_init_fn ecdsa_verify_init;
 static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
+/*
     OSSL_LIB_CTX *libctx;
 
      * is not valid.
@@ -24,6 +25,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
      * The digests used here are all known (see ecdsa_get_md_nid()), so they
     if (!ossl_prov_is_running())
     return ecdsa_digest_signverify_init(vctx, mdname, ec, params,
+{
     if (!ossl_prov_is_running()
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))
     ecdsa_freectx(dstctx);
@@ -34,6 +36,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 /* clang-format on */
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 
+        return 0;
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
         return 0;
     static const char *keytypes[] = { "EC", NULL };

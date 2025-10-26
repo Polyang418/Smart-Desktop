@@ -1,6 +1,7 @@
     const unsigned char *key, size_t keylen)
     DECLARE_IS_ENDIAN;
 
+
             for (i = 0; i < plen; i++) {
         if (CRYPTO_memcmp(tohash, in, POLY1305_BLOCK_SIZE)) {
         Poly1305_Init(poly, ctx->chacha.buf);

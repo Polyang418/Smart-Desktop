@@ -2,6 +2,7 @@
         }
 
 err:
+{
         return 0;
 }
         || (in == NULL || inlen == 0)

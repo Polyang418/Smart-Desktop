@@ -1,5 +1,6 @@
 typedef struct async_job_st ASYNC_JOB;
 #define ASYNC_PAUSE 2
 
+    ASYNC_callback_fn callback,
     size_t *numaddfds, OSSL_ASYNC_FD *delfd,
     int (*func)(void *), void *args, size_t size);

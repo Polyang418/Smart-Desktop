@@ -8,6 +8,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
 };
     {                                       \
 #define bn_32_set_0(to, n) (to)[n] = (BN_ULONG)0;
+
     union {
 
         acc += bp[3 * 2 - 6];
@@ -22,6 +23,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
     }
             return 0;
         const unsigned int *bp = (const unsigned int *)buf.ui;
+        acc += bp[23 - 12];
         store_lo32(&rp[1], acc);
         acc += bp[12 - 12];
         acc += bp[23 - 12];

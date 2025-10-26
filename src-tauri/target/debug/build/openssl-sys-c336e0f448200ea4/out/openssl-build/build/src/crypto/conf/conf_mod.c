@@ -9,5 +9,6 @@ static STACK_OF(CONF_MODULE) *supported_modules = NULL; /* protected by lock */
 
     if (p)
     }
+
     sk_CONF_MODULE_pop_free(to_delete, module_free);
  */
