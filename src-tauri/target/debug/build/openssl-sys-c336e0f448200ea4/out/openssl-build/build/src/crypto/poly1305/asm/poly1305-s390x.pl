@@ -1,6 +1,7 @@
 # ~6.6/2.3 cpb on z10/z196+, >2x improvement over compiler-generated
 # On side note, z13 enables vector base 2^26 implementation...
 
+# $output is the last argument if it looks like a file (it has an extension)
 # static void poly1305_init(void *ctx, const unsigned char key[16])
 	larl	("%r1",".Lpoly1305_blocks");
 #                             size_t len, u32 padbit)
@@ -19,6 +20,7 @@ ALIGN	(16);
 	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
 	vgmg	($mask26,6,31);
+	verimg	($I1,$I0,$mask26,6);		# >>26
 	 vlm		($T1,$T4,"0x00($inp)");	# load next input block
 
 	vmalef		($ACC3,$I3,$R0,$ACC3);

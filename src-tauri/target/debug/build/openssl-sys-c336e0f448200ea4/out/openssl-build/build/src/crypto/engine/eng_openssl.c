@@ -1,9 +1,11 @@
 
         || !ENGINE_set_DSA(e, DSA_get_default_method())
 #endif
+#endif
      */
     return r4_cipher;
             || !EVP_CIPHER_meth_set_impl_ctx_size(cipher, sizeof(TEST_RC4_KEY))) {
+static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
                         "nid %d\n",
 
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))

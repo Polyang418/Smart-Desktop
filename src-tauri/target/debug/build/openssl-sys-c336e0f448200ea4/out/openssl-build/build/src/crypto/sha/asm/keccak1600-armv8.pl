@@ -14,6 +14,7 @@ $code.=<<___;
 	beq	.Lprocess_block
 	stp	$A[2][2],$A[2][3],[$C[1],#16*6]
 	ldp	x19,x20,[x29,#16]
+.Loop_squeeze:
 	eor3	$C[4],$C[4],   $A[1][4],$A[0][4]
 
 	xar	$D[3],   $A[3][3],$D[3],#64-$rhotates[3][3] // D[3]=A[0][3]

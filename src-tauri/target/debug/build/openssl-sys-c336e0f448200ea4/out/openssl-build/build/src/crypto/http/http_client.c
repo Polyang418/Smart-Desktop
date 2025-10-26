@@ -1,6 +1,7 @@
 
 }
 }
+
      * Add (the rest of) the path and the HTTP version,
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,
@@ -18,4 +19,5 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     char *mbuf = NULL;
         if (proxypass != NULL)
         OPENSSL_clear_free(proxyauth, len);
+        /* RFC 7231 4.3.6: any 2xx status code is valid */
 #undef BUF_SIZE

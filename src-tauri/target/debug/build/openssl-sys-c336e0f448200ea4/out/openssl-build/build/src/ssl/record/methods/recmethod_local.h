@@ -4,6 +4,7 @@
 
      * initialised. This must be 0 on entry and will be filled in even on error.
      * TLS_RL_RECORD ready for that encryption.
+        TLS_RL_RECORD *thiswr);
 
     unsigned char sequence[SEQ_NUM_SIZE];
     /* The number of consecutive empty records we have received */

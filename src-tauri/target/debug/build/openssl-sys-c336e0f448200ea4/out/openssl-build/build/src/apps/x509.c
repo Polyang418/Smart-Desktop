@@ -8,6 +8,7 @@
         case OPT_NOT_BEFORE:
             break;
                 goto opthelp;
+            if (!sk_ASN1_OBJECT_push(trust, objtmp))
             trustout = 1;
             break;
             break;

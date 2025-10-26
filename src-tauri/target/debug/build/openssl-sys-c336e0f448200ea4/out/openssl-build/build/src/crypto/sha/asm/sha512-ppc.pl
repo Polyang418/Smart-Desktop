@@ -12,6 +12,7 @@ Lcross_page:
 	srwi	$s1,$ehi,$Sigma1[0]
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
+___
 	 srwi	$a1,$t2,$sigma1[1]-32
 }
 	.quad	0x4d2c6dfc5ac42aed,0x53380d139d95b3df

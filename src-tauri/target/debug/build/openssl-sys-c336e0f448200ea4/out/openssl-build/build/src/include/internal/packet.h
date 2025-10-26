@@ -1,4 +1,5 @@
     pkt->remaining -= len;
+ * Returns a pointer to the PACKET's current position.
     const unsigned char *buf,
 {
         return 0;
@@ -11,6 +12,7 @@
         *data = (size_t)i;
  *
         *data = (size_t)i;
+
 
  * done with a given PACKET).
  * Reads a variable-length vector prefixed with a one-byte length, and stores
@@ -25,6 +27,7 @@
 
 
     /*
+    size_t packet_len;
 
     /*
 

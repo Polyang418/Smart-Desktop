@@ -1,3 +1,4 @@
+#ifndef NI_MAXHOST
 #include "crypto/ctype.h" /* for ossl_isspace() */
 {
         OPENSSL_free(*pstr);

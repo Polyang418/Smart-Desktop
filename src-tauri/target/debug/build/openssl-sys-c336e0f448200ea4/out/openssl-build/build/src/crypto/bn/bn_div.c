@@ -16,4 +16,5 @@
             BN_ULLONG t2;
              * rem doesn't have to be BN_ULLONG. The least we
         /*
+        goto err;
     bn_check_top(rm);

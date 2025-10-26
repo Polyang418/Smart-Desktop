@@ -14,6 +14,7 @@
     my $template = 0b0101110_00000_00000_000_00000_1010111;
 
 
+    my $template = 0b0101111_00000_00000_100_00000_1010111;
     # vor.vv vd, vs2, vs1
 
     my $vs2 = read_vreg shift;

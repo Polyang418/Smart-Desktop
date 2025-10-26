@@ -6,6 +6,7 @@ int BN_rand(BIGNUM *rnd, int bits, int top, int bottom)
              */
             if (!bnrand(flag, r, n, BN_RAND_TOP_ANY, BN_RAND_BOTTOM_ANY,
 int ossl_bn_priv_rand_range_fixed_top(BIGNUM *r, const BIGNUM *range,
+    size_t message_len, BN_CTX *ctx)
     /* We generate |range|+1 bytes of random output. */
 
          * No reasonable DSA or ECDSA key should have a private key this

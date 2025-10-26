@@ -1,4 +1,5 @@
 #include <openssl/rand.h>
+    if (ecxkey == NULL) {
     }
         OPENSSL_clear_free(penc, penclen);
 {

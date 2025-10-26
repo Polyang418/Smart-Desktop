@@ -6,6 +6,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	dec	$num
 	#pxor	@inp[2],@out[2]
 .cfi_def_cfa_register	%rsp
+	#
 	and	\$-64,%rsp
 	mov	0xf0-0x78($key),$rounds
 	movdqa	32(%rsp),$counters		# load counters
@@ -32,6 +33,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	vmovdqu	($key),$zero			# 0-round key
 	jmp	.Loop_dec8x
 	vaesdec		$rndkey1,@out[4],@out[4]
+	vaesdeclast	$rndkey0,@out[3],@out[3]
 	vpxor		0x30($offload),@out[3],@out[3]
 
 	#mov	24(%rsp),$num

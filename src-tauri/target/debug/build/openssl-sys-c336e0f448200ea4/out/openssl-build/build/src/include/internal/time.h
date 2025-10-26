@@ -3,6 +3,7 @@
 #define OSSL_TIME_NS (OSSL_TIME_US / 1000)
 /* Convert a tick count into a time */
 
+ossl_time_infinite(void)
     OSSL_TIME r;
 static ossl_unused ossl_inline OSSL_TIME
     r.t = safe_muldiv_time(a.t, b, c, &err);

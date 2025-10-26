@@ -1,5 +1,6 @@
  */
 
+    ctx->ks = ks;
             else
         } else
                 ctx->stream.ecb = (ecb128_f)vpsm4_ex_ecb_encrypt;

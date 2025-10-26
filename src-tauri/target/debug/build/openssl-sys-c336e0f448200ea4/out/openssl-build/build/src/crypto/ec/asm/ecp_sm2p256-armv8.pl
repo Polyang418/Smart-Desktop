@@ -9,6 +9,7 @@
 	AARCH64_VALID_CALL_TARGET
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15
+	// U[2] -t3	a8 + a9 + a13 + a14
 	extr $t1,$s2,$t1,#32
 	subs $s1,$s1,$t3
 

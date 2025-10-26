@@ -1,3 +1,4 @@
+.machine	"any"
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 
 	vxor		$Xl,$Xl,$t0
@@ -8,3 +9,4 @@
 	vperm		$t1,$zero,$IN1,$hiperm
 	.long		0
 
+	print $_,"\n";

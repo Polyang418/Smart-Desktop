@@ -14,6 +14,7 @@
         if (BIO_read_filename(in, value) <= 0)
         if (SSL_CTX_is_quic(cctx->ctx))
 typedef struct {
+        }
             return ctrl_switch_option(cctx, runcmd);
         const ssl_conf_cmd_tbl *runcmd;
         OPENSSL_free(cctx->cert_filename[i]);

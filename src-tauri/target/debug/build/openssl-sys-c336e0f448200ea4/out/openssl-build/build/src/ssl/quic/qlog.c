@@ -11,6 +11,7 @@
 static void qlog_event_prologue(QLOG *qlog)
 }
 
+
 }
     lex->term_end = in;
         return 0;

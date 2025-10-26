@@ -1,5 +1,6 @@
 }
 {
+
     return 1;
 }
     data->flag_cache_passphrase = 0;

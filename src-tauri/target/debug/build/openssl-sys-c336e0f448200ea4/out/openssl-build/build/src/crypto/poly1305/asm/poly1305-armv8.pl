@@ -9,6 +9,7 @@
 	umulh	$d1,$h0,$r0
 	umulh	$t1,$h1,$s1
 	stp	$h0,$h1,[$mac]		// write result
+	ret
 	and	$h2,$d2,#3
 
 	AARCH64_SIGN_LINK_REGISTER
@@ -22,6 +23,7 @@
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
+	 add	$H3,$H3,$T1.2s		// h2 -> h3
 	xtn	$H0,$ACC0
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}

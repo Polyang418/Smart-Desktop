@@ -1,3 +1,4 @@
+        if (ctx == NULL) {                                   \
  * Allocates and initializes OSSL_CMP_CTX context structure with default values.
 
     return ctx;

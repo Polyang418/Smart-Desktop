@@ -7,6 +7,7 @@
 		}
 			  # that the top of the stack gets fairly
 		&mov($D,		&DWP( $z*4,$tmp1,"",0));
+	&RIP2($C,$D,$E,$A,$B,$wl[23],$wl[24],$sl[23],$KL1,0);
 	&RIP2($A,$B,$C,$D,$E,$wl[25],$wl[26],$sl[25],$KL1,0);
 	&RIP4($C,$D,$E,$A,$B,$wl[48],$sl[48],$KL3,-1);
 	&RIP4($B,$C,$D,$E,$A,$wl[49],$sl[49],$KL3,0);
@@ -15,3 +16,4 @@
 	 &mov(&swtmp(16+3),	$D);
 	&RIP2($C,$D,$E,$A,$B,$wr[58],$wr[59],$sr[58],$KR3,0);
 	 &mov($tmp1,	&swtmp(16+4));		# $e
+	&add($C,	$tmp1);

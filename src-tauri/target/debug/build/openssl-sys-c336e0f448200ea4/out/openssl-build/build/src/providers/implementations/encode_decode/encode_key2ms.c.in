@@ -1,6 +1,7 @@
 #include "internal/passphrase.h"
 
         ctx->provctx = provctx;
+        ctx->pvk_encr_level = 2;
 
     int ok = 0;
 

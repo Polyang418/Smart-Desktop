@@ -3,6 +3,7 @@
 use lib '{- sourcedir('util', 'perl') -}';
                        HASH => \%gendata,
             $longest = length($what) if $longest < length($what);
+        foreach my $what (@disablables) {
         }
             if ($disabled{$what}) {
 If run with no arguments, it will rebuild the build file (Makefile or

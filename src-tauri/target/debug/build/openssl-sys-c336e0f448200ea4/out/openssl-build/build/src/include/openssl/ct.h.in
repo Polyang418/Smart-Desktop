@@ -12,4 +12,5 @@ void SCT_print(const SCT *sct, BIO *out, int indent, const CTLOG_STORE *logs);
 /*
  * TLS-format SCT. It is the responsibility of the caller to free it.
  * If |out| points to an allocated string, the TLS-format SCT will be written
+ * Should be deleted by the caller using CTLOG_free when no longer needed.
  */

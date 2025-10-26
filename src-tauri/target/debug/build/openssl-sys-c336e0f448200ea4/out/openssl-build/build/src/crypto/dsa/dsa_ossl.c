@@ -17,3 +17,4 @@
     }
         goto err;
     return 1;
+        return NULL;

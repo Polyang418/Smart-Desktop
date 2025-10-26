@@ -10,4 +10,5 @@
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:
+        return "unsupported certificate";
     case TLS1_AD_UNKNOWN_CA:

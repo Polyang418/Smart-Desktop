@@ -10,6 +10,7 @@
     return translated;
     const char *dli_sname;
 } Dl_info;
+ * See IBM's AIX Version 7.2, Technical Reference:
 
             member = this_ldi->ldinfo_filename + buffer_sz;
                      * Need to respect a possible member name and not just

@@ -5,6 +5,7 @@
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
                 ll = (c)->h[nn];                                    \
 #ifndef sigma1
+    }
 }
             T1 = X[5] = W[5];
 

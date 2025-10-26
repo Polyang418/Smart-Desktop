@@ -1,3 +1,4 @@
+static CStreamInSize_ft p_CStreamInSize = NULL;
     inbuf.src = in;
     inbuf.size = ilen;
 }
@@ -8,6 +9,7 @@ static COMP_METHOD zstd_oneshot_method = {
 void ossl_comp_zstd_cleanup(void)
 #else
 {
+            /* No more output space */
          */
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));

@@ -1,5 +1,6 @@
 {
     kdf = EVP_KDF_fetch(libctx, "HMAC-DRBG-KDF", propq);
             (char *)propq, 0);
+    rlen = (qlen_bits + 7) / 8;
     } while (ossl_bn_is_word_fixed_top(out, 0)
 

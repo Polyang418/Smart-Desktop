@@ -10,6 +10,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
     if (ctx != NULL)
     PROV_AES_HMAC_SHA512_ETM_CTX *ctx = (PROV_AES_HMAC_SHA512_ETM_CTX *)vctx;
     if (ctx != NULL) {
+{
 
 #define IMPLEMENT_CIPHER(nm, sub, kbits, blkbits, ivbits, flags)                    \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))nm##_##sub##_dupctx },           \
