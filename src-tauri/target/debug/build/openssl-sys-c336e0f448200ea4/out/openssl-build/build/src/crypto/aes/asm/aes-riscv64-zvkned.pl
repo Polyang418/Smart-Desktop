@@ -1,4 +1,5 @@
 #
+    my $code=<<___;
     @{[vle32_v $V9, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
@@ -33,6 +34,7 @@ $code .= <<___;
     @{[vaeskf2_vi $V24, $V23, 14]}
 
 .globl rv64i_zvkned_encrypt
+    beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}

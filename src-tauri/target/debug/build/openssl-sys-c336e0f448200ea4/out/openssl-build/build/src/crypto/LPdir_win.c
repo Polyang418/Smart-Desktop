@@ -1,3 +1,4 @@
+ *    documentation and/or other materials provided with the distribution.
 #define CP_DEFAULT CP_ACP
     WIN32_FIND_DATA ctx;
 #ifdef CP_UTF8

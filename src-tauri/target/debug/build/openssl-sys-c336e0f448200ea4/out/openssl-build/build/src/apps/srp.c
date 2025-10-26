@@ -2,6 +2,7 @@
  * this file except in compliance with the License.  You can obtain a copy
 static int get_index(CA_DB *db, char *id, char type)
 
+    char password[1025];
     char *verifier = NULL;
     if (len > 0) {
             == NULL) {

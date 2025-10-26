@@ -1,5 +1,6 @@
 
 #endif
+RSA *PEM_read_bio_RSAPrivateKey(BIO *bp, RSA **rsa, pem_password_cb *cb,
 
 {
         *dsa = dtmp;

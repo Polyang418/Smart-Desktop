@@ -1,6 +1,7 @@
 static void expected_print(BIO *channel,
      */
 
+                && (cache->explicit_skip < explicit_policy))
         uint32_t ex_flags = X509_get_extension_flags(x);
             level->flags |= X509_V_FLAG_INHIBIT_ANY;
  *

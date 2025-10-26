@@ -11,6 +11,7 @@
 } Dl_info;
 
             member = this_ldi->ldinfo_filename + buffer_sz;
+                     * Need to respect a possible member name and not just
 static int dlfcn_pathbyaddr(void *addr, char *path, int sz)
 
         memcpy(path, dli.dli_fname, len);

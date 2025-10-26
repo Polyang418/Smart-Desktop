@@ -1,3 +1,4 @@
+    print $fh "{-\n ", $name, '(', dump_data(\%opts), ');', " \n-}"
 # collectdepends, expanddepends and reducedepends work together to make
     my @newlist = ();
         if $debug_resolvedepends;

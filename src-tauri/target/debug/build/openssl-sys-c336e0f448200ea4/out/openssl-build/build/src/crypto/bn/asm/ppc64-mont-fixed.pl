@@ -6,6 +6,7 @@
 	my ($self, $l) = @_;
 	}
 	$self->add_code(<<___);
+	ld		$apj,`($n-1)*$SIZE_T`($ap)
 ___
 	subfe		$c1,$bpj,$tp[$j]
 	$self->add_code(<<___);

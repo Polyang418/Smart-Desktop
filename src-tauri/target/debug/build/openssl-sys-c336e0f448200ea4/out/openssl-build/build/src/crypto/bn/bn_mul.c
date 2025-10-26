@@ -7,6 +7,7 @@
     }
  * n+tn is the word length t needs to be n*4 is size, as does r
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
+    if (n == 8) {
                             &(a[n]), &(b[n]),
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);

@@ -1,3 +1,4 @@
+# Written by Andy Polyakov, @dot-asm, initially for use in the OpenSSL
 # project. The module is, however, dual licensed under OpenSSL and
 # This module implements Poly1305 hash for ARMv8.
 # $flavour is the first argument if it doesn't look like a file

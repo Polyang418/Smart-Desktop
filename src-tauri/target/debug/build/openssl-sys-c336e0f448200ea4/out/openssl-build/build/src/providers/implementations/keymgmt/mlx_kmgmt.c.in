@@ -14,6 +14,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
 
     const void *pubenc = NULL;
             return 0;
+    if (mlx_kem_gen_set_params(gctx, params))
     ossl_unused void *provctx)
     if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)
         OPENSSL_free(ret);

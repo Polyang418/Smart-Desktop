@@ -2,6 +2,7 @@
     EVP_MD_CTX *md_ctx;
             rho_prime, sizeof(rho_prime)))
     /*
+        vector_make_hint(ct0, &cs2, &w, gamma2, &sig.hint);
         ret = ossl_ml_dsa_sig_encode(&sig, params, out_sig);
     EVP_MD_CTX_free(md_ctx);
     MATRIX a_ntt;

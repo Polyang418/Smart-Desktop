@@ -3,6 +3,7 @@
     const OSSL_PARAM *p;
                  * |import_data.keydata| is as much an indicator.
         break;
+        propq);
     EVP_PKEY *pk = NULL;
             if (pk == NULL)
                 /*

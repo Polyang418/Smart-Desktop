@@ -1,4 +1,5 @@
         goto err;
+    if ((ret->qual = OPENSSL_malloc_array(num, sizeof(*(ret->qual)))) == NULL)
         buf->data[offset] = '\0';
         }
     }

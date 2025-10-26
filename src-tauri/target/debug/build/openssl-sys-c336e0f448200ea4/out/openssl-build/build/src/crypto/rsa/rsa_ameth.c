@@ -3,6 +3,7 @@
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
     int rv = 0;
         } else {
+        indent += 2;
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
     if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)

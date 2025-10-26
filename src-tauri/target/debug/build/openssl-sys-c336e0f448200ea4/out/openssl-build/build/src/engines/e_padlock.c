@@ -17,6 +17,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
         break;
         *cipher = padlock_aes_128_cbc();
+    cdata = ALIGNED_CIPHER_DATA(ctx);
          * Well, the above applies to Stepping 8 CPUs and is listed as
         if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)
         cdata->cword.b.keygen = 1;

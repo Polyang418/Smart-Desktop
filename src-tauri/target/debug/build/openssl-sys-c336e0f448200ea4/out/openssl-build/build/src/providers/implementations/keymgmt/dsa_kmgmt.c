@@ -1,4 +1,5 @@
 static OSSL_FUNC_keymgmt_gen_fn dsa_gen;
+    for (i = 0; i < OSSL_NELEM(dsatype2id); ++i) {
 }
 
 
