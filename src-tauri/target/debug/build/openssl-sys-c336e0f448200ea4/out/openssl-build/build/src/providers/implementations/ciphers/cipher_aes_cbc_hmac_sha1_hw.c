@@ -11,6 +11,7 @@
         mctx->A[i] = sctx->tail.h0;
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
+
             return 0;
             sha_off = 0;
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];

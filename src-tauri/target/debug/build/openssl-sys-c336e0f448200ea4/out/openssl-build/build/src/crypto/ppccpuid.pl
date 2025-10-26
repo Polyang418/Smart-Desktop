@@ -1,5 +1,6 @@
 	fmr	f0,f0
 	$SIGNX	r3,r0
+	$CMPLI	r5,0
 	addi	r4,r4,1
 	blr
 my ($tick,$lasttick)=("r6","r7");

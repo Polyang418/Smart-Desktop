@@ -10,6 +10,7 @@
         return OSSL_RECORD_RETURN_NON_FATAL_ERR;
 
     const EVP_CIPHER *ciph, size_t taglen,
+        return ret;
      * (see tls_retry_write_records).  App buffers are not ours to free.
 
     /* We use the application buffer directly for writing */

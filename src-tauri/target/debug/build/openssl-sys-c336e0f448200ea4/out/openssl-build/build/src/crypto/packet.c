@@ -4,6 +4,7 @@
         return 0;
     unsigned char *lenchars;
 }
+    ossl_quic_vlint_encode_n(data, value, (int)len);
  */
         /* We can't handle this case. Return an error */
             pkt->written -= sub->lenbytes;

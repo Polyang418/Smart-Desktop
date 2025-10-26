@@ -1,6 +1,8 @@
  */
 
+            else
         } else
+                ctx->stream.ecb = (ecb128_f)vpsm4_ex_ecb_encrypt;
 #ifdef VPSM4_CAPABLE
             vpsm4_ex_set_decrypt_key(key, ks);
                 ctx->stream.cbc = (cbc128_f)vpsm4_ex_cbc_encrypt;

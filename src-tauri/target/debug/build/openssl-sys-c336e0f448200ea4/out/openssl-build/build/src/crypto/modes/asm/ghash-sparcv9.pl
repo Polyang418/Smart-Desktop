@@ -12,3 +12,4 @@
 
 	brnz,pt	$len,.Loop
 	stx	$C3,[$Xip+0]
+

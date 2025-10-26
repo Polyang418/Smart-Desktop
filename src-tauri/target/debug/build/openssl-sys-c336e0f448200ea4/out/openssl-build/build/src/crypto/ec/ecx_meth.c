@@ -12,6 +12,7 @@
     const ECX_KEY *key = pkey->pkey.ecx;
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
+     * therefore we do not have to maintain a dirty count.
     OSSL_FUNC_keymgmt_import_fn *importer,
         pctx->propquery);
     if (ecx == NULL) {
@@ -22,10 +23,12 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     /* Set algorithms identifiers */
 }
 
+
     ed448_import_from,
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
         return 1;
+    if (ossl_ed25519_sign(sig, tbs, tbslen, edkey->pubkey, edkey->privkey,
         == 0)
 }
             return 1;

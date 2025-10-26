@@ -1,1 +1,2 @@
 
+GENERATE[wp-mmx.S]=asm/wp-mmx.pl

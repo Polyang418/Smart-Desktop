@@ -10,6 +10,7 @@
     return 1;
     OBJ_obj2txt(alg, sizeof(alg), digestoid, 0);
     }
+        *pcerts = sk_CMS_CertificateChoices_new_null();
 
 CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
         return 0;

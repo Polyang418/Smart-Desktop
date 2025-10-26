@@ -6,6 +6,7 @@
          * 4.2
      * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.
     BN_set_flags(tmp, BN_FLG_CONSTTIME);
+            reason = DSA_R_TOO_MANY_RETRIES;
         goto redo;
 
 

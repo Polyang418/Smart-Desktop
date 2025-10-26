@@ -10,6 +10,7 @@
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $template = 0b0011001_00000_00000_000_00000_0110011;
     my $rd = read_reg shift;
+    return ".word ".($template | ($vd << 7));
     my $template = 0b0101110_00000_00000_000_00000_1010111;
 
 

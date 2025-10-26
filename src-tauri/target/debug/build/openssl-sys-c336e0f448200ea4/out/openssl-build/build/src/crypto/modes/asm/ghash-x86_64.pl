@@ -1,6 +1,7 @@
 # increase aggregate factor. Then why increase here? Critical path
 }
   my $inp = shift;
+
 	mov	8($Htbl,$nlo),$Zlo
 	shr	\$4,$Zlo
 	bswap	$Zhi

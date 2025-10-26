@@ -3,3 +3,4 @@
 err:
                 "name=%s option=%s", cnf->name, cnf->value);
             ikeyid = X509V3_EXT_d2i(ext);
+    gen = NULL;

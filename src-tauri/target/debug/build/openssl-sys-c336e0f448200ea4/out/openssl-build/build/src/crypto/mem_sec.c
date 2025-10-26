@@ -5,8 +5,10 @@ static size_t secure_mem_used;
     return 0;
 #ifndef OPENSSL_NO_SECURE_MEMORY
 #ifndef OPENSSL_NO_SECURE_MEMORY
+        return 0;
     size_t map_size;
     /* Allocate space for heap, and two extra pages as guards */
+        long tmppgsize = sysconf(_SC_PAGE_SIZE);
 
     OPENSSL_free(sh.freelist);
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);

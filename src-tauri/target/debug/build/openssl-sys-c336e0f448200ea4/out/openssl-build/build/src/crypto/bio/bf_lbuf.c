@@ -4,6 +4,7 @@ static int linebuffer_read(BIO *h, char *buf, int size);
 };
 {
 
+    ctx->obuf_len = 0;
             i = ctx->obuf_size - ctx->obuf_len;
     /*
     case BIO_CTRL_FLUSH:

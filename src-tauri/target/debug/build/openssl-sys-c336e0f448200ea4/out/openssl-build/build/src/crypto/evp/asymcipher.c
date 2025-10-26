@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+            || ctx->pkey->keymgmt == ctx->keymgmt)) {
         /*
          * If we're on the second iteration, free the results from the first.
          */
@@ -16,6 +17,7 @@
     cipher->description = algodef->algorithm_description;
 
     if (ctxfncnt != 2
+        return;
 const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)
 
         evp_asym_cipher_from_algorithm,

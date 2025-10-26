@@ -1,4 +1,5 @@
     generate_stack_macros("PKCS12_SAFEBAG");
+#define PKCS12_bag_type PKCS12_SAFEBAG_get_nid
     PKCS8_PRIV_KEY_INFO *p8inf,
     OSSL_LIB_CTX *ctx,
 PKCS8_PRIV_KEY_INFO *PKCS8_decrypt(const X509_SIG *p8, const char *pass,

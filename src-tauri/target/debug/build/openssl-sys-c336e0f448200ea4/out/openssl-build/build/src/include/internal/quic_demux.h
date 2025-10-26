@@ -3,6 +3,7 @@
  * to any particular DCID resolution mechanism.
  * unprocessed (i.e., encrypted, unvalidated) data received from the network.
  *
+    return ossl_quic_urxe_data(e) + e->data_len;
  * future (this need not be before the callback returns).
  * immediately.
  * URXE.

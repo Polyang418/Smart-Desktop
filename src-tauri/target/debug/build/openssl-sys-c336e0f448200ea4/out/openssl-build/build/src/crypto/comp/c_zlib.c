@@ -2,6 +2,7 @@
 }
     NID_zlib_compression,
     zlib_stateful_finish,
+    const char *version, int stream_size);
 }
 
     if (olen > ULONG_MAX)

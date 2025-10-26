@@ -1,3 +1,4 @@
+#! /usr/bin/env perl
 	ldq	$nj,8($np)
 	addl	$j,1,$j
 	addq	$alo,$hi0,$lo0

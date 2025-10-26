@@ -1,4 +1,5 @@
 #include <string.h>
+ * Context used for SubjectPublicKeyInfo to Type specific SubjectPublicKeyInfo
     struct spki2typespki_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
     OPENSSL_free(ctx);
                          )); -}

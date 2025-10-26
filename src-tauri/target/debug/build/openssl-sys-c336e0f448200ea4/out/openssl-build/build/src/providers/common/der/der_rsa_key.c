@@ -1,3 +1,4 @@
+ *     { OID id-sha384     PARAMETERS NULL }|
 
 static const unsigned char der_aid_mgf1SHA256Identifier[] = {
 static const unsigned char der_aid_mgf1SHA384Identifier[] = {

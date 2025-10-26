@@ -3,6 +3,7 @@
                           ['OSSL_CIPHER_PARAM_TLS_MAC_SIZE', 'tlsmacsize',  'size_t'],
     return 1;
     }
+        && (ctx->mode == EVP_CIPH_CBC_MODE
 {
             nextblocks -= blksz;
     if (inl != 0

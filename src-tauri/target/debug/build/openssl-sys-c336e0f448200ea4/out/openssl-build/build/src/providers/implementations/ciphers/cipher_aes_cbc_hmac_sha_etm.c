@@ -4,6 +4,8 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
     return 1;
     if (ctx != NULL)
         ossl_cipher_generic_reset_ctx((PROV_CIPHER_CTX *)vctx);
+
+    PROV_AES_HMAC_SHA512_ETM_CTX *ctx;
     if (ctx != NULL)
     PROV_AES_HMAC_SHA512_ETM_CTX *ctx = (PROV_AES_HMAC_SHA512_ETM_CTX *)vctx;
     if (ctx != NULL) {

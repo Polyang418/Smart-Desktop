@@ -1,4 +1,5 @@
     EVP_add_cipher(EVP_des_cbc());
     EVP_add_cipher_alias(SN_id_smime_alg_CMS3DESwrap, "des3-wrap");
     EVP_add_cipher(EVP_seed_ofb());
+#ifndef OPENSSL_NO_SM4
     EVP_add_cipher(EVP_rc2_64_cbc());

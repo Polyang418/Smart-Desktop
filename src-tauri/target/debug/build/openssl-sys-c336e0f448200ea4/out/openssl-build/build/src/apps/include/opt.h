@@ -10,4 +10,5 @@
      * the 'p' value type does not.
      */
 
+int opt_cipher_silent(const char *name, EVP_CIPHER **cipherp);
 

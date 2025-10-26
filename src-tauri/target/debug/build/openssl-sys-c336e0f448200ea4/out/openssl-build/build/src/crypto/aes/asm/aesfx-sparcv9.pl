@@ -24,6 +24,7 @@
 	faesencx	%f2, %f6, %f0
 
 	brz		$len, .Lctr32_unaligned_out_done
+	ldd		[%sp + LOCALS + 8], $in1
 	fmovd		%f0, %f4
 	.byte	0, 0, 16, 48,	0, 16, 48, -16
 	}

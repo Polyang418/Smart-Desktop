@@ -3,3 +3,4 @@
             break;
             goto end;
             output_structure = "SubjectPublicKeyInfo";
+                    (const unsigned char *)passout,

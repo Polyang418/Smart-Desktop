@@ -17,6 +17,7 @@
     $code.=<<___;
 	aes_kexpand2	%f4, %f2, %f4
 .align	32
+.align	32
 _aes128_encrypt_2x:
 _aes128_decrypt_2x:
 	aes_eround23	%f`16+8*$i+6`, %f8, %f2, %f2

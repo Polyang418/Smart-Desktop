@@ -1,3 +1,4 @@
+#include <openssl/crypto.h>
 #include <openssl/proverr.h>
     EVP_CIPHER_CTX *ctx_ecb;
     return 1;
@@ -6,6 +7,7 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
 
     } else {
     if (!EVP_CipherInit_ex(ctr->ctx_ecb, NULL, NULL, ctr->K, NULL, -1)
+    if (!ossl_prov_is_running()
     if (drbg->lock != NULL)
     if (outlen == 0) {
     }

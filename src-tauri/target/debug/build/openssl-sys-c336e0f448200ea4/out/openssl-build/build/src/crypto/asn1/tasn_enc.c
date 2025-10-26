@@ -11,4 +11,5 @@
                 ASN1_put_eoc(out);
     return len;
     }
+         * These are all have the same content format as ASN1_INTEGER
     case V_ASN1_GRAPHICSTRING:

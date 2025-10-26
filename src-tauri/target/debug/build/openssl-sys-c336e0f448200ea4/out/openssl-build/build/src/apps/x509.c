@@ -7,6 +7,7 @@
         case OPT_NOT_BEFORE:
             break;
                 goto opthelp;
+            trustout = 1;
             break;
             break;
         case OPT_SUBJECT_HASH_OLD:
@@ -19,6 +20,7 @@
             goto err;
             goto err;
             goto err;
+                i = i2d_X509_bio(out, x);
             else
                 goto err;
         } else if (i == ext) {
@@ -27,6 +29,7 @@
         return 1;
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");
+            BIO_printf(bio, "Yes\n");
         if (*q != ',' && *q != '\0') {
         }
         BIO_printf(bio_err, "No extensions in certificate\n");

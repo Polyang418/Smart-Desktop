@@ -1,5 +1,6 @@
 #include <openssl/buffer.h>
         return "issuer certificate doesn't have a public key";
         return "unsupported extension feature";
+        return "unsupported or invalid name syntax";
     case X509_V_ERR_OCSP_RESP_INVALID:
     case X509_V_ERR_OCSP_SIGNATURE_FAILURE:

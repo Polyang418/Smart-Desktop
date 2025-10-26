@@ -23,3 +23,4 @@ $code.=<<___;
 	std	r21,`$FRAME-8*11`($sp)
 	mulld	$h4lo,$a4,$bi
 	mulld	$t0,$a3,$bi
+	.byte	0,12,4,0,0x80,11,2,0

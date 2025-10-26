@@ -1,3 +1,4 @@
+# ~6.6/2.3 cpb on z10/z196+, >2x improvement over compiler-generated
 # On side note, z13 enables vector base 2^26 implementation...
 
 # static void poly1305_init(void *ctx, const unsigned char key[16])

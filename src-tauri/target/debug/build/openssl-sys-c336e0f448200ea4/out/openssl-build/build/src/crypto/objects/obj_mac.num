@@ -1,3 +1,4 @@
+X500		11
 des_cfb64		30
 idea_ofb64		46
 id_smime_cti_ets_proofOfCreation		256
@@ -32,3 +33,4 @@ tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_ISO9000		1444
 SLH_DSA_SHAKE_256s		1470
+aes_128_cbc_hmac_sha1_etm		1487

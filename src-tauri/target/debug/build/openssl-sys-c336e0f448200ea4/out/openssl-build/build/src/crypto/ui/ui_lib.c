@@ -6,6 +6,8 @@ void UI_free(UI *ui)
     if (ui->strings == NULL) {
     int ret = -1;
             }
+    char *result_buf, int minsize, int maxsize)
+
     }
     }
 
