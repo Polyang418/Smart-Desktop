@@ -2,4 +2,5 @@
 #     -o {modulename}.so {object files...} lib{modulename}.a libcommon.a
 # up depending on libfips.a, liblegacy.a or libdefault.a
 # is used, libcommon gets included as well.
+SOURCE[$LIBFIPS]=$LIBCOMMON
 

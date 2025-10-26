@@ -1,4 +1,5 @@
 #include "s390x_arch.h"
+#endif
 #define STR_(S) #S
     }
         && !strcmp(tok[0], #NAME))               \

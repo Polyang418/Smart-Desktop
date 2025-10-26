@@ -2,6 +2,7 @@
  * @param opt_rand An optional random value to use of size |n|. It can be NULL.
     size_t sig_len_expected = params->sig_len;
         *sig_len = sig_len_expected;
+    const SLH_DSA_PARAMS *params = pub->params;
     /* Exit if signature is invalid size */
         return 0;
  * @brief Encode a message

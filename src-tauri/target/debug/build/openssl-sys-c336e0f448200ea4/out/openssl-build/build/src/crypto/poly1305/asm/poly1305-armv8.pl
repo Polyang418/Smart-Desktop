@@ -11,6 +11,7 @@
 	stp	$h0,$h1,[$mac]		// write result
 	ret
 	and	$h2,$d2,#3
+	ubfx	x15,$h1,#14,#26
 
 	AARCH64_SIGN_LINK_REGISTER
 	adds	$h1,$h1,x14,lsl#40
@@ -22,6 +23,7 @@
 	rev	x8,x8
 	umull	$ACC4,$IN23_0,${R4}[2]
 	umlal	$ACC3,$IN23_2,${R1}[2]
+	add	$IN01_3,$IN01_3,$H3
 	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	 add	$H3,$H3,$T1.2s		// h2 -> h3

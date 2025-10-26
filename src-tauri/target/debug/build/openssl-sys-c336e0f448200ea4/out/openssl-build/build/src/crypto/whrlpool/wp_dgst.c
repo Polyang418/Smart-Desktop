@@ -2,6 +2,7 @@
  * BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
  *
                 if (bits >= bitrem) {
+#endif
         */
 
                 if (bits > 8) {

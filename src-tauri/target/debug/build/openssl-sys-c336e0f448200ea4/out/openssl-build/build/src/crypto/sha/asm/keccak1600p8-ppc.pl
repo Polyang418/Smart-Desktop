@@ -1,4 +1,6 @@
+# https://www.openssl.org/source/license.html
 if ($flavour =~ /64/) {
+#
 # v12		A[4][4] A[4][4]
 	;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Pi
 	vxor	v3, v3, v29		; A[0..1][3] ^= (~A[0..1][4] & A[0..1][0])

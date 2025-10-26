@@ -1,3 +1,4 @@
+# project. The module is, however, dual licensed under OpenSSL and
 # in bn_gf2m.c. It's kind of low-hanging mechanical port from C for
 # Westmere	53%-121%(PCLMULQDQ)/20%-32%(MMX)
 # Sandy Bridge	72%-127%(PCLMULQDQ)/27%-23%(MMX)

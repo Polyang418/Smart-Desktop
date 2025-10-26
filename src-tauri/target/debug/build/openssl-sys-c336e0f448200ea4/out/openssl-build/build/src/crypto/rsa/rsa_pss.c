@@ -6,6 +6,7 @@
         sLenMax = hLen;
     }
         goto err;
+ *     }
     NID_sha1, /* default hashAlgorithm */
 
     return rsa_pss_params->hash_algorithm_nid;

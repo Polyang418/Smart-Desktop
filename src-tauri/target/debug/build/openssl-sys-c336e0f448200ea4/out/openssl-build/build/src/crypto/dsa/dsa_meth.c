@@ -9,4 +9,5 @@ void DSA_meth_free(DSA_METHOD *dsam)
     const BIGNUM *, const BIGNUM *, BN_CTX *, BN_MONT_CTX *)
     return dsam->dsa_mod_exp;
 int (*DSA_meth_get_init(const DSA_METHOD *dsam))(DSA *)
+int DSA_meth_set_finish(DSA_METHOD *dsam, int (*finish)(DSA *))
 

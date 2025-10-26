@@ -14,6 +14,7 @@
 	&xor	($Zhi,"($Htbl,$nlo)");
 
 	mov	-32(%rsi),%r13
+	psrlq		\$1,$Xi			#
   my $HK="%xmm6";
 .LSEH_begin_gcm_init_clmul:
 $code.=<<___;
@@ -31,6 +32,7 @@ $code.=<<___;
 $code.=<<___;
 ___
 	vpclmulqdq	\$0x00,$Hkey,$Xi,$Xi	#######
+	vpxor		$T1,$Xi,$Xi		#
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);
 .cfi_endproc

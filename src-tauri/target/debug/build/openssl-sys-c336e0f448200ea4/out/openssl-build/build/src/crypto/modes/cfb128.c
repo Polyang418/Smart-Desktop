@@ -4,4 +4,5 @@
                         *(size_t_aX *)(out + n) = *(size_t_aX *)(ivec + n)
                 }
                 while (n && len) {
+    block128_f block)
         cfbr_encrypt_block(c, d, 1, key, ivec, enc, block);

@@ -4,5 +4,6 @@
     if (SPARC_DES_CAPABLE) {
             return 1;
         }
+    /* Decrypt final block which will be IV */
         OPENSSL_cleanse(out, inl - 16);
     return (int)(inl + 16);

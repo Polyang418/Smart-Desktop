@@ -6,3 +6,4 @@
     if (file == NULL) {
     } else {
         goto end;
+    long len)

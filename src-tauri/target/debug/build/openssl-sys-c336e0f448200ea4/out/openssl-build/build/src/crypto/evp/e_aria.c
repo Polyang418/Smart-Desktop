@@ -1,5 +1,6 @@
     0, aria_init_key, NULL,
         NULL,                                                                         \
+        return &aria_##keylen##_##mode;                                               \
 {
         gctx->tls_aad_len = -1;
         return 1;

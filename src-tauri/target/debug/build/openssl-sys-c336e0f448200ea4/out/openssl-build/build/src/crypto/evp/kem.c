@@ -11,4 +11,5 @@ err:
     kem->description = algodef->algorithm_description;
         case OSSL_FUNC_KEM_GET_CTX_PARAMS:
     return kem->description;
+    evp_generic_do_all(libctx, OSSL_OP_KEM, (void (*)(void *, void *))fn, arg,
 }

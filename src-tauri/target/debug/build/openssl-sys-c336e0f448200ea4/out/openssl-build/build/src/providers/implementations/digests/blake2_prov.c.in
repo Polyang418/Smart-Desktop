@@ -3,3 +3,4 @@
 
 /* clang-format on */
     {                                                                                                             \
+            return 1;                                                                                             \

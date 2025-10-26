@@ -8,6 +8,8 @@
             if (soft)
         if (ok <= 0)
     }
+        ERR_raise_data(ERR_LIB_CRYPTO, CRYPTO_R_PROVIDER_SECTION_ERROR,
             "directive %s set to unrecognized value",
         const char *confname = skip_dot(ecmd->name);
         CONF_imodule_get_value(md));
+{

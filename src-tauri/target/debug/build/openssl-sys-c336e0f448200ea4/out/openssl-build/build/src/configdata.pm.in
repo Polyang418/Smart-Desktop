@@ -7,6 +7,7 @@ use lib '{- sourcedir('util', 'perl') -}';
         foreach my $what (@disablables) {
         }
             if ($disabled{$what}) {
+        if ($verbose) {
 If run with no arguments, it will rebuild the build file (Makefile or
 
 Print the config attributes for this config target.

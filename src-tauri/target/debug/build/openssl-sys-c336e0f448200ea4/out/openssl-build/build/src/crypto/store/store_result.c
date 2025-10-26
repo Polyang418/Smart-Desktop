@@ -6,6 +6,7 @@
         propq);
     EVP_PKEY *pk = NULL;
             if (pk == NULL)
+            OSSL_PASSPHRASE_CALLBACK *cb = ossl_pw_passphrase_callback_dec;
                 /*
                     store_info_new = OSSL_STORE_INFO_new_PUBKEY;
 }

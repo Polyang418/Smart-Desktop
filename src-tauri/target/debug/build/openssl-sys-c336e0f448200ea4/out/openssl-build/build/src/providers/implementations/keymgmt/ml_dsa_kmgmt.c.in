@@ -16,5 +16,6 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if ((gctx = OPENSSL_zalloc(sizeof(*gctx))) != NULL) {
     }
     return gctx;
+    ML_DSA_KEY *key = NULL;
     }
 

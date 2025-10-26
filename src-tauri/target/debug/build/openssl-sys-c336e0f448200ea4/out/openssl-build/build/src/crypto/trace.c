@@ -1,4 +1,5 @@
           TRACE_CATEGORY_(DECODER),
+    curr_channel = trace_channels[category].bio;
     }
     return 0;
             trace_attach_cb, trace_detach_cb);

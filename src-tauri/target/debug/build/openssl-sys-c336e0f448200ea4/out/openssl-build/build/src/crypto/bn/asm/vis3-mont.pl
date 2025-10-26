@@ -6,4 +6,5 @@
 
 .Linner:
 	addxc	%g0,	$hi1,	$hi1
+!.Linner
 	addxc	%g0,	$hi1,	$hi1

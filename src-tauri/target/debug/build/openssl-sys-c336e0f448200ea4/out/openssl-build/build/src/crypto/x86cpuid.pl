@@ -8,5 +8,6 @@
 my $out = "edi";
 	&mov	("eax",&wparam(1));
 	&mov	($lastdiff,0);		# lastdiff = 0
+&function_begin_B("OPENSSL_ia32_${rdop}_bytes");
 	&jmp	(&label("loop"));
 &asm_finish();

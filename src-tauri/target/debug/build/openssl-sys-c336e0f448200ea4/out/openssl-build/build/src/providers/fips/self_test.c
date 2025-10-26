@@ -4,3 +4,4 @@ static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
     EVP_RAND *testrand = NULL;
 
         || !verify_integrity(bio_module, st->bio_read_ex_cb,
+    if (type != NULL) {
