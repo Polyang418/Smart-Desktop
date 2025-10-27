@@ -2,6 +2,7 @@
  * Copyright (c) 2004 Kungliga Tekniska Högskolan
     ASN1_ITEM_ref(PROXY_CERT_INFO_EXTENSION),
 };
+    ASN1_OCTET_STRING **policy)
                 (*policy)->data = NULL;
                     BIO_free_all(b);
                 OPENSSL_free((*policy)->data);

@@ -6,6 +6,7 @@ if ($output =~ /512/) {
 	$func="sha256_block_ppc";
 	add	$h,$h,$t0
 	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
+	xor	$t0,$t0,$t1		; sigma1(X[(i+14)&0x0f])
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
 	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
 Lcross_page:

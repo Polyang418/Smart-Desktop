@@ -4,6 +4,7 @@ $len="%rcx";
 	jne	.Lnoluck
 	mov	\$1,$len
 	mov	%r8,%rbx
+	cmova	$len,$chunk		# ctr32 artefact
 	mov	-4($ctx),%eax		# pull 32-bit counter
 	add	$chunk,$out
 	cmove	$out,%rax

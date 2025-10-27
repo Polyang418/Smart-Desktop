@@ -7,4 +7,5 @@
 {
 
      * RTT: The current estimated RTT.
+        rxfc->cwm = new_cwm;
 {

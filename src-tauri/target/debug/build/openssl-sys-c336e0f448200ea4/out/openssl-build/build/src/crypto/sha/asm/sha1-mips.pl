@@ -7,3 +7,4 @@ $code.=<<___;
 ___
 .globl	sha1_block_data_order
 $code.=<<___;
+	$REG_L	$s8,($FRAMESIZE-6)*$SZREG($sp)

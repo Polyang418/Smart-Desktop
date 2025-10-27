@@ -3,5 +3,6 @@
     if (gmtime_r(timer, result) == NULL)
 #endif
 }
+    if (offset_hms >= SECS_PER_DAY) {
         return 0;
 }

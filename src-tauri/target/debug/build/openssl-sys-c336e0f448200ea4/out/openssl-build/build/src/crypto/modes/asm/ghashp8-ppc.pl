@@ -13,4 +13,5 @@
 	vperm		$t1,$zero,$IN1,$hiperm
 	.long		0
 
+foreach (split("\n",$code)) {
 	print $_,"\n";

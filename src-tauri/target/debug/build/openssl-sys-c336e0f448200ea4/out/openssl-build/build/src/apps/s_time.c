@@ -1,4 +1,5 @@
 #include <stdlib.h>
+
     { "bugs", OPT_BUGS, '-', "Turn on SSL bug compatibility" },
 #ifndef OPENSSL_NO_SSL3
     { "no-CAstore", OPT_NOCASTORE, '-',
@@ -6,6 +7,7 @@
 
 {
             break;
+            buf_size = strlen(www_path) + fmt_http_get_cmd_size;
             min_version = TLS1_VERSION;
     if (cipher == NULL)
 

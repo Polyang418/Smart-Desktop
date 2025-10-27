@@ -5,6 +5,7 @@
     /* NB: ctx == NULL performs syntax checking only */
         return 0;
 
+        rv = SSL_CTX_set_ciphersuites(cctx->ctx, value);
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
     }

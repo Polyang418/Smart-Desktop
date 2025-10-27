@@ -8,6 +8,7 @@ int ossl_bn_rsa_fips186_4_gen_prob_primes(BIGNUM *p, BIGNUM *Xpout,
     p2i = (p2 != NULL) ? p2 : BN_CTX_get(ctx);
     if (p1i == NULL || p2i == NULL || Xp1i == NULL || Xp2i == NULL)
         BN_clear(Xp2i);
+ * Primes". Used by FIPS 186-4 B.3.6 Section (4.3) for p and Section (5.3) for q.
  *     Y, X, r1, r2, e are not NULL.
     if (!(BN_lshift1(r1x2, r1)
             /* Calculate 2r1r2 */

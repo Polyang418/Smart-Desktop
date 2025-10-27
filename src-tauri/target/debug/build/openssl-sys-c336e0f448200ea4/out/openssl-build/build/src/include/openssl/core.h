@@ -5,3 +5,4 @@ typedef struct ossl_core_bio_st OSSL_CORE_BIO;
 /* Currently supported OSSL_PARAM data types */
 #pragma names restore
  *
+    const OSSL_PARAM params[], void *arg);

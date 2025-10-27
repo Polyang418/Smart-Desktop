@@ -1,3 +1,4 @@
 $UPLINKDEF=
 IF[{- !$disabled{uplink} -}]
+DEFINE[../libcrypto]=$CPUIDDEF
 GENERATE[buildinf.h]=../util/mkbuildinf.pl "$(CC) $(LIB_CFLAGS) $(CPPFLAGS_Q)" "$(PLATFORM)"

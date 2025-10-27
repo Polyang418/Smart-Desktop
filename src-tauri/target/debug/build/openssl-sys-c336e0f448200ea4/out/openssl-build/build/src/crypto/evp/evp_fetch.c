@@ -3,6 +3,7 @@
 {
         l = (q == NULL ? strlen(names) : (size_t)(q - names));
     /*
+}
 #endif /* FIPS_MODULE */
     }
                     "Algorithm %s cannot be found", name);

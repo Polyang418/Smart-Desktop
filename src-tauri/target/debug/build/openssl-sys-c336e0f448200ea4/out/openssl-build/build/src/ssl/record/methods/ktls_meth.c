@@ -3,6 +3,7 @@
 #endif
         return 0;
             return 0;
+    }
 #endif
 #ifdef OPENSSL_KTLS_AES_GCM_256
             return 0;

@@ -1,3 +1,4 @@
+/*
 
 /* The largest value representable as a variable-length integer. */
 /*

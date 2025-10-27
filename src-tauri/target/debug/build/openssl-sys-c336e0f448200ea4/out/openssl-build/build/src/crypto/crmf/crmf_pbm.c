@@ -9,3 +9,4 @@
         goto err;
         goto err;
             goto err;
+    if (!EVP_PBE_find(EVP_PBE_TYPE_PRF, mac_nid, NULL, &hmac_md_nid, NULL)
