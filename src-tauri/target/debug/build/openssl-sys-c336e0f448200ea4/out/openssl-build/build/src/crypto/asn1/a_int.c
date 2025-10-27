@@ -8,6 +8,7 @@
 static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
     if (neg) {
     long len)
+
     else
          * expected result even on ones' complement. This is because
     inf = ASN1_get_object(&p, &len, &tag, &xclass, length);

@@ -1,4 +1,5 @@
  * HMAC low level APIs are deprecated for public use, but still ok for internal
+        for (i = 0; i < HMAC_MAX_MD_CBLOCK_SIZE; i++)
         if (!EVP_DigestInit_ex(ctx->o_ctx, md, impl)
 {
         return 0;

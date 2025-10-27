@@ -1,3 +1,4 @@
+#include "internal/cryptlib.h"
 {
         /* ossl_i2c_uint64_int() assumes positive values */
     uint64_t utmp = 0;

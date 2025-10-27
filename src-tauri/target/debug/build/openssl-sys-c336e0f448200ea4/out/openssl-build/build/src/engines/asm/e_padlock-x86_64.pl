@@ -8,6 +8,7 @@ $len="%rcx";
 	add	$chunk,$out
 	cmove	$out,%rax
 .align	16
+	cmp	%rbp,%rsp
 .L${mode}_aligned_skip:
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:

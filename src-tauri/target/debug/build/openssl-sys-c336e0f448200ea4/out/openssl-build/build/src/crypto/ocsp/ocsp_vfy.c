@@ -6,6 +6,7 @@
     /* Easy if lookup by name */
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;
 
+    OCSP_CERTID *tmpid, *cid;
         (void)ERR_set_mark();
         }
         return 1;

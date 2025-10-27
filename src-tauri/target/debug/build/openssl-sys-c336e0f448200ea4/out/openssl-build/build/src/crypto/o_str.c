@@ -6,6 +6,7 @@
     }
 
     if (str_n < len) {
+        --q;
     return 1;
     char *err;
         return 0;

@@ -2,6 +2,7 @@
         EVP_KEYMGMT_free(keymgmt);
             break;
             break;
+            break;
                 keymgmt->dup = OSSL_FUNC_keymgmt_dup(fns);
             }
             break;

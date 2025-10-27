@@ -9,6 +9,7 @@
             (char *)salt, saltlen);
         salt, saltlen, ikm, ikmlen, NULL, 0);
         NULL, 0, prk, prklen, info, infolen);
+        || !WPACKET_get_total_written(&pkt, &labeled_ikmlen)
     return ret;
 
  * @param synp is the synonyms labels array

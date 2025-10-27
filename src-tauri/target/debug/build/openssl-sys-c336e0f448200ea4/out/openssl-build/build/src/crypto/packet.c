@@ -8,6 +8,7 @@
  */
         /* We can't handle this case. Return an error */
             pkt->written -= sub->lenbytes;
+        sub->lenbytes = 0;
 #endif
             return 0;
         if (packlen > 0x7f) {

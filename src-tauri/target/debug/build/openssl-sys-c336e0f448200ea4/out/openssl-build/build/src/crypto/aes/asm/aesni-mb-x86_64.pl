@@ -33,6 +33,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
 	jmp	.Loop_dec8x
+	vaesdec		$rndkey1,@out[5],@out[5]
 	vaesdec		$rndkey1,@out[4],@out[4]
 	vaesdeclast	$rndkey0,@out[3],@out[3]
 	vpxor		0x30($offload),@out[3],@out[3]

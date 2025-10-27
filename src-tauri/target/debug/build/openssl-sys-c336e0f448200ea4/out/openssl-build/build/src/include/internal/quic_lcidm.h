@@ -5,4 +5,5 @@
 /*
  *
  */
+int ossl_quic_lcidm_debug_remove(QUIC_LCIDM *lcidm,
  */

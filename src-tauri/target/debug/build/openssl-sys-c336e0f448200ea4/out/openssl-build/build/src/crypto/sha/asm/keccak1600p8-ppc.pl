@@ -22,4 +22,5 @@ ___
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
 	.quad	0x0000000080000001,0
+	.quad	0x800000000000008b,0
 	.quad	0x000000000000800a,0

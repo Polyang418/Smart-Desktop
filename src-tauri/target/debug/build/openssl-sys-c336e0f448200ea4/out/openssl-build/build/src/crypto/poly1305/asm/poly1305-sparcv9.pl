@@ -22,6 +22,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	std	$s1hi,[$ctx+8*13]
 	std	$s1lo,[$ctx+8*12]
 	add	$step,$inp,$inp			! conditional advance
+	st	$in2,[%sp+LOCALS+8*2+4]
 	movrz	$len,0,$step
 	sllx	$in2,$shl,$in1
 	or	$in3,$in1,$in2

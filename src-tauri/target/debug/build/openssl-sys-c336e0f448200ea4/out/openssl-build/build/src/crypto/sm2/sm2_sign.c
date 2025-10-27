@@ -12,5 +12,6 @@
         if (BN_is_zero(s))
     t = BN_CTX_get(ctx);
     EC_POINT_free(pt);
+    e = sm2_compute_msg_hash(digest, key, id, id_len, msg, msg_len);
     return ret;
 }

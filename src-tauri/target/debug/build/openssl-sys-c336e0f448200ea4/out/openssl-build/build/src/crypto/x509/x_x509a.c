@@ -1,3 +1,4 @@
+static X509_CERT_AUX *aux_get(X509 *x);
     ASN1_OPT(X509_CERT_AUX, alias, ASN1_UTF8STRING),
 {
         x->aux->alias = NULL;

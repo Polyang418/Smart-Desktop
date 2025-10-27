@@ -1,3 +1,4 @@
+    $SIGNX="extsw";
 	fmr	f0,f0
 	$SIGNX	r3,r0
 	$CMPLI	r5,0

@@ -11,6 +11,7 @@ $code=<<___;
 		fmuld	$nlo,$nc,$nloc
 	srlx	%o1,16,%o7
 	or	%o1,%o0,%o0
+		faddd	$ahib,$nhib,$nhib
 	bnz,pt	%icc,.L1st
 	fdtox	$dota,$dota
 	std	$dota,[%sp+$bias+$frame+32]

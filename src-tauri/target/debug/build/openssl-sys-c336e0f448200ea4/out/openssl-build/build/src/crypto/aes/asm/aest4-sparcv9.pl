@@ -30,5 +30,6 @@ _aes128_decrypt_2x:
 	retl
 .type	_aes192_decrypt_1x,#function
 	mov		-2, %o0
+	nop
 
 

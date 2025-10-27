@@ -8,6 +8,7 @@
 
     }
     if (strlen(out_buf) > 6 + 8) /* assert "$apr1$..salt.." */
+
     md2 = EVP_MD_CTX_new();
         || !EVP_DigestUpdate(md2, passwd, passwd_len)
         goto err;

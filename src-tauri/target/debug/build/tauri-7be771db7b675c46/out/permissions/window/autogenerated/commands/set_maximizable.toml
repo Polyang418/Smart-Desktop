@@ -1,2 +1,3 @@
 commands.allow = ["set_maximizable"]
 identifier = "deny-set-maximizable"
+commands.deny = ["set_maximizable"]

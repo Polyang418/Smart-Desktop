@@ -1,6 +1,7 @@
 # Written by Andy Polyakov, @dot-asm, initially for use in the OpenSSL
 # project. The module is, however, dual licensed under OpenSSL and
 # This module implements Poly1305 hash for ARMv8.
+# Cortex-A57	2.70/+7%	1.14
 # $flavour is the first argument if it doesn't look like a file
 	b.eq	.Lno_key
 	and	$r0,$r0,$s1		// &=0ffffffc0fffffff

@@ -5,4 +5,5 @@
         else
             dat->stream.ecb = (ecb128_f)HWSM4_ecb_encrypt;
     }
+
 {
