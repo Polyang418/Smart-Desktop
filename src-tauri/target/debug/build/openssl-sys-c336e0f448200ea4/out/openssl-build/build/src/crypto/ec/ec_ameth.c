@@ -13,4 +13,6 @@ static int eckey_priv_encode(PKCS8_PRIV_KEY_INFO *p8, const EVP_PKEY *pkey)
 
         goto err;
     }
+
          * soon as possible, so that any processing of this BIGNUM might opt for
+    ec_cmp_parameters,

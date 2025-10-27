@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+         * OK, we return a functional reference which is also a structural
 {
             CRYPTO_THREAD_unlock(global_engine_lock);
     REF_ASSERT_ISNT(e->funct_ref < 0);

@@ -13,8 +13,10 @@ id_cmc_popLinkWitness		345
 id_aca_role		358
 X500algorithms		378
 set_brand		518
+setct_AuthResBaggage		527
 setct_PIDualSignedTBE		568
 setct_AuthRevReqTBE		577
+setct_CapRevReqTBEX		584
 setext_genCrypt		601
 setAttr_TokICCsig		634
 aes_256_cfb8		655
@@ -41,4 +43,5 @@ tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_ISO9000		1444
 SLH_DSA_SHAKE_256s		1470
+SLH_DSA_SHAKE_192s_WITH_SHAKE256		1483
 aes_128_cbc_hmac_sha1_etm		1487

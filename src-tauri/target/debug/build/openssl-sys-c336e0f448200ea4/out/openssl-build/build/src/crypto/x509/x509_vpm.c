@@ -1,3 +1,4 @@
+#include "crypto/x509.h"
 
         OPENSSL_free(copy);
     if (src == NULL)

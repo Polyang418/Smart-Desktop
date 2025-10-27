@@ -1,3 +1,4 @@
+$output and open STDOUT,">$output";
 	$SIZE_T		=4;
 	.SUBSPA	\$CODE\$,QUAD=0,ALIGN=8,ACCESS=0x2C,CODE_ONLY
 	.ENTRY

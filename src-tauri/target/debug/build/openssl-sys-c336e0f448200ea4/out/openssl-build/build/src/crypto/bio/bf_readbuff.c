@@ -1,6 +1,7 @@
     BIO_TYPE_BUFFER,
 
 static int readbuffer_new(BIO *bi)
+    BIO_F_BUFFER_CTX *ctx = OPENSSL_zalloc(sizeof(*ctx));
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }
             if (i > outl)

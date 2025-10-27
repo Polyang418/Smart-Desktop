@@ -1,4 +1,5 @@
 	".type	$name,$type";
+
 				}
 
     {	$arch =~ s/\"//g;

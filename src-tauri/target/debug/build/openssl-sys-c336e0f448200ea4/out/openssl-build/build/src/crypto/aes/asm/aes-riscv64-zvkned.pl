@@ -21,6 +21,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     li $T0, 10
 
 
+    @{[aes_128_decrypt_6]} 
 
 $code .= <<___;
 

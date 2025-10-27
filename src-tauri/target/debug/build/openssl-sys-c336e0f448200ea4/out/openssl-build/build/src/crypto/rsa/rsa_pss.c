@@ -7,6 +7,7 @@
         sLenMax = hLen;
     }
         goto err;
+    if (sLen && !EVP_DigestUpdate(ctx, salt, sLen))
  *     }
     NID_sha1, /* default hashAlgorithm */
 

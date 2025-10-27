@@ -4,6 +4,7 @@
      * We can only send a contiguous range of logical bytes in a single
                 &src, &src_len))
     hdr->len = total_len;
+    size_t num_iov = OSSL_NELEM(iov);
     if (!qss->have_final_size || final_size != qss->ring_buf.head_offset)
     return 1;
 {

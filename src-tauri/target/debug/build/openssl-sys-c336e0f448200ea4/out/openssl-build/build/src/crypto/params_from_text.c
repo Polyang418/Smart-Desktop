@@ -5,6 +5,7 @@
 int OSSL_PARAM_print_to_bio(const OSSL_PARAM *p, BIO *bio, int print_values)
 {
         ok = BIO_printf(bio, "%s: ", p->key);
+                if (OSSL_PARAM_get_BN(p, &bn))
                     ok = BN_print(bio, bn);
     const OSSL_PARAM *paramdef = NULL;
         OPENSSL_free(buf);

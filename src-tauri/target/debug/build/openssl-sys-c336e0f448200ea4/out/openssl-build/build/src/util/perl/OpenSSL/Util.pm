@@ -10,3 +10,4 @@ sub fixup_cmd_elements {
     my @items;        # Items to iterate over
              $product = $opts{delimiters} ? '{}' : '';
              $delim_l = ($opts{delimiters} ? '{' : '').$nlindent2;
+     if (ref($product) eq "CODE") {

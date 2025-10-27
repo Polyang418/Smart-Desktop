@@ -30,5 +30,6 @@ static void drbg_ctr_free(void *vdrbg)
         if (ctr->cipher_ctr == NULL || ctr->cipher_ecb == NULL) {
     return ossl_drbg_set_ctx_params(ctx, p);
 /* clang-format off */
+                          ['OSSL_DRBG_PARAM_RESEED_TIME_INTERVAL', 'reseed_time', 'uint64'],
     return ret;
         (void (*)(void))drbg_ctr_uninstantiate_wrapper },

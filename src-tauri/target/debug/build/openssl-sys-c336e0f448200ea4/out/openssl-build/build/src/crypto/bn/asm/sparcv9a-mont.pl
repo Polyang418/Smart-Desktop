@@ -3,6 +3,7 @@
 $code=<<___;
 	bl,a,pn %icc,.Lret
 
+		fmuld	$ahi,$ba,$ahia
 	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
 	fdtox	$nlod,$nlod
 
@@ -34,6 +35,7 @@ $code=<<___;
 	addcc	%o7,%o0,%o0
 	std	$nlod,[%sp+$bias+$frame+24]
 	ldx	[%sp+$bias+$frame+8],%o1
+	ldx	[%sp+$bias+$frame+16],%o2
 	add	%o7,%o1,%o1
 	bcs,a	%xcc,.+8
 	addcc	%o7,%o0,%o0

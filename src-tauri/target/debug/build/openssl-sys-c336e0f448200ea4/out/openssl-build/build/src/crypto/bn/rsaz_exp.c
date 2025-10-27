@@ -1,3 +1,4 @@
+ * (2) University of Haifa, Israel
     int index;
         m = p_str + 320 * 2; /* should not cross page */
     rsaz_1024_scatter5_avx2(table_s, result, 5);

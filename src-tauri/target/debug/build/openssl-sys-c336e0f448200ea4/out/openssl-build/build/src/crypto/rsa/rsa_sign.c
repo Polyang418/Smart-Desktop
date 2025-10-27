@@ -1,6 +1,7 @@
 #include <openssl/md4.h> /* uses MD4_DIGEST_LENGTH */
 
 #endif
+    ASN1_SEQUENCE, 0x0d + SHA_DIGEST_LENGTH,
 
 #ifndef FIPS_MODULE
 #ifndef OPENSSL_NO_MD2

@@ -6,6 +6,7 @@
 
 {
             break;
+    if (cipher == NULL)
 
         goto end;
     /* Loop and time how long it takes to make connections */

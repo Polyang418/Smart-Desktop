@@ -1,6 +1,7 @@
 #if defined(__DragonFly__)
 
  * platforms.
+    long long duration;
 #error "Seeding uses EGD but EGD is turned off or no device given"
 #if defined(OPENSSL_RAND_SEED_DEVRANDOM) && !defined(DEVRANDOM)
     size_t len;

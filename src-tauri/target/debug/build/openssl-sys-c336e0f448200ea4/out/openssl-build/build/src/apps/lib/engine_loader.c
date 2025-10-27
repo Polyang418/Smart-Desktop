@@ -6,3 +6,4 @@
     if (expected == 0
         || expected == OSSL_STORE_INFO_PKEY) {
     }
+{

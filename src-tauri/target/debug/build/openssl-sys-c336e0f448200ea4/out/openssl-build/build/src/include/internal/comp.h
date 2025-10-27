@@ -1,1 +1,2 @@
 
+    COMP_METHOD *method;

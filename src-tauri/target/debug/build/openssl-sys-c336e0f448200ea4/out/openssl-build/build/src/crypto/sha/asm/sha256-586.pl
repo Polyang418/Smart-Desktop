@@ -2,6 +2,7 @@
 
 			# fully unrolled loop was measured to run about
 
+$Eoff=&DWP(20,"esp");
 	&lea	($K256,&DWP(&label("K256")."-".&label("pic_point"),$K256));
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 					}
@@ -18,6 +19,7 @@
 
 
 	&paddd		($Wi,@MSG[0]);
+	&pshufb		(@MSG[2],$TMP);
 	&paddd		(@MSG[0],$TMP);
 
 

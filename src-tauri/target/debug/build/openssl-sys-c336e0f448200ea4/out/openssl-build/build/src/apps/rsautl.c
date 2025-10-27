@@ -8,3 +8,4 @@
                    rsa_in, rsa_inlen)
             && EVP_PKEY_decrypt(ctx, rsa_out, &rsa_outlen, rsa_in, rsa_inlen) > 0;
         ERR_print_errors(bio_err);
+            ERR_print_errors(bio_err);

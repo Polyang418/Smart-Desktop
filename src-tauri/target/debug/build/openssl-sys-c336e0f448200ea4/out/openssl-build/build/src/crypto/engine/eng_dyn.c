@@ -4,6 +4,7 @@
         }
      * for anything.
     initialised = ((ctx->dynamic_dso == NULL) ? 0 : 1);
+        return 1;
     if (ctx->dynamic_dso == NULL)
         unsigned long vcheck_res = 0;
      */

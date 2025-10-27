@@ -6,6 +6,7 @@
 	std		%f2, [$out + 8]
 .type	aes_fx_decrypt,#function
 	mov		-1, $inc
+	std		%f2,[$out + 8]
 	fshiftorx	%f0, %f2, %f10, %f0
    = map("%f$_",grep { !($_ & 1) } (16 .. 62));
 	fxor		$r0lo, %f2, %f2

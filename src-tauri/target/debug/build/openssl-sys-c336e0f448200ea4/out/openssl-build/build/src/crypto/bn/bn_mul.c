@@ -18,6 +18,7 @@
     top = al + bl;
             rr->top = 16;
             if (i >= 0) {
+                if (bn_wexpand(t, k * 2) == NULL)
             rr->top = top;
         goto err;
     }

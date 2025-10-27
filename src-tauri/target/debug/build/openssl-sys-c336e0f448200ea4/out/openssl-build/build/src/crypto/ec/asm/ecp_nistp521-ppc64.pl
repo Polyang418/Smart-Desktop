@@ -8,4 +8,5 @@ sub pop_vrs($$)
 
 		$code.=<<___;
 	li		$zero,0
+
 close STDOUT or die "error closing STDOUT: $!";

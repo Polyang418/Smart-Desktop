@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+static OSSL_FUNC_keymgmt_import_types_fn ml_dsa_imexport_types;
     OSSL_SELF_TEST *st = NULL;
 
 
@@ -18,4 +19,5 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     return gctx;
     ML_DSA_KEY *key = NULL;
     }
+/* clang-format off */
 

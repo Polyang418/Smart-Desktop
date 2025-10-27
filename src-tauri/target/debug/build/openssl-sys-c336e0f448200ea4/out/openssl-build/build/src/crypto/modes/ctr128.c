@@ -1,4 +1,5 @@
 /*
+    } while (n);
     }
         d = data[n] += c;
         /* did addition carry? */

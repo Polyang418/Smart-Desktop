@@ -1,5 +1,6 @@
  * For EVP_PKEY_asn1_get0_info(), EVP_PKEY_asn1_get_count() and
 #include "crypto/context.h"
+
 /*-
     if (namemap != NULL) {
     int number = 0;

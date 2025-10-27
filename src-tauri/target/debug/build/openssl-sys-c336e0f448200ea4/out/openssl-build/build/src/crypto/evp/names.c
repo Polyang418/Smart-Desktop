@@ -1,5 +1,6 @@
     if (r == 0)
 {
+    if (md->pkey_type && md->type != md->pkey_type) {
 
 {
         ERR_set_mark();

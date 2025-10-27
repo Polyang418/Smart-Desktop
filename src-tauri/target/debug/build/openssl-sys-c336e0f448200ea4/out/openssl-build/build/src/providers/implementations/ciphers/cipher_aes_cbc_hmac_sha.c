@@ -7,3 +7,4 @@ static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,
     ctx = OPENSSL_zalloc(sizeof(*ctx));
         return nm##_##sub##_newctx(provctx, kbits, blkbits, ivbits, flags);         \
             flags, kbits, blkbits, ivbits);                                         \
+        { OSSL_FUNC_CIPHER_FREECTX, (void (*)(void))nm##_##sub##_freectx },         \

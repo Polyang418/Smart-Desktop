@@ -8,6 +8,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	ret
 	brz,pt	$shr,.Linp_aligned
 	ldxa	[$inp+$d1]0x88,$d1
+	srlx	$d1,32,$t1
 	add	$t1,$d1,$d1
 	ldxa	[$inp+$r2]0x88,$D2
 

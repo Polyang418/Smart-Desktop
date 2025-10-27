@@ -1,3 +1,4 @@
+ * If an object type is specified, that will be respected; otherwise, this
  * 1.  Decode it into an EVP_PKEY, using OSSL_DECODER.
  */
     const OSSL_PARAM *p;

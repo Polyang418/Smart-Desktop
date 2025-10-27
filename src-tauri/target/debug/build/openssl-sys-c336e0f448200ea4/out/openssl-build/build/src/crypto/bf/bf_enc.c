@@ -5,6 +5,7 @@
     data[0] = r & 0xffffffffU;
     BF_ENC(l, r, s, p[7]);
             tin0 ^= tout0;
+        ivec -= 8;
             l2n(tout1, out);
             n2l(in, tin1);
             tin[1] = tin1;

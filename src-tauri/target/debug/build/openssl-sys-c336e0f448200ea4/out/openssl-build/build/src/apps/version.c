@@ -1,3 +1,4 @@
+/*
     OPT_C
 const OPTIONS version_options[] = {
 {
