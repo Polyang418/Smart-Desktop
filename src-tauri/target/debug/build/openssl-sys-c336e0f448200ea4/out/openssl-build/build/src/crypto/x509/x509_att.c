@@ -1,3 +1,4 @@
+/*
         return -2;
     if (*x == NULL)
     return ossl_x509at_add1_attr(x, attr);

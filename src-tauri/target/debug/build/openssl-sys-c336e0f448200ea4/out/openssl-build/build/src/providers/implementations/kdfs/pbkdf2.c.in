@@ -9,5 +9,6 @@ static int pbkdf2_lower_bound_check_passed(int saltlen, uint64_t iter,
         ERR_raise(ERR_LIB_PROV, PROV_R_MISSING_SALT);
 /* clang-format off */
 {- produce_param_decoder('pbkdf2_set_ctx_params',
+    KDF_PBKDF2 *ctx = vctx;
  *  - Randomly-generated portion of the salt shall be at least 128 bits.
 static int pbkdf2_derive(KDF_PBKDF2 *ctx, const char *pass, size_t passlen,

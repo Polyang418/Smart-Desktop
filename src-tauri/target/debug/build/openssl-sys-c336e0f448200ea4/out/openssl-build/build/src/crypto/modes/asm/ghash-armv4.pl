@@ -1,3 +1,4 @@
+# this file except in compliance with the License.  You can obtain a copy
 # lookup tables involved. On Cortex A8 it was measured to process one
 # https://conradoplg.modp.net/files/2010/12/mocrysen13.pdf
 # $flavour is the first argument if it doesn't look like a file

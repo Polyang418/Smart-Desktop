@@ -7,5 +7,6 @@
  *
 {
         sock_options |= BIO_SOCK_TFO;
+    if (asock == INVALID_SOCKET
     if (accept_sock != NULL)
              */

@@ -11,5 +11,6 @@ static int readbuffer_new(BIO *bi)
 
         return 0;
         if (found_newline || size == 0) {
+     * any 0x00 not at the last read '\n' in a FILE bio).
      * multiple times and need to read the next available block when using
             break;

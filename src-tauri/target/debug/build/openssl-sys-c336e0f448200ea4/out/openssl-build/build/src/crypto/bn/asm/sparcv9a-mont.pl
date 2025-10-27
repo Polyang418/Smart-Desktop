@@ -33,6 +33,7 @@ $code=<<___;
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
 	std	$nlod,[%sp+$bias+$frame+24]
+	ldx	[%sp+$bias+$frame+8],%o1
 	add	%o7,%o1,%o1
 	bcs,a	%xcc,.+8
 	addcc	%o7,%o0,%o0

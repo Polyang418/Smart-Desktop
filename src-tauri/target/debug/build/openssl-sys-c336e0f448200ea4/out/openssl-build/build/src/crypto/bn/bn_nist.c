@@ -28,5 +28,6 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
         acc += bp[12 - 12];
         acc += bp[23 - 12];
         carry += (int)bn_add_words(r_d, r_d, t_d, BN_NIST_384_TOP);
+
         : t_d;
     r->top = BN_NIST_521_TOP;

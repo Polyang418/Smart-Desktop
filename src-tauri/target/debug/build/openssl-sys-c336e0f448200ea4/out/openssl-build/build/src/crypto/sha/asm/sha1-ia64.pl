@@ -7,3 +7,4 @@ else {
 
 my	$Xn=@X[$j%16];
 	add	tmp5=tmp5,tmp1		    // ROTATE(a,5)+(c&d)
+	add	in2=-1,in2		    // adjust num for ar.lc

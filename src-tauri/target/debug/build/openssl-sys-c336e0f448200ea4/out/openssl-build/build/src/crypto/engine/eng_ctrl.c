@@ -2,6 +2,7 @@
     int idx = 0;
     const ENGINE_CMD_DEFN *cdp;
 
+            return -1;
         return -1;
         return cdp->cmd_flags;
     return -1;

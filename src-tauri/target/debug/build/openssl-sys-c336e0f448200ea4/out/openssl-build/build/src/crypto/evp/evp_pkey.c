@@ -7,5 +7,6 @@
      * key to a DER encoded PKCS#8 structure, then convert it to a
         int selection = OSSL_KEYMGMT_SELECT_ALL;
 {
+        return EVP_KEYMGMT_get0_name(key->keymgmt);
 
     return NULL;

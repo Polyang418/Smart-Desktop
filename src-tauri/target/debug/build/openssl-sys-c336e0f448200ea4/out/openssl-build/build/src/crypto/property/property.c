@@ -12,6 +12,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
  * implementations backwards to handle deletions without affecting indexing.
  *
      */
+    return 1;
 
         if (!ossl_property_read_lock(store))
 #endif
@@ -19,3 +20,4 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
  * This procedure isn't ideal, LRU or LFU would be better.  However,
 }
         p->method.free = method_destruct;
+err:

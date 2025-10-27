@@ -1,5 +1,6 @@
 }
     EVP_MD_CTX *md_ctx;
+        return 0;
             rho_prime, sizeof(rho_prime)))
     /*
         vector_make_hint(ct0, &cs2, &w, gamma2, &sig.hint);

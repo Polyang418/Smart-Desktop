@@ -5,8 +5,10 @@
 /*
 #define X(i) XX[i]
 
+    for (;;) {
             X(9) = W[9];
             X(10) = W[10];
+            (void)HOST_c2l(data, l);
         BODY_20_31(27, D, E, T, A, B, C, X(11), X(11), X(13), X(3), X(8));
         BODY_32_39(36, A, B, C, D, E, T, X(4), X(6), X(12), X(1));
         BODY_40_59(53, B, C, D, E, T, A, X(5), X(7), X(13), X(2));

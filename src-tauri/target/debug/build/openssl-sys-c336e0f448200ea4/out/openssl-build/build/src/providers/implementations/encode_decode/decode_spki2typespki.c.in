@@ -6,4 +6,5 @@
     OSSL_CALLBACK *data_cb, void *data_cbarg,
         return 1;
     X509_ALGOR *algor = NULL;
+    if (xpub == NULL) {
     { OSSL_FUNC_DECODER_SET_CTX_PARAMS,

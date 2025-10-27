@@ -13,6 +13,7 @@
 {
         if (BIO_read_filename(in, value) <= 0)
     char *endptr = NULL;
+         * for QUIC.
         if (SSL_CTX_is_quic(cctx->ctx))
 typedef struct {
     SSL_CONF_CMD_SWITCH("no_ssl3", 0),

@@ -1,4 +1,5 @@
 #include <openssl/buffer.h>
+    case X509_V_ERR_UNABLE_TO_DECRYPT_CRL_SIGNATURE:
         return "issuer certificate doesn't have a public key";
         return "no explicit policy";
         return "unsupported extension feature";

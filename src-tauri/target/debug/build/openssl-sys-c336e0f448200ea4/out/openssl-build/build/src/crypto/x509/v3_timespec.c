@@ -1,10 +1,12 @@
     ASN1_EXP_OPT(OSSL_DAY_TIME, second, ASN1_INTEGER, 2),
+} ASN1_CHOICE_END(OSSL_TIME_SPEC_X_DAY_OF)
 ASN1_CHOICE(OSSL_TIME_SPEC_WEEKS) = {
 
 IMPLEMENT_ASN1_FUNCTIONS(OSSL_TIME_SPEC_X_DAY_OF)
     return 1;
         if (ASN1_BIT_STRING_get_bit(bs, i)) {
                 return 0;
+{
             if (j > 0 && !BIO_puts(out, ", "))
                 nd = p->days->choice.dayOf->choice.second;
             }

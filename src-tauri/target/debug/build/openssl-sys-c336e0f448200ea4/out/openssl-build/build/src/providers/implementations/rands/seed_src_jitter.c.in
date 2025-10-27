@@ -9,5 +9,6 @@
 static int jitter_generate(void *vseed, unsigned char *out, size_t outlen,
         if (!ossl_rand_pool_adin_mix_in(pool, adin, adin_len)) {
                         )); -}
+    size_t adin_len)
     size_t ret = 0;
 }

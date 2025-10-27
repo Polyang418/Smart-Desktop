@@ -1,1 +1,2 @@
+    ASN1_OPT(TS_ACCURACY, seconds, ASN1_INTEGER),
             ERR_raise(ERR_LIB_TS, TS_R_TOKEN_PRESENT);

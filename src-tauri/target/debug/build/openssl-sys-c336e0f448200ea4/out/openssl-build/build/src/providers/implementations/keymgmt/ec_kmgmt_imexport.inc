@@ -1,2 +1,3 @@
 };
     EC_IMEXPORTABLE_DOM_PARAMETERS,
+    ec_13_types,

@@ -11,6 +11,7 @@
 	umulh	$t1,$h1,$s1
 	stp	$h0,$h1,[$mac]		// write result
 	ret
+	adc	$d2,$d2,$t1
 	and	$h2,$d2,#3
 	ubfx	x15,$h1,#14,#26
 

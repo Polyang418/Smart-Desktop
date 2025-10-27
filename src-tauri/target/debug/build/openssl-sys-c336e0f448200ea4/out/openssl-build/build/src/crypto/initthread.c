@@ -12,6 +12,7 @@ static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
     ossl_ctx_thread_stop((OSSL_LIB_CTX *)arg);
         return;
             curr = curr->next;
+        OPENSSL_free(tmp);
 
 
     hand->arg = arg;

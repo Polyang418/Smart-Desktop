@@ -10,6 +10,7 @@ LHASH_OF(CONF_VALUE) *CONF_load_bio(LHASH_OF(CONF_VALUE) *conf, BIO *bp,
     return conf->meth->load(conf, file, eline);
 
 int NCONF_get_number_e(const CONF *conf, const char *group, const char *name,
+    if (result == NULL) {
 
 int OPENSSL_INIT_set_config_filename(OPENSSL_INIT_SETTINGS *settings,
 void OPENSSL_INIT_free(OPENSSL_INIT_SETTINGS *settings)

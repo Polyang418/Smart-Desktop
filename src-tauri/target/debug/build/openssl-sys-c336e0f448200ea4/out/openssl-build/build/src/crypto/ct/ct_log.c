@@ -1,5 +1,6 @@
 #include <string.h>
  * A store for multiple CTLOG instances.
+
 /* Converts a log's public key into a SHA256 log ID */
     unsigned char *pkey_der = NULL;
 

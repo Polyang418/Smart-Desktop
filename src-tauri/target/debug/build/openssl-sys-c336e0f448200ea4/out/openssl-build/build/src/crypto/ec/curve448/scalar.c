@@ -1,3 +1,4 @@
+    const curve448_scalar_t p, c448_word_t extra)
         out->limb[i] = (c448_word_t)chain;
         accum[j - 1] = (c448_word_t)chain;
 {

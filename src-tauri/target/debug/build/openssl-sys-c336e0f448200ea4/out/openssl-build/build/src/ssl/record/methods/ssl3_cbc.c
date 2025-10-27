@@ -4,6 +4,7 @@
     /* hmac_pad is the masked HMAC key. */
         md_final_raw = tls1_sha1_final_raw;
             return 0;
+            return 0;
      * plaintext.
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.
              * The final bytes of one of the blocks contains the length.

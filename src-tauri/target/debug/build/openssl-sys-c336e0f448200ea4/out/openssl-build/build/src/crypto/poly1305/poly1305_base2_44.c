@@ -1,4 +1,5 @@
 typedef struct {
+#define POLY1305_BLOCK_SIZE 16
 }
     st->h[2] = 0;
         /* h += m[i], m[i] is broken to 44-bit digits */

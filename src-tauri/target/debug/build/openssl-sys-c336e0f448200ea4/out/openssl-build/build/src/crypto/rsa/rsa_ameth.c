@@ -30,4 +30,5 @@
         if (!ossl_rsa_pss_params_30_set_defaults(&pss_params)
     OSSL_PARAM_BLD_free(tmpl);
         rsa_pub_print,
+        rsa_pkey_check,
     rsa_pub_decode,
