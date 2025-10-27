@@ -1,5 +1,6 @@
 
 #define OSSL_RECORD_ROLE_SERVER 1
+
      * The BIO in |transport| is the BIO for the underlying transport layer.
      * The created OSSL_RECORD_LAYER object is stored in *ret on success (or
      * other than EVP_CIPHER. Also mactype would not be a NID, but a string. For

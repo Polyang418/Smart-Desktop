@@ -49,3 +49,4 @@ $code.=<<___;
 	pop	%rdi
     if ($line=~/(aeskeygenassist)\s+\$([x0-9a-f]+),\s*%xmm([0-9]+),\s*%xmm([0-9]+)/) {
 	my %opcodelet = (
+close STDOUT or die "error closing STDOUT: $!";

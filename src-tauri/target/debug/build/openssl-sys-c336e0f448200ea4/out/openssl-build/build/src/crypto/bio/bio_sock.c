@@ -7,6 +7,7 @@
 
 #ifdef OPENSSL_SYS_WINDOWS
     BIO_ADDRINFO_free(res);
+            strcat(*ip_port, ":");
             strcat(*ip_port, port);
 #endif
 #elif defined(F_GETFL) && defined(F_SETFL) && (defined(O_NONBLOCK) || defined(FNDELAY))

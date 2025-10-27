@@ -1,3 +1,4 @@
+		&mov($r,&wparam(0));
 		&pmuludq("mm6","mm0");		# mm6 = w*a[2]
 		&movd("mm5",&DWP(20,$r,"",0));	# mm5 = r[5]
 		&paddq("mm1","mm4");		# mm1 = carry4 + r[5] + w*a[5]

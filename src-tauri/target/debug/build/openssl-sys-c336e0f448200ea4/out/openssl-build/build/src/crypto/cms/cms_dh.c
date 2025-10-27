@@ -10,3 +10,4 @@
 }
 {
     /* Package wrap algorithm in an AlgorithmIdentifier */
+    X509_ALGOR_free(wrap_alg);

@@ -2,6 +2,7 @@
 
     KDF_HMAC_DRBG *ctx;
 
+        OPENSSL_free(ctx);
             || !ossl_prov_memdup(src->nonce, src->noncelen,
     if (p.ent != NULL) {
                 return 0;

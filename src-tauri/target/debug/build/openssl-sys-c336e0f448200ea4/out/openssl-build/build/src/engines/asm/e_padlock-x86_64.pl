@@ -10,6 +10,7 @@ $len="%rcx";
 .align	16
 	cmp	%rbp,%rsp
 .L${mode}_aligned_skip:
+___
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:
 $code =~ s/\`([^\`]*)\`/eval($1)/gem;

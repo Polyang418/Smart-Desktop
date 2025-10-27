@@ -28,6 +28,7 @@
     int selection = 0;
         if (!ossl_rsa_pss_get_param_unverified(rsa->pss, &md, &mgf1md,
         if (!ossl_rsa_pss_params_30_set_defaults(&pss_params)
+    if ((params = OSSL_PARAM_BLD_to_param(tmpl)) == NULL)
     OSSL_PARAM_BLD_free(tmpl);
         rsa_pub_print,
         rsa_pkey_check,
