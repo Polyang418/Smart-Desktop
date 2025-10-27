@@ -2,6 +2,7 @@
 
 			# fully unrolled loop was measured to run about
 
+	&lea	($K256,&DWP(&label("K256")."-".&label("pic_point"),$K256));
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 					}
 

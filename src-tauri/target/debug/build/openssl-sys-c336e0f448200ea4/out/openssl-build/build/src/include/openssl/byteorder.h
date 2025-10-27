@@ -4,6 +4,7 @@
 #define OSSL_BE16TOH(x) be16toh(x)
 #if defined(__OpenBSD__)
 static ossl_inline ossl_unused unsigned char *
+    return out;
 static ossl_inline ossl_unused const unsigned char *
     uint16_t b1 = *in++;
 

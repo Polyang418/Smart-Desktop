@@ -11,5 +11,6 @@
 ;; was rather to learn to master nested SPLOOPs...
 	MV	ARG1,ARG2
 	ADDU	A25,B0,B1:B0
+	ADDU	A31,B9:B8,B9:B8
 ||	ADDU	A24,A9:A8,A9:A8
 	STW	A0,*ARG0[5]

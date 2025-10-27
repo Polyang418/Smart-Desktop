@@ -8,6 +8,7 @@ struct CMS_SignerInfo_st {
     size_t passlen;
     const CMS_CTX *cms_ctx;
 
+    CMS_EncapsulatedContentInfo *encapContentInfo;
 struct CMS_OtherRevocationInfoFormat_st {
 
 

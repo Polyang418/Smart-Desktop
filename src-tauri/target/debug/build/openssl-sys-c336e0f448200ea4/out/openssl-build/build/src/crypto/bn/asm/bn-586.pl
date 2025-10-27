@@ -8,6 +8,8 @@
 		&sub($c,1);
 	}
 	&add($r,32);
+	$a="edx";
+		&mov($a,&wparam(1));
 
 
 	&mov("ecx",&wparam(2));	#

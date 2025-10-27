@@ -6,6 +6,7 @@
         if ((ok = read_string_inner(ui, uis,
 
         goto error;
+#if defined(TTY_get) && !defined(OPENSSL_SYS_VMS)
 #endif
             if (errno == EINVAL)
 #ifdef EIO

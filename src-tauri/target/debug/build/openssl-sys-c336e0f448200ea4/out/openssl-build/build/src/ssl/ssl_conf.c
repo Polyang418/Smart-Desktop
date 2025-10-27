@@ -12,8 +12,10 @@
     if (cctx->canames == NULL)
 {
         if (BIO_read_filename(in, value) <= 0)
+    char *endptr = NULL;
         if (SSL_CTX_is_quic(cctx->ctx))
 typedef struct {
+    SSL_CONF_CMD_SWITCH("no_ssl3", 0),
         SSL_CONF_TYPE_FILE),
         }
             return ctrl_switch_option(cctx, runcmd);

@@ -5,3 +5,4 @@ static int des_ede3_wrap(PROV_CIPHER_CTX *ctx, unsigned char *out,
     const unsigned char *in, size_t inl)
 
     }
+    }                                                                            \

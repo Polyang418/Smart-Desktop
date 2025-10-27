@@ -2,3 +2,4 @@
 #include <stdlib.h>
 #ifndef EVMSERR
     if (!$VMS_STATUS_SUCCESS(status)) {
+     */

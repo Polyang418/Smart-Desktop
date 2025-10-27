@@ -1,4 +1,5 @@
 #define OSSL_QUIC_FRAME_TYPE_PATH_RESPONSE 0x1B
+#define QUIC_TPARAM_MAX_UDP_PAYLOAD_SIZE 0x03
 #define QUIC_TPARAM_INITIAL_SCID 0x0F
  * ==================================
 

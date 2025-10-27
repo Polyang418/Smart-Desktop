@@ -2,7 +2,9 @@
             goto error;
 
     selection = EVP_PKEY_KEYPAIR | EVP_PKEY_KEY_PARAMETERS;
+    OSSL_DECODER_CTX_free(dctx);
      * key to a DER encoded PKCS#8 structure, then convert it to a
         int selection = OSSL_KEYMGMT_SELECT_ALL;
+{
 
     return NULL;

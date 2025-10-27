@@ -11,6 +11,7 @@
 	fxor		$r0lo, %f2, %f2
 
 	nop
+	st		%f1, [$ivp + 4]
 	sub		$len, 1, $len
 
 	ldd		[%sp + LOCALS + 0], $in0

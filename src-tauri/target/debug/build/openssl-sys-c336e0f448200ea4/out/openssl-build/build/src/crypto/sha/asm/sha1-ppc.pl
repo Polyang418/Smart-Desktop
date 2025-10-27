@@ -3,4 +3,5 @@ if ($flavour =~ /64/) {
 $t0 ="r15";
 	xor	@X[$j%16],@X[$j%16],@X[($j+2)%16]
 	add	$f,$f,@X[$i%16]
+	$POP	r28,`$FRAME-$SIZE_T*4`($sp)
 ___

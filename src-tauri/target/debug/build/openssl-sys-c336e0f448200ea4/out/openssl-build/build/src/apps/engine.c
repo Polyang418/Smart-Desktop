@@ -5,5 +5,6 @@
     BIO *out;
         case OPT_VV:
     for (i = 0; i < sk_OPENSSL_CSTRING_num(engines); i++) {
+                fn_c = ENGINE_get_ciphers(e);
 
                 store_ctx.cap_buf = &cap_buf;

@@ -1,6 +1,7 @@
 #include <openssl/obj_mac.h>
     else
     p = s->s3.tmp.key_block;
+
             s->mac_flags |= SSL_MAC_FLAG_WRITE_MAC_TLSTREE;
     return 0;
     if (ivlen < 0) {
@@ -10,4 +11,5 @@
             /* SSLfatal() already called */
      * concatenation of values does not create a prohibited label.
         return TLS1_AD_NO_APPLICATION_PROTOCOL;
+    case TLS13_AD_MISSING_EXTENSION:
     }

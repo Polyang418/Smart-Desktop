@@ -15,6 +15,7 @@
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     top = al + bl;
             rr->top = 16;
+            if (i >= 0) {
             rr->top = top;
         goto err;
     }

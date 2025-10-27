@@ -49,5 +49,6 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
     } param;
     memcpy(sig + 57, param.ed448.sig + 64, 57);
     if (siglen != ED25519_SIGSIZE)
+        } ed448;
     s390x_pkey_ecx_derive25519,
         && OPENSSL_s390xcap_P.kdsa[0]

@@ -9,6 +9,7 @@ use lib '{- sourcedir('util', 'perl') -}';
             if ($disabled{$what}) {
         if ($verbose) {
 If run with no arguments, it will rebuild the build file (Makefile or
+    %unified_info       All information that was computed from the build.info
 
 Print the config attributes for this config target.
 =item B<--make-variables> | B<-m>

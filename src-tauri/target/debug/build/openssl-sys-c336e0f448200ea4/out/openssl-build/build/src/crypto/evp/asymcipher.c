@@ -8,6 +8,7 @@
     }
             ERR_raise_data(ERR_LIB_EVP, EVP_R_PROVIDER_ASYM_CIPHER_NOT_SUPPORTED,
                 "%s encrypt_init:%s", cipher->type_name, desc);
+    if (ret <= 0)
     default:
     }
             "%s encrypt:%s", cipher->type_name, desc);

@@ -4,6 +4,7 @@ if ($flavour =~ /64/) {
 # v12		A[4][4] A[4][4]
 	;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Pi
 	vxor	v3, v3, v29		; A[0..1][3] ^= (~A[0..1][4] & A[0..1][0])
+
 	li	r10,32
 	lvx_u	v15,r10,r12
 	stvx_4w	v9,r11,r3
@@ -11,6 +12,7 @@ if ($flavour =~ /64/) {
 ___
 	lvx_4w	v0,0,$A_jagged		; load A[5][5]
 	li	r11,16
+	addi	r10,r10,32
 	lvdx_u	v26,0,$inp
 	lvdx_u	v26,0,$inp
 .Lprocess_block:

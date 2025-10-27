@@ -3,5 +3,6 @@
 #endif
             break;
             break;
+    ctx = EVP_PKEY_CTX_new_from_pkey(app_get0_libctx(), pkey, app_get0_propq());
     }
     BIO_free(in);

@@ -10,4 +10,6 @@ my $vsel	= sub { vsr2vr("vsel",		4, @_); };
     my ($f, $vrt, $vra, $vrb) = @_;
 my $vsld	= sub { vcrypto_op(@_, 1476); };
     my ($f, $vrt, $ra) = @_;
+my $lvwzx_u	= sub { vsxmem_op(@_, 12); };	# lxsiwzx
+	    my $xlated = ($GLOBALS{$label} or $label);
 	elsif ($mnemonic)           { $line = $c.$mnemonic.$f."\t".$line; }

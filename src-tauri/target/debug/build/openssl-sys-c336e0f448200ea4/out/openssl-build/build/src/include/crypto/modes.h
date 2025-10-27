@@ -3,5 +3,6 @@
 typedef long i64;
                         asm ("rev %0,%0; rev %1,%1"     \
 #endif
+
 #else
 typedef union siv_block_u {

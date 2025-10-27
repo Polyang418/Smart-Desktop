@@ -1,5 +1,6 @@
     if (!ossl_assert(si != NULL && si->status != NULL))
         return NULL;
+
         return NULL;
                 }
     if (ctx == NULL) {

@@ -1,6 +1,8 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
                 "%s", *t);
 
     int64_t v = 0;
+    return !err;
 }
     OSSL_PROPERTY_DEFINITION *res, int create)
         r = parse_hex(&s, res);

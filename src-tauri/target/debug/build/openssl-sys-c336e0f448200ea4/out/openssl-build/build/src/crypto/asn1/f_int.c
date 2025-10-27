@@ -6,3 +6,4 @@
                 bufp += 2;
             }
         else
+    return 0;

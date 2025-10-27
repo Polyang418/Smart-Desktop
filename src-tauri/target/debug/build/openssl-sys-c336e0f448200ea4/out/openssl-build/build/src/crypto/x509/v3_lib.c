@@ -8,5 +8,6 @@ static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     }
         }
         if (ext_op == X509V3_ADD_DEFAULT) {
+    ext = X509V3_EXT_i2d(nid, crit, value);
     /* If extension exists replace it.. */
     if (ret != *x)

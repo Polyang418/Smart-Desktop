@@ -3,6 +3,7 @@
 #endif
 #endif
      */
+#define TEST_RC4_KEY_SIZE 16
     return r4_cipher;
             || !EVP_CIPHER_meth_set_impl_ctx_size(cipher, sizeof(TEST_RC4_KEY))) {
 static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,

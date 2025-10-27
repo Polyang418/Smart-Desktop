@@ -11,3 +11,4 @@
 }
     if (eof < -1 || eof > 2)
 
+    a = conv_ascii2bin(*(f++), table);

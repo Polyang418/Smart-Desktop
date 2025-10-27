@@ -17,6 +17,7 @@
 	psrlq		\$1,$Xi			#
   my $HK="%xmm6";
 .LSEH_begin_gcm_init_clmul:
+	movdqu		($Xip),$Hkey
 $code.=<<___;
 	movdqu		$T2,0x20($Htbl)		# save Karatsuba "salt"
 .L_gmult_clmul:

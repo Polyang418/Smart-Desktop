@@ -1,4 +1,5 @@
     if (!dh_ffc_params_fromdata(dh, params))
+    BN_free(pub_key);
             || !dh_bn_dup_check(&dupkey->pub_key, dh->pub_key)))
         && ((selection & OSSL_KEYMGMT_SELECT_DOMAIN_PARAMETERS) == 0
         goto decerr;

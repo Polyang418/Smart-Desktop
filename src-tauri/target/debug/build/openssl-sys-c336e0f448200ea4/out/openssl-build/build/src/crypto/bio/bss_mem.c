@@ -5,6 +5,7 @@
     BUF_MEM *b;
     BIO_BUF_MEM *bb;
 
+/*
         }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;

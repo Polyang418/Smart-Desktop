@@ -5,6 +5,7 @@
     if (bld == NULL || key == NULL) {
 }
 
+                "Negative big numbers are unsupported for OSSL_PARAM_UNSIGNED_INTEGER");
 
 {
     if (bsize == 0)

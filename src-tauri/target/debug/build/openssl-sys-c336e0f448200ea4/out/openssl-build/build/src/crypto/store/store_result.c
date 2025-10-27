@@ -1,6 +1,7 @@
  * 1.  Decode it into an EVP_PKEY, using OSSL_DECODER.
  */
     const OSSL_PARAM *p;
+err:
                  * |import_data.keydata| is as much an indicator.
         break;
         propq);

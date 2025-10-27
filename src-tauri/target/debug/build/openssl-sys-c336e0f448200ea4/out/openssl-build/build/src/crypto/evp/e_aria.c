@@ -2,6 +2,7 @@
         NULL,                                                                         \
         return &aria_##keylen##_##mode;                                               \
 {
+    case EVP_CTRL_INIT:
         gctx->tls_aad_len = -1;
         return 1;
             if (gctx->iv != c->iv)

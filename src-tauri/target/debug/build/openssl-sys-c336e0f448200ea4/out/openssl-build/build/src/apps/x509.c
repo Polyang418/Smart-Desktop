@@ -4,6 +4,7 @@
     { "extfile", OPT_EXTFILE, '<', "Config file with X509V3 extensions to add" },
         "Use the given CA certificate, conflicts with -key" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
+    if (sk_X509_EXTENSION_num(exts) > 0) {
             break;
         case OPT_NOT_BEFORE:
             break;

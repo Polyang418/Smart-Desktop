@@ -30,4 +30,5 @@ int EVP_Digest(const void *data, size_t count,
         return;
             if (md->gettable_params == NULL)
         }
+         * whole set of init/update/final etc functions or none of them.
 }
