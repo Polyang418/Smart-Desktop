@@ -5,3 +5,4 @@
 
 
 
+int ossl_quic_tls_is_cert_request(QUIC_TLS *qtls);

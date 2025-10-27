@@ -1,5 +1,6 @@
 } PROV_JITTER;
         /* Do not use _safe API as per typical security policies */
+    s->state = EVP_RAND_STATE_ERROR;
     if (s == NULL)
     OPENSSL_free(vseed);
     int prediction_resistance,

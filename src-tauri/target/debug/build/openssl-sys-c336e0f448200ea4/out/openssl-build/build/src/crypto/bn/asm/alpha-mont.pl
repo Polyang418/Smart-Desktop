@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+	stq	fp,32(sp)
 	ldq	$nj,8($np)
 .align	4
 	addl	$j,1,$j

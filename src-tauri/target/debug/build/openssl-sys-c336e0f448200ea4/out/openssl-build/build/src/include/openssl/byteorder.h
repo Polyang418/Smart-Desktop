@@ -5,6 +5,7 @@
 #if defined(__OpenBSD__)
 static ossl_inline ossl_unused unsigned char *
     return out;
+    *out++ = (val >> 56) & 0xff;
 static ossl_inline ossl_unused const unsigned char *
     uint16_t b1 = *in++;
 

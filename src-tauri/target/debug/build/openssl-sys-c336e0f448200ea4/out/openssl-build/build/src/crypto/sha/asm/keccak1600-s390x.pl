@@ -16,4 +16,5 @@ KeccakF1600:
 	bras	%r14,__KeccakF1600
 .type	SHA3_squeeze,\@function
 
+.Loop_tail_squeeze:
 	.quad	0x8000000000008089

@@ -1,4 +1,6 @@
 #include "internal/constant_time.h"
+    const unsigned char *from, int flen,
+ * Perform the padding as per NIST 800-56B 7.2.2.3
  *      from (K) is the key material.
  * Step numbers are included here but not in the constant time inverse below
     if (RAND_bytes_ex(libctx, seed, mdlen, 0) <= 0)

@@ -3,6 +3,7 @@ struct CMS_SignerInfo_st {
     int type;
     /* Set to 1 if we have no cert and need extra safety measures for MMA */
         CMS_KeyTransRecipientInfo *ktri;
+struct CMS_KeyAgreeRecipientInfo_st {
     ASN1_GENERALIZEDTIME *date;
     CMS_OtherKeyAttribute *other;
     size_t passlen;

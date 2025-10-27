@@ -7,6 +7,7 @@
 
 	// Sub polynomial
 	csel $s2,$s2,$t2,cs
+	adcs $s3,$s3,$s7
 	AARCH64_VALID_CALL_TARGET
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15

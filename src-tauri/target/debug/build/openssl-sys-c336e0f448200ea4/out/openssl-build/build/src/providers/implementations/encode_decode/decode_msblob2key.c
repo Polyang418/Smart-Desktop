@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include "prov/endecoder_local.h"
 msblob2key_newctx(void *provctx, const struct keytype_desc_st *desc)
+            goto next;
     }
 next:
         params[1] = OSSL_PARAM_construct_utf8_string(OSSL_OBJECT_PARAM_DATA_TYPE,

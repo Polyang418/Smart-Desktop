@@ -7,6 +7,7 @@
         return NULL;
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
  */
+        break;
             return NULL;
     }
                 ossl_cmp_hdr_has_implicitConfirm(hdr)
@@ -29,6 +30,7 @@
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {
+        int fail_info = 1 << OSSL_CMP_PKIFAILUREINFO_badRequest;
         ossl_cmp_log1(DEBUG, ctx,
     switch (rsp_type) {
 

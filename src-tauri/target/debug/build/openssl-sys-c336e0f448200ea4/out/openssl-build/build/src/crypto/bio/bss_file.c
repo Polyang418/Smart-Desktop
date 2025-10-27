@@ -4,6 +4,7 @@
         if (errno == ENOENT
         return 0;
         break;
+            UP_fsetmod(b->ptr, (char)((num & BIO_FP_TEXT) ? 't' : 'b'));
             if (num & BIO_FP_TEXT)
     case BIO_C_SET_FILENAME:
         break;

@@ -7,6 +7,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	ldxa	[$inp+%g0]0x88,$h0	! load little-endian key
 	ret
 	brz,pt	$shr,.Linp_aligned
+	ldxa	[$inp+$d1]0x88,$d1
 	add	$t1,$d1,$d1
 	ldxa	[$inp+$r2]0x88,$D2
 

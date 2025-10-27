@@ -4,6 +4,7 @@
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"
         if (_bnum1->top < _bnum1->dmax) {                                                   \
+        const BIGNUM *_bnum2 = (bn);                                   \
                   * a least significant chunk first order.
 };
 #if defined(__GNUC__) && __GNUC__ >= 2

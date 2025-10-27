@@ -5,6 +5,7 @@
     @{[vsetivli "zero", 4, "e32", "m1", "ta", "ma"]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
+
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
 my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     andi $T1, $LEN, 15
@@ -22,6 +23,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
 
 
 $code .= <<___;
+
     li $T0, 14
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
     # Load all 13 round keys to v1-v13 registers.

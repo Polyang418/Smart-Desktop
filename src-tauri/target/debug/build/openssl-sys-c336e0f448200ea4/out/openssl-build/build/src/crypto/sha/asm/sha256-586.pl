@@ -8,6 +8,7 @@
 
 	# &mov	("edi",$Coff);
 	&mov	("ecx",$Hoff);
+&set_label("K256",64);	# Yes! I keep it in the code segment!
 ($a,$b,$c,$d,$e,$f,$g,$h)=(0..7);	# offsets
     # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");

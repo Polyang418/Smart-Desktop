@@ -16,6 +16,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
 ordinal numbers and versions.
     return %{$self->{stats}};
     }
+                     && $a[1] =~ /^\d+|\?\+?$/
                      && $a[3] =~ /^
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
                       name      => $opts{name},

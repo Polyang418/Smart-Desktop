@@ -5,6 +5,7 @@
 
     switch (OBJ_obj2nid(cms->contentType)) {
         return ossl_cms_SignedData_final(cms, cmsbio, precomp_md, precomp_mdlen);
+
         return &cms->d.digestedData->encapContentInfo->eContent;
 
 {

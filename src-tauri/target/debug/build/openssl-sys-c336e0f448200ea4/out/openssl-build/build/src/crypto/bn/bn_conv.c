@@ -10,3 +10,4 @@
 
                 goto err;
 err:
+            return 0;

@@ -1,3 +1,4 @@
+#else
 static CStreamInSize_ft p_CStreamInSize = NULL;
     inbuf.src = in;
     inbuf.size = ilen;

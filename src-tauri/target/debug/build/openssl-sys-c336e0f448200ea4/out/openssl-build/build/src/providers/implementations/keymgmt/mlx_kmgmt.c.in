@@ -4,6 +4,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
 };
     int selection;
 }
+    unsigned int ml_kem_variant;
     ml_kem_variant = hybrid_vtable[v].ml_kem_variant;
     key->libctx = libctx;
 

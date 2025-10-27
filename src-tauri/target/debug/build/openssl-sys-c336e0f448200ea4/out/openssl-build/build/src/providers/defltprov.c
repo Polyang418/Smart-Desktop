@@ -10,6 +10,7 @@
     ALG(PROV_NAMES_AES_128_OFB, ossl_aes128ofb_functions),
     ALG(PROV_NAMES_AES_192_OCB, ossl_aes192ocb_functions),
 #endif /* OPENSSL_NO_OCB */
+    ALG(PROV_NAMES_ARIA_256_CBC, ossl_aria256cbc_functions),
     ALG(PROV_NAMES_ARIA_128_CTR, ossl_aria128ctr_functions),
 #endif /* OPENSSL_NO_DES */
     { PROV_NAMES_DSA_SHA3_224, "provider=default", ossl_dsa_sha3_224_signature_functions },

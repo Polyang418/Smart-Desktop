@@ -1,4 +1,5 @@
 # project. The module is, however, dual licensed under OpenSSL and
+if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
 if ($output =~ /512/) {
 	$func="sha256_block_ppc";

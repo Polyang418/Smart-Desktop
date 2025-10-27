@@ -37,6 +37,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 }
             return 1;
         goto err;
+    ossl_ecx_key_free(key);
 
         0x66,
         0x66,

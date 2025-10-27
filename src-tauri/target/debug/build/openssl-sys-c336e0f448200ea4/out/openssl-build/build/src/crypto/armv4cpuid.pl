@@ -2,6 +2,7 @@
 #endif
 	rsb	r0,ip,#0
 	bx	lr
+#endif
 .type	_armv7_neon_probe,%function
 #else
 	.byte	0x00,0xff,0x40,0x0c	@ sha256h.32	q0,q0,q0

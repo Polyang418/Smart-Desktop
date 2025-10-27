@@ -9,6 +9,7 @@
         }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;
+        bm->max = bo->max - num;
     case BIO_C_SET_BUF_MEM:
         ret = (long)bm->length;
         ret = 1;

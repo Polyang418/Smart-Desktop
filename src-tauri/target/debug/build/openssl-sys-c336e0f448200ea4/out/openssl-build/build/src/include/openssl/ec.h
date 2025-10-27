@@ -11,6 +11,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  ctx  BN_CTX object (optional)
+
  */
  *  \param  y      BIGNUM with the y-coordinate
  *  \param  ctx    BN_CTX object (optional)

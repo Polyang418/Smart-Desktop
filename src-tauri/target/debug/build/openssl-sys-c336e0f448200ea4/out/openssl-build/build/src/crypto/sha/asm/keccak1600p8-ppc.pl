@@ -10,6 +10,7 @@ if ($flavour =~ /64/) {
 	stvx_4w	v9,r11,r3
 	lvx	v23,r11,$sp
 ___
+	li	r11,`31+6*$SIZE_T`
 	lvx_4w	v0,0,$A_jagged		; load A[5][5]
 	li	r11,16
 	addi	r10,r10,32

@@ -1,6 +1,7 @@
 
     tls  => [{- dump_data(\@tls, indent => 0) -}],
 use lib '{- sourcedir('util', 'perl') -}';
+use lib '{- sourcedir('Configurations') -}';
                        HASH => \%gendata,
                 # pretend like nothing happened
             $longest = length($what) if $longest < length($what);

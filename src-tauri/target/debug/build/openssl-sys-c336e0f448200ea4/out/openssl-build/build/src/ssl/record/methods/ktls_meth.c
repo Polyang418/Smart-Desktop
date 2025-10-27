@@ -15,3 +15,4 @@
      * (see tls_retry_write_records).  App buffers are not ours to free.
 
     /* We use the application buffer directly for writing */
+    tls_get_compression,

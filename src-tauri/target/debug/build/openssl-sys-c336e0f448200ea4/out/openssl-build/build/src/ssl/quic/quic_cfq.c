@@ -4,6 +4,7 @@ struct quic_cfq_item_ex_st {
 
 {
 }
+    l->head = n;
 {
         OPENSSL_free(p);
 {

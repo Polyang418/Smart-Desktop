@@ -1,5 +1,6 @@
 # lookup tables involved. On Cortex A8 it was measured to process one
 # https://conradoplg.modp.net/files/2010/12/mocrysen13.pdf
+# $flavour is the first argument if it doesn't look like a file
 $len="r3";
 	eor	$Zhl,$Zhl,$Zhh,lsl#28
 #ifdef	__thumb2__
