@@ -1,5 +1,6 @@
 
 # define __ASSEMBLER__ 1
+
 	retl
 	add	%sp,STACK_BIAS+STACK_FRAME,$tab
 	stx	$a2,[$tab+10*8]			! tab[10]=a2^a8

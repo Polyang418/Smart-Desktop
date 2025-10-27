@@ -4,6 +4,7 @@
 
      * 3) If no bytes of the string were consumed
     }
+}
 
     if (str_n < len) {
         --q;

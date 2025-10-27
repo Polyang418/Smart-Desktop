@@ -11,6 +11,7 @@
         type b,                                                      \
         return 1 + ~a;                                               \
         return safe_add_##type_name(y, x / c, err);                     \
+                return (a + b - 1) / b;                                                          \
         }                                                                                        \
         }                                                                                        \
 

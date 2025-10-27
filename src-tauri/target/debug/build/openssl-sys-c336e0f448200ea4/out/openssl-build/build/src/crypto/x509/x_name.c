@@ -8,6 +8,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
         NULL
     for (i = 0; i < sk_X509_NAME_ENTRY_num(a->entries); i++) {
  * comparison of Name structures can be rapidly performed by just using
+    if (sk_X509_NAME_ENTRY_num(a->entries) == 0) {
         if (tmpentry == NULL) {
             goto err;
 }

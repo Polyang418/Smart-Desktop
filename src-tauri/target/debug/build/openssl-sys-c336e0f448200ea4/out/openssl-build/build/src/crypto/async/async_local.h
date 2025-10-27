@@ -2,3 +2,4 @@
     async_fibre dispatcher;
     int status;
     STACK_OF(ASYNC_JOB) *jobs;
+async_ctx *async_get_ctx(void);

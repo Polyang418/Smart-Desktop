@@ -5,6 +5,7 @@
     point_conversion_form_t form;
     if (ctx == NULL)
 
+    if (priv != NULL
 {
         type_label = "Private-Key";
         type_label = "Public-Key";

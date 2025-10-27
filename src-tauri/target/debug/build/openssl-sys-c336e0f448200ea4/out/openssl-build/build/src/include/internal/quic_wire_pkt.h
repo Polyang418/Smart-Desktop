@@ -1,5 +1,6 @@
     case QUIC_ENC_LEVEL_HANDSHAKE:
 static ossl_inline ossl_unused int
+ * first_byte:
  *   Pointer to the start of the PN field. The caller is responsible
  * For each field below, the conditions under which the field is valid are
     /*

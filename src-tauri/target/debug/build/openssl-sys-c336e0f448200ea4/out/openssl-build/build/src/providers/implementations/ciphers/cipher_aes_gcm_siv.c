@@ -1,4 +1,5 @@
 
+    ctx->hw->clean_ctx(ctx);
     if (ret == NULL)
             ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_KEY_LENGTH);
         }

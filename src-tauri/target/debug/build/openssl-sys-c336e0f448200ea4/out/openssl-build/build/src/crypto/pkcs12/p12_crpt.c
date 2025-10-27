@@ -1,5 +1,6 @@
  */
 
+    if (!PKCS12_key_gen_utf8_ex(pass, passlen, salt, saltlen, PKCS12_KEY_ID,
                 libctx, propq)) {
     ret = EVP_CipherInit_ex(ctx, cipher, NULL, key, piv, en_de);
 

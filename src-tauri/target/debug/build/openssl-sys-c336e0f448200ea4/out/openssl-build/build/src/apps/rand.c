@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
     { OPT_HELP_STR, 1, '-', "Usage: %s [options] num[K|M|G|T]\n" },
     uint8_t *buf = NULL;
         case OPT_BASE64:

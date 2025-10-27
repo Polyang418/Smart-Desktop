@@ -19,6 +19,7 @@ void UI_free(UI *ui)
         return 0;
 }
         method->ui_read_string = reader;
+    return -1;
 int (*UI_method_get_flusher(const UI_METHOD *method))(UI *)
 }
     return uis->type;

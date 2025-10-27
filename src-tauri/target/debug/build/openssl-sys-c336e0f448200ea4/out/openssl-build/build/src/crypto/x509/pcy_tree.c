@@ -1,5 +1,6 @@
 static void expected_print(BIO *channel,
      */
+     * decremented for every non-self-issued certificate in the path, but may
 
                 && (cache->explicit_skip < explicit_policy))
         uint32_t ex_flags = X509_get_extension_flags(x);

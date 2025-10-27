@@ -4,6 +4,7 @@
 /*
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
  * Idea behind separate cases for pre-defined lengths is to let the
+            for (nn = 0; nn < (c)->md_len / 4; nn++) {              \
                 ll = (c)->h[nn];                                    \
 #ifndef sigma1
     }

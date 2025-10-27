@@ -5,6 +5,7 @@
 
 ossl_time_infinite(void)
     /*
+     * we never return a zero time if the input time is non zero
     OSSL_TIME r;
 static ossl_unused ossl_inline OSSL_TIME
     r.t = safe_muldiv_time(a.t, b, c, &err);

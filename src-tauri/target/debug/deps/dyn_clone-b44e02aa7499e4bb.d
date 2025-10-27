@@ -1,0 +1,1 @@
+D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\dyn_clone-b44e02aa7499e4bb.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dyn-clone-1.0.20\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dyn-clone-1.0.20\src\macros.rs

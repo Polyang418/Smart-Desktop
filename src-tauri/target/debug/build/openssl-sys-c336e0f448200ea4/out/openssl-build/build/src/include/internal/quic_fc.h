@@ -5,4 +5,5 @@
  */
 uint64_t ossl_quic_rxfc_get_rwm(const QUIC_RXFC *rxfc);
 /*
+ * Returns a QUIC_ERR_* error code if a flow control error has been detected.
  * May return one of the following values:

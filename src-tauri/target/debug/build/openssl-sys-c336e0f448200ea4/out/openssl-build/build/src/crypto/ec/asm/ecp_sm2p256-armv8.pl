@@ -1,5 +1,6 @@
 	// Load inputs
 	sbcs $s2,$s2,$s6
+	// Load inputs
 .rodata
 .align	5
 	stp $s2,$s3,[x0,#16]
@@ -13,6 +14,7 @@
 	extr $t1,$s2,$t1,#32
 	subs $s1,$s1,$t3
 
+	add $t0,$t0,:lo12:.Lpoly
 	adcs $t6,$t6,$t1
 	mul $t0,$s2,$s5
 	adcs $t6,$t6,$t1

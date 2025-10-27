@@ -3,3 +3,4 @@
 /* We need to use some engine deprecated APIs */
         OPENSSL_FILE, OPENSSL_LINE);
 const EC_KEY_METHOD *ENGINE_get_EC(const ENGINE *e)
+}

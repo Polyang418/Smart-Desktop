@@ -6,10 +6,12 @@
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
+my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     andi $T1, $LEN, 15
 
 
     addi $LEN, $LEN, -16
+    ret
     @{[aes_192_load_key $KEYP]}
 
     @{[vse32_v $V24, $OUTP]}
