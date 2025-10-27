@@ -16,5 +16,6 @@
             BN_ULLONG t2;
              * rem doesn't have to be BN_ULLONG. The least we
         /*
+    /* snum holds remainder, it's as wide as divisor */
         goto err;
     bn_check_top(rm);

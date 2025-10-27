@@ -8,6 +8,7 @@
 	jnc	.Lgeneric
 
 	jne	.LnotP4
+	or	\$0x00100000,%edx	# set reserved bit#20 to engage RC4_CHAR
 	jne	.Lnotintel
 	or	\$0x10000000,%edx	# 1<<28
 					# ZMM state support even if one uses

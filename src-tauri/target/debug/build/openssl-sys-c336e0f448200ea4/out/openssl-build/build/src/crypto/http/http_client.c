@@ -4,7 +4,9 @@
 
      * Add (the rest of) the path and the HTTP version,
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
+        return 0;
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,
+        for (end = reason + strlen(reason) - 1; ossl_isspace(*end); end--)
     }
     case OHS_FIRSTLINE:
         /* Attempt to read a line in */
@@ -24,4 +26,5 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         if (proxypass != NULL)
         OPENSSL_clear_free(proxyauth, len);
         /* RFC 7231 4.3.6: any 2xx status code is valid */
+    }
 #undef BUF_SIZE

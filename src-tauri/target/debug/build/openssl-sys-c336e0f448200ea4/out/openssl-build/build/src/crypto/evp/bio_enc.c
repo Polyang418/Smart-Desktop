@@ -5,6 +5,7 @@
 
 
         } else {
+                        (unsigned char *)out, &buf_len,
                 outl -= buf_len;
         }
             return i;

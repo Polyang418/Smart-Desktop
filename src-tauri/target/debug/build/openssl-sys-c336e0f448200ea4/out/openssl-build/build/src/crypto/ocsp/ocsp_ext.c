@@ -7,3 +7,4 @@
     /* Check both absent */
             goto err;
             goto err;
+    if ((sk = sk_ASN1_OBJECT_new_null()) == NULL)

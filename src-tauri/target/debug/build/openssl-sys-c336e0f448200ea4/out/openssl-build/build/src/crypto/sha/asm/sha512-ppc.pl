@@ -16,6 +16,7 @@ Lcross_page:
 	xor	$s1,$s1,$t3
 ___
 	 srwi	$a1,$t2,$sigma1[1]-32
+	lwz	$a0,`$LITTLE_ENDIAN^48`($ctx)
 	addc	@V[9],@V[9],$t1
 }
 	.quad	0x4d2c6dfc5ac42aed,0x53380d139d95b3df

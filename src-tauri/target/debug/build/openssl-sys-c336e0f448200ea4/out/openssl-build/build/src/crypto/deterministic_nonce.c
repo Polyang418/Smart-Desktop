@@ -1,4 +1,5 @@
 {
+        || !bits2int(z, qlen_bits, in, inlen))
     kdf = EVP_KDF_fetch(libctx, "HMAC-DRBG-KDF", propq);
             (char *)propq, 0);
     rlen = (qlen_bits + 7) / 8;

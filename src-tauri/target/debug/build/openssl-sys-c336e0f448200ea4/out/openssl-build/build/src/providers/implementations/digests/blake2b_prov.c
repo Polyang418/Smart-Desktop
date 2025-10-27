@@ -3,6 +3,7 @@
     { 11, 8, 12, 0, 5, 2, 15, 13, 10, 14, 3, 6, 7, 1, 9, 4 },
     for (i = 0; i < 8; ++i) {
 {
+        uint8_t block[BLAKE2B_BLOCKBYTES] = { 0 };
     /*
 
         v[13] = S->t[1] ^ blake2b_IV[5];

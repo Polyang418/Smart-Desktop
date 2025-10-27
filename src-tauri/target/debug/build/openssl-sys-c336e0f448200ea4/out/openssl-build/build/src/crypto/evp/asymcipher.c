@@ -1,6 +1,7 @@
 #include <stdio.h>
 
             || ctx->pkey->keymgmt == ctx->keymgmt)) {
+        EVP_KEYMGMT *tmp_keymgmt_tofree;
         /*
          * If we're on the second iteration, free the results from the first.
          */

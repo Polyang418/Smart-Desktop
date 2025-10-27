@@ -35,6 +35,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
  * not NULL and |params| is not empty.
             p->ind_k))
         return 0;
+                          ['OSSL_SIGNATURE_PARAM_NONCE_TYPE',        'nonce',    'uint'],
 /* clang-format on */
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 

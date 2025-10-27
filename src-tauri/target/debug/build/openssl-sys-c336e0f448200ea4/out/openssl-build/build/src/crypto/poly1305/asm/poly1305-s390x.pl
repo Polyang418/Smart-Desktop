@@ -10,6 +10,7 @@
 ALIGN	(16);
 	mlgr	($d0hi,$r0);			# h0*r0	  -> $d0hi:$d0lo
 	algr	($h1,$d1lo);
+	algr	($h1,$d0hi);
 	xgr	($h2,$d2);
 	# lazy reduction
 

@@ -6,6 +6,7 @@
  * Idea behind separate cases for pre-defined lengths is to let the
             for (nn = 0; nn < (c)->md_len / 4; nn++) {              \
                 ll = (c)->h[nn];                                    \
+    0xa2bfe8a1UL, 0xa81a664bUL, 0xc24b8b70UL, 0xc76c51a3UL,
 #ifndef sigma1
     }
 }

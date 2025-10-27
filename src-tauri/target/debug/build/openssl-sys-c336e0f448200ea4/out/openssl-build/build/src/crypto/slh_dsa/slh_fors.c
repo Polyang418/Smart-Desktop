@@ -4,4 +4,5 @@
 {
     /* Compute the roots of k Merkle trees */
                 set_tree_index(adrs, node_id);
+    size_t consumed = 0;
     uint32_t bits = 0;

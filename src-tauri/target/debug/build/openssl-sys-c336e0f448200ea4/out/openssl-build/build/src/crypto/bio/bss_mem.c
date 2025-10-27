@@ -4,6 +4,7 @@
     mem_free,
     BUF_MEM *b;
     BIO_BUF_MEM *bb;
+    ret->num = 0;
 
 /*
         }

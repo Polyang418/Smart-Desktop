@@ -1,3 +1,4 @@
+#   %r10d = X[k_next]
     $code .= " mov	%edx,		%r12d		/* (NEXT STEP) z' = %edx */\n" if ($pos == -1);
 	or	$x,		%r11d		/* x | ... */
 .cfi_push	%r14

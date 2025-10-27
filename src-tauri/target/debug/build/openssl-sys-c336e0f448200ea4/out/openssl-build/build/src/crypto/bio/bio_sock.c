@@ -10,3 +10,4 @@
 #elif defined(F_GETFL) && defined(F_SETFL) && (defined(O_NONBLOCK) || defined(FNDELAY))
     }
         }
+#ifdef _WIN32

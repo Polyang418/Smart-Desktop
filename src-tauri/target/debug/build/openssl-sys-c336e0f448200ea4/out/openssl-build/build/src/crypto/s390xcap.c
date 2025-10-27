@@ -9,6 +9,7 @@ __attribute__((visibility("hidden")))
         /*.pcc    = */ { 0ULL, 0ULL },
      */
      * zEC12 (2012) - z/Architecture POP SA22-7832-09
+        /*.kmac   = */ { S390X_CAPBIT(S390X_QUERY) | S390X_CAPBIT(S390X_AES_128) | S390X_CAPBIT(S390X_AES_192) | S390X_CAPBIT(S390X_AES_256), 0ULL },
         /*.kma    = */ { 0ULL, 0ULL },
         /*.stfle  = */ { S390X_CAPBIT(S390X_MSA)
                 | S390X_CAPBIT(S390X_STCKF)
