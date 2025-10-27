@@ -1,5 +1,6 @@
         ERR_raise(ERR_LIB_SM2, ERR_R_BN_LIB);
         goto done;
+
         ERR_raise(ERR_LIB_SM2, ERR_R_EC_LIB);
         goto done;
         || BN_bn2binpad(b, buf, p_bytes) < 0

@@ -6,6 +6,7 @@
 
 {
             break;
+            min_version = TLS1_VERSION;
     if (cipher == NULL)
 
         goto end;

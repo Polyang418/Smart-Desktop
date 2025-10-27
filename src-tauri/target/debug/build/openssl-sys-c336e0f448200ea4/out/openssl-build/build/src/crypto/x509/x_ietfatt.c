@@ -1,3 +1,4 @@
+#include <openssl/x509_acert.h>
 /*-
  * Section 4.4.2 states that all values in the sequence MUST use the
 

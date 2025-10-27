@@ -12,5 +12,6 @@ static const OSSL_DISPATCH *find_call(const OSSL_DISPATCH *dispatch,
 
             return 0;
 {
+                          ['OSSL_RAND_PARAM_STRENGTH',                'str',    'uint'],
 {
     { OSSL_FUNC_RAND_UNINSTANTIATE,

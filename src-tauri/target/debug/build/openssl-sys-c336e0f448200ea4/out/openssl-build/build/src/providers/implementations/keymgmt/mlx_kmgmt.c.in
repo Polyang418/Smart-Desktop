@@ -8,6 +8,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     ml_kem_variant = hybrid_vtable[v].ml_kem_variant;
     key->libctx = libctx;
 
+    struct ml_kem_import_export_st p;
         /* Export the parts of each component into its storage slot */
             sub_arg->publen = key->minfo->pubkey_bytes;
             sub_arg->prvlen = key->minfo->prvkey_bytes;

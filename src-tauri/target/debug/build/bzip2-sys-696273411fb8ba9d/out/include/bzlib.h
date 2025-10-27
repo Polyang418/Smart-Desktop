@@ -6,6 +6,7 @@
 #define BZ_MAX_UNUSED 5000
       int*  bzerror,   
       void* unused,    
+      BZFILE* b, 
       int*          bzerror, 
       int           blockSize100k, 
 

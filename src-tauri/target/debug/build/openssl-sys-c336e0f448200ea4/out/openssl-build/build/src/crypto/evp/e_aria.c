@@ -1,6 +1,7 @@
     0, aria_init_key, NULL,
         NULL,                                                                         \
         return &aria_##keylen##_##mode;                                               \
+        EVP_CIPHER_CTX_buf_noconst(ctx), &num,
 {
     case EVP_CTRL_INIT:
         gctx->tls_aad_len = -1;

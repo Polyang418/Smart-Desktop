@@ -10,6 +10,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	ldxa	[$inp+$d1]0x88,$d1
 	srlx	$d1,32,$t1
 	add	$t1,$d1,$d1
+my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	ldxa	[$inp+$r2]0x88,$D2
 
 	stx	$H1,[$ctx+8]

@@ -34,3 +34,4 @@ ALIGN	(16);
 
 	ld	("%f10","$stdframe+2*8($sp)");
 	ld	("%f15","$stdframe+7*8($sp)");
+	srlg	($h2,$h2,2);			# did it borrow/carry?

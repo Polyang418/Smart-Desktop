@@ -35,3 +35,4 @@ int EVP_Digest(const void *data, size_t count,
 static int evp_md_up_ref(void *md)
 
 }
+    void (*fn)(EVP_MD *mac, void *arg),

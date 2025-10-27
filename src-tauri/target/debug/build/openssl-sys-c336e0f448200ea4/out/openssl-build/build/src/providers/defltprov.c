@@ -7,6 +7,7 @@
 #ifndef OPENSSL_NO_MD5
 
 #ifndef OPENSSL_NO_RMD160
+static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     ALG(PROV_NAMES_AES_128_OFB, ossl_aes128ofb_functions),
     ALG(PROV_NAMES_AES_192_OCB, ossl_aes192ocb_functions),
 #endif /* OPENSSL_NO_OCB */

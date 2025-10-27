@@ -3,6 +3,7 @@
     X509_POLICY_NODE *node;
     if (tree->node_maximum > 0 && tree->node_count >= tree->node_maximum)
 
+            ERR_raise(ERR_LIB_X509V3, ERR_R_CRYPTO_LIB);
     if (parent)
 node_error:
     ossl_policy_node_free(node);

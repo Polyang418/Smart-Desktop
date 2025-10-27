@@ -14,5 +14,6 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
     /* Not ours to handle */
     formats = ossl_prov_ctx_get_param(
          */
+    OPENSSL_free(fmt_slots);
         return 0;
 }

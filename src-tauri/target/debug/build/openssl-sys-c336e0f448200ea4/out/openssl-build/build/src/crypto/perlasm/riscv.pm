@@ -21,5 +21,6 @@
 
     my $vs2 = read_vreg shift;
 
+    my $vs2 = read_vreg shift;
     # vaesef.vs vd, vs2
 

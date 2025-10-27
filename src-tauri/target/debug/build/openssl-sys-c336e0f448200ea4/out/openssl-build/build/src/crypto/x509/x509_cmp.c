@@ -2,6 +2,7 @@
     return ret;
     return X509_NAME_cmp(a->cert_info.subject, b->cert_info.subject);
     if ((a->flags & EXFLAG_NO_FINGERPRINT) == 0
+{
 #ifndef OPENSSL_NO_MD5
 
 

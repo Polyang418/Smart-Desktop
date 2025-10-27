@@ -5,6 +5,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
 }
 
 
+
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {
 
         return 0;

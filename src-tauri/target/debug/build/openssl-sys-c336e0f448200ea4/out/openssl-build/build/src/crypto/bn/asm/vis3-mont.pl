@@ -5,6 +5,7 @@
 	or	$t2,	$nj,	$nj
 
 
+	ldx	[$anp+16],	$aj	! ap[1]
 .Linner:
 	addxc	%g0,	$hi1,	$hi1
 !.Linner

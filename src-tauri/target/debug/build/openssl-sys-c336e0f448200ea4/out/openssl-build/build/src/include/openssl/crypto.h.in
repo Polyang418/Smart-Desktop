@@ -3,6 +3,7 @@
 #define SSLeay_version OpenSSL_version
 
 CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
+/* No longer needed, so this is a no-op */
     CRYPTO_secure_free(addr, OPENSSL_FILE, OPENSSL_LINE)
 
 #define CRYPTO_EX_INDEX_EVP_PKEY 17

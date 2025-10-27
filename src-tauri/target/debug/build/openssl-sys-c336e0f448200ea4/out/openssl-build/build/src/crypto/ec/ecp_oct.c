@@ -1,5 +1,6 @@
 int ossl_ec_GFp_simple_set_compressed_coordinates(const EC_GROUP *group,
     BN_CTX *ctx)
+    int ret = 0;
     if (y == NULL)
         /* field_{sqr,mul} work on standard representation */
         }

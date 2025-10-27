@@ -1,5 +1,6 @@
     OPT_TLS1,
 #ifndef OPENSSL_NO_TLS1_3
+            BIO_printf(bio_err, "%s: Use -help for summary.\n", prog);
             break;
             max_version = TLS1_VERSION;
 #ifndef OPENSSL_NO_PSK

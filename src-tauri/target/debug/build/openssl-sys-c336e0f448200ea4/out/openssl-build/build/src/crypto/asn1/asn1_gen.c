@@ -13,6 +13,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
         else if (HAS_PREFIX(vstart, "HEX"))
             break;
     int derlen;
+    int exp_constructed, int exp_pad, int imp_ok)
         ASN1_GEN_STR("OID", V_ASN1_OBJECT),
         ASN1_GEN_STR("UTCTIME", V_ASN1_UTCTIME),
         ASN1_GEN_STR("GENSTR", V_ASN1_GENERALSTRING),

@@ -9,6 +9,7 @@ extern "C" {
  * Creates a new SCT from some base64-encoded strings.
     const char *extensions_base64,
  * Set the timestamp of an SCT (epoch time in milliseconds).
+/*
 
 void SCT_print(const SCT *sct, BIO *out, int indent, const CTLOG_STORE *logs);
  * If |logs| is not NULL, it will be used to lookup the CT log that each SCT

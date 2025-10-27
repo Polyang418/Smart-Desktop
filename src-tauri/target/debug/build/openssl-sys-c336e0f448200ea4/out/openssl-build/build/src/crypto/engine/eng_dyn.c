@@ -5,6 +5,7 @@
      * for anything.
     initialised = ((ctx->dynamic_dso == NULL) ? 0 : 1);
         return 1;
+    /* If we're not allowed to use 'dirs' or we have none, fail */
     if (ctx->dynamic_dso == NULL)
         unsigned long vcheck_res = 0;
      */

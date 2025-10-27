@@ -10,5 +10,6 @@
 
     union {
     ctx->nonce.c[0] = L = flags0 & 7;
+        return -2; /* too much data */
     if (len) {
 

@@ -4,6 +4,7 @@
         sct->sct_len = len;
 
             goto err;
+    return NULL;
     if (len2 > MAX_SCT_LIST_SIZE)
 
         return NULL;

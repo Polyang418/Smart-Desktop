@@ -1,2 +1,3 @@
 �
+Foo cannot implement StableDeref because the int will move when Foo is moved, invalidating the result of deref().
         let b = self.0.get();

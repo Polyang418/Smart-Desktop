@@ -14,6 +14,7 @@
         fc |= ctx->xof_state == XOF_STATE_INIT ? S390X_KIMD_NIP : 0;
 
     } else {                                 \
+#define SHAKE_SET_MD(uname, typ)                              \
     }
         ctx->meth = sha3_ARMSHA3_md;                          \
         SHA3_SET_MD(uname, typ)                                                     \
