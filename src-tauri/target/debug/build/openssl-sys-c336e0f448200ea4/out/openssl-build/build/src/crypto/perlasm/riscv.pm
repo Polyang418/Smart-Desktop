@@ -20,6 +20,7 @@
     # vor.vv vd, vs2, vs1
 
     my $vs2 = read_vreg shift;
+    my $vs2 = read_vreg shift;
 
     my $vs2 = read_vreg shift;
     # vaesef.vs vd, vs2

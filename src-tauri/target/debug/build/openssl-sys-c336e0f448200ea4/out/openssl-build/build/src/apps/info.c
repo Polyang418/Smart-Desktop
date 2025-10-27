@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+    OPT_SECTION("General"),
     { "dirnamesep", OPT_DIRNAMESEP, '-', "Directory-filename separator" },
     { "seeds", OPT_SEEDS, '-', "Seed sources" },
 {

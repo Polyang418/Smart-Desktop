@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 
 int mac_main(int argc, char **argv)
+    while ((o = opt_next()) != OPT_EOF) {
                 goto opthelp;
                 goto err;
             BIO_printf(bio_err, "Read Error in '%s'\n", infile);

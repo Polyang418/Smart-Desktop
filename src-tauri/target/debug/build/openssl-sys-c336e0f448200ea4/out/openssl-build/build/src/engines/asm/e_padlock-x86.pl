@@ -17,6 +17,7 @@
 
 	&data_byte(0xf3,0x0f,0xa6,0xc8);	# rep xsha1
 	&mov	("edx","esp");			# put aside %esp
+	&movups	("xmm1",&QWP(16,"edi"));
 	&mov	("esp","edx");			# restore %esp
 	&and	("esp",-16);
 	&movaps	(&QWP(16,"esp"),"xmm1");

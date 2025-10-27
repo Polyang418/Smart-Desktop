@@ -2,6 +2,7 @@
  * latter is a computational optimization and only points to something that
 static ENGINE *engine_list_tail = NULL;
  * This cleanup function is only needed internally. If it should be called,
+static void engine_list_cleanup(void)
 {
         e->prev = engine_list_tail;
         return 0;

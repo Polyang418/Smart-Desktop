@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 #include <string.h>
 #ifdef __GNUC__
+typedef u64 u64_a1 __attribute((__aligned__(1)));
 #endif
         return;
         ++c;

@@ -2,6 +2,7 @@
     ASN1_OCTET_STRING *tlsext_hostname;
 /* Initialise OCTET STRING from string */
     ssl_session_oinit(&as.cipher, &cipher, cipher_data, 2);
+            in->ext.tick, in->ext.ticklen);
 #endif /* OPENSSL_NO_PSK */
         return 0;
     id = 0x03000000L | ((unsigned long)as->cipher->data[0] << 8L)

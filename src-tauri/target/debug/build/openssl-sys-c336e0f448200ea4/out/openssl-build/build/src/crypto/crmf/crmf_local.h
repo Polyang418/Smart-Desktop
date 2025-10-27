@@ -1,3 +1,4 @@
+ *                  --  used only if EncryptedValue might be re-examined
  * encValue      BIT STRING
 struct ossl_crmf_encryptedvalue_st {
  *     version                       INTEGER,

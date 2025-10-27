@@ -8,6 +8,7 @@
                 ll = (c)->h[nn];                                    \
     0xa2bfe8a1UL, 0xa81a664bUL, 0xc24b8b70UL, 0xc76c51a3UL,
 #ifndef sigma1
+        e = ctx->h[4];
     }
 }
             T1 = X[5] = W[5];

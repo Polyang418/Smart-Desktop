@@ -9,6 +9,7 @@
 .type	poly1305_blocks,%function
 	umulh	$d1,$h0,$r0
 	umulh	$t1,$h1,$s1
+	csel	$h1,$h1,$d1,eq
 	stp	$h0,$h1,[$mac]		// write result
 	ret
 	umulh	$t1,$h1,$r0

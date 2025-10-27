@@ -1,3 +1,4 @@
+# estimated to be larger than 20%...
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
 	sub	%o7,$bias,%sp		! alloca

@@ -4,6 +4,7 @@ size_t OPENSSL_instrument_bus_mfspr268(unsigned int *, size_t);
 #define AT_HWCAP 16 /* AT_HWCAP */
 #define HWCAP_VSX (1U << 7)
 __attribute__((constructor))
+        OPENSSL_ppccap_P |= PPC_ALTIVEC;
 #if defined(__APPLE__) && defined(__MACH__)
         }
         len = sizeof(val);

@@ -15,6 +15,7 @@ ___
 sub mul_add($$$$$$)
 	mulld		$lo,$a,$w
 
+	maddld		$r1,$a,$w,$c
 	maddld		$lo,$a,$w,$r_in
 ___
 $code .= $mont->get_code();

@@ -22,5 +22,6 @@ static void print_out(BIO *out, unsigned char *buf, size_t len,
     int i, backslash = 0;
 
             BIO_printf(out, "%s(%s)= ", md_name, file);
+    if (i > 0)
         BIO_get_md_ctx(bp, &ctx);
 

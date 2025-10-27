@@ -15,6 +15,7 @@
 	faligndata	%f0, %f0, %f4
 #
     $code.=<<___;
+	mov		14, $tmp
 	aes_kexpand2	%f4, %f2, %f4
 .align	32
 .align	32

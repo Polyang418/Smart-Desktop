@@ -5,6 +5,7 @@
     @{[vsetivli "zero", 4, "e32", "m1", "ta", "ma"]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
+    @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
 
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
 my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");

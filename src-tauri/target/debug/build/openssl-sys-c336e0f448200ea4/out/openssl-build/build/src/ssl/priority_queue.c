@@ -1,4 +1,5 @@
  *
+};
 #define ASSERT_USED(pq, idx)                        \
  * and a denominator.  According to Andrew Koenig in his paper "Why Are
     h[i] = h[j];

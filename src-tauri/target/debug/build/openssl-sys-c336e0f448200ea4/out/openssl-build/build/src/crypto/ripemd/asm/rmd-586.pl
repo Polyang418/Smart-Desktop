@@ -15,6 +15,7 @@
 	&RIP4($C,$D,$E,$A,$B,$wl[63],$sl[63],$KL3,1);
 	&RIP5($E,$A,$B,$C,$D,$wl[71],$sl[71],$KL4,0);
 	 &mov(&swtmp(16+3),	$D);
+	&RIP2($D,$E,$A,$B,$C,$wr[57],$wr[58],$sr[57],$KR3,0);
 	&RIP2($C,$D,$E,$A,$B,$wr[58],$wr[59],$sr[58],$KR3,0);
 	 &mov($tmp1,	&swtmp(16+4));		# $e
 	&add($C,	$tmp1);

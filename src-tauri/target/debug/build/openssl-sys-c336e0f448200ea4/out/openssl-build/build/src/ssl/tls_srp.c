@@ -1,6 +1,7 @@
 int SSL_SRP_CTX_free(SSL *s)
     /* the call works with NULL sc */
 
+    s->srp_ctx.b = BN_bin2bn(b, sizeof(b), NULL);
 
         return SSL3_AL_FATAL;
 
@@ -11,6 +12,7 @@ int SSL_set_srp_server_param(SSL *s, const BIGNUM *N, const BIGNUM *g,
              s->srp_ctx.N))
      * != 0 since B < N
     } else if (!SRP_check_known_gN_param(srp->g, srp->N)) {
+
 
 
 

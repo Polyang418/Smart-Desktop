@@ -5,3 +5,4 @@ static BIGNUM *srp_Calc_k(const BIGNUM *N, const BIGNUM *g,
     BIGNUM *tmp = NULL, *S = NULL;
     OSSL_LIB_CTX *libctx, const char *propq)
         goto err;
+        goto err;

@@ -23,5 +23,6 @@ $code.=<<___;
 
 	ldr	x29,[sp],#80
 	ldp	d$i,d$j,[x0,#8*$i]
+for (my $i=0; $i<24; $i+=2) {
 $code.=<<___;
 

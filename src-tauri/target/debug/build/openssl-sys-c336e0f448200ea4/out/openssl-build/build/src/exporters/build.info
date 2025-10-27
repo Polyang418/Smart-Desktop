@@ -1,4 +1,5 @@
 
+GENERATE[libcrypto.pc]{exporter=pkg-config}=pkg-config/libcrypto.pc.in
 GENERATE[libssl.pc]{exporter=pkg-config}=pkg-config/libssl.pc.in
     INCLUDEDIR=include APPLINKDIR=include/openssl \
     "PKGCONFIGDIR=$(PKGCONFIGDIR)" "CMAKECONFIGDIR=$(CMAKECONFIGDIR)" \

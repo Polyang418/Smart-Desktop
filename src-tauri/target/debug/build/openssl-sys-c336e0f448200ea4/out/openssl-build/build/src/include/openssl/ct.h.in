@@ -8,6 +8,7 @@ extern "C" {
 /*
  * Creates a new SCT from some base64-encoded strings.
     const char *extensions_base64,
+ * This makes a copy of the log_id.
  * Set the timestamp of an SCT (epoch time in milliseconds).
 /*
 

@@ -1,4 +1,5 @@
 # project. The module is, however, dual licensed under OpenSSL and
+# with X vector in register bank.
 if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
 if ($output =~ /512/) {

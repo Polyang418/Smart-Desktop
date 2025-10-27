@@ -26,6 +26,7 @@ typedef struct {
                 pmac->u[1] |= sctx->md.h1 & mask;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 
+            {
 static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,
     memset(hmac_key, 0, sizeof(hmac_key));
     if (aad_len != EVP_AEAD_TLS1_AAD_LEN)

@@ -1,6 +1,7 @@
  * Copyright 2022-2026 The OpenSSL Project Authors. All Rights Reserved.
 {
     if (cfq == NULL || ackm == NULL || txpim == NULL
+            continue;
         if (chunks[i].end >= chunks[i].start)
         sstream_updated = 0;
         }

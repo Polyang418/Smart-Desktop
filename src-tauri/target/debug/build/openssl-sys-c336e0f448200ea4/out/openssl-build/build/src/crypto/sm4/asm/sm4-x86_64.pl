@@ -7,6 +7,7 @@ ${prefix}_set_key:
 
     vmovdqu         ($in), %xmm0
     vpshufd         \$27, %xmm1, %xmm1
+
 }
 .globl    ${prefix}_encrypt
 .globl    ${prefix}_decrypt
