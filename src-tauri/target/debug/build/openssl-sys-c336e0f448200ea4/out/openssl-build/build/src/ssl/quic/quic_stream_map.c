@@ -25,6 +25,7 @@
         /* Wrong state - caller error. */
 
         return 0;
+        qs->recv_state = QUIC_RSTREAM_STATE_RESET_READ;
          * of a stream which has a known size (because we have received a FIN)
      */
         return NULL;

@@ -1,3 +1,4 @@
+    CRYPTO_cfb128_1_encrypt(in, out, length, key, ivec, num, enc,
     0, aria_init_key, NULL,
         NULL,                                                                         \
         return &aria_##keylen##_##mode;                                               \

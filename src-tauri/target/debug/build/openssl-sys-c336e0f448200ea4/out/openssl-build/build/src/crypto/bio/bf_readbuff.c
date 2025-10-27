@@ -11,6 +11,7 @@ static int readbuffer_new(BIO *bi)
 }
 
 
+static int readbuffer_gets(BIO *b, char *buf, int size)
         return 0;
         if (found_newline || size == 0) {
      * any 0x00 not at the last read '\n' in a FILE bio).

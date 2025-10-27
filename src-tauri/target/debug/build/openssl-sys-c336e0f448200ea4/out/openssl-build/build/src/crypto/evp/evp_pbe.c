@@ -16,5 +16,6 @@
     pbelu.pbe_type = type;
     if (pbetmp == NULL)
         *pcnid = pbetmp->cipher_nid;
+    if (pmnid != NULL)
         *pkeygen_ex = pbetmp->keygen_ex;
     int *pcnid, int *pmnid, EVP_PBE_KEYGEN **pkeygen)

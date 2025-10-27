@@ -17,6 +17,7 @@
 	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
 	STW	$K[4],*$KPA++[2]
+	LDBU	*${TEA}[A0],$Te4[3]
 	LDW	*${KPA}[0],A16
 	STW	B19,*${KPA}[-1]
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16

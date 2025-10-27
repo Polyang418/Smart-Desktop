@@ -1,3 +1,4 @@
+static OSSL_FUNC_signature_newctx_fn mac_hmac_newctx;
 static OSSL_FUNC_signature_dupctx_fn mac_dupctx;
 MAC_NEWCTX(poly1305, "POLY1305")
     const char *ciphername = NULL, *engine = NULL;

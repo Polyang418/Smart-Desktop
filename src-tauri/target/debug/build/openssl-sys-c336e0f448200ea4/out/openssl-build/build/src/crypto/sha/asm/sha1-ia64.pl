@@ -1,6 +1,7 @@
 # to perform rotations by maintaining copy of 32-bit value in upper
 	andcm	tmp1=$d,$b
 
+
 { .mmi;	or	tmp1=tmp1,tmp5		    // ROTATE(a,5)
 else {
 	add	$h3=$h3,$c		};; // wrap up

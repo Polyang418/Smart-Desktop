@@ -3,6 +3,7 @@
     file_read,
         if (errno == ENOENT
         return 0;
+            ERR_raise(ERR_LIB_BIO, ERR_R_SYS_LIB);
         break;
             UP_fsetmod(b->ptr, (char)((num & BIO_FP_TEXT) ? 't' : 'b'));
             if (num & BIO_FP_TEXT)

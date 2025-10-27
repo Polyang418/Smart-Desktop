@@ -4,6 +4,7 @@ static STACK_OF(CONF_MODULE) *supported_modules = NULL; /* protected by lock */
 {
 /* Main function: load modules from a CONF structure */
     if (appname)
+    ERR_set_mark();
     DSO *dso = NULL;
     ifunc = (conf_init_func *)DSO_bind_func(dso, DSO_mod_init_name);
 

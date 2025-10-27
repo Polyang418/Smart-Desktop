@@ -2,6 +2,7 @@
 
 #if defined(_LIBC)
 #endif
+/* Declare static functions */
 
         if ((ok = read_string_inner(ui, uis,
 

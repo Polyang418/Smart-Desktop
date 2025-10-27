@@ -1,4 +1,5 @@
 /*
+        counter[n] = (u8)c;
     } while (n);
     }
         d = data[n] += c;

@@ -1,5 +1,6 @@
 # Switch from faligndata to fshiftorx, which allows to omit alignaddr
 .align	32
+	ldd		[$key + 32], %f6	! round[2]
 	mov		%o7, %g1
 	ldd		[$key + 16], %f10
 	faesdecx	%f4, %f8, %f2

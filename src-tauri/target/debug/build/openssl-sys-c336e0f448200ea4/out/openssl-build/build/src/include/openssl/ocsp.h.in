@@ -1,3 +1,4 @@
+-}
 #include <openssl/macros.h>
  *        superseded              (4),
 #define OCSP_NOEXPLICIT 0x20

@@ -6,6 +6,7 @@ err:
                  * |import_data.keydata| is as much an indicator.
         break;
         propq);
+    /* Save the hard error state. */
     EVP_PKEY *pk = NULL;
         unsigned char *new_der = NULL;
             if (pk == NULL)

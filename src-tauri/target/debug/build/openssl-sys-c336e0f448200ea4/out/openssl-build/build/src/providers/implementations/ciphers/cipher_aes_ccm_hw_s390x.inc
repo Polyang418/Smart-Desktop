@@ -1,6 +1,7 @@
 
 static int s390x_aes_ccm_setaad(PROV_CCM_CTX *ctx,
     if (!alen)
+        return 1;
         *(uint32_t *)(ptr + 2) = alen;
     sctx->ccm.s390x.kmac.icv.g[1] = 0;
     unsigned int i, l, num;

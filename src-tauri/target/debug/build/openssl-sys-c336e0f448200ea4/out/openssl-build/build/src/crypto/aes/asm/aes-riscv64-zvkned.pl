@@ -45,6 +45,7 @@ $code .= <<___;
 .globl rv64i_zvkned_encrypt
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
+    @{[vle32_v $V18, $KEYP]}
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}
     ret

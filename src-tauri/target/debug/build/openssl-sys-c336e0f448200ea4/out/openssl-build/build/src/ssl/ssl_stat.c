@@ -8,6 +8,7 @@
         return "unknown state";
 {
         return "TWCKE";
+    case TLS_ST_CW_CHANGE:
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:

@@ -14,6 +14,7 @@
         }
 }
  * So the handle might have been closed or even reused for opening
+static int check_random_device(struct random_device *rd)
 /*
         rd->mode = st.st_mode;
     if (check_random_device(rd))

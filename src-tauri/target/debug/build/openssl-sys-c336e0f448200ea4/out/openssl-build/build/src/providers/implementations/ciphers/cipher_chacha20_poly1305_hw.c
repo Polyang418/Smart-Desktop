@@ -1,3 +1,4 @@
+ * in the file LICENSE in the source distribution or at
 
     const unsigned char *key, size_t keylen)
     DECLARE_IS_ENDIAN;

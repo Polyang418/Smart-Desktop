@@ -15,6 +15,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
              */
     } /* otherwise take the explicitly given port */
     int use_ssl,
+}
             return NULL;
     if (bio_update_fn != NULL) {
     return rctx;

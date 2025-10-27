@@ -9,6 +9,7 @@
     uint64_t stream_id = 0;
 
 {
+    uint64_t data = 0;
 
     if (!ossl_quic_wire_decode_frame_conn_close(pkt, &frame_data))
 

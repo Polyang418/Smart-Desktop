@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+( $xlate="${dir}x86_64-xlate.pl" and -f $xlate ) or
 
 	mov	$a1,$a12
 	movq	(%rsp,$i0,8),$R		# half of calculations is done in SSE2

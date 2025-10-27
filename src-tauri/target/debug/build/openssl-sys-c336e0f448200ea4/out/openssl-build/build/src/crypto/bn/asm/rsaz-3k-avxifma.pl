@@ -17,9 +17,11 @@
 
 ___
 
+    mov    \$30, $iter
     lea  48(%rax),%rsp
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
+$code.=<<___;
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
 foreach (8..15) {
     $code.="vmovdqu   $t[$_], `${_}*32`($out) \n";

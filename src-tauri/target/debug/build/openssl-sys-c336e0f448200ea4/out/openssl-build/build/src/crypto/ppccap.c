@@ -9,4 +9,5 @@ __attribute__((constructor))
         }
         len = sizeof(val);
         if (hwcap & HWCAP_FPU) {
+    memset(&ill_act, 0, sizeof(ill_act));
 

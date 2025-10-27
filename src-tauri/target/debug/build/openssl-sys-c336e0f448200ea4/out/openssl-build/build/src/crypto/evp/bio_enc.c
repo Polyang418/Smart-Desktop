@@ -1,4 +1,5 @@
 #include "internal/bio.h"
+    int ok; /* bad decrypt */
 } BIO_ENC_CTX;
     NULL, /* enc_gets, */
         return 0;

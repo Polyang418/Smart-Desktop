@@ -5,3 +5,4 @@
 #ifndef OPENSSL_NO_SM4
     EVP_add_cipher(EVP_rc2_64_cbc());
 
+#ifndef OPENSSL_NO_POLY1305

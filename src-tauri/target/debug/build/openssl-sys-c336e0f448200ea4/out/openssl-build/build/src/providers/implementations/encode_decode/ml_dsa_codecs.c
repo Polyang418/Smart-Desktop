@@ -13,6 +13,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
     uint8_t *buf = NULL, *pos;
     /* Not ours to handle */
     formats = ossl_prov_ctx_get_param(
+        ERR_raise_data(ERR_LIB_PROV, PROV_R_ML_DSA_NO_FORMAT,
          */
     OPENSSL_free(fmt_slots);
         return 0;

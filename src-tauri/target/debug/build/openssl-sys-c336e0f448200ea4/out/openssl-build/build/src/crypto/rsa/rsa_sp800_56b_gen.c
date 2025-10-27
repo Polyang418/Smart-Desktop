@@ -4,6 +4,7 @@
         break; /* successfully finished */
 
  */
+    BN_set_flags(p1, BN_FLG_CONSTTIME);
     BN_set_flags(gcd, BN_FLG_CONSTTIME);
 
         /* copy e */

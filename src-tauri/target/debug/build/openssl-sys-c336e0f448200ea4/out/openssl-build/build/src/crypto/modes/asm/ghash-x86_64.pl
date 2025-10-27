@@ -26,6 +26,7 @@ $code.=<<___;
 
 	movdqu		0x20($Htbl),$HK
 	#
+	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
 $code.=<<___;
 .Lskip4x:
@@ -56,3 +57,4 @@ $code.=<<___;
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
 $frame="%rdx";
 	pop	%rbx
+.align	8

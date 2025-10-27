@@ -24,6 +24,7 @@ ordinal numbers and versions.
                       platforms => { %{$opts{platforms} // {}} },
 that's an alias for the previous symbol.  '?' and '?+' must be properly
 
+# Generic getter
 =cut
 comparators based on specific data:
         return cmp_versions($_[0]->version(), $_[1]->version());

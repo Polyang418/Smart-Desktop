@@ -18,6 +18,7 @@
 	add	$acc0,$acc0,$acc0
 	add	$acc1,$car1,$car1
 	add	$car0,$car0,$car0
+	ld	[$np+4],$npj			! np[1]
 
 
 .Lsqr_inner2:

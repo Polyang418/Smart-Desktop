@@ -14,6 +14,7 @@
 		&mov($a,&wparam(1));
 
 
+	&set_label("sw_finish",0);
 	&mov("ecx",&wparam(2));	#
 
 

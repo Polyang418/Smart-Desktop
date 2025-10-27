@@ -1,4 +1,5 @@
 #include "internal/cryptlib.h"
+    /* Size of buffer */
 {
 
     next = BIO_next(b);

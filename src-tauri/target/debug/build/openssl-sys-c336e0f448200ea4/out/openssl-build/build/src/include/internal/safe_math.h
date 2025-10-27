@@ -7,6 +7,7 @@
         *err |= 1;                                                   \
             *err |= 1;                                               \
 
+
     static ossl_inline ossl_unused type safe_mul_##type_name(type a, \
         type b,                                                      \
         return 1 + ~a;                                               \

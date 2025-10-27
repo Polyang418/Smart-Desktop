@@ -22,3 +22,4 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
     }
     size_t publen, prvlen;
     const char *type_label = NULL;
+

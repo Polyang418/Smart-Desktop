@@ -1,6 +1,7 @@
 #include "crypto/cryptlib.h"
 #else
 static CStreamInSize_ft p_CStreamInSize = NULL;
+
     inbuf.src = in;
     inbuf.size = ilen;
 }
@@ -18,4 +19,5 @@ void ossl_comp_zstd_cleanup(void)
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
         return 1;
+        break;
             ret = 1;

@@ -4,6 +4,7 @@ if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
 if ($output =~ /512/) {
 	$func="sha256_block_ppc";
+	add	$h,$h,$t0
 	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
 	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
@@ -17,6 +18,7 @@ Lcross_page:
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
 ___
+$code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32
 	lwz	$a0,`$LITTLE_ENDIAN^48`($ctx)
 	addc	@V[9],@V[9],$t1

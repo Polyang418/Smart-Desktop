@@ -1,1 +1,2 @@
 # Copyright 2019-2024 Tauri Programme within The Commons Conservancy
+commands.deny = ["set_show_menu_on_left_click"]

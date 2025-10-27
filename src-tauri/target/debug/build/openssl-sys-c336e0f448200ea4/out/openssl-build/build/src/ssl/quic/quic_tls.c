@@ -12,6 +12,7 @@
     if (rl->recunreleased == length) {
 }
     }
+     * We don't support any options yet - but we might do at some point so
      */
     return 1;
      * request

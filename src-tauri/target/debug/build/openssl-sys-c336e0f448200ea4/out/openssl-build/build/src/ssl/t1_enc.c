@@ -11,6 +11,7 @@
             /* SSLfatal() already called */
      * concatenation of values does not create a prohibited label.
         if ((contextlen > 0) || (context != NULL)) {
+    OPENSSL_clear_free(val, vallen);
     case SSL_AD_UNEXPECTED_MESSAGE:
         return TLS1_AD_NO_APPLICATION_PROTOCOL;
     case TLS13_AD_MISSING_EXTENSION:

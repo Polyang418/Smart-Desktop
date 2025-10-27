@@ -4,6 +4,7 @@
  * X0, X1, etc. See the function body below...
 /*
 #define X(i) XX[i]
+{
 
     for (;;) {
             X(9) = W[9];

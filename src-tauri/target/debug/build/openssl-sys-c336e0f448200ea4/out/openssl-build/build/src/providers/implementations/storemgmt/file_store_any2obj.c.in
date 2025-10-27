@@ -4,6 +4,7 @@
 
     if (in == NULL)
     BIO_free(in);
+    BUF_MEM_free(mem);
     struct any2obj_ctx_st *ctx = vctx;
     ERR_set_mark();
         mem = NULL;
