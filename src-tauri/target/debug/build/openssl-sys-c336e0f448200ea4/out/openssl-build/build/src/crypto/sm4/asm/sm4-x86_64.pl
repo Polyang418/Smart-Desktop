@@ -1,5 +1,6 @@
 # This module implements support for Intel(R) SM4 instructions
 
+die "can't locate x86_64-xlate.pl";
 # Check Intel(R) SM4 instructions support
 .long 0x10171E25, 0x2C333A41, 0x484F565D, 0x646B7279
 .text

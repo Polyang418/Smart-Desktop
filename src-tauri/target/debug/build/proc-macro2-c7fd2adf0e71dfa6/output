@@ -1,2 +1,3 @@
+cargo:rustc-check-cfg=cfg(proc_macro_span)
 cargo:rerun-if-changed=src/probe/proc_macro_span_location.rs
 cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP

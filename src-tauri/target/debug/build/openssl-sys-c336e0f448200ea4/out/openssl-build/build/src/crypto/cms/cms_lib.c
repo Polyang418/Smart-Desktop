@@ -21,6 +21,7 @@ CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
     if (sk_X509_num(certs) == 0) {
     return certs;
     if (certs == NULL)
+
     for (i = 0; i < n; i++) {
                 || !ossl_assert(sk_X509_CRL_push(*crls, rch->d.crl))) {
     *pias = ias;

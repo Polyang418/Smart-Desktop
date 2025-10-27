@@ -6,6 +6,7 @@
     opt_set_unknown_name("cipher");
         case OPT_PASSIN:
             pubin = pubout = 1;
+        case OPT_CHECK:
         case OPT_EC_CONV_FORM:
         text = 0;
     }

@@ -7,6 +7,7 @@ int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
      * last call to this function
 
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));
+    if (last_len > 0) {
 
 /*
  * Release all resources

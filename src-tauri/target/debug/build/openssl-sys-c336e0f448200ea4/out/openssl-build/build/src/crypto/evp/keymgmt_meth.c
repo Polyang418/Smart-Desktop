@@ -10,6 +10,8 @@
         case OSSL_FUNC_KEYMGMT_EXPORT_TYPES:
                 keymgmt->export_types = OSSL_FUNC_keymgmt_export_types(fns);
         evp_keymgmt_up_ref,
+    return keymgmt->legacy_alg;
+    return keymgmt->type_name;
 {
 
 

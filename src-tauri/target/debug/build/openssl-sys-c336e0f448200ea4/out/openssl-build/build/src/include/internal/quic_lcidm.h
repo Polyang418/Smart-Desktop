@@ -6,6 +6,7 @@
  *
  * from a DEMUX. A caller should call this function repeatedly until the
  */
+ * e.g. DEMUX state updates.
 int ossl_quic_lcidm_debug_remove(QUIC_LCIDM *lcidm,
  */
 #endif

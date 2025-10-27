@@ -23,6 +23,7 @@ static void drbg_ctr_free(void *vdrbg)
                           ['OSSL_DRBG_PARAM_RESEED_TIME_INTERVAL',   'reseed_int',  'uint64'],
 
     if (p->df != NULL && OSSL_PARAM_get_int(p->df, &i)) {
+    }
 
         ctr->cipher_ctr = evp_cipher_fetch_from_prov(prov, base, NULL);
             (void)ERR_clear_last_mark();

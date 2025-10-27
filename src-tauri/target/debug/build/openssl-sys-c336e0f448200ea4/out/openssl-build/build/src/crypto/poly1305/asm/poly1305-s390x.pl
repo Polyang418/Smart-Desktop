@@ -30,6 +30,7 @@ ALIGN	(16);
 
 
 	vn	($H0,$ACC0,$mask26);
+	vn	($I2,$I2,$mask26);
 	vperm	($T4,$T1,$T2,$bswaphi);
 
 	ld	("%f10","$stdframe+2*8($sp)");

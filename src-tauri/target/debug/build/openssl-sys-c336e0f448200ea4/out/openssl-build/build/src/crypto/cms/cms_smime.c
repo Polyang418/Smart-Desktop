@@ -5,6 +5,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     }
     }
         return NULL;
+    return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,
 
     if (chain != NULL)
 

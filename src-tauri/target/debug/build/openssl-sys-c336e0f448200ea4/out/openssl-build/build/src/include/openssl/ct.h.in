@@ -12,6 +12,7 @@ extern "C" {
  * Set the timestamp of an SCT (epoch time in milliseconds).
 /*
 
+__owur int SCT_set_source(SCT *sct, sct_source_t source);
 void SCT_print(const SCT *sct, BIO *out, int indent, const CTLOG_STORE *logs);
  * If |logs| is not NULL, it will be used to lookup the CT log that each SCT
 /*

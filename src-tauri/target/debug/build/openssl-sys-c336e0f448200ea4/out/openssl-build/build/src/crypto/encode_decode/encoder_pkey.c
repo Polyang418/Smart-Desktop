@@ -3,6 +3,7 @@
     pem_password_cb *cb, void *cbarg)
     OSSL_PASSPHRASE_CALLBACK *cb,
  */
+struct collected_encoder_st {
      * tells us which pass we're in.
                 continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))

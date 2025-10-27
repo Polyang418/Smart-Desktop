@@ -1,3 +1,4 @@
+# project. The module is, however, dual licensed under OpenSSL and
 #
 # Special thanks to polarhome.com for providing HP-UX account.
 

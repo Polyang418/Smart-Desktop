@@ -1,4 +1,5 @@
 
+DEFINE_RUN_ONCE_STATIC(o_sig_init)
     sig_lock = CRYPTO_THREAD_lock_new();
 static int ossl_obj_find_sigid_algs(int signid, int *pdig_nid, int *ppkey_nid,
     if (rv == NULL) {

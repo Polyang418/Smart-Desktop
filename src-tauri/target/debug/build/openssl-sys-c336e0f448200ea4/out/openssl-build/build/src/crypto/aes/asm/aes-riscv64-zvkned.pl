@@ -34,6 +34,7 @@ $code .= <<___;
 
     @{[vle32_v $V24, $INP]}
 .size L_ecb_dec_256,.-L_ecb_dec_256
+.p2align 3
     @{[vse32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16

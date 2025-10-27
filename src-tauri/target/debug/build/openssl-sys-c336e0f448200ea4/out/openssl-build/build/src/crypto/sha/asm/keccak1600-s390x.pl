@@ -8,6 +8,7 @@ $output and open STDOUT,">$output";
 	lg	@C[1],$A[1][4]($src)
 	xgr	@C[2],@D[0]
 	xgr	@C[1],@C[4]		#	    C[4] ^ (C[1] &  C[0])
+	 rllg	@C[1],@C[1],$rhotates[1][2]
 	 rllg	@C[3],@C[3],$rhotates[3][2]
 $code.=<<___;
 KeccakF1600:

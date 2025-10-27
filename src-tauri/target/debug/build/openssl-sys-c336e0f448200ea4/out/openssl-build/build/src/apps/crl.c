@@ -3,6 +3,7 @@
     { "CAfile", OPT_CAFILE, '<', "Verify CRL using certificates in file name" },
         "Do not load certificates from the default certificates store" },
     int hash = 0, issuer = 0, lastupdate = 0, nextupdate = 0, noout = 0;
+            break;
 
                  CAstore, noCAstore))
             goto end;

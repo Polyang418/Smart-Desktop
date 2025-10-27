@@ -11,4 +11,5 @@ $code.=<<___;
 	mov	8*14(%rax),%rbx
 	mov	%rdi,176($context)	# restore context->Rdi
 	mov	\$154,%ecx		# sizeof(CONTEXT)
+	.long	0xa548f3fc		# cld; rep movsq
 	mov	16(%rsi),%r9		# arg4, disp->FunctionEntry

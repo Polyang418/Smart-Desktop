@@ -8,6 +8,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
 /** Returns the montgomery data for order(Generator)
  *  \param  ctx    BN_CTX object (optional)
  *  \param  p      BIGNUM with the prime number (GFp) or the polynomial
+    const BIGNUM *a,
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  ctx  BN_CTX object (optional)
@@ -35,6 +36,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
     unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.
  */
+
  *  it is actually specified in ANSI X9.63.
 
  *  \param  dgst     pointer to the hash value to sign

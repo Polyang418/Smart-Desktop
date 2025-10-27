@@ -9,6 +9,7 @@
 static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
                         "nid %d\n",
 
+    fprintf(stderr, "(TEST_ENG_OPENSSL_SHA) test_sha1_final() called\n");
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))
 }
     else {

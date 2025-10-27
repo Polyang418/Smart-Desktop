@@ -7,3 +7,4 @@
  * future (this need not be before the callback returns).
  * immediately.
  * URXE.
+ * Returns 1 on success or 0 on failure.

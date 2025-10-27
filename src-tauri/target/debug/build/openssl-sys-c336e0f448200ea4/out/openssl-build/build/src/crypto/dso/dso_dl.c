@@ -10,3 +10,4 @@
 /*
 
             if (sz <= 0)
+    shl_t h = NULL;

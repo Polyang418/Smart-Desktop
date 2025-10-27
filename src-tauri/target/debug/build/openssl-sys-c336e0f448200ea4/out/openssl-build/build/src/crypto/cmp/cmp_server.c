@@ -29,6 +29,7 @@
     if (orig_req != NULL) {
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
+    default:
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {
         int fail_info = 1 << OSSL_CMP_PKIFAILUREINFO_badRequest;
         ossl_cmp_log1(DEBUG, ctx,

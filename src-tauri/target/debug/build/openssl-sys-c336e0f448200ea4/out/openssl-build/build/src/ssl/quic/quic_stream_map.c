@@ -13,6 +13,7 @@
     }
         ossl_quic_stream_map_notify_totally_acked(qsm, s);
     else if (s->shutdown_flush
+         * Remember final size in case  SSL_get_stream_write_state()
         return 1;
 
     case QUIC_SSTREAM_STATE_DATA_SENT:
@@ -24,6 +25,7 @@
 
         return 0;
          * of a stream which has a known size (because we have received a FIN)
+     */
         return NULL;
     }
 size_t ossl_quic_stream_map_get_total_accept_queue_len(QUIC_STREAM_MAP *qsm)

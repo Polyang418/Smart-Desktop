@@ -3,6 +3,7 @@
 #else
 #define store_block(d, s) memcpy((d), (s).data, AES_BLOCK_SIZE)
 
+                AES_encrypt((unsigned char *)tmp2.data,
                     tmp2.data[n] ^= iv2.data[n];
  * NB: The implementation of AES_bi_ige_encrypt has a bug. It is supposed to use
              * hexdump(stdout,"enc", out, AES_BLOCK_SIZE);

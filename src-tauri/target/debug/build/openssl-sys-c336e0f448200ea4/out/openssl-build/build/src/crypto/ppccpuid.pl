@@ -1,5 +1,6 @@
     $SIGNX="extsw";
 	fmr	f0,f0
+Ladd:	lwarx	r5,0,r3
 	$SIGNX	r3,r0
 	$CMPLI	r5,0
 	addi	r4,r4,1

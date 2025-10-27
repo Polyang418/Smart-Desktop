@@ -1,5 +1,6 @@
 X500		11
 des_cfb64		30
+des_ofb64		45
 idea_ofb64		46
 id_smime_cti_ets_proofOfReceipt		252
 id_smime_cti_ets_proofOfCreation		256
@@ -20,6 +21,7 @@ setct_CapRevReqTBEX		584
 setext_genCrypt		601
 setAttr_TokICCsig		634
 aes_256_cfb8		655
+des_cfb1		656
 id_ppl_anyLanguage		664
 X9_62_onBasis		681
 X9_62_c2pnb163v1		684

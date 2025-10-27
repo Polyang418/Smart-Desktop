@@ -1,0 +1,1 @@
+cargo:rustc-check-cfg=cfg(uclibc32_time64)

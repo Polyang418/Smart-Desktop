@@ -2,6 +2,7 @@
 #include <openssl/asn1t.h>
  * The EncryptedKey structure defined in CRMF [RFC4211] is reused
 #endif
+    ASN1_IMP(OSSL_CRMF_POPOPRIVKEY, value.encryptedKey, ASN1_NULL, 4),
 } ASN1_SEQUENCE_END(OSSL_CRMF_PBMPARAMETER)
         ASN1_SIMPLE(OSSL_CRMF_ATTRIBUTETYPEANDVALUE,
         ASN1_SIMPLE(OSSL_CRMF_ATTRIBUTETYPEANDVALUE,

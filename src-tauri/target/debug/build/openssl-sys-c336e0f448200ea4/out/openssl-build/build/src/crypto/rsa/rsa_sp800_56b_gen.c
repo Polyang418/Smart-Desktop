@@ -11,3 +11,4 @@
     ret = 1;
     BN_CTX_end(ctx);
 }
+int ossl_rsa_sp800_56b_pairwise_test(RSA *rsa, BN_CTX *ctx)
