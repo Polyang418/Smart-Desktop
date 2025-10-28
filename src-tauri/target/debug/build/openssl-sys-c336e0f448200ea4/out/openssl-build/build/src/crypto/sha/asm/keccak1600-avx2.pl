@@ -3,6 +3,7 @@
 #vpermq([1][4] [2][3] [3][2] [4][1], 0b01110010) = 0b00011011
 #vpermq([3][2] [1][4] [4][1] [2][3], 0b10001101)
 #	Obviously this code path should not be executed on Ryzen.
+	vpor		@T[0],@T[1],@T[1]	# ROL64(C[0..0],1)
 	vpsrlvq		2*32-96(%r9),$A31,$A31
 
 	vpsrlvq		5*32-96(%r9),$A11,@T[1]
@@ -15,5 +16,6 @@
 	mov	$bsz,%rax
 .Loop_squeeze_avx2:
 	vmovq	%xmm0,-96($A_flat)
+	lea	(%r11),%rsp
 	.quad	45,	6,	56,	39	# [3][1] [1][2] [4][3] [2][4]
 	.quad	64-1,	64-62,	64-28,	64-27

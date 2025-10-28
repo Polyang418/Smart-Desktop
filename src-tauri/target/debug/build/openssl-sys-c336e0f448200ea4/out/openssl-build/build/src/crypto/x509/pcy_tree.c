@@ -3,6 +3,7 @@ static void expected_print(BIO *channel,
      * decremented for every non-self-issued certificate in the path, but may
 
                 && (cache->explicit_skip < explicit_policy))
+        goto bad_tree;
         uint32_t ex_flags = X509_get_extension_flags(x);
             level->flags |= X509_V_FLAG_INHIBIT_ANY;
 }

@@ -1,5 +1,6 @@
 		&mov($r,&wparam(0));
 		&pmuludq("mm6","mm0");		# mm6 = w*a[2]
+		&paddq("mm1","mm5");		# mm1 = carry1 + r[2] + w*a[2]
 		&movd("mm5",&DWP(20,$r,"",0));	# mm5 = r[5]
 		&paddq("mm1","mm4");		# mm1 = carry4 + r[5] + w*a[5]
 	&mov($a,&wparam(1));	#
@@ -13,6 +14,7 @@
 	$a="edx";
 		&mov($a,&wparam(1));
 
+		&movq(&QWP(0,$r),"mm0");	# r[i] = a[i]*a[i]
 
 	&set_label("sw_finish",0);
 	&mov("ecx",&wparam(2));	#

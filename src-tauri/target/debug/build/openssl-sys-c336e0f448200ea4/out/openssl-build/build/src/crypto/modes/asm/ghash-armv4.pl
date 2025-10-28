@@ -7,6 +7,7 @@ $len="r3";
 	ldmia	r12,{r4-r11}		@ copy rem_4bit ...
 	eor	$Zhl,$Zhl,$Zhh,lsl#28
 #ifdef	__thumb2__
+	ldmia	sp!,{r4-r11,pc}
 	veor		$t2#lo, $t2#lo, $t2#hi	@ t2 = (N) (P4 + P5) << 24
 #ifdef __ARMEL__
 }

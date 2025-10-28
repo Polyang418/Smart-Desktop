@@ -7,3 +7,4 @@ use OpenSSL::paramnames qw(produce_param_decoder);
         }
         ERR_pop_to_mark();
         int objtype = OSSL_OBJECT_PKEY;
+        *p++ = OSSL_PARAM_construct_int(OSSL_OBJECT_PARAM_TYPE, &objtype);

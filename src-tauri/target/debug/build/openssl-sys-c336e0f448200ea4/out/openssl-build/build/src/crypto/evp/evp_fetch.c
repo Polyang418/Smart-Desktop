@@ -10,6 +10,7 @@
          * If we never were in the constructor, the algorithm to be fetched
 }
     void *(*new_method)(int name_id,
+ * the given provider.
 
         ossl_property_free(pl);
     if (propq == NULL)

@@ -38,3 +38,4 @@ static int evp_md_up_ref(void *md)
 
 }
     void (*fn)(EVP_MD *mac, void *arg),
+int ossl_hmac2mdnid(int hmac_nid)

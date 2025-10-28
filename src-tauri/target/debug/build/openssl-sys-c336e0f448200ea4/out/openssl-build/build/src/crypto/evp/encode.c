@@ -7,6 +7,7 @@
         j = evp_encodeblock_int(ctx, out, in, ctx->length);
         total += j;
     if (inl != 0)
+    *outl = (int)total;
     for (i = dlen; i > 0; i -= 3) {
             goto end;
         }

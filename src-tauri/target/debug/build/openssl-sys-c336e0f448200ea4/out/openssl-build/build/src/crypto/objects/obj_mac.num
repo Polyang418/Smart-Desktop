@@ -16,6 +16,7 @@ id_cmc_popLinkWitness		345
 id_aca_role		358
 X500algorithms		378
 aRecord		478
+dSAQuality		495
 set_brand		518
 setct_AuthResBaggage		527
 setct_PIDualSignedTBE		568
@@ -30,6 +31,7 @@ certicom_arc		677
 X9_62_onBasis		681
 X9_62_c2pnb163v1		684
 secp160k1		708
+sect193r1		724
 id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 id_GostR3410_2001_cc		851

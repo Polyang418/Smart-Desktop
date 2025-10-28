@@ -8,8 +8,10 @@
         if (_bnum1->top < _bnum1->dmax) {                                                   \
         const BIGNUM *_bnum2 = (bn);                                   \
                   * a least significant chunk first order.
+    BIGNUM N; /* The modulus */
 };
 #if defined(__GNUC__) && __GNUC__ >= 2
+            *(++ftl) = 0x0;                    \
 #define mul(r, a, w, c)               \
         (c) = high;                        \
         high = BN_UMULT_HIGH(w, tmp);       \

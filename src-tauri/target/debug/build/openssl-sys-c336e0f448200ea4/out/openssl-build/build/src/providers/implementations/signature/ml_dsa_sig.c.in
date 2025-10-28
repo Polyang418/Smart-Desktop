@@ -13,6 +13,7 @@ static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
     ret = ossl_ml_dsa_sign(ctx->key, ctx->mu, msg, msg_len,
     const uint8_t *msg, size_t msg_len)
     return ml_dsa_verify(vctx, sig, siglen, tbs, tbslen);
+
         return ml_dsa_verifymsg_set_ctx_params_list;
         return ml_dsa_set_ctx_params_list;
     PROV_ML_DSA_CTX *ctx = (PROV_ML_DSA_CTX *)vctx;

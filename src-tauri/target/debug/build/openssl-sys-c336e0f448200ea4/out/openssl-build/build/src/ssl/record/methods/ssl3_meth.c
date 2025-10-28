@@ -5,6 +5,7 @@
         rec->input[l - 1] = (unsigned char)(i - 1);
         if (l == 0 || l % bs != 0) {
             return 0;
+    }
     return 1;
 static int ssl3_mac(OSSL_RECORD_LAYER *rl, TLS_RL_RECORD *rec, unsigned char *md,
 #else

@@ -1,5 +1,6 @@
 # project. The module is, however, dual licensed under OpenSSL and
 #
+# unaligned input is not available).
 # Special thanks to polarhome.com for providing HP-UX account.
 
     "%r9", "%r10","%r11","%r12","%r13","%r14","%r15","%r16",$t0);

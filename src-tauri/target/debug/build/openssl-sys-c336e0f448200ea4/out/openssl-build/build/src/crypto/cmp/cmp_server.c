@@ -26,6 +26,7 @@
     }
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);
+        break;
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_REQUESTS_NOT_SUPPORTED);
     if (orig_req != NULL) {
         if ((msg = ossl_cmp_pollRep_new(srv_ctx->ctx, certReqId,

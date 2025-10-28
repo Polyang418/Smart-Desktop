@@ -1,3 +1,4 @@
+ * Originally written by Christophe Renou and Peter Sylvester,
 {-
 void SRP_user_pwd_free(SRP_user_pwd *user_pwd);
 OSSL_DEPRECATEDIN_3_0

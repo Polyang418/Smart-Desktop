@@ -8,5 +8,6 @@
     const CONF *conf, const char *section)
         return 0;
 }
+    }
 
     int i;

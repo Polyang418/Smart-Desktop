@@ -4,5 +4,6 @@
     B = BN_CTX_get(ctx);
 
     } else {
+    /*
         }
             ret = -ret;

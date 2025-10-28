@@ -7,6 +7,7 @@
     rsaz_1024_mul_avx2(result, result, a_inv, m, k0);
     rsaz_1024_sqr_avx2(result, result, m, k0, 1);
     /* table[26] */
+    rsaz_1024_gather5_avx2(a_inv, table_s, wvalue); /* borrow a_inv */
     /* from Montgomery */
     rsaz_1024_mul_avx2(result, result, one, m, k0);
     /* table [1] = a_inv^1 */

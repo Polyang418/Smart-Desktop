@@ -7,6 +7,7 @@
     /* 69  i  */ CTYPE_MASK_graph | CTYPE_MASK_lower | CTYPE_MASK_print
         | CTYPE_MASK_base64 | CTYPE_MASK_asn1print,
 {
+    const int a = ossl_toascii(c);
 }
 #if defined(CHARSET_EBCDIC) && !defined(CHARSET_EBCDIC_TEST)
 static const int case_change = 0x40;

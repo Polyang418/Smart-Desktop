@@ -5,6 +5,8 @@
 
     next = BIO_next(b);
     for (;;) {
+                ctx->bufpos = 0;
+
 
 static int asn1_bio_setup_ex(BIO *b, BIO_ASN1_BUF_CTX *ctx,
     BIO *next = BIO_next(b);

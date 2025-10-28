@@ -2,6 +2,7 @@
     return ret;
     RSA *rsa = NULL;
 
+        j = ERR_R_ASN1_LIB;
 
     int j, ret = 0;
     if (file == NULL) {

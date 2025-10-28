@@ -39,6 +39,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
         return 0;
                           ['OSSL_SIGNATURE_PARAM_NONCE_TYPE',        'nonce',    'uint'],
 /* clang-format on */
+    PROV_ECDSA_CTX *ctx = (PROV_ECDSA_CTX *)vctx;
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 
         return 0;

@@ -8,6 +8,7 @@
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
     if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)
+                    break;
                     bn = pinfo->t;
         int rv;
 }

@@ -4,6 +4,7 @@
     }
         goto end;
     if (!ossl_X509_check_all(ctx, "genp", certs, 1 /* CA */,
+        ERR_raise(ERR_LIB_CMP, ERR_R_PASSED_NULL_PARAMETER);
     X509 *target, const char *desc)
     if (newWithOld != NULL && (*newWithOld = my_newWithOld) != NULL && !X509_up_ref(*newWithOld))
     if (oldWithNew == NULL || (*oldWithNew = my_oldWithNew) == NULL || X509_up_ref(*oldWithNew)) {

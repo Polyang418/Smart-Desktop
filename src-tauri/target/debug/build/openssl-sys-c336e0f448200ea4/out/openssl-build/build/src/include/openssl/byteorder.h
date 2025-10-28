@@ -3,6 +3,7 @@
 #define OSSL_HTOBE32(x) htobe32(x)
 #define OSSL_BE16TOH(x) be16toh(x)
 #if defined(__OpenBSD__)
+#define OSSL_HTOBE64(x) htobe64(x)
 static ossl_inline ossl_unused unsigned char *
     return out;
     *out++ = (val >> 56) & 0xff;

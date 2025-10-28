@@ -1,4 +1,5 @@
 # to perform rotations by maintaining copy of 32-bit value in upper
+	dep	$X[$i]=$X[$i],tmp1,16,16} //;;
 	andcm	tmp1=$d,$b
 
 

@@ -1,4 +1,5 @@
 
+#define OPENSSL_EC_NAMED_CURVE 0x001
 
  */
     /** the point is encoded as z||x||y, where the octet z specifies
@@ -35,6 +36,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object
+
     unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.
  */

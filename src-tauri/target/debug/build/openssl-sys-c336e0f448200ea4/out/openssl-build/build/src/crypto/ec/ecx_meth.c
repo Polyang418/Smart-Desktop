@@ -52,6 +52,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     s390x_flip_endian32(sig, param.ed25519.sig);
     } param;
+    }
     memcpy(sig + 57, param.ed448.sig + 64, 57);
     if (siglen != ED25519_SIGSIZE)
         } ed448;

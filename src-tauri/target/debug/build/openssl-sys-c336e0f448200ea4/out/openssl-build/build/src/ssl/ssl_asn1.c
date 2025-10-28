@@ -8,6 +8,7 @@
         return 0;
     id = 0x03000000L | ((unsigned long)as->cipher->data[0] << 8L)
         ret->ext.tick = NULL;
+    }
     if (as->ticket_appdata != NULL) {
         ret->ticket_appdata_len = as->ticket_appdata->length;
 

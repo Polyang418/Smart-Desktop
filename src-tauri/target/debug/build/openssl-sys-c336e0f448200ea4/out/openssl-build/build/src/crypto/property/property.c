@@ -14,6 +14,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
     ossl_property_unlock(store);
  * implementations backwards to handle deletions without affecting indexing.
  *
+                size = ossl_property_list_to_string(NULL, impl->properties, buf,
      */
     return 1;
 

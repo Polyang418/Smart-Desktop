@@ -1,5 +1,6 @@
      * exceed the lifetime of the QUIC_TLS object.
     /* Set if we have consumed the local transport parameters yet. */
+static int quic_free(OSSL_RECORD_LAYER *r);
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
     }
      * SSL_has_pending() will go via the QUIC method not the TLS method so that

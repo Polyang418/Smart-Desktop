@@ -1,5 +1,6 @@
 #include <stdio.h>
 {
+PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 
 }
 

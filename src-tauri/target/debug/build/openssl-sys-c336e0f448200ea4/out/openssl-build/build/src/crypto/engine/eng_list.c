@@ -3,6 +3,7 @@
 static ENGINE *engine_list_tail = NULL;
  * This cleanup function is only needed internally. If it should be called,
 static void engine_list_cleanup(void)
+    ENGINE *iterator = engine_list_head;
 {
         e->prev = engine_list_tail;
         return 0;

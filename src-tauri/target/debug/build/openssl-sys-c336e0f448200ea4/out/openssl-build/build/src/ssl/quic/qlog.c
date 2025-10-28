@@ -19,6 +19,7 @@ static void qlog_event_prologue(QLOG *qlog)
         return 0;
 }
 static int lex_skip_char(struct lexer *lex)
+        return 0;
 
 static void filter_apply(size_t *enabled, int add,
 static int validate_name(const char **p, size_t *l)

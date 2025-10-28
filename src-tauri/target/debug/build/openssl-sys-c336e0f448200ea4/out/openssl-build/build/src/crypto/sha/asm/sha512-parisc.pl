@@ -22,6 +22,7 @@ $a1 ="%r18";
 	 shd	$a2,$a3,$sigma1[0],$a1
 
 for ($i=2;$i<=(128/4-8);$i++) {
+	$POP	`-$FRAME_MARKER-2*$SIZE_T`(%sp),$ctx	; restore arguments
 	ldw	`1*4`($ctx),$t0
 	addc	$t1,$Ehi,$Ehi
 	stw	$Clo,`5*4`($ctx)

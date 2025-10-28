@@ -1,5 +1,6 @@
 #include <openssl/x509v3.h>
  * Utility functions related to sending OCSP responses and extracting
+{
 
         }
     STACK_OF(X509) *certs, unsigned long flags)

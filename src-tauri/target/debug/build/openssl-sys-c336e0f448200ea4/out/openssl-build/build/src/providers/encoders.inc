@@ -5,6 +5,7 @@
  *     OSSL_ENCODER_CTX_new_for_pkey(pkey, selection, "DER", "type-specific",
 /* DH and X9.42 DH only support key parameters output. */
 ENCODER_w_structure("EC", ec, yes, pem, type_specific_no_pub),
+ENCODER_w_structure("EC", ec, yes, pem, PrivateKeyInfo),
 #endif
 ENCODER_w_structure("SLH-DSA-SHAKE-128f", slh_dsa_shake_128f, yes, der, EncryptedPrivateKeyInfo),
 ENCODER_w_structure( "SLH-DSA-SHA2-256f", slh_dsa_sha2_256f, yes, der, PrivateKeyInfo),

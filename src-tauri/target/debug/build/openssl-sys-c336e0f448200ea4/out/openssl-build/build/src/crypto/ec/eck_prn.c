@@ -1,4 +1,5 @@
     BIO *b;
+    int ret;
         ERR_raise(ERR_LIB_EC, ERR_R_BIO_LIB);
         return 0;
             is_char_two = 1;

@@ -8,6 +8,7 @@
         r = parse_hex(&s, res);
         *t = s;
         return -1;
+
  * any exist.
 
         memset(&prop->v, 0, sizeof(prop->v));

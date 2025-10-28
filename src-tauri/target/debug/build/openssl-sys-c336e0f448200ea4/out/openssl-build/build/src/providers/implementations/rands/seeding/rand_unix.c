@@ -7,6 +7,7 @@
 #if defined(OPENSSL_RAND_SEED_DEVRANDOM) && !defined(DEVRANDOM)
     size_t len;
 #define __NR_getrandom 355
+#if defined(__ILP32__)
 #endif
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
@@ -17,6 +18,7 @@
 static int check_random_device(struct random_device *rd)
 /*
         rd->mode = st.st_mode;
+    struct random_device *rd = &random_devices[n];
     if (check_random_device(rd))
 
 

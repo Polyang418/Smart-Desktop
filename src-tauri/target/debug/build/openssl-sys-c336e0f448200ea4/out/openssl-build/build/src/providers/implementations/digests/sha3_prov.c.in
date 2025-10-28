@@ -12,6 +12,7 @@
 
     if (!ossl_prov_is_running())
         fc |= ctx->xof_state == XOF_STATE_INIT ? S390X_KIMD_NIP : 0;
+        len = ctx->block_size - ctx->bufsz;
 
     } else {                                 \
 #define SHAKE_SET_MD(uname, typ)                              \

@@ -6,6 +6,7 @@
 	&xor($tmp2,	$d);
 		{
 		}
+	# parameter 1 is the RIPEMD160_CTX structure.
 			  # that the top of the stack gets fairly
 		&mov($D,		&DWP( $z*4,$tmp1,"",0));
 	&RIP2($C,$D,$E,$A,$B,$wl[23],$wl[24],$sl[23],$KL1,0);

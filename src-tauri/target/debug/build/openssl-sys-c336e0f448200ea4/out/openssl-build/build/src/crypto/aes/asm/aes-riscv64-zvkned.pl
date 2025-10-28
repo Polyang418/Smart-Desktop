@@ -6,6 +6,7 @@
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
     @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
+}
 
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
 my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
@@ -46,6 +47,7 @@ $code .= <<___;
 .globl rv64i_zvkned_encrypt
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
+    @{[vle32_v $V12, $KEYP]}
     @{[vle32_v $V18, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vse32_v $V1, $OUTP]}

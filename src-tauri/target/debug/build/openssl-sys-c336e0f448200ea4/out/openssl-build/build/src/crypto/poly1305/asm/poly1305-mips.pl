@@ -9,5 +9,6 @@
 	sltu	$tmp2,$d1,$tmp2
 	sltu	$tmp0,$h0,$tmp0
 .end	poly1305_blocks_internal
+my ($ctx,$mac,$nonce) = ($a0,$a1,$a2);
 	or	$in0,$tmp0
 	sb	$tmp1,11($mac)
