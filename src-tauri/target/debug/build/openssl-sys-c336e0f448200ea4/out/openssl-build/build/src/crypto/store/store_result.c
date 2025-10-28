@@ -11,6 +11,7 @@ err:
     EVP_PKEY *pk = NULL;
             || ctx->expected_type == OSSL_STORE_INFO_PKEY)) {
         unsigned char *new_der = NULL;
+                int len = 0;
             if (pk == NULL)
             OSSL_PASSPHRASE_CALLBACK *cb = ossl_pw_passphrase_callback_dec;
                 /*

@@ -16,3 +16,4 @@ static size_t secure_mem_used;
 {
         list--;
         memset(ptr > buddy ? ptr : buddy, 0, sizeof(SH_LIST));
+    OPENSSL_assert(sh_testbit(ptr, list, sh.bittable));

@@ -1,3 +1,4 @@
+#include "bn_local.h"
         0xFFFFFFFFFFFFFFFFULL, 0x00000000FFFFFFFFULL },
 };
         0xFFFFFFFFFFFFFFFFULL, 0xFFFFFFFFFFFFFFFFULL, 0xFFFFFFFFFFFFFFFFULL },
@@ -31,6 +32,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
         store_lo32(&rp[1], acc);
         acc += bp[12 - 12];
         acc += bp[23 - 12];
+
         carry += (int)bn_add_words(r_d, r_d, t_d, BN_NIST_384_TOP);
 
     if (r != a) {

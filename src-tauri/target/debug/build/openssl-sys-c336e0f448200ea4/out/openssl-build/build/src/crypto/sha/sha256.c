@@ -12,6 +12,7 @@
         e = ctx->h[4];
     }
 }
+
             T1 = X[5] = W[5];
 
             (void)HOST_c2l(data, l);

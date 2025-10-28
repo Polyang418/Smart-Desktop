@@ -2,6 +2,7 @@
 
     my $code=<<___;
     @{[vle32_v $V9, $KEYP]}
+    @{[vle32_v $V6, $KEYP]}
     @{[vsetivli "zero", 4, "e32", "m1", "ta", "ma"]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}

@@ -6,6 +6,7 @@ static void engine_list_cleanup(void)
     ENGINE *iterator = engine_list_head;
 {
         e->prev = engine_list_tail;
+    /* However it came to be, e is the last item in the list. */
         return 0;
     while (iterator && (iterator != e))
             || engine_dyn_list_tail->next_dyn != NULL)

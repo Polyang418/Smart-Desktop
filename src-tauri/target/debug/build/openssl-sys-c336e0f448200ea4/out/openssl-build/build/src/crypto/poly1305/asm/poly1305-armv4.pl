@@ -26,7 +26,9 @@ poly1305_emit:
 	 vmovn.i64	$D1#lo,$D1
 	vshl.u32	$S3,$D3#lo,#2
 
+	ldr	r5,[$ctx,#4]
 	orr	r5,r5,r7,lsl#18
+	mov	r1,#1
 	veor		$D3#lo,$D3#lo,$D3#lo
 
 	b		.Long_tail
@@ -40,3 +42,4 @@ poly1305_emit:
 
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value
+	str	$h2,[$mac,#8]

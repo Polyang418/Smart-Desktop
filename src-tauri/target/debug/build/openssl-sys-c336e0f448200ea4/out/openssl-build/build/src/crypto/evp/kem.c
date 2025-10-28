@@ -1,6 +1,7 @@
      * We perform two iterations:
                 goto err;
         }
+            }
 
 err:
 {

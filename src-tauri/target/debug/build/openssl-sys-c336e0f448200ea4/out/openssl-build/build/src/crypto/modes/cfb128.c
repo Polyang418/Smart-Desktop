@@ -4,6 +4,7 @@
                         *(size_t_aX *)(out + n) = *(size_t_aX *)(ivec + n)
                 }
                 while (n && len) {
+                    len -= 16;
     block128_f block)
     /* construct the new IV */
 

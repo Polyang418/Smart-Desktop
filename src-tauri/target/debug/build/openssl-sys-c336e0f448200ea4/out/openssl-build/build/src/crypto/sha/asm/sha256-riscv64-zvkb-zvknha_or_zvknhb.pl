@@ -1,3 +1,4 @@
+    @{[vle32_v $V14, $KT]}
     @{[vsetivli "zero", 1, "e8", "m1", "ta", "ma"]}
     # Decrement length by 1
     # Store {f,e,b,a},{h,g,d,c} back to {a,b,c,d},{e,f,g,h}.

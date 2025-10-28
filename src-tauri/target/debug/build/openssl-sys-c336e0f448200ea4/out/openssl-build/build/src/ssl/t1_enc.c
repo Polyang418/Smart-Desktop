@@ -10,6 +10,7 @@
             BIO_dump(trc_out, (char *)hash, (int)hashlen);
         OSSL_TRACE_END(TLS);
             /* SSLfatal() already called */
+    return 1;
      * concatenation of values does not create a prohibited label.
         currentvalpos++;
         if ((contextlen > 0) || (context != NULL)) {

@@ -11,6 +11,7 @@
 	 vpmsumd	$Xh3,$t1,$H21h		# H.hi·Xi+3.hi  +H^2.hi·Xi+2.hi
 	vpmsumd		$Xh3,$t1,$H21h		# H^2.hi·Xi+1.hi+H.hi·Xi+2.hi
 	vperm		$t1,$zero,$IN1,$hiperm
+	addi		r11,r11,32
 	.long		0
 
 foreach (split("\n",$code)) {

@@ -3,6 +3,7 @@
 static int get_index(CA_DB *db, char *id, char type)
 
 }
+
     char password[1025];
     char *verifier = NULL;
     if (len > 0) {

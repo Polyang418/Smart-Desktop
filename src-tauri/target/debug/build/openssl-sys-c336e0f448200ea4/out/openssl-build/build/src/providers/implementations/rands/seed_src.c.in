@@ -1,4 +1,5 @@
 static OSSL_FUNC_rand_uninstantiate_fn seed_src_uninstantiate;
 static OSSL_FUNC_rand_reseed_fn seed_src_reseed;
+typedef struct {
 static int seed_src_reseed(void *vseed,
         return 0;

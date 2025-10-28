@@ -16,6 +16,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	for ($i=0;$i<15;$i++) {		# load input block
 ___
 $a1 ="%r18";
+	add	$Xlo,$hlo,$hlo
 	and	$blo,$clo,$a2
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1

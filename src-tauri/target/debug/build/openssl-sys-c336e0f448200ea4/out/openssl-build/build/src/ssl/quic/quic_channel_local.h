@@ -6,6 +6,7 @@
     QUIC_CONN_ID odcid;
      */
     /* The idle timeout values we and our peer requested. */
+
      * without the low two bits designating type and initiator. Shift and or in
      * initiate any spontaneous TXKU ends. This is zero if no such deadline
      * PN we have ever sent, of course.

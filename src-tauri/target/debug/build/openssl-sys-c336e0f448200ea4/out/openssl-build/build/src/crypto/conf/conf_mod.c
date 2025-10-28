@@ -5,6 +5,7 @@ static CONF_MODULE *module_load_dso(const CONF *cnf, const char *name,
 {
 /* Main function: load modules from a CONF structure */
     if (appname)
+            ERR_raise_data(ERR_LIB_CONF,
     return 1;
     ERR_set_mark();
     DSO *dso = NULL;

@@ -1,5 +1,6 @@
 static OSSL_FUNC_mac_gettable_ctx_params_fn blake2_gettable_ctx_params;
 static OSSL_FUNC_mac_update_fn blake2_mac_update;
+    struct blake2_mac_data_st *src = vsrc;
     *outl = blake2_mac_size(macctx);
         && !OSSL_PARAM_set_size_t(p.size, blake2_mac_size(macctx)))
  */

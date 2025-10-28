@@ -8,6 +8,7 @@
     X509 *target, const char *desc)
     if (newWithOld != NULL && (*newWithOld = my_newWithOld) != NULL && !X509_up_ref(*newWithOld))
     if (oldWithNew == NULL || (*oldWithNew = my_oldWithNew) == NULL || X509_up_ref(*oldWithNew)) {
+{
     STACK_OF(OSSL_CMP_CRLSTATUS) *list = NULL;
     if (!OSSL_CMP_ITAV_get0_crls(itav, &crls))
     OSSL_CRMF_CERTTEMPLATE **certTemplate,

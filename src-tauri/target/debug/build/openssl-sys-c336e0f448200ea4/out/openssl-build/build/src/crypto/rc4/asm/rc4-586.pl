@@ -10,6 +10,7 @@
 	&je	(&label("done"));
 		&lea	($inp,&DWP(1,$inp));
 $idx="edx";
+# a.k.a. RC4_CHAR! It's however inappropriate to just switch to 8-bit
 # all-round performance, we detect P4 at run-time and set up compressed
 	&jnc	(&label("c1stloop"));
 &asciz	("rc4(4x,int)");

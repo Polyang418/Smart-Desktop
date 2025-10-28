@@ -39,6 +39,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 
     unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.
+/********************************************************************/
  */
 
  *  it is actually specified in ANSI X9.63.
