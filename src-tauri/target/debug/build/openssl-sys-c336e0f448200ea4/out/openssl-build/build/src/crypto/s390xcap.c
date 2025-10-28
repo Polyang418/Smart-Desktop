@@ -5,6 +5,7 @@
         && !strcmp(tok[0], #NAME))               \
 __attribute__((visibility("hidden")))
         return;
+    {
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
         /*.pcc    = */ { 0ULL, 0ULL },
      */

@@ -10,6 +10,7 @@ if ($output =~ /512/) {
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
 	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
 Lcross_page:
+$code.=<<___;
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	 rotlwi	@X[$i],$a1,8
 	add	$B,$B,r17

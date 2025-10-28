@@ -5,6 +5,7 @@
      * The BIO in |transport| is the BIO for the underlying transport layer.
      * The created OSSL_RECORD_LAYER object is stored in *ret on success (or
      * other than EVP_CIPHER. Also mactype would not be a NID, but a string. For
+        size_t mackeylen,
      * to process in a single call to write_records. It is the caller's
      * retry_write_records() returns success.
      */

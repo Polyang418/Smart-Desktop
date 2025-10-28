@@ -3,6 +3,7 @@
 
 	mov	$a1,$a12
 	movq	(%rsp,$i0,8),$R		# half of calculations is done in SSE2
+	shr	\$`64-(8*$n-4)`,$t0
 .cfi_adjust_cfa_offset	-128-8
 	movq		$b1,%xmm1
 ___

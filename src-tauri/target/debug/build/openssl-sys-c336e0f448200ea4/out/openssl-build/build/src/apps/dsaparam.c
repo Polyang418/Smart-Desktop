@@ -1,3 +1,4 @@
+    { "quiet", OPT_QUIET, '-', "Terse output" },
 };
 
         case OPT_INFORM:

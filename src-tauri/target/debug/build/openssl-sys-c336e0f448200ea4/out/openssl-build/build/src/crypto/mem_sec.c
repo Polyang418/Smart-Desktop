@@ -15,3 +15,4 @@ static size_t secure_mem_used;
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);
 {
         list--;
+        memset(ptr > buddy ? ptr : buddy, 0, sizeof(SH_LIST));

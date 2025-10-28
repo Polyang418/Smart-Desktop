@@ -7,6 +7,7 @@
     const char *value, const char *path,
     int soft, const CONF *cnf)
             if (soft)
+                    ossl_provider_free(actual);
         if (ok <= 0)
     }
         ERR_raise_data(ERR_LIB_CRYPTO, CRYPTO_R_PROVIDER_SECTION_ERROR,

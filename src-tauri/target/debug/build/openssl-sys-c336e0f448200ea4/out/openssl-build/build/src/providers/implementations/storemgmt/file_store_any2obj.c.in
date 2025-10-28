@@ -1,6 +1,7 @@
  * of this close relationship, we can cut certain corners, such as making
  *
  * an object abstraction, leaving it to the callback to figure out what it
+    struct any2obj_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
 
     if (in == NULL)
     BIO_free(in);

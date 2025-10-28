@@ -13,6 +13,7 @@
             trustout = 1;
             break;
             break;
+            break;
             trustout = 1;
         case OPT_SUBJECT_HASH_OLD:
         case OPT_ISSUER_HASH_OLD:

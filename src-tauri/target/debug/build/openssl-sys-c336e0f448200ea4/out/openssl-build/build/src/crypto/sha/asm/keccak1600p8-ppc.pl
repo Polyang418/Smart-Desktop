@@ -1,5 +1,6 @@
 # https://www.openssl.org/source/license.html
 if ($flavour =~ /64/) {
+	$POP	="ld";
 #
 # v12		A[4][4] A[4][4]
 	vspltisb v31,1

@@ -17,6 +17,7 @@ $Eoff=&DWP(20,"esp");
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
 	&xor	($E,$t1);
 
+	&mov	("esp",&DWP(96+12,"esp"));	# restore sp
 
 	&paddd		($Wi,@MSG[0]);
 	&pshufb		(@MSG[2],$TMP);

@@ -3,6 +3,7 @@
      * which does the import for us.  If successful, we're done.
      */
      * problems when we've only a read lock.
+        }
     int selection, const OSSL_PARAM params[])
             if (ok) {
     if (keydata1 == NULL || keydata2 == NULL)

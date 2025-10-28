@@ -9,6 +9,7 @@
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */
 
                 ASN1_put_eoc(out);
+    int cmplen, i;
     return len;
     }
          * These are all have the same content format as ASN1_INTEGER

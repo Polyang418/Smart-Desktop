@@ -7,6 +7,7 @@
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \
         if (ctx == NULL) {                               \
 
+    /*
     DEFINE_OSSL_get(OSSL_CMP_CTX, certConf_cb_arg, void *, NULL)
 #endif
 int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
@@ -27,6 +28,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
     /* Set the (HTTP) hostname of the CMP server */
     /*
     DEFINE_OSSL_get(OSSL_CMP_CTX, http_cb_arg, void *, NULL)
+    /* Set callback function for sending CMP request and receiving response */
     /* Set the HTTP path to be used on the server (e.g "pkix/") */
      * Returns bit string as integer on success, -1 on error
     case OSSL_CMP_OPT_POPO_METHOD:

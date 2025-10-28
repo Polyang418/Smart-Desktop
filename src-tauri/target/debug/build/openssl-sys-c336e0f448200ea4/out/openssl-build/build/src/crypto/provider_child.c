@@ -5,6 +5,7 @@
          */
 
     if (ctx == NULL)
+            break;
             gbl->c_prov_up_ref
     gbl->c_provider_deregister_child_cb(gbl->handle);
 

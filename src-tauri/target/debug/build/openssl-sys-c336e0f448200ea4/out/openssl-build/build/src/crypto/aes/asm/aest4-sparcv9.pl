@@ -17,11 +17,13 @@
     $code.=<<___;
 	mov		14, $tmp
 	aes_kexpand2	%f4, %f2, %f4
+	std		%f0, [$inp + 0]
 .align	32
 .align	32
 _aes128_encrypt_2x:
 	aes_eround23_l	%f54, %f10, %f6, %f6
 _aes128_decrypt_2x:
+	aes_dround01	%f`16+8*$i+4`, %f8, %f2, %f0
 	aes_eround23	%f`16+8*$i+6`, %f8, %f2, %f2
 	aes_eround23	%f58, %f0, %f2, %f2
 	aes_eround01	%f16, %f0, %f2, %f8

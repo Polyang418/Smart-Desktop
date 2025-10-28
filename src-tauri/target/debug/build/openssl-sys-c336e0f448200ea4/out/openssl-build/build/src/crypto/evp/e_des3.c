@@ -1,5 +1,7 @@
 #ifndef OPENSSL_NO_DES
 #include "crypto/evp.h"
+#include "evp_local.h"
+            &data(ctx)->ks3, EVP_CIPHER_CTX_is_encrypting(ctx));
             &data(ctx)->ks3,
     if (SPARC_DES_CAPABLE) {
             return 1;

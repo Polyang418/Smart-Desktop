@@ -3,6 +3,7 @@
 #define QUIC_TPARAM_MAX_UDP_PAYLOAD_SIZE 0x03
 #define QUIC_TPARAM_INITIAL_SCID 0x0F
  * ==================================
+    unsigned int ecn_present : 1;
 
     uint64_t stream_id;
     size_t reason_len; /* Length of reason in bytes */
@@ -25,6 +26,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * Whether the limit concerns bidirectional streams or unidirectional streams is
  * packet buffer; it is therefore valid for as long as the PACKET's buffer is
  */
+ * is written to *seq_num.
     uint64_t *data);
 /*
 int ossl_quic_wire_decode_frame_ping(PACKET *pkt);

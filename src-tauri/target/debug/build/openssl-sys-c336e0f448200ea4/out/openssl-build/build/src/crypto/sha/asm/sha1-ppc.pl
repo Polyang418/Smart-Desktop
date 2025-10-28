@@ -4,6 +4,7 @@ $t0 ="r15";
 
 	xor	@X[$j%16],@X[$j%16],@X[($j+2)%16]
 	add	$f,$f,@X[$i%16]
+Lcross_page:
 	$POP	r28,`$FRAME-$SIZE_T*4`($sp)
 	ori	$K,$K,0xbcdc
 ___

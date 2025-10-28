@@ -10,6 +10,7 @@ size_t ppc_aes_gcm_decrypt(const unsigned char *in, unsigned char *out,
 #define AES_gcm_decrypt aesni_gcm_decrypt
     size_t len, const AES_KEY *key,
     size_t blocks, const AES_KEY *key1,
+
 void rv64i_zkne_encrypt(const unsigned char *in, unsigned char *out,
 
 

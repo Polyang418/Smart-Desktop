@@ -3,12 +3,15 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_push	%r12
 	# stack layout
 	aesenc		$rndkey,@out[1]
+	 movdqu		-0x78($key),$zero	# reload 0-round key
 	 pxor		@inp[0],@out[0]
 	dec	$num
 	#pxor	@inp[2],@out[2]
+.cfi_restore	%rbp
 .cfi_def_cfa_register	%rsp
 	#
 	and	\$-64,%rsp
+
 	mov	0xf0-0x78($key),$rounds
 	movdqa	32(%rsp),$counters		# load counters
 	aesdec		$rndkey1,@out[1]

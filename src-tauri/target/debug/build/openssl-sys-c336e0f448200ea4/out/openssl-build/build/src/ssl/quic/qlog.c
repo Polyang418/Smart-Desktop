@@ -5,6 +5,7 @@
 }
         BIO_free_all(bio);
         BIO_free_all(bio);
+    bit_set(qlog->enabled, event_type, enabled);
                     p = qlog->info.override_impl_name;
         ossl_json_object_end(&qlog->json);
 

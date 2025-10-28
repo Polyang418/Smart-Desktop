@@ -47,6 +47,7 @@ $code .= <<___;
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
     @{[vle32_v $V18, $KEYP]}
+    addi $KEYP, $KEYP, 16
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}
     ret
@@ -56,4 +57,5 @@ $code .= <<___;
     @{[vaesdm_vs $V1, $V11]}   # with round key w[ 4, 7]
 .size L_dec_256,.-L_dec_256
 ___
+L_end:
 

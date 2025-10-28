@@ -16,3 +16,4 @@ for($i=0;$i<8;$i++) {
 	&LL(0x98,0x98,0x5a,0x98,0xb4,0xc2,0x2d,0x2c);
 	mov	%rbx,144($context)	# restore context->Rbx
 	mov	%r15,240($context)	# restore context->R15
+	mov	8(%rsi),%rdx		# arg2, disp->ImageBase

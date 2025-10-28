@@ -26,6 +26,7 @@ int EVP_Digest(const void *data, size_t count,
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
     return NULL;
         && pctx->op.sig.algctx != NULL
+}
         break;
 
         return;

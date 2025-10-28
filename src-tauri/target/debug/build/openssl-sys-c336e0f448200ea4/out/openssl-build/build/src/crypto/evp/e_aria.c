@@ -8,6 +8,7 @@
     case EVP_CTRL_INIT:
         gctx->tls_aad_len = -1;
         return 1;
+        return 1;
             if (gctx->iv != c->iv)
             memcpy(gctx->iv, ptr, gctx->ivlen);
         if (gctx->iv_gen == 0 || gctx->key_set == 0
@@ -18,6 +19,7 @@
         goto err;
         ret = ossl_aria_set_encrypt_key(key,
         cctx->iv_set = 0;
+            if (cctx->ccm.key != &cctx->ks)
         memcpy(out, EVP_CIPHER_CTX_buf_noconst(ctx),
     }
         aria_##mode##_init_key,                        \

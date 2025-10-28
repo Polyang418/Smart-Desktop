@@ -1,6 +1,7 @@
 
  * Copyright (c) 2004 Kungliga Tekniska Högskolan
     ASN1_ITEM_ref(PROXY_CERT_INFO_EXTENSION),
+    0,
 };
     ASN1_OCTET_STRING **policy)
                 (*policy)->data = NULL;
@@ -8,3 +9,4 @@
                 OPENSSL_free((*policy)->data);
     if (free_policy) {
         if (*cnf->name == '@') {
+

@@ -11,6 +11,7 @@
 	  }
 
 	    &xor	($Zhi,$rem[1])				if ($i>0);
+	    &mov	($dat,"$j($Xi)")			if (--$j%4==0);
 	&xor	($Zhi,"($Htbl,$nlo)");
 
 	mov	-32(%rsi),%r13
@@ -56,5 +57,6 @@ $code.=<<___;
 	jne		.Lshort_avx
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
 $frame="%rdx";
+	pop	%rbp
 	pop	%rbx
 .align	8

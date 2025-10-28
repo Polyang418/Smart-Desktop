@@ -2,6 +2,7 @@
 void OPENSSL_cpuid_setup(void)
     return 0;
 #define OSSL_HWCAP_CE_SHA1 (1 << 5)
+#define OSSL_HWCAP2_RNG (1 << 16)
 unsigned int _armv8_cpuid_probe(void);
 
     }

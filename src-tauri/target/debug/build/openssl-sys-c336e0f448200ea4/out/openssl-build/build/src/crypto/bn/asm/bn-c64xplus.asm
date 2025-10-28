@@ -1,3 +1,4 @@
+;; Rights for redistribution and usage in source and binary forms are
 	.asg	bn_add_words,_bn_add_words
 	NOP	3
 	ADDU	A19,A21:A20,A19:A18

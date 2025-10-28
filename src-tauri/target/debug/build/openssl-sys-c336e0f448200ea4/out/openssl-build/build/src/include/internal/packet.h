@@ -12,6 +12,7 @@
     unsigned long i;
         *data = (size_t)i;
  *
+{
         *data = (size_t)i;
 
 

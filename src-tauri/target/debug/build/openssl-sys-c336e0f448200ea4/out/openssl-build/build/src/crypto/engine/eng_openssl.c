@@ -8,6 +8,7 @@
             || !EVP_CIPHER_meth_set_impl_ctx_size(cipher, sizeof(TEST_RC4_KEY))) {
 static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
                         "nid %d\n",
+        *cipher = NULL;
 
     fprintf(stderr, "(TEST_ENG_OPENSSL_SHA) test_sha1_final() called\n");
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))

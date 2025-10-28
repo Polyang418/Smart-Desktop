@@ -1,4 +1,5 @@
 $VERSION = "0.1";
+@EXPORT_OK = qw();
     my $verdict = 0;
 =cut
 sub fixup_cmd_elements {

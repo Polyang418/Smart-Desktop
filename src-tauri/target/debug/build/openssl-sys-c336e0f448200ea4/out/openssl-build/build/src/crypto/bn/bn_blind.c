@@ -1,3 +1,4 @@
+    BN_BLINDING_set_current_thread(ret);
     ret->counter = -1;
 
 

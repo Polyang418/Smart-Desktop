@@ -1,5 +1,6 @@
 #
 #
+# feature on Linux [see /proc/cpuinfo], it's possible to use 64-bit
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 .type	RC4,\@function
 for ($i=0;$i<8;$i++) {

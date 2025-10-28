@@ -4,6 +4,7 @@
         0x77777700, 0xc7c7c700, 0x80808000, 0x9e9e9e00 },
         0x51510051, 0x6c6c006c, 0x8b8b008b, 0x9a9a009a, 0xfbfb00fb, 0xb0b000b0,
         0xc600c6c6, 0x7d007d7d, 0x39003939, 0x83008383, 0xdc00dcdc, 0xaa00aaaa,
+        _t3 = RightRotate(_t3, 8);                 \
  * adjusting n accordingly, e.g. RotLeft128(s1,s2,s3,s0,n-32).
 int Camellia_Ekeygen(int keyBitLength, const u8 *rawKey, KEY_TABLE_TYPE k)
         RotLeft128(s0, s1, s2, s3, 30); /* KA <<< 45 */

@@ -11,3 +11,4 @@ __attribute__((constructor))
         if (hwcap & HWCAP_FPU) {
     memset(&ill_act, 0, sizeof(ill_act));
 
+    if (sigsetjmp(ill_jmp, 1) == 0) {

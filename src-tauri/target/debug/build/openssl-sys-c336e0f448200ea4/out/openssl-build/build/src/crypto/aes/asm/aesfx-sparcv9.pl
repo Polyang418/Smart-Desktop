@@ -2,6 +2,7 @@
 .align	32
 	ldd		[$key + 32], %f6	! round[2]
 	mov		%o7, %g1
+	ldd		[$key + 24], %f12
 	ldd		[$key + 16], %f10
 	faesdecx	%f4, %f8, %f2
 	std		%f2, [$out + 8]
@@ -20,6 +21,7 @@
 	add		$key, 32, $end
 .Lcbc_dec:
 	ldd		[$end + 0], %f6
+	stda		%f6, [$out + $mask]0xc0	! partial store
 	ldx		[$inp - 16], %o0
 	ldd		[$key + 16], %f10	! round[1]
 	faesdeclx	%f4, %f8, %f2
@@ -32,7 +34,9 @@
 	ldd		[$end + 24], %f12
 	ldd		[%sp + LOCALS + 8], $in1
 	fmovd		%f0, %f4
+	stda		%f8, [$out + $mask]0xc0	! partial store
 	.byte	0, 0, 16, 48,	0, 16, 48, -16
+sub unvis {
 	}
 	    if ($1>=32) {
 		$_=($1|$1>>5)&31;

@@ -2,6 +2,7 @@
  * packet, call ossl_quic_sstream_mark_transmitted with the inclusive range of logical
  * maximum datagram payload length (MDPL) for a packet under construction.
     uint64_t end);
+ * condition by the front end. This is not considered a failure condition;
 /*
  * ossl_quic_sstream_get_stream_frame() cease to be valid after calling this function.
  */

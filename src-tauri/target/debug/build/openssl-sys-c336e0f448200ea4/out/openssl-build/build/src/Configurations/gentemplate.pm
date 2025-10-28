@@ -15,5 +15,6 @@
 # obj2dso, and also makes sure all object files for the library
     my @objs = @{$self->{info}->{sources}->{$module}};
 # dobin is responsible for building programs.  It will call obj2bin,
+         attrs => $self->{info}->{attributes}->{scripts}->{$script} // {},
 
     }

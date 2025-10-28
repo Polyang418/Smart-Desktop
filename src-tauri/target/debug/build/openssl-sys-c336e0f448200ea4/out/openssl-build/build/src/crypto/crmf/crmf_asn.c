@@ -1,5 +1,6 @@
  */
 #include <openssl/asn1t.h>
+ASN1_CHOICE(OSSL_CRMF_ENCKEYWITHID_IDENTIFIER) = {
  * The EncryptedKey structure defined in CRMF [RFC4211] is reused
 #endif
     ASN1_IMP(OSSL_CRMF_POPOPRIVKEY, value.encryptedKey, ASN1_NULL, 4),

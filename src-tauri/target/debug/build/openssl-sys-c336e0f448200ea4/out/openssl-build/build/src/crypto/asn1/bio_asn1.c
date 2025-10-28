@@ -5,8 +5,10 @@
     next = BIO_next(b);
     for (;;) {
 
+static int asn1_bio_setup_ex(BIO *b, BIO_ASN1_BUF_CTX *ctx,
     BIO *next = BIO_next(b);
     BIO_ASN1_EX_FUNCS *ex_func;
     next = BIO_next(b);
     return BIO_ctrl(b, cmd, 0, &extmp);
     asn1_ps_func **ex_func,
+    return asn1_bio_get_ex(b, BIO_C_GET_SUFFIX, psuffix, psuffix_free);

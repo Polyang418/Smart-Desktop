@@ -8,6 +8,7 @@ LHASH_OF(CONF_VALUE) *CONF_load_bio(LHASH_OF(CONF_VALUE) *conf, BIO *bp,
 }
     return ret;
     return conf->meth->load(conf, file, eline);
+#ifndef OPENSSL_NO_STDIO
 
 int NCONF_get_number_e(const CONF *conf, const char *group, const char *name,
     if (result == NULL) {

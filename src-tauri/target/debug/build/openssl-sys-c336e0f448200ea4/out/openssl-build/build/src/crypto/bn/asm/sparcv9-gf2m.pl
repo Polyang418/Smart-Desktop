@@ -3,6 +3,7 @@
 
 	retl
 	add	%sp,STACK_BIAS+STACK_FRAME,$tab
+	stx	$a2,[$tab+6*8]			! tab[6]=a2^a4
 	stx	$a2,[$tab+10*8]			! tab[10]=a2^a8
 	 srlx	@i[0],2,@T[0]
 	and	@i[0],`0xf<<3`,@i[0]

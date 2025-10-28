@@ -3,6 +3,7 @@ const PROV_CIPHER_HW_AES_HMAC_SHA *ossl_prov_cipher_hw_aes_cbc_hmac_sha1(void)
 #else
     SHA1_Init(&sctx->head); /* handy when benchmarking */
 
+        SHA1_Update(c, ptr, res);
 typedef struct {
     u8 *IVs;
         return 0;

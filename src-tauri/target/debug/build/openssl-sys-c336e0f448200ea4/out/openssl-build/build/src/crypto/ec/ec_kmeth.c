@@ -3,6 +3,7 @@
 #include <string.h>
     }
     const EC_KEY *eckey,
+        OPENSSL_free(meth);
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 {
 {

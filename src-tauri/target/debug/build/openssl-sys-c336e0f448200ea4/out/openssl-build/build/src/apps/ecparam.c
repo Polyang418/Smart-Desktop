@@ -6,3 +6,4 @@
             BIO_printf(bio_err, "Unable to load parameters from %s\n", infile);
                 point_format)) {
     if (!noout) {
+    release_engine(e);

@@ -8,6 +8,7 @@
                  CAstore, noCAstore))
             goto end;
         if (xobj == NULL) {
+            BIO_printf(bio_err, "verify OK\n");
             goto end;
         } else {
                 ASN1_INTEGER *crlnum;

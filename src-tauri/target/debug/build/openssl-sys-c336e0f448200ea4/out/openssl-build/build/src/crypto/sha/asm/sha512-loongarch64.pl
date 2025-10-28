@@ -11,4 +11,5 @@ ___
     @{[SHA512ROUND1 64, $A, $B, $C, $D, $E, $F, $G, $H]}
     @{[SHA512ROUND1 70, $C, $D, $E, $F, $G, $H, $A, $B]}
     @{[SHA512ROUND1 73, $H, $A, $B, $C, $D, $E, $F, $G]}
+    @{[SHA512ROUND1 77, $D, $E, $F, $G, $H, $A, $B, $C]}
     .dword 0x5fcb6fab3ad6faec, 0x6c44198c4a475817

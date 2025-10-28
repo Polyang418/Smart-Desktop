@@ -3,3 +3,4 @@ void ossl_qlog_group_end(QLOG *qlog);
     }
     {                          \
     ossl_qlog_str_len(qlog_instance, (name), (value), (value_len))
+#define QLOG_BIN(name, value, value_len) \

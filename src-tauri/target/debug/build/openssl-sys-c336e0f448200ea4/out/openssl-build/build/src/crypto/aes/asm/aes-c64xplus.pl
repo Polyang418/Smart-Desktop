@@ -20,6 +20,7 @@
 	LDBU	*${TEA}[A0],$Te4[3]
 	LDW	*${KPA}[0],A16
 	STW	B19,*${KPA}[-1]
+;;====================================================================
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16
 || [B0]	LDW	*${KPA}[6],$K[2]
 # (*)	Even though ABI doesn't specify GFPGFR as non-volatile, there
