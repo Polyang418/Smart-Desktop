@@ -5,6 +5,7 @@
 # $flavour is the first argument if it doesn't look like a file
 	b.eq	.Lno_key
 	and	$r0,$r0,$s1		// &=0ffffffc0fffffff
+	and	$s1,$s1,#-4
 	tst	w17,#ARMV7_NEON
 .type	poly1305_blocks,%function
 	umulh	$d1,$h0,$r0
@@ -23,6 +24,7 @@
 
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
+	csel	$in2,$zeros,$in2,lo
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
 	umull	$ACC4,$IN23_0,${R4}[2]
@@ -35,6 +37,7 @@
 	b.hi	.Loop_neon
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
+	umlal	$ACC1,$IN01_4,${S2}
 	shl	$T0.2d,$T0.2d,#2
 	 ushr	$T1.2d,$ACC3,#26
 

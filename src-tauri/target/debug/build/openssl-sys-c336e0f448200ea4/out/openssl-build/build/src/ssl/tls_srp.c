@@ -13,6 +13,7 @@ int SSL_set_srp_server_param(SSL *s, const BIGNUM *N, const BIGNUM *g,
      * != 0 since B < N
     } else if (!SRP_check_known_gN_param(srp->g, srp->N)) {
 
+BIGNUM *SSL_get_srp_N(SSL *s)
 
 
 

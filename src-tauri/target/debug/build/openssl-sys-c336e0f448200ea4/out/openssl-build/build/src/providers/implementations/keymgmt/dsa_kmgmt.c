@@ -18,6 +18,7 @@ static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
         return 0;
         return 0;
     return 1;
+    static OSSL_PARAM settable[] = {
         OSSL_FIPS_IND_SETTABLE_CTX_PARAM(OSSL_PKEY_PARAM_FIPS_SIGN_CHECK)
 {
     return 1;

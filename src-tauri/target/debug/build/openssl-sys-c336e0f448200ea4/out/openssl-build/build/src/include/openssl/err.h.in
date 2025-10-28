@@ -2,6 +2,7 @@
 /* #define ERR_LIB_PROXY        31 */
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)
+#define ERR_R_SSL_LIB (ERR_LIB_SSL /* 20 */ | ERR_RFLAG_COMMON)
 #define ERR_R_PKCS12_LIB (ERR_LIB_PKCS12 /* 35 */ | ERR_RFLAG_COMMON)
 #define ERR_R_OSSL_STORE_LIB (ERR_LIB_OSSL_STORE /* 44 */ | ERR_RFLAG_COMMON)
 

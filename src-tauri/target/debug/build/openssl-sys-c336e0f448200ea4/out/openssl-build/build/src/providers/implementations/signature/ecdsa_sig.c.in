@@ -32,6 +32,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
             || !EVP_MD_CTX_copy_ex(dstctx->mdctx, srcctx->mdctx)))
     ecdsa_freectx(dstctx);
 /* clang-format on */
+    if (p.digest != NULL
 {
  * not NULL and |params| is not empty.
             p->ind_k))

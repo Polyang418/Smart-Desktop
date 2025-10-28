@@ -8,4 +8,5 @@ int X509_SIG_INFO_get(const X509_SIG_INFO *siginf, int *mdnid, int *pknid,
         *pknid = siginf->pknid;
 
         break;
+        break;
 int ossl_x509_init_sig_info(X509 *x)

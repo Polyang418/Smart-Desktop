@@ -8,6 +8,7 @@
             return c1;
     }
         mul(rp[2], ap[2], w, c1);
+
         if (t1 != t2)
         if (--n <= 0)
         if (t1 != t2)

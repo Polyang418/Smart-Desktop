@@ -14,6 +14,7 @@ static ossl_inline unsigned char constant_time_eq_int_8(int a, int b)
     return r;
 }
  *
+    uint32_t xor = *a ^ *b;
     *a ^= xor;
         tmp = a[i] ^ b[i];
     }

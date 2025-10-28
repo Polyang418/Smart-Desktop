@@ -7,6 +7,7 @@
 	orr	r2,r1,r2,lsl#16
 	umlal	r0,r1,$h2,$r0
 	umlal	r2,r3,$h2,$r1
+	umlal	r2,r3,$h0,$r3
 	ldmia	sp!,{r3-r11,pc}
 .type	poly1305_emit,%function
 poly1305_emit:

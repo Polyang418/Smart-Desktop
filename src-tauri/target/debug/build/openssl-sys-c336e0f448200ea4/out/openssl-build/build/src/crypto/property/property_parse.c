@@ -16,4 +16,5 @@
             prop->type = OSSL_PROPERTY_TYPE_VALUE_UNDEFINED;
     const int t = a->num_properties + b->num_properties;
         } else if (j >= b->num_properties) {
+static void put_char(char ch, char **buf, size_t *remain, size_t *needed)
         *buf += *remain;

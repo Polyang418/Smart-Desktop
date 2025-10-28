@@ -12,6 +12,7 @@ $len="%rcx";
 	cmp	%rbp,%rsp
 .L${mode}_aligned_skip:
 ___
+	jmp	.L${mode}_loop
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:
 $code =~ s/\`([^\`]*)\`/eval($1)/gem;

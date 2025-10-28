@@ -1,5 +1,6 @@
         "certificate from '%s' with subject '%s' %s",
         sk_OSSL_CMP_ITAV_free(itavs);
+        return NULL;
     }
         goto end;
     if (!ossl_X509_check_all(ctx, "genp", certs, 1 /* CA */,

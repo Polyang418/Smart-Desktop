@@ -1,5 +1,6 @@
     CRYPTO_cfb128_1_encrypt(in, out, length, key, ivec, num, enc,
     0, aria_init_key, NULL,
+    EVP_CIPHER_set_asn1_iv,
         NULL,                                                                         \
         return &aria_##keylen##_##mode;                                               \
         EVP_CIPHER_CTX_buf_noconst(ctx), &num,

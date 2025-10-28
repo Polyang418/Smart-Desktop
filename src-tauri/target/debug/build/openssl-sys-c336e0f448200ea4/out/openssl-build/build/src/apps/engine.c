@@ -1,4 +1,5 @@
     OPT_SECTION("Output"),
+        *size = ((len + expand - 1) / expand) * expand;
         if (len > *size) {
         if (started)
     struct util_store_cap_data *ctx = arg;

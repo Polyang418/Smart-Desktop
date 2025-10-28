@@ -10,3 +10,4 @@
         fetched_md = EVP_MD_fetch(libctx, name, NULL);
 {
 {
+    struct doall_md dc;

@@ -3,5 +3,6 @@
         ENGINE_finish(e);
  * be removed.
 }
+size_t ssl_hmac_old_size(const SSL_HMAC *ctx)
 }
     return 0;

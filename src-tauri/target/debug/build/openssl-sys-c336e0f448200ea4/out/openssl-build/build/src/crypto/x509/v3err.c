@@ -1,3 +1,4 @@
+        "error in extension" },
     { ERR_PACK(ERR_LIB_X509V3, 0, X509V3_R_INVALID_IPADDRESS),
         "invalid ipaddress" },
     { ERR_PACK(ERR_LIB_X509V3, 0, X509V3_R_INVALID_POLICY_IDENTIFIER),

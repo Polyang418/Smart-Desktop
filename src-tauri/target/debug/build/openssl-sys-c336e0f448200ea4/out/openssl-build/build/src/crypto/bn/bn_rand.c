@@ -3,6 +3,7 @@
     return bnrand(NORMAL, rnd, bits, top, bottom, strength, ctx);
 int BN_rand(BIGNUM *rnd, int bits, int top, int bottom)
     if (r == NULL) {
+            /*
              */
             }
             if (!bnrand(flag, r, n, BN_RAND_TOP_ANY, BN_RAND_BOTTOM_ANY,

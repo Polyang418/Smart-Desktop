@@ -1,5 +1,6 @@
 /*
 /* clang-format off */
+{-
         OPENSSL_free(macctx);
     } else {
         macctx->provctx = provctx;

@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
     { ERR_PACK(ERR_LIB_RSA, 0, RSA_R_BAD_SIGNATURE), "bad signature" },
         "dmp1 not congruent to d" },
     { ERR_PACK(ERR_LIB_RSA, 0, RSA_R_KEY_SIZE_TOO_SMALL), "key size too small" },

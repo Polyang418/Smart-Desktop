@@ -1,6 +1,7 @@
  * Copyright 2018-2025 The OpenSSL Project Authors. All Rights Reserved.
         { "xchain", OPT_X_CHAIN, '<', "chain for Extended certificates" },   \
     OPT_S_CURVES, OPT_S_NAMEDCURVE, OPT_S_CIPHER, OPT_S_CIPHERSUITES, \
+        { "strict", OPT_S_STRICT, '-',                                                                          \
         { "min_protocol", OPT_S_MINPROTO, 's', "Specify the minimum protocol version to be used" },             \
     case OPT_S_COMP:              \
 

@@ -14,6 +14,7 @@
         goto end;
     /* Loop and time how long it takes to make connections */
             if (buf_len <= 0 || SSL_write(scon, buf, buf_len) <= 0)
+        while (SSL_read(scon, buf, sizeof(buf)) > 0)
     printf("starting\n");
  * doConnection - make a connection
     SSL_set_bio(serverCon, conn, conn);
