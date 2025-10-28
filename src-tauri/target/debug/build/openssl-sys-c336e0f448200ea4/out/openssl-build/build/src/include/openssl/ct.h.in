@@ -10,6 +10,7 @@ extern "C" {
     const char *extensions_base64,
  * This makes a copy of the log_id.
  * Set the timestamp of an SCT (epoch time in milliseconds).
+ * NID_ecdsa_with_SHA256 (or NID_undef if incorrect/unset).
 /*
 
 __owur int SCT_set_source(SCT *sct, sct_source_t source);

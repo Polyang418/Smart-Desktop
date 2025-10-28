@@ -15,6 +15,7 @@ CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
 int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
 OSSL_CRYPTO_ALLOC void *CRYPTO_zalloc(size_t num, const char *file, int line);
 #define CRYPTO_MEM_CHECK_DISABLE 0x3 /* Control only */
+#ifndef OPENSSL_NO_DEPRECATED_3_0
 OSSL_DEPRECATEDIN_3_0 int CRYPTO_mem_debug_push(const char *info,
     const char *file, int line);
 int OPENSSL_isservice(void);

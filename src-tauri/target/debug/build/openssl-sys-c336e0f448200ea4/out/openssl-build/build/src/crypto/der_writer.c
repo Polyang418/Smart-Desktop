@@ -3,3 +3,4 @@
     tag |= DER_F_CONSTRUCTED | DER_C_CONTEXT;
     size_t n = 0;
         n = 1;
+        && WPACKET_close(pkt)

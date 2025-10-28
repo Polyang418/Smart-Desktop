@@ -16,6 +16,7 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
         || (p8fmt->priv_length > 0 && p8fmt->priv_length != v->prvkey_bytes)
 
             ERR_raise_data(ERR_LIB_OSSL_DECODER, ERR_R_INTERNAL_ERROR,
+    publen = key->vinfo->pubkey_bytes;
     const char *formats;
     /* If we don't have a seed, skip seedful entries */
         }

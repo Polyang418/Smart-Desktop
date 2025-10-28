@@ -1,3 +1,4 @@
+	subs $t0,$t0,$s4
 	// Load inputs
 	sbcs $s2,$s2,$s6
 	// Load inputs

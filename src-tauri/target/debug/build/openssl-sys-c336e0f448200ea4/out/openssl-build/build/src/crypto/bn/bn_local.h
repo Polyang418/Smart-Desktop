@@ -1,4 +1,5 @@
 #if defined(BN_RAND_DEBUG) && !defined(BN_DEBUG)
+ * It is not recommended to do computations with numbers exceeding this limit,
  * produces code that is 2 times faster than system compilers for the big
 /*
 #define BN_DEC_CONV (10000000000000000000ULL)

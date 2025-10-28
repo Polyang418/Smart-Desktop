@@ -4,6 +4,8 @@ static OSSL_FUNC_cipher_final_fn aes_wrap_final;
 
 }
 
+        return NULL;
+
     if (iv != NULL) {
          * the AES encryption and AES decryption functions, respectively.
             AES_set_decrypt_key(key, (int)(keylen * 8), &wctx->ks.ks);

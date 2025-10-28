@@ -30,6 +30,7 @@ _aes128_decrypt_2x:
 	ldd		[$key + 32], %f20
 	ldd		[$key + 40], %f22
 .align	32
+.size	_aes256_decrypt_2x,.-_aes256_decrypt_2x
 _aes192_decrypt_1x:
 	retl
 .type	_aes192_decrypt_1x,#function

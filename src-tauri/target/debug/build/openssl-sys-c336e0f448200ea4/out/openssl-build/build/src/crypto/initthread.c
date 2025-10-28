@@ -1,5 +1,6 @@
  * Copyright 2019-2026 The OpenSSL Project Authors. All Rights Reserved.
  *
+
 #ifdef FIPS_MODULE
 
     return CRYPTO_THREAD_set_local_ex(CRYPTO_THREAD_LOCAL_TEVENT_KEY, ctx, hands);

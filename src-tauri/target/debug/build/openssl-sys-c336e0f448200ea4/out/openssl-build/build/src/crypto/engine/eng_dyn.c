@@ -9,6 +9,7 @@
     /* If we're not allowed to use 'dirs' or we have none, fail */
     if (ctx->dynamic_dso == NULL)
         unsigned long vcheck_res = 0;
+         */
      */
         ctx->bind_engine = NULL;
         ctx->v_check = NULL;

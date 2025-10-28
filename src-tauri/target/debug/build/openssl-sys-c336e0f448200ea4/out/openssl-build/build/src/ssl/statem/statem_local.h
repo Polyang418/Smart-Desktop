@@ -3,6 +3,7 @@ const STACK_OF(X509_NAME) *get_ca_names(SSL_CONNECTION *s);
 __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
     PACKET *pkt);
     size_t binderoffset, const unsigned char *binderin,
+int tls_parse_ctos_server_name(SSL_CONNECTION *s, PACKET *pkt,
     X509 *x, size_t chainidx);
 EXT_RETURN tls_construct_stoc_cryptopro_bug(SSL_CONNECTION *s, WPACKET *pkt,
     unsigned int context,

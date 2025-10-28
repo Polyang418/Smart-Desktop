@@ -7,6 +7,7 @@
         BIO_free_all(bio);
     bit_set(qlog->enabled, event_type, enabled);
                     p = qlog->info.override_impl_name;
+                } else {
         ossl_json_object_end(&qlog->json);
 
 static void qlog_event_prologue(QLOG *qlog)

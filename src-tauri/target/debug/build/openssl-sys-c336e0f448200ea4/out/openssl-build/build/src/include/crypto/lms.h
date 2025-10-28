@@ -6,3 +6,4 @@
      */
     OSSL_LIB_CTX *libctx;
 void ossl_lms_key_free(LMS_KEY *lmskey);
+#endif /* OPENSSL_NO_LMS */

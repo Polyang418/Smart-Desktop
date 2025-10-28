@@ -25,6 +25,7 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	addc	$t1,$Ehi,$Ehi
 	stw	$Clo,`5*4`($ctx)
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18
+	bv	(%r2)
 	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
 	$opcode |= (($2&0x20)<<6)|(($2&0x1f)<<5);		# encode pos
 

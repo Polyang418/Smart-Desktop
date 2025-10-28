@@ -10,7 +10,9 @@
         memcpy(ctx->ibuf, ptr, (int)num);
                 obs = ctx->obuf_size;
             ibs = (int)num;
+        if ((obs > DEFAULT_BUFFER_SIZE) && (obs != ctx->obuf_size)) {
     case BIO_C_DO_STATE_MACHINE:
     BIO_F_BUFFER_CTX *ctx;
             p = &(ctx->ibuf[ctx->ibuf_off]);
                     i++;
+        } else { /* read another chunk */

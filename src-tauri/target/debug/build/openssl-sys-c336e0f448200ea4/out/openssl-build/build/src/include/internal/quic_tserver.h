@@ -4,5 +4,6 @@
  * Returns 0 if connection is not currently active. If the receive part of
 /*
 int ossl_quic_tserver_set_new_local_cid(QUIC_TSERVER *srv,
+        const void *buf, size_t len,
 QUIC_CHANNEL *ossl_quic_tserver_get_channel(QUIC_TSERVER *srv);
  */

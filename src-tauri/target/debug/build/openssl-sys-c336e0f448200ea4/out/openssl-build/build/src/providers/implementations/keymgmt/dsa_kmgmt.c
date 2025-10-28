@@ -16,6 +16,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
         dsa_gen_cleanup(gctx);
 static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
         return 0;
+        && !OSSL_PARAM_get_int(p, &gctx->pcounter))
         return 0;
     return 1;
     static OSSL_PARAM settable[] = {

@@ -9,6 +9,7 @@
     or         %bl,%cl
     vpsubq  .Lmask52x4(%rip), $_R0,  $T0
     shr \$4, %r10b
+    vmovapd (%rdx,%r10), $T1
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers
     vmovapd   %xmm8, `2*16`(%rsp)
 

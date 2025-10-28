@@ -3,5 +3,6 @@
       the original version of the Work and any modifications or additions
           attribution notices from the Source form of the Work,
 
+          notices within Derivative Works that You distribute, alongside
           as modifying the License.
       this License, without any additional terms or conditions.

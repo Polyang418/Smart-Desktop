@@ -1,6 +1,7 @@
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
   # brings down Opteron by 25%, Atom and Sandy Bridge by 15%, yet
 	&add	(&LB($yy),&LB($tx));
+	push	(@XX,shift(@XX))			if ($i>=0);
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
 
 		&$RC4_loop_mmx(0);

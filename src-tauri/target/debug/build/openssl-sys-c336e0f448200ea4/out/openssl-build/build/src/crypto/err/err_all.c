@@ -4,4 +4,5 @@
 #endif
 #endif
         || ossl_err_load_UI_strings() == 0
+        return 0;
 }

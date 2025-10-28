@@ -4,6 +4,7 @@
     int ret, mode;
     ret = evp_pkey_ctx_getset_ecdh_param_checks(ctx);
          * This would ideally be -1 or 0, but we have to retain compatibility
+         * in <= 0
         &len);
 
         ERR_raise(ERR_LIB_EVP, EVP_R_COMMAND_NOT_SUPPORTED);

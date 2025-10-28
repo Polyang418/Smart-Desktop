@@ -3,6 +3,7 @@
     if (*x == NULL)
     return ossl_x509at_add1_attr(x, attr);
     int len)
+        ERR_raise(ERR_LIB_X509, ERR_R_PASSED_NULL_PARAMETER);
     }
     X509_ATTRIBUTE_free(attr);
     int atrtype, const void *data,

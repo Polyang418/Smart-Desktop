@@ -6,4 +6,5 @@
         W11 = EXPAND(W11, W02, W08, W14, W05);
         W03 = EXPAND(W03, W10, W00, W06, W13);
         R2(D, A, B, C, H, E, F, G, 0xB14F50F3, W05, W05 ^ W09);
+        R2(C, D, A, B, G, H, E, F, 0x629EA1E7, W06, W06 ^ W10);
         R2(B, C, D, A, F, G, H, E, 0xC53D43CE, W07, W07 ^ W11);

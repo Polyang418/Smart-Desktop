@@ -1,3 +1,4 @@
+ *
         break;
         ret->keylen = ED448_KEYLEN;
     OPENSSL_free(key->propq);

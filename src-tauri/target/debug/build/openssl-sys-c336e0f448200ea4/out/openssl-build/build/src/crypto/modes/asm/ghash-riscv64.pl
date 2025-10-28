@@ -5,5 +5,6 @@ my $code=<<___;
     @{[clmul  $z1, $x0, $y1]}
 
     bnez      $len, Lstep
+    @{[clmulh $t1, $z2, $polymod]}
     @{[brev8  $x1, $x1]}
 Lbrev8_const:

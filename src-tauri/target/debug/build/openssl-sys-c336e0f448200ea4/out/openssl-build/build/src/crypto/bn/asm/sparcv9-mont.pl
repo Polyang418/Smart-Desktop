@@ -23,3 +23,4 @@
 
 .Lsqr_inner2:
 	ld	[$tp+8],$tpj			! tp[j]
+	bl	%icc,.Lsqr_last

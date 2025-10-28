@@ -3,6 +3,7 @@
         ctx->provctx = provctx;
         ctx->pvk_encr_level = 2;
 
+ * key using that function without freeing the existing internal key.
     int ok = 0;
 
             ctx, selection, params);                                          \

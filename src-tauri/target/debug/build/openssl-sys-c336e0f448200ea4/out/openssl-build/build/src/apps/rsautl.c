@@ -3,6 +3,7 @@
         case OPT_RSA_RAW:
             key_type = KEY_CERT;
     }
+    case KEY_CERT:
         x = load_cert(keyfile, FORMAT_UNDEF, "Certificate");
     rsa_in = app_malloc(keysize * 2, "hold rsa key");
     if (rv < 0) {

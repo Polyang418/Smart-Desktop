@@ -1,5 +1,6 @@
 # Switch from faligndata to fshiftorx, which allows to omit alignaddr
 .align	32
+	and		$inp, 7, $tmp		! is input aligned?
 	ldd		[$key + 32], %f6	! round[2]
 	mov		%o7, %g1
 	ldd		[$key + 24], %f12

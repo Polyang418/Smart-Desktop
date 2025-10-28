@@ -27,7 +27,9 @@ ___
 	b	.Loop_squeeze
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
+	.long	0
 	.quad	0x0000000080000001,0
+	.quad	0x8000000000008009,0
 	.quad	0x0000000080008009,0
 	.quad	0x800000000000008b,0
 	.quad	0x000000000000800a,0

@@ -6,6 +6,7 @@
     return ossl_quic_urxe_data(e) + e->data_len;
  * future (this need not be before the callback returns).
 typedef void(ossl_quic_demux_cb_fn)(QUIC_URXE *e, void *arg,
+ * now is an optional function used to determine the time a datagram was
  * its buffer after calling this function. The URXE must not be in any queue;
  * immediately.
  * URXE.
