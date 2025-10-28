@@ -2,6 +2,7 @@
 
  */
     /** the point is encoded as z||x||y, where the octet z specifies
+/** Returns GFp methods using montgomery multiplication.
 #endif
 EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
@@ -19,6 +20,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
  *  \param  ctx    BN_CTX object (optional)
  */
  *  \param  ctx    BN_CTX object (optional)
+ */
 
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 

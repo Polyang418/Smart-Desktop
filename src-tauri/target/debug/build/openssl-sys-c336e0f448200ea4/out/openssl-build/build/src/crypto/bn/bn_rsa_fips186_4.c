@@ -12,4 +12,5 @@ int ossl_bn_rsa_fips186_4_gen_prob_primes(BIGNUM *p, BIGNUM *Xpout,
  *     Y, X, r1, r2, e are not NULL.
     if (!(BN_lshift1(r1x2, r1)
             /* Calculate 2r1r2 */
+        goto err;
         }

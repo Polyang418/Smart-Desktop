@@ -6,6 +6,7 @@
     }
     for (loop = 0; loop < SEQ_NUM_SIZE; loop++)
     }
+    }
     /*
     /* Nothing to be done in the case of a plaintext alert */
         if (rl->padding != NULL) {

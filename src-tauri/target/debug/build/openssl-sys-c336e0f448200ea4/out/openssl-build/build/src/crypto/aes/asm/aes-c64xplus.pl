@@ -3,6 +3,7 @@
 ||	MV	B8,$s[2]
 ||	LDW	*${TEB}[$Te2[3]],$Te2[3]	; Te2[s3>>16],	t1
 ||	EXTU	$s[1],EXT2,24,$Te2[1]
+	.endasmfunc
 ||	ADDKPC	__decrypt,B0
 ||	MV	B8,$s[2]
 	LDW	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0

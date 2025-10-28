@@ -22,5 +22,6 @@
         cctx->iv_set = 0;
             if (cctx->ccm.key != &cctx->ks)
         memcpy(out, EVP_CIPHER_CTX_buf_noconst(ctx),
+
     }
         aria_##mode##_init_key,                        \

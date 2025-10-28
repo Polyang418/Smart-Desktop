@@ -19,6 +19,7 @@ $a1 ="%r18";
 	and	$blo,$clo,$a2
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
+	 shd	$a2,$a3,$sigma1[0],$a1
 
 for ($i=2;$i<=(128/4-8);$i++) {
 	ldw	`1*4`($ctx),$t0

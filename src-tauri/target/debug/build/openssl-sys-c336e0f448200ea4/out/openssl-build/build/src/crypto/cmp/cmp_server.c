@@ -6,6 +6,7 @@
         return 0;
         return NULL;
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
+
  */
         break;
             return NULL;
@@ -27,6 +28,7 @@
             rsp = process_certConf(srv_ctx, req);
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_REQUESTS_NOT_SUPPORTED);
     if (orig_req != NULL) {
+        if ((msg = ossl_cmp_pollRep_new(srv_ctx->ctx, certReqId,
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
     backup_secret = ctx->secretValue;

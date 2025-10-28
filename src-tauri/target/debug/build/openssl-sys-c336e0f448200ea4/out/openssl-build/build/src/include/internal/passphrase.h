@@ -2,3 +2,4 @@
  * In addition, extra features are included (this may be a growing list):
         struct {
     size_t passphrase_len);
+

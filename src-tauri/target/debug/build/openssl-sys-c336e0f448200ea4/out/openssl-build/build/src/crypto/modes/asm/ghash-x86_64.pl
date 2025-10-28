@@ -14,6 +14,7 @@
 	    &mov	($dat,"$j($Xi)")			if (--$j%4==0);
 	&xor	($Zhi,"($Htbl,$nlo)");
 
+	&xor	($Zlo,$tmp);
 	mov	-32(%rsi),%r13
 	psrlq		\$1,$Xi			#
   my $HK="%xmm6";

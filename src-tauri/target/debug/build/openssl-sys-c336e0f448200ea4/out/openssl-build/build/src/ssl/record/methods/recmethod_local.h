@@ -2,6 +2,7 @@
     /* rw */
         int clearold, size_t *readbytes);
 
+     * initialise 1 more WPACKET than there are templates. |*wpinited|
      * initialised. This must be 0 on entry and will be filled in even on error.
      * TLS_RL_RECORD ready for that encryption.
         TLS_RL_RECORD *thiswr);

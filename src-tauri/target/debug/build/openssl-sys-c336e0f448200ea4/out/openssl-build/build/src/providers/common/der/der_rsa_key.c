@@ -1,3 +1,4 @@
+
  *     { OID id-sha384     PARAMETERS NULL }|
 
         DER_OID_V_id_mgf1,                              \

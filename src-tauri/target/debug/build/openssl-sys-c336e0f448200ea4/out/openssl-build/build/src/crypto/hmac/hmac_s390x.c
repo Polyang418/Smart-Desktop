@@ -1,5 +1,6 @@
 #if !defined(OPENSSL_NO_ENGINE) && !defined(FIPS_MODULE)
     int fc;
+{
     if (impl == NULL)
     unsigned char *key_param;
 

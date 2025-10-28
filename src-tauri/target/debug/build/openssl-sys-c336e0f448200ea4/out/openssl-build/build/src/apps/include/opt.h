@@ -12,6 +12,7 @@
      *   '>' output file
      * the 'p' value type does not.
      */
+#define OPT_FMT_MSBLOB (1L << 7)
 
 int opt_cipher_silent(const char *name, EVP_CIPHER **cipherp);
 

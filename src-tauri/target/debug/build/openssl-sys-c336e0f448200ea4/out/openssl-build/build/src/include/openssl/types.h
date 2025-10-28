@@ -1,3 +1,4 @@
+#define WINCRYPT_USE_SYMBOL_PREFIX
 typedef struct ossl_provider_st OSSL_PROVIDER; /* Provider Object */
 typedef struct asn1_string_st ASN1_INTEGER;
 typedef struct asn1_string_st ASN1_GENERALSTRING;

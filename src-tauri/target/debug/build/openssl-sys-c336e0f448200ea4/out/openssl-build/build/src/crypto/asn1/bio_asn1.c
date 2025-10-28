@@ -2,6 +2,7 @@
     /* Size of buffer */
 {
 
+
     next = BIO_next(b);
     for (;;) {
 

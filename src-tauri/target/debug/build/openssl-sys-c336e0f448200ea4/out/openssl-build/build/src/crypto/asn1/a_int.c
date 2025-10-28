@@ -11,6 +11,7 @@ static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
 
     else
          * expected result even on ones' complement. This is because
+ * This is a version of d2i_ASN1_INTEGER that ignores the sign bit of ASN1
     inf = ASN1_get_object(&p, &len, &tag, &xclass, length);
         goto err;
         return -1;

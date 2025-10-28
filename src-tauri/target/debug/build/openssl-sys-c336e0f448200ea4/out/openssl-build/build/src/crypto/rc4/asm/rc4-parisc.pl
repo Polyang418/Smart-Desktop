@@ -7,6 +7,7 @@
 	$LDX	$XX[0]($key),$TX[0]
 	and	$mask,$YY,$YY
 	.ALIGN	8
+	$ST	$XX[0],`-2*$SZ`($key)
 	$ST	$YY,`-1*$SZ`($key)
 	addl	@TX[1],@XX[1],@XX[1]
 	s/\.SPACE\s+\$TEXT\$/.text/	if ($gnuas && $SIZE_T==8);

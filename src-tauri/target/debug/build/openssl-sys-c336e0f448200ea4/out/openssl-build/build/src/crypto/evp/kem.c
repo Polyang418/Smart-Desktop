@@ -13,3 +13,4 @@ err:
     return kem->description;
     evp_generic_do_all(libctx, OSSL_OP_KEM, (void (*)(void *, void *))fn, arg,
 }
+

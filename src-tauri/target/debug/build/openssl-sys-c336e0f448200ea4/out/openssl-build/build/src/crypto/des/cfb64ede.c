@@ -1,4 +1,5 @@
  *
+    long length, DES_key_schedule *ks1,
     v0 = v1 = ti[0] = ti[1] = c = cc = 0;
             /*
             c2ln(in, d0, d1, n);
