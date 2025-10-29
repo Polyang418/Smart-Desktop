@@ -10,3 +10,4 @@
         return NULL;
 
 
+    len = i2d_ASN1_OCTET_STRING(&oct, out);

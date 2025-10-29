@@ -31,6 +31,7 @@ $code.=<<___;
 	 movdqu		0x20($inp),$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
+	 pxor		$Xm,$Xmn
 $code.=<<___;
 .Lskip4x:
 	  psllq		\$57,$Xi		#

@@ -1,3 +1,4 @@
+struct bio_method_st {
     int (*bwrite_old)(BIO *, const char *, int);
     int (*bread)(BIO *, char *, size_t, size_t *);
     int (*create)(BIO *);

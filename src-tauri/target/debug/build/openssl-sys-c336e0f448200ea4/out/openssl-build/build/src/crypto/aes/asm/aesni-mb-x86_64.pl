@@ -9,6 +9,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	#pxor	@inp[2],@out[2]
 .cfi_restore	%rbp
 .cfi_def_cfa_register	%rsp
+
 	#
 	and	\$-64,%rsp
 
@@ -32,6 +33,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	vaesenc		$rndkey1,@out[6],@out[6]
 	 sub		$offset,@ptr[0]			# switch to input
 	 vpxor		@inp[0],@out[4],@out[4]
+
 .cfi_push	%r14
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key

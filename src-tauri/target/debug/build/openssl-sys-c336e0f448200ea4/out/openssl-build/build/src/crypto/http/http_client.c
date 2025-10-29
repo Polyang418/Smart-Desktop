@@ -15,6 +15,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         if (n <= 0 || memchr(p, '\n', n) == 0) {
                 return 0;
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */
+        }
              */
     } /* otherwise take the explicitly given port */
     int use_ssl,
@@ -29,6 +30,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
             0 /* disconnect */, ok);
     OSSL_HTTP_REQ_CTX_free(rctx);
     char *mbuf = NULL;
+
         if (proxypass != NULL)
         OPENSSL_clear_free(proxyauth, len);
         /* RFC 7231 4.3.6: any 2xx status code is valid */

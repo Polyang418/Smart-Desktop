@@ -12,6 +12,7 @@
     long ret = 1;
         bm->max = bo->max - num;
     case BIO_C_SET_BUF_MEM:
+        bbm->buf = ptr;
         ret = (long)bm->length;
         ret = 1;
     if (bp->flags & BIO_FLAGS_MEM_RDONLY)

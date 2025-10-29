@@ -6,6 +6,7 @@
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0
     vblendpd    \$1, $_R0, $T3h, $T3h
+    # Drop "carries" from R0..Rn QWs
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
     vpsubq  .Lmask52x4(%rip), $_R0,  $T0

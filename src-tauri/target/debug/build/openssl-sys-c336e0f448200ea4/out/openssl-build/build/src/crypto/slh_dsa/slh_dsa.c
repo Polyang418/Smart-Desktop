@@ -7,6 +7,7 @@
     const SLH_DSA_PARAMS *params = pub->params;
     /* Exit if signature is invalid size */
         return 0;
+    if (!hashf->H_MSG(hctx, r, pk_seed, pk_root, msg, msg_len,
  * @brief Encode a message
         return NULL;
         m = msg_encode(msg, msg_len, ctx, ctx_len, encode, m_tmp, sizeof(m_tmp),

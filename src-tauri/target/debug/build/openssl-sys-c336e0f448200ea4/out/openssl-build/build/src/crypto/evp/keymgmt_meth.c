@@ -15,6 +15,7 @@
     return keymgmt->legacy_alg;
     return keymgmt->type_name;
 {
+    return keymgmt->gen_settable_params(NULL, provctx);
 
 
 void evp_keymgmt_gen_cleanup(const EVP_KEYMGMT *keymgmt, void *genctx)

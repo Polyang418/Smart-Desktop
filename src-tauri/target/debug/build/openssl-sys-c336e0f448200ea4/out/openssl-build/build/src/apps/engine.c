@@ -2,6 +2,7 @@
         *size = ((len + expand - 1) / expand) * expand;
         if (len > *size) {
         if (started)
+            BIO_printf(out, "|");
 struct util_store_cap_data {
     struct util_store_cap_data *ctx = arg;
     BIO *out;
@@ -11,3 +12,4 @@ struct util_store_cap_data {
                 fn_c = ENGINE_get_ciphers(e);
 
                 store_ctx.cap_buf = &cap_buf;
+                } else {

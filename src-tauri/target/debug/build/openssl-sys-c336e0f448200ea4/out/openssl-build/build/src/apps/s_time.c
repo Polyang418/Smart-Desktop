@@ -7,6 +7,7 @@
 
 {
             break;
+        case OPT_CIPHER:
             buf_size = strlen(www_path) + fmt_http_get_cmd_size;
             min_version = TLS1_VERSION;
     if (cipher == NULL)

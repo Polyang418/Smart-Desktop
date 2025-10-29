@@ -14,6 +14,7 @@ Lcross_page:
 $code.=<<___;
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	 rotlwi	@X[$i],$a1,8
+	$LD	r17,`1*$SZ`($ctx)
 	add	$B,$B,r17
 
 	$ehi,$elo,$fhi,$flo,$ghi,$glo,$hhi,$hlo)=@_;

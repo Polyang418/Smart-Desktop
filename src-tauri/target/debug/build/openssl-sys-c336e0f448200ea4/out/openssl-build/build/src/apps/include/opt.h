@@ -16,4 +16,5 @@
 #define OPT_FMT_MSBLOB (1L << 7)
 
 int opt_cipher_silent(const char *name, EVP_CIPHER **cipherp);
+int opt_intmax(const char *arg, ossl_intmax_t *result);
 

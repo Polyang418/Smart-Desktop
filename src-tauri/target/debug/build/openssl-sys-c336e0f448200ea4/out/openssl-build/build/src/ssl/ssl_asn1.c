@@ -1,4 +1,5 @@
     ASN1_OCTET_STRING *cipher;
+    int32_t verify_result;
     ASN1_OCTET_STRING *tlsext_hostname;
 /* Initialise OCTET STRING from string */
     ssl_session_oinit(&as.cipher, &cipher, cipher_data, 2);

@@ -1,5 +1,6 @@
 
     if (level < LOG_EMERG || level > LOG_TRACE) {
+int log_get_verbosity(void)
 
 
     (void)BIO_snprintf(prefix, sizeof(prefix), "%s: ", prog);

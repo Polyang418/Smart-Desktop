@@ -16,3 +16,4 @@
         }                                                                                        \
         }                                                                                        \
 
+    OSSL_SAFE_MATH_DIVU(type_name, type, OSSL_SAFE_MATH_MAXU(type))    \

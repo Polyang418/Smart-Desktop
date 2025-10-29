@@ -2,6 +2,7 @@
 
 # swap arguments;
 { my($opcode,@arg)=@_;
+			{ push(@out,"\n"); }
 .long	$f
 ___
     elsif ($::elf)

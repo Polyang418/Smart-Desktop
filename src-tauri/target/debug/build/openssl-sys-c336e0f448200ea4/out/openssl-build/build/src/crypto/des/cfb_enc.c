@@ -1,3 +1,4 @@
+/*
  * Licensed under the Apache License 2.0 (the "License").  You may not use
     register DES_LONG d0, d1, v0, v1;
                     memmove(ovec, ovec + num, 8);

@@ -13,6 +13,7 @@
             ctx->engine = impl;
         goto legacy;
 }
+    sz = EVP_MD_CTX_get_size(ctx);
 
         return 0;
         return 0;

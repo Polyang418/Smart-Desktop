@@ -2,6 +2,7 @@
     /* Set if we have consumed the local transport parameters yet. */
 static int quic_free(OSSL_RECORD_LAYER *r);
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
+        }
     }
      * SSL_has_pending() will go via the QUIC method not the TLS method so that
      * Therefore we can ignore this for now and always return 0. We might
@@ -31,6 +32,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
 
             return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
+
 
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
         *error_msg = qtls->error_msg;

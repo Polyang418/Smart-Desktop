@@ -21,6 +21,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
     my $self = shift;
 ordinal numbers and versions.
     return %{$self->{stats}};
+  features       = feature, { ",", feature };
     }
                      && $a[1] =~ /^\d+|\?\+?$/
                      && $a[3] =~ /^

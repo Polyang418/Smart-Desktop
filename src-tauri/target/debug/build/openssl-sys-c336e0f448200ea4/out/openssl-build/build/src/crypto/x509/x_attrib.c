@@ -5,4 +5,5 @@
         return BIO_printf(out, "%*s%.*s", indent, "",
 
                 return 0;
+        }
             >= 0;

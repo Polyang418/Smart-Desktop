@@ -17,6 +17,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	xor	$zero,$zero,$zero
 	std	r28,`$FRAME-8*4`($sp)
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
+	unshift(@a,pop(@a));
 
 	and	$a4,$h4lo,$mask
 $code.=<<___;

@@ -4,6 +4,7 @@ static CStreamInSize_ft p_CStreamInSize = NULL;
 
     inbuf.src = in;
     inbuf.size = ilen;
+{
 }
 static COMP_METHOD zstd_oneshot_method = {
 

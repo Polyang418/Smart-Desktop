@@ -18,6 +18,7 @@ $code.=<<___;
 ___
 $a1 ="%r18";
 	add	$Xlo,$hlo,$hlo
+	xor	$t3,$t1,$t1
 	and	$blo,$clo,$a2
 	ldw	`-$XOFF+8*(($i+14)%16)+4`(%sp),$a2	; load X[i+14]
 	xor	$t3,$t1,$t1
@@ -32,4 +33,5 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	bv	(%r2)
 	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
 	$opcode |= (($2&0x20)<<6)|(($2&0x1f)<<5);		# encode pos
+  my $orig = "shrpd$mod\t$args";
 

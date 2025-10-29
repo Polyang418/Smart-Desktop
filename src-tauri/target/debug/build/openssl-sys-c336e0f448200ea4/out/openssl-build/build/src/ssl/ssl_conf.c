@@ -23,6 +23,8 @@ typedef struct {
     SSL_CONF_CMD_SWITCH("no_ssl3", 0),
     SSL_CONF_CMD_SWITCH("rx_cert_comp", 0),
         SSL_CONF_TYPE_FILE),
+        SSL_CONF_TYPE_FILE),
+        if (ssl_conf_cmd_allowed(cctx, t)) {
         }
             return ctrl_switch_option(cctx, runcmd);
         const ssl_conf_cmd_tbl *runcmd;

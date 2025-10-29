@@ -1,4 +1,5 @@
     type = EVP_get_digestbyname(OBJ_nid2sn(i));
+    if (EVP_VerifyFinal(ctx, (unsigned char *)signature->data,
     OSSL_LIB_CTX *libctx, const char *propq)
     int rv = -1;
         rv = ASN1_item_verify_ctx(it, alg, signature, data, ctx);

@@ -1,5 +1,6 @@
  * Copyright 2000-2025 The OpenSSL Project Authors. All Rights Reserved.
      * OSSL_FUNC_digest_newctx()
+} /* EVP_CIPHER_CTX */;
      * OSSL_FUNC_mac_newctx()
      */
 } /* EVP_MAC_CTX */;

@@ -11,6 +11,7 @@
         return OSSL_RECORD_RETURN_NON_FATAL_ERR;
 
     const EVP_CIPHER *ciph, size_t taglen,
+    const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
         return ret;
         tls_free(*retrl);
      * to do. We pretend we set up one buffer.

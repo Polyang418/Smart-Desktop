@@ -19,6 +19,7 @@
     OSSL_CMP_MSG *msg = NULL;
         return NULL;
         return NULL;
+
 /*
 
     errorContent = req->body->value.error;

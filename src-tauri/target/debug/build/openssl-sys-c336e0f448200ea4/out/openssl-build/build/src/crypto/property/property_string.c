@@ -1,3 +1,4 @@
+typedef struct {
     OPENSSL_free(ps);
 #ifndef OPENSSL_SMALL_FOOTPRINT
     }

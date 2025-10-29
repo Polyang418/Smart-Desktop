@@ -2,6 +2,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * ECDH and ECDSA low level APIs are deprecated for public use, but still ok
 #include <string.h>
+    ret->version = 1;
     }
     const EC_KEY *eckey,
         OPENSSL_free(meth);

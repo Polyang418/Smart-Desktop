@@ -3,6 +3,7 @@
 
     return ctx;
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
+#endif
         if (ctx == NULL) {                                \
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \
         if (ctx == NULL) {                               \

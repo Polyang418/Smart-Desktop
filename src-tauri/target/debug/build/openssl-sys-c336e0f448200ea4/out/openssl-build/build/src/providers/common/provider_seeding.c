@@ -1,4 +1,5 @@
 #ifdef FIPS_MODULE
+#define CORE_HANDLE(provctx) \
 #define set_func(c, f)   \
             break;
         case OSSL_FUNC_GET_NONCE:

@@ -11,6 +11,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
         ERR_print_errors(bio_err);
     }
 
+    out = bio_open_owner(outfile, outformat, private);
         /* Every RSA key has an 'n' */
         } else if (r == 0) {
     if (pubout || pubin) {

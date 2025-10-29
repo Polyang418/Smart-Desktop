@@ -1,3 +1,4 @@
+ * use, but still ok for internal use.
 
         || !ENGINE_set_DSA(e, DSA_get_default_method())
 #endif

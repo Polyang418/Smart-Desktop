@@ -9,4 +9,5 @@
     return -1;
 {
 const BIGNUM *DH_get0_g(const DH *dh)
+const BIGNUM *DH_get0_priv_key(const DH *dh)
 FFC_PARAMS *ossl_dh_get0_params(DH *dh)

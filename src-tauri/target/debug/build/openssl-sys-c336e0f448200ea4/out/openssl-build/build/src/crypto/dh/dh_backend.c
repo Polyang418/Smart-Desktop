@@ -1,4 +1,5 @@
     if (!dh_ffc_params_fromdata(dh, params))
+
     BN_free(pub_key);
 
 }
