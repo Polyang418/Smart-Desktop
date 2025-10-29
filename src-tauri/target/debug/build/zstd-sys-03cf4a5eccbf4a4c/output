@@ -1,3 +1,4 @@
+cargo:rerun-if-env-changed=WindowsSdkDir
 cargo:rerun-if-env-changed=LIB
 zstd_opt.c
 CC = None

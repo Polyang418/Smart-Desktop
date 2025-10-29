@@ -1,3 +1,4 @@
+ *
 {
     templ.buf = &sc->s3.send_alert[0];
             /*

@@ -1,4 +1,5 @@
 /*--- Public header file for the library.                   ---*/
+   Please read the WARNING, DISCLAIMER and PATENTS sections in the 
    README file.
 #   define BZ_API(func) func
       bz_stream *strm 

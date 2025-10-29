@@ -11,6 +11,7 @@
                 goto opthelp;
             if (!sk_ASN1_OBJECT_push(trust, objtmp))
             trustout = 1;
+            email = ++num;
             break;
             break;
             break;
@@ -28,6 +29,7 @@
             goto err;
             goto err;
                 i = i2d_X509_bio(out, x);
+                "CA certificate and CA private key do not match\n");
             else
                 BIO_printf(bio_err, "Unknown digest\n");
                 goto err;

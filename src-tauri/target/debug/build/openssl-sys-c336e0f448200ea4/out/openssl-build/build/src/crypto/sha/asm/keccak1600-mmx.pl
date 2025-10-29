@@ -10,3 +10,4 @@
 	&mov	("esi",&wparam(0));		# A[][]
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
+	&data_word(0x80008081,0x80000000);

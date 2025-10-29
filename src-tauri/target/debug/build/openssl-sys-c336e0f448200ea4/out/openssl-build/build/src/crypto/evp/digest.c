@@ -20,9 +20,11 @@
     int digest_change = 0;
 
         out->update = in->update;
+        out->pctx = NULL;
 
     if (in->pctx) {
 int EVP_Digest(const void *data, size_t count,
+{
     unsigned int temp = 0;
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
     return NULL;

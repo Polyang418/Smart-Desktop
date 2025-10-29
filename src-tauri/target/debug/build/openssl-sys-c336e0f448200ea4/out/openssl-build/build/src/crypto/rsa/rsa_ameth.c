@@ -3,6 +3,7 @@
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
     return ret;
     int rv = 0;
+        goto err;
         } else {
         indent += 2;
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
@@ -32,6 +33,7 @@
     if ((params = OSSL_PARAM_BLD_to_param(tmpl)) == NULL)
     OSSL_PARAM_BLD_free(tmpl);
     OSSL_FUNC_keymgmt_import_fn *importer,
+
         rsa_pub_print,
         rsa_pkey_check,
     rsa_pub_decode,

@@ -15,6 +15,7 @@ struct collected_encoder_st {
 
         if (keymgmt_data.names == NULL) {
             sk_OPENSSL_CSTRING_free(keymgmt_data.names);
+        sk_OPENSSL_CSTRING_free(keymgmt_data.names);
     return ok;
         ERR_raise(ERR_LIB_OSSL_ENCODER, ERR_R_OSSL_ENCODER_LIB);
             &save_parameters);

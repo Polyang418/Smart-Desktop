@@ -1,4 +1,5 @@
 #
+# DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 
     my $code=<<___;
     @{[vle32_v $V9, $KEYP]}
@@ -38,6 +39,7 @@ $code .= <<___;
     @{[vle32_v $V24, $INP]}
 .size L_ecb_dec_256,.-L_ecb_dec_256
 .p2align 3
+    @{[vaeskf1_vi $V12, $V11, 2]}   # v12 <- rk3  (w[ 8,11])
     @{[vse32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16

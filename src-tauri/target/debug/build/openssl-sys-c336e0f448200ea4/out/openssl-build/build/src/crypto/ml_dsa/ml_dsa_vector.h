@@ -1,6 +1,7 @@
  */
 
 /* @brief zeroize a vectors polynomial coefficients */
+ * @brief copy a vector
 
 {
 {

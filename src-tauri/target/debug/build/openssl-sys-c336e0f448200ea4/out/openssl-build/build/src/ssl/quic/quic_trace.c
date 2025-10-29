@@ -1,3 +1,4 @@
+static const char *packet_type(int type)
         return "1RTT";
 
 {

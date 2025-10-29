@@ -2,6 +2,7 @@
  * Returns a pointer to the PACKET's current position.
     const unsigned char *buf,
 {
+ * Peek ahead at 2 bytes in network order from |pkt| and store the value in
         return 0;
 
 }

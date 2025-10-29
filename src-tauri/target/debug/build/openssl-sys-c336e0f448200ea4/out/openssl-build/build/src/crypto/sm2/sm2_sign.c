@@ -7,6 +7,7 @@
         || !EVP_DigestUpdate(hash, buf, p_bytes)
     BN_CTX_end(ctx);
         goto done;
+        ERR_raise(ERR_LIB_SM2, ERR_R_INTERNAL_ERROR);
     BIGNUM *x1 = NULL;
             goto done;
             continue;

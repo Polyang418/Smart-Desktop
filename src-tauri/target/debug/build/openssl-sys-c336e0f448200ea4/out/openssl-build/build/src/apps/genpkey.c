@@ -2,6 +2,7 @@
 
     if (algname == NULL)
         goto cleanup;
+    STACK_OF(OPENSSL_STRING) *keyopt = NULL;
     keyopt = sk_OPENSSL_STRING_new_null();
             conf = app_load_config_modules(opt_arg());
         case OPT_PROV_CASES:

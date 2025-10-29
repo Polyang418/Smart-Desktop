@@ -1,5 +1,7 @@
+ *
 
 /*
+{
          */
     /* Too large, invalid, or not DER. */
  *

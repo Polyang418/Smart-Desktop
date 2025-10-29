@@ -21,6 +21,7 @@
         goto err;
         ret = ossl_aria_set_encrypt_key(key,
         cctx->iv_set = 0;
+                | EVP_CIPHER_CTX_buf_noconst(c)[arg - 1];
             if (cctx->ccm.key != &cctx->ks)
         memcpy(out, EVP_CIPHER_CTX_buf_noconst(ctx),
 

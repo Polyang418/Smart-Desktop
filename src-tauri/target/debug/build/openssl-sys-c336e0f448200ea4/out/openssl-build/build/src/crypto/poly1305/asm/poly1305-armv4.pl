@@ -24,6 +24,7 @@ poly1305_emit:
 	vadd.i64	$D4,$D4,$T0		@ h3 -> h4
 	vmovn.i64	$D4#lo,$D4
 	 vmovn.i64	$D1#lo,$D1
+	b		.Lsquare_neon
 	vshl.u32	$S3,$D3#lo,#2
 
 	ldr	r5,[$ctx,#4]

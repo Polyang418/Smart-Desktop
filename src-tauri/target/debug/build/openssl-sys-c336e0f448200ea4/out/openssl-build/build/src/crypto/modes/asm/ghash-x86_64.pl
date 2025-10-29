@@ -28,6 +28,7 @@ $code.=<<___;
 
 	movdqu		0x20($Htbl),$HK
 	#
+	 movdqu		0x20($inp),$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
 $code.=<<___;
@@ -57,6 +58,7 @@ $code.=<<___;
 	vpxor		$Xmi,$Zmi,$Zmi
 	jne		.Lshort_avx
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
+	.value	0x48C0,0x4902,0x4B44,0x4A86,0x4FC8,0x4E0A,0x4C4C,0x4D8E
 $frame="%rdx";
 	pop	%rbp
 	pop	%rbx

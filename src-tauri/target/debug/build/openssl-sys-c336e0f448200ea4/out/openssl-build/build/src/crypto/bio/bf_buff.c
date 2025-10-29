@@ -17,3 +17,4 @@
             p = &(ctx->ibuf[ctx->ibuf_off]);
                     i++;
         } else { /* read another chunk */
+static int buffer_puts(BIO *b, const char *str)

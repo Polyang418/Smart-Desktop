@@ -14,6 +14,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	$PUSH	%r16,`-$FRAME+13*$SIZE_T`(%sp)
 	extru	$inp,31,`log($SZ)/log(2)`,$t0
 	for ($i=0;$i<15;$i++) {		# load input block
+$code.=<<___;
 ___
 $a1 ="%r18";
 	add	$Xlo,$hlo,$hlo

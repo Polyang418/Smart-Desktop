@@ -32,6 +32,7 @@
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	add	$IN01_3,$IN01_3,$H3
 	umlal	$ACC3,$IN01_3,${R0}[0]
+	// and P. Schwabe
 	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	 add	$H3,$H3,$T1.2s		// h2 -> h3

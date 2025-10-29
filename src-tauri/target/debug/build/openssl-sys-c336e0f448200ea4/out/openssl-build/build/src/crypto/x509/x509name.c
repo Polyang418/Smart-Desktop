@@ -4,6 +4,7 @@
         return NULL;
         set_prev = ret->set - 1;
     int set)
+    int set)
     if (name == NULL)
 
     if (!sk_X509_NAME_ENTRY_insert(sk, new_name, loc)) {

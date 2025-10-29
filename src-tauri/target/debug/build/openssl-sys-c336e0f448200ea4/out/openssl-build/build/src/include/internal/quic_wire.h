@@ -30,5 +30,6 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
     uint64_t *data);
 /*
 int ossl_quic_wire_decode_frame_ping(PACKET *pkt);
+/*
  * Returns NULL on failure.
  */

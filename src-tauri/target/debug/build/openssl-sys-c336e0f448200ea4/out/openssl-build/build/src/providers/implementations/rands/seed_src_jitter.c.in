@@ -1,3 +1,4 @@
+static OSSL_FUNC_rand_verify_zeroization_fn jitter_verify_zeroization;
 } PROV_JITTER;
         /* Do not use _safe API as per typical security policies */
         if (result >= 0 && (size_t)result == len)

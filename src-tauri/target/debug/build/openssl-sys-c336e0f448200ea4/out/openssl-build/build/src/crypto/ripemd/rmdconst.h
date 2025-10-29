@@ -1,4 +1,5 @@
 
+#define SL23 15
 #define WL26 9
 #define WL33 10
 #define WL35 4

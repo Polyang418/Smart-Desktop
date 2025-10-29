@@ -1,3 +1,4 @@
+    int (*bwrite_old)(BIO *, const char *, int);
     int (*bread)(BIO *, char *, size_t, size_t *);
     int (*create)(BIO *);
 /* Changes to these internal BIOs must also update include/openssl/bio.h */

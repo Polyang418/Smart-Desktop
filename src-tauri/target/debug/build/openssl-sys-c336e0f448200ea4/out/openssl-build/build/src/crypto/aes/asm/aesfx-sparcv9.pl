@@ -39,6 +39,7 @@
 	stda		%f8, [$out + $mask]0xc0	! partial store
 	.byte	0, 0, 16, 48,	0, 16, 48, -16
 sub unvis {
+		"fsrc2"		=> 0x078	);
 	    return $ref if (!/%f([0-9]{1,2})/);
 	}
 	    if ($1>=32) {

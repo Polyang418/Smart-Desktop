@@ -18,6 +18,7 @@ id_aca_role		358
 X500algorithms		378
 aRecord		478
 dSAQuality		495
+documentPublisher		502
 set_brand		518
 setct_AuthResBaggage		527
 setct_PIDualSignedTBE		568

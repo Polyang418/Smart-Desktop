@@ -4,6 +4,7 @@
 {
         return 0;
     if (!ctx->md)
+err:
     EVP_MD_CTX_reset(ctx->o_ctx);
 
 

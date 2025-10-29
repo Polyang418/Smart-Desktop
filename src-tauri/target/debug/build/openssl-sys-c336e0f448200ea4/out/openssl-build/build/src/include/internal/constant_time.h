@@ -1,3 +1,4 @@
+ *      } else {
 /* Convenience method for uint32_t. */
 /* Convenience method for uint64_t. */
 static ossl_inline unsigned int constant_time_eq(unsigned int a,

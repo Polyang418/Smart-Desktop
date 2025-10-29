@@ -3,6 +3,7 @@
 {
         if (*end)
     else if (strcmp(p, "utf8only") == 0)
+ * table. Frequently the types and length of an ASN1_STRING are restricted by
 
 static int table_cmp(const ASN1_STRING_TABLE *a, const ASN1_STRING_TABLE *b)
  * Return a string table pointer which can be modified: either directly from

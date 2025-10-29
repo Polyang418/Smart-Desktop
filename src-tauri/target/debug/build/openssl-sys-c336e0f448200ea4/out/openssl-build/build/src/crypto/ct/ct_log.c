@@ -9,5 +9,6 @@
         return 0;
 }
     }
+    if (!sk_CTLOG_push(load_ctx->log_store->logs, ct_log)) {
 
     int i;

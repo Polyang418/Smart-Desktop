@@ -5,6 +5,7 @@
     char length_is_big_endian = 1;
         md_final_raw = tls1_sha1_final_raw;
             return 0;
+        md_transform = (void (*)(void *ctx, const unsigned char *block))SHA256_Transform;
             return 0;
      * plaintext.
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.

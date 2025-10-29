@@ -24,6 +24,7 @@
     # vzext.vf2 vd, vs2, vm
     my $vs2 = read_vreg shift;
 
+    my $vs2 = read_vreg shift;
 
     my $vs2 = read_vreg shift;
     my $vd = read_vreg shift;

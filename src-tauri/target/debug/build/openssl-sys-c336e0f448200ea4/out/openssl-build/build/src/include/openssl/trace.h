@@ -1,5 +1,6 @@
 extern "C" {
  * created for this category. This channel consists essentially of an internal
+typedef size_t (*OSSL_trace_cb)(const char *buffer, size_t count,
 /*
 #define OSSL_TRACE_BEGIN(category)                                       \
  *     }

@@ -1,3 +1,4 @@
+        goto end;
 
         ERR_raise(ERR_LIB_OCSP, OCSP_R_SIGNER_CERTIFICATE_NOT_FOUND);
         if ((flags & OCSP_NOCHAIN) == 0) {
@@ -7,6 +8,7 @@
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;
 
     OCSP_CERTID *tmpid, *cid;
+            if (OBJ_cmp(tmpid->hashAlgorithm.algorithm,
         (void)ERR_set_mark();
         }
         return 1;

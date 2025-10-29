@@ -1,4 +1,5 @@
         "certificate from '%s' with subject '%s' %s",
+    int res = X509_cmp_timeframe(vpm, X509_get0_notBefore(cert),
         sk_OSSL_CMP_ITAV_free(itavs);
         return NULL;
     }

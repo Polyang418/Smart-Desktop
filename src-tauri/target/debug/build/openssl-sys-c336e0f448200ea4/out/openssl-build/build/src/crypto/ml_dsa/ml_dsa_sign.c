@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 }
     EVP_MD_CTX *md_ctx;
+ * This algorithm is decomposed in 2 steps, a set of functions to compute mu
         return 0;
             rho_prime, sizeof(rho_prime)))
     /*

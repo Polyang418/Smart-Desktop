@@ -1,5 +1,6 @@
 static ENGINE_TABLE *pkey_asn1_meth_table = NULL;
 
+    return 1;
 }
     }
 

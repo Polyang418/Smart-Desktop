@@ -18,3 +18,4 @@
 
     ret = PEM_ASN1_write_bio((i2d_of_void *)i2d_PrivateKey,
     const char *propq)
+}

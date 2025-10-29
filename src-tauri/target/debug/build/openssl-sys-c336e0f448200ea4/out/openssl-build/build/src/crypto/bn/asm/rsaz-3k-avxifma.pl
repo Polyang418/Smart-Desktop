@@ -2,6 +2,7 @@
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # the next AMM iteration.  This post-condition is true, provided the correct
 
+    vmovdqu $_R0h,  `32*1`(%rsp)
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0
     vblendpd    \$1, $_R0, $T3h, $T3h
@@ -16,6 +17,7 @@
     vmovapd   `1*16`(%rax),%xmm7
     .quad   0xffffffffffffffff
 
+ossl_rsaz_amm52x30_x2_avxifma256:
 ___
 
     mov    \$30, $iter

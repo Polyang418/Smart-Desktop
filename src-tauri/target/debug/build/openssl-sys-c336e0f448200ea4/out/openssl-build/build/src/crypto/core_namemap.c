@@ -6,6 +6,7 @@
     int number = 0;
         namemap = ossl_namemap_stored(NULL);
     val = ossl_ht_get(namemap->namenum_ht, TO_HT_KEY(&key));
+{
             l = strlen(p); /* offset to \0 */
         } else {
     }

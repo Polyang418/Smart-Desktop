@@ -18,6 +18,7 @@ ___
 	lvx_4w	v0,0,$A_jagged		; load A[5][5]
 	li	r11,16
 	addi	r10,r10,32
+	b	.Loop_absorb
 	lvdx_u	v26,0,$inp
 	lvdx_u	v26,0,$inp
 .Lprocess_block:

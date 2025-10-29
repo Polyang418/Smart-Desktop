@@ -1,5 +1,6 @@
  */
 #define BLAKE2S_BLOCKBYTES 64
+
     uint8_t leaf_length[4]; /* 8 */
 struct blake2b_md_data_st {
     BLAKE2B_PARAM params;

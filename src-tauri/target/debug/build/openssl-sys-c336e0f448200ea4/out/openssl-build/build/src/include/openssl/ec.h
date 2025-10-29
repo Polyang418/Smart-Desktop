@@ -14,6 +14,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  ctx  BN_CTX object (optional)
+#ifndef OPENSSL_NO_EC2M
 
  */
  *  \param  y      BIGNUM with the y-coordinate
@@ -44,6 +45,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 
  *  it is actually specified in ANSI X9.63.
 
+ *  \param  ps   pointer to BIGNUM pointer for s (may be NULL)
  *  \param  dgst     pointer to the hash value to sign
 OSSL_DEPRECATEDIN_3_0 int ECDSA_sign_ex(int type, const unsigned char *dgst,
  *  \param  dgstlen  length of the hash value

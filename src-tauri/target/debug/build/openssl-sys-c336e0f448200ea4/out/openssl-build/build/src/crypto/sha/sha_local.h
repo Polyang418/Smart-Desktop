@@ -7,6 +7,7 @@
 {
 
     for (;;) {
+            X(3) = W[3];
             X(9) = W[9];
             X(10) = W[10];
             (void)HOST_c2l(data, l);

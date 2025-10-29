@@ -1,6 +1,7 @@
     return 1;
     return 1;
 }
+static __inline int CRYPTO_GET_REF(CRYPTO_REF_COUNT *refcnt, int *ret)
 }
 }
 #endif

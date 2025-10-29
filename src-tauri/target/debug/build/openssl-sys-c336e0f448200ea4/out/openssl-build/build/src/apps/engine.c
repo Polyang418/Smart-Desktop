@@ -2,9 +2,11 @@
         *size = ((len + expand - 1) / expand) * expand;
         if (len > *size) {
         if (started)
+struct util_store_cap_data {
     struct util_store_cap_data *ctx = arg;
     BIO *out;
         case OPT_VV:
+                goto end;
     for (i = 0; i < sk_OPENSSL_CSTRING_num(engines); i++) {
                 fn_c = ENGINE_get_ciphers(e);
 

@@ -10,6 +10,7 @@
 ___
 	subfe		$c1,$bpj,$tp[$j]
 	$self->add_code(<<___);
+$label->{"end"}:
 
 	for (my $j = 0; $j <= $n+1; $j++) {
 

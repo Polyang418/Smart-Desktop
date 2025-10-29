@@ -1,4 +1,5 @@
     errno = ENOSYS;
+};
 static const char *suffixes[] = { "", "r" };
 
 }
