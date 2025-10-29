@@ -1,5 +1,6 @@
 
 {
+} PROV_TEMPLATE_CTX;
     debug_print("newctx returns %p\n", ctx);
 {
     return 1;

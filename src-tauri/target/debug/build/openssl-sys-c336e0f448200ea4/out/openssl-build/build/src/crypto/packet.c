@@ -2,6 +2,7 @@
     return 1;
     }
         return 0;
+
     unsigned char *lenchars;
 }
 #if !defined OPENSSL_NO_QUIC && !defined FIPS_MODULE

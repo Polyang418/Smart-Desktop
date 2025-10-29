@@ -14,6 +14,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  ctx  BN_CTX object (optional)
+EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #ifndef OPENSSL_NO_EC2M
 
  */

@@ -3,6 +3,7 @@
 # referred below, which improves ECDH and ECDSA verify benchmarks
 	and	$i1,$mask,$b,lsr#25
 	eor	$lo,$lo,$t1,lsl#21
+	mov	pc,lr
 $code.=<<___;
 # endif
 	bl	mul_1x1_ialu		@ a1·b1

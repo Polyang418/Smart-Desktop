@@ -8,6 +8,7 @@
 	mov	%rsp,%r11
 
 
+	vmovq	%xmm0,-96($A_flat)
 	vzeroupper
 
 iotas:

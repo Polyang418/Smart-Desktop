@@ -8,6 +8,7 @@ typedef struct ocsp_crl_id_st OCSP_CRLID;
 
 X509_EXTENSION *OCSP_archive_cutoff_new(char *tim);
 
+void *OCSP_REQUEST_get1_ext_d2i(OCSP_REQUEST *x, int nid, int *crit,
 int OCSP_ONEREQ_get_ext_count(OCSP_ONEREQ *x);
 DECLARE_ASN1_FUNCTIONS(OCSP_RESPONSE)
 int OCSP_REQUEST_print(BIO *bp, OCSP_REQUEST *a, unsigned long flags);

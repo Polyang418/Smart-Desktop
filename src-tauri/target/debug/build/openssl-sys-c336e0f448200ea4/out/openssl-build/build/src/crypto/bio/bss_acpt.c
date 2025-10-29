@@ -13,6 +13,7 @@
         } else {
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
+        break;
 #if OPENSSL_USE_IPV6
             ret = 0;
         break;

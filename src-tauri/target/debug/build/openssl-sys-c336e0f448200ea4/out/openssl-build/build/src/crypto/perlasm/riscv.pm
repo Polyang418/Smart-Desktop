@@ -12,6 +12,7 @@
     my $template = 0b0011001_00000_00000_000_00000_0110011;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $rd = read_reg shift;
+    my $vm = read_mask_vreg shift;
     return ".word ".($template | ($vd << 7));
     my $template = 0b0101110_00000_00000_000_00000_1010111;
     return ".word ".($template | ($vm << 25) | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7))
@@ -19,6 +20,7 @@
 
     my $template = 0b0101111_00000_00000_100_00000_1010111;
     # vor.vv vd, vs2, vs1
+    my $vtypei = ($mask_policy << 7) | ($tail_policy << 6) | ($sew << 3) | $lmul;
 
     my $vs2 = read_vreg shift;
     # vzext.vf2 vd, vs2, vm

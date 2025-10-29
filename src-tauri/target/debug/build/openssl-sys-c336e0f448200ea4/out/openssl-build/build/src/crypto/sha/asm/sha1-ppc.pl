@@ -1,3 +1,4 @@
+# Licensed under the Apache License 2.0 (the "License").  You may not use
 if ($flavour =~ /64/) {
     or die "can't call $xlate: $!";
 $t0 ="r15";

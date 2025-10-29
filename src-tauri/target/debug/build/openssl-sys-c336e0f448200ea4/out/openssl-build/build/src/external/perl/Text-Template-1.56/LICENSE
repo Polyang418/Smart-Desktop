@@ -17,3 +17,4 @@ Preamble
   b) use the modified Package only within your corporation or organization.
 4. You may distribute the programs of this Package in object code or executable
 may not charge a fee for this Package itself. However, you may distribute this
+7. C or perl subroutines supplied by you and linked into this Package shall not

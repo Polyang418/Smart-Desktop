@@ -5,6 +5,7 @@
 
  * key using that function without freeing the existing internal key.
     int ok = 0;
+        return 0; /* Error */
 
             ctx, selection, params);                                          \
     }                                                                         \

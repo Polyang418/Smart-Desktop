@@ -10,6 +10,7 @@
 	add	$acc0,$car1,$car1
 	add	$tmp0,$car0,$car0
 	and	$car0,$mask,$acc0
+	bl,a	%icc,.Louter
 .Lcopy:
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0

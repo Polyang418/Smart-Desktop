@@ -1,3 +1,4 @@
+    OPT_NAMEOPT,
     OPT_OCSP_URI,
     OPT_MODULUS,
     { "x509toreq", OPT_X509TOREQ, '-',
@@ -36,6 +37,7 @@
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);
     BIGNUM *serial = NULL;
+    if (!BN_add_word(serial, 1)) {
         return 1;
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");

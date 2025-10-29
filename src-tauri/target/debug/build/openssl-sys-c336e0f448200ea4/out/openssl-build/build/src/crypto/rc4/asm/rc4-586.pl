@@ -8,6 +8,7 @@
 
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }
 	&je	(&label("done"));
+	&mov	($out,&wparam(3));	# restore $out
 		&lea	($inp,&DWP(1,$inp));
 $idx="edx";
 # a.k.a. RC4_CHAR! It's however inappropriate to just switch to 8-bit

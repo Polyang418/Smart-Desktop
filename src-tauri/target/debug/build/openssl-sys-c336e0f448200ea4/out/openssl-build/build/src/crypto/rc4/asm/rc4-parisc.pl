@@ -3,6 +3,7 @@
 	$SAVED_RP	=20;
     }
 
+	`sprintf("$LDX	%$TY(%$key),%$dat1") if ($i>0)`
 	.CALLINFO	FRAME=`$FRAME-4*$SIZE_T`,NO_CALLS,SAVE_RP,ENTRY_GR=6
 	$LDX	$XX[0]($key),$TX[0]
 	and	$mask,$YY,$YY

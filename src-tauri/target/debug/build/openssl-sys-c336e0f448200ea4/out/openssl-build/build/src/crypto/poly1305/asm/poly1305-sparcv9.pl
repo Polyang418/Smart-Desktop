@@ -17,6 +17,7 @@ my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	ld	[$ctx+4],$h0
 	addccc	$h1,0,$r1
 	addccc	$h3,0,$r3
+
 	stb	$h3,[$mac+12]
 
 	ldd	[%o7+8*2],$two64

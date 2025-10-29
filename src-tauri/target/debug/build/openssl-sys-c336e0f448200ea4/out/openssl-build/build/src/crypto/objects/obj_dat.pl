@@ -1,6 +1,7 @@
 #
 use strict;
 use OpenSSL::copyright;
+# The year the output file is generated.
     if ($v =~ /^SN_(.*)$/) {
 my $lvalues = 0;
     if ($ln eq "NULL") {

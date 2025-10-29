@@ -4,3 +4,4 @@
 	STB	$XX,*${KEYA}[-2]	; key->x
 	.else
 ||	MVK	64-4,B0
+	LDBU	*${KEYA}[$XX],$tx

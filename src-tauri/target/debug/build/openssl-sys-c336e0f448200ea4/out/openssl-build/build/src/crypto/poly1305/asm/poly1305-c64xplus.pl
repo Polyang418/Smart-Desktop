@@ -1,5 +1,6 @@
 
 # processed byte. Comparison to compiler-generated code is problematic,
+	.if	.ASSEMBLER_VERSION<7000000
 	.asg	poly1305_emit,_poly1305_emit
 _poly1305_blocks:
 

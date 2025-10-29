@@ -1,4 +1,5 @@
 #
+$initseg="";
 
 # swap arguments;
 { my($opcode,@arg)=@_;

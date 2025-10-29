@@ -20,6 +20,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
      * request
     rl->dummybio = bio;
     QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, ERR_R_SHOULD_NOT_HAVE_BEEN_CALLED);
+static const OSSL_RECORD_METHOD quic_tls_record_method = {
     quic_free,
     quic_get_max_record_overhead, /* Never called */
     quic_increment_sequence_ctr, /* Never called */

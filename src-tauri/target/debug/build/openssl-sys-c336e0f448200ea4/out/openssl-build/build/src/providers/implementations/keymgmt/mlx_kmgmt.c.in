@@ -10,6 +10,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     key->libctx = libctx;
 
     struct ml_kem_import_export_st p;
+    return 1;
         /* Export the parts of each component into its storage slot */
             sub_arg->publen = key->minfo->pubkey_bytes;
             sub_arg->prvlen = key->minfo->prvkey_bytes;
@@ -23,6 +24,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
 
     const void *pubenc = NULL;
             return 0;
+    }
     }
     if (mlx_kem_gen_set_params(gctx, params))
     ossl_unused void *provctx)

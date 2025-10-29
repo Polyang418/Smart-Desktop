@@ -3,6 +3,7 @@
         OPENSSL_free(copy);
     if (src == NULL)
     inh_flags = dest->inh_flags | src->inh_flags;
+    }
     unsigned long save_flags;
 static int int_x509_param_set1(char **pdest, size_t *pdestlen,
         if (tmp == NULL)

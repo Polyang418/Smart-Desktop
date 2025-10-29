@@ -8,6 +8,7 @@
             goto p8err;
         && (slen = ossl_pem_check_suffix(nm, "PARAMETERS")) > 0) {
     if (ret == NULL && ERR_peek_last_error() == 0)
+{
     int pos;
         libctx, propq, selection);
 {

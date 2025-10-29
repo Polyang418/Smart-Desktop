@@ -3,6 +3,7 @@
         return NULL;
 
     case OSSL_CMP_PKIFAILUREINFO_timeNotAvailable:
+        return "signerNotTrusted";
         return NULL;
                 }
                 i < n_status_strings - 1 ? ", " : "");

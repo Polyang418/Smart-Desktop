@@ -1,0 +1,1 @@
+#define FIPS_VENDOR "{- $config{FIPS_VENDOR} -}"

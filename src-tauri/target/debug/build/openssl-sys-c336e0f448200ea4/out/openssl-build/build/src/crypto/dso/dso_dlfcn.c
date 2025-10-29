@@ -20,3 +20,4 @@
 static int dlfcn_pathbyaddr(void *addr, char *path, int sz)
 
         memcpy(path, dli.dli_fname, len);
+    }

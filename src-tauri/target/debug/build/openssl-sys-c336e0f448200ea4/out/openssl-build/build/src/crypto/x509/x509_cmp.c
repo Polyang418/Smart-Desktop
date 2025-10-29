@@ -8,6 +8,7 @@
 
 
  * Although "cmp" operations are generally prototyped to take "const"
+        return rv < 0 ? -1 : 1;
 
         return -1;
 

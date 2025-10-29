@@ -13,11 +13,13 @@ void UI_free(UI *ui)
 
 
     }
+        if (text_copy == NULL)
     }
 int UI_dup_user_data(UI *ui, void *user_data)
 
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
+            ok = -2;
 
             &ui_method->ex_data)) {
         return 0;
@@ -27,6 +29,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
 int (*UI_method_get_opener(const UI_METHOD *method))(UI *)
 int (*UI_method_get_flusher(const UI_METHOD *method))(UI *)
 }
+    if (method != NULL)
     return uis->type;
         return uis->_.string_data.test_buf;
     case UIT_NONE:

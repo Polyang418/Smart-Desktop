@@ -1,3 +1,4 @@
+ * Q. Why inline assembler?
  * Q. How much faster does it get?
             : "cc");                  \
         asm("addq %2,%0; adcq %3,%1"  \

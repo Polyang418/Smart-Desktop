@@ -1,5 +1,7 @@
+#include "internal/quic_wire_pkt.h"
 static const char *packet_type(int type)
         return "1RTT";
+}
 
 {
             - ack.ack_ranges[0].start));

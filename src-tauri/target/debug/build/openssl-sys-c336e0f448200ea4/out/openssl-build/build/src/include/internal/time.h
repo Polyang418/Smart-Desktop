@@ -3,6 +3,7 @@
 #define OSSL_TIME_NS (OSSL_TIME_US / 1000)
 /* Convert a tick count into a time */
 
+    r.t = ticks;
 ossl_time_infinite(void)
     /*
      * we never return a zero time if the input time is non zero

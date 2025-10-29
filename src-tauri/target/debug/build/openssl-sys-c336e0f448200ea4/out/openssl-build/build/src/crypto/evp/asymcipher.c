@@ -1,3 +1,4 @@
+ * Copyright 2006-2026 The OpenSSL Project Authors. All Rights Reserved.
 #include <stdio.h>
 
             || ctx->pkey->keymgmt == ctx->keymgmt)) {
@@ -21,6 +22,7 @@
     if (ctxfncnt != 2
         return;
     ossl_provider_free(cipher->prov);
+
 const char *EVP_ASYM_CIPHER_get0_name(const EVP_ASYM_CIPHER *cipher)
 
         evp_asym_cipher_from_algorithm,

@@ -4,6 +4,7 @@
     /*
         WPACKET_get_total_written(&pkt, &ctx->aid_len);
         return slh_dsa_set_ctx_params(ctx, params);
+    /* Only cleanse the temporary buffer generated for this signature. */
     return ret;
     const uint8_t *tbs, size_t tbslen)
         }

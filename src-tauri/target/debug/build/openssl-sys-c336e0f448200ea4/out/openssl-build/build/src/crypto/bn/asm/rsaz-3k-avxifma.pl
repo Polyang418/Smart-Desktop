@@ -25,6 +25,7 @@ ___
     lea  48(%rax),%rsp
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
+    vpbroadcastq    $tmp_xmm, $idx2
 $code.=<<___;
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
 foreach (8..15) {

@@ -14,7 +14,9 @@
         } else {
                 ASN1_INTEGER *crlnum;
                 unsigned int n;
+                }
     }
         goto end;
     if (text)
+    if (noout) {
         ret = 0;

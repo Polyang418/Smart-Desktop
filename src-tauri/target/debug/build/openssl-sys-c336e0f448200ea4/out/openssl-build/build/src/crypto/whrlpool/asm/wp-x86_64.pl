@@ -2,6 +2,7 @@ $0 =~ m/(.*[\/\\])[^\/\\]+$/; my $dir=$1; my $xlate;
 
 for($i=0;$i<8;$i++) {
 	lea	(%rdx,%rdx),%rdi
+	lea	(%rdx,%rdx),%rdi
 	$func	2(%rbp,%rsi,8),@mm[6]
 	xor	3(%rbp,%rdi,8),@mm[5]
 .cfi_restore	%r13

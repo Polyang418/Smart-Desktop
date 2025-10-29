@@ -10,6 +10,7 @@ CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
     CRYPTO_secure_free(addr, OPENSSL_FILE, OPENSSL_LINE)
 
 #define CRYPTO_EX_INDEX_EVP_PKEY 17
+int CRYPTO_free_ex_index(int class_index, int idx);
 #define CRYPTO_cleanup_all_ex_data() \
 #define CRYPTO_set_locking_callback(func)
 #define CRYPTO_get_locking_callback() (NULL)

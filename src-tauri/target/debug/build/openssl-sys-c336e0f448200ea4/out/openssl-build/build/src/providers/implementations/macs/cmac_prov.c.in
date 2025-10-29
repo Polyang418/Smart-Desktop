@@ -4,6 +4,7 @@
         OPENSSL_free(macctx);
     } else {
         macctx->provctx = provctx;
+    const EVP_CIPHER_CTX *cipherctx = CMAC_CTX_get0_cipher_ctx(macctx->ctx);
  * In strict approved mode we just fail here (by returning 0).
     const EVP_CIPHER *cipher = ossl_prov_cipher_cipher(&macctx->cipher);
     OSSL_PARAM prms[2] = { OSSL_PARAM_END, OSSL_PARAM_END };

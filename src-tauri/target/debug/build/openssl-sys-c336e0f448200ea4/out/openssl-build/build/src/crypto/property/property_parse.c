@@ -20,3 +20,4 @@
         } else if (j >= b->num_properties) {
 static void put_char(char ch, char **buf, size_t *remain, size_t *needed)
         *buf += *remain;
+    return needed;

@@ -1,3 +1,4 @@
+#include <openssl/pkcs12.h>
     const char *pass, int passlen,
     int block_size;
         ERR_raise(ERR_LIB_PKCS12, ERR_R_EVP_LIB);

@@ -9,3 +9,4 @@ static int s390x_aes_ccm_setaad(PROV_CCM_CTX *ctx,
         s390x_km(sctx->ccm.s390x.nonce.b, 16, sctx->ccm.s390x.kmac.icv.b,
                      sctx->ccm.s390x.kmac.icv.b,
     if (tlen > ctx->m)
+    return &aes_ccm;

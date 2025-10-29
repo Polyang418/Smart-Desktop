@@ -1,4 +1,5 @@
 #include <openssl/err.h>
+    OPT_OUTFORM,
     char *infile = NULL, *outfile = NULL, *prog;
         case OPT_DSAPARAM:
             verbose = 1;

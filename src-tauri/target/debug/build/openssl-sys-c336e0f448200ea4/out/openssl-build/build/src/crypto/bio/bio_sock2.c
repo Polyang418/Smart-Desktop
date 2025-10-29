@@ -1,6 +1,7 @@
 #define MAX_LISTEN SO_MAXCONN
  * Creates a socket.  This should be called before calling any
     if (sock == -1) {
+
 #if defined(OSSL_TFO_CLIENT_SOCKOPT)
             ERR_raise(ERR_LIB_BIO, BIO_R_UNABLE_TO_TFO);
  * BIO_listen - Creates a listen socket

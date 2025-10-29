@@ -9,6 +9,8 @@
         if (pbe_obj == NULL)
     if (pass == NULL)
 }
+
+    }
         ERR_raise(ERR_LIB_EVP, ERR_R_CRYPTO_LIB);
     OPENSSL_free(pbe_tmp);
 }

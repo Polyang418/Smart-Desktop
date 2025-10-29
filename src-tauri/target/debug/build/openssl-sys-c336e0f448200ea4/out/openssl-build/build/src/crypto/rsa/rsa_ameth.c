@@ -11,6 +11,7 @@
             <= 0)
                     break;
                     bn = pinfo->t;
+}
         int rv;
 }
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:

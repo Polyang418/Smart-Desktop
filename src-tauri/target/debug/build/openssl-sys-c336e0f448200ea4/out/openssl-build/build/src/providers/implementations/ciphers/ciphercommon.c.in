@@ -6,6 +6,7 @@
     ctx->bufsz = 0;
     }
         && (ctx->mode == EVP_CIPH_CBC_MODE
+
 {
             /* Add padding */
             nextblocks -= blksz;
@@ -27,3 +28,4 @@ int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,
 
 
     if (ivlen != ctx->ivlen
+    size_t ivbits, unsigned int mode,

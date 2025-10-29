@@ -1,9 +1,11 @@
+# - RV64I
 use FindBin qw($Bin);
 my ($ukey,$keys,$fk)=("a0","a1","t0");
 rv64i_zvksed_sm4_set_encrypt_key:
 
     @{[vse32_v $vk3, $keys]} # rk[12:15]
     # Load the FK.
+#                               const SM4_KEY *key);
     # Order of elements was adjusted in set_decrypt_key()
     @{[vle32_v $vk2, $keys]} # rk[11:8]
     @{[vsm4r_vs $vdata, $vk5]}

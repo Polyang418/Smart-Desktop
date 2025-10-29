@@ -1,12 +1,14 @@
 # Performance in clock cycles per processed byte (less is better):
 
 			# fully unrolled loop was measured to run about
+			# adjusted for probability of code being evicted,
 
 $Eoff=&DWP(20,"esp");
 
 	&lea	($K256,&DWP(&label("K256")."-".&label("pic_point"),$K256));
 	&mov	("edx",&DWP(8,"edx"))	if ($xmm);
 					}
+	&mov	("edi",&DWP(12,"esi"));
 
 	# &mov	("edi",$Coff);
 	&mov	("ecx",$Hoff);
@@ -14,6 +16,7 @@ $Eoff=&DWP(20,"esp");
 ($a,$b,$c,$d,$e,$f,$g,$h)=(0..7);	# offsets
     # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");
+	&mov	(&DWP(32+12*$i+8,"esp"),"esi");
 	 &mov	("edi",&off($g));
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
 	&xor	($E,$t1);

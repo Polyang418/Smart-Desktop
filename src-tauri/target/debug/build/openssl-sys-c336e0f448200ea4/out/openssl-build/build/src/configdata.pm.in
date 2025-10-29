@@ -5,6 +5,7 @@ use lib '{- sourcedir('util', 'perl') -}';
 use lib '{- sourcedir('Configurations') -}';
                        HASH => \%gendata,
                 # pretend like nothing happened
+                          @{$config{perlargv}}), "\n";
             $longest = length($what) if $longest < length($what);
         foreach my $what (@disablables) {
         }

@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  */
 #include <string.h>
     { "help", OPT_HELP, '-', "Display this summary" },

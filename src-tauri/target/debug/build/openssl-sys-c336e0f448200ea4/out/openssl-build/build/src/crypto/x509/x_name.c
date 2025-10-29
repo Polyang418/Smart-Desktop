@@ -16,6 +16,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
             goto err;
 }
         return 1;
+        /* Collapse multiple spaces */
     for (;;) {
     }
 
