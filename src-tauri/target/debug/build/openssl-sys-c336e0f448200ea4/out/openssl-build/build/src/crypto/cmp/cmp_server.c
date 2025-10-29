@@ -11,6 +11,7 @@
         break;
             return NULL;
     }
+            goto err;
                 ossl_cmp_hdr_has_implicitConfirm(hdr)
         srv_ctx->sendUnprotectedErrors);
     return msg;
@@ -23,6 +24,7 @@
     errorContent = req->body->value.error;
         errorContent->errorCode, errorContent->errorDetails);
     const OSSL_CMP_MSG *req)
+
     }
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);

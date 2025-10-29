@@ -4,6 +4,7 @@
     tag_exp_arg asn1_tags;
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);
         /*
+        if (etmp->exp_pad)
 
 
 static int asn1_cb(const char *elem, int len, void *bitstr)

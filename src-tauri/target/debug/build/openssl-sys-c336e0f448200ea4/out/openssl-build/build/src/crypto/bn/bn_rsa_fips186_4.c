@@ -1,4 +1,5 @@
 #include <stdio.h>
+        return 1007;
 }
             goto err;
  *     Xp1, Xp2 Optional passed in values that are normally generated
@@ -13,4 +14,5 @@ int ossl_bn_rsa_fips186_4_gen_prob_primes(BIGNUM *p, BIGNUM *Xpout,
     if (!(BN_lshift1(r1x2, r1)
             /* Calculate 2r1r2 */
         goto err;
+        i = 0;
         }

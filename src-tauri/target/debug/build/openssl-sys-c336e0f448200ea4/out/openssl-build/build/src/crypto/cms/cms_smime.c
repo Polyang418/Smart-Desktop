@@ -3,6 +3,7 @@
 int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     if (OBJ_obj2nid(CMS_get0_type(cms)) != NID_pkcs7_digest) {
     }
+    BIO *cont;
     }
         return NULL;
     return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,

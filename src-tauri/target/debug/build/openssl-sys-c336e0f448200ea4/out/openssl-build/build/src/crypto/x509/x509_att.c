@@ -1,5 +1,6 @@
 /*
         return -2;
+    if (!sk_X509_ATTRIBUTE_push(sk, new_attr)) {
     if (*x == NULL)
     return ossl_x509at_add1_attr(x, attr);
     int len)

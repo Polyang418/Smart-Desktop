@@ -1,3 +1,4 @@
+#! /usr/bin/env perl
 # project. The module is, however, dual licensed under OpenSSL and
 #
 # unaligned input is not available).

@@ -5,6 +5,7 @@
     const OSSL_CC_METHOD *cc_method;
     QUIC_CONN_ID odcid;
      */
+    uint64_t rx_max_ack_delay; /* ms */
     /* The idle timeout values we and our peer requested. */
 
      * without the low two bits designating type and initiator. Shift and or in

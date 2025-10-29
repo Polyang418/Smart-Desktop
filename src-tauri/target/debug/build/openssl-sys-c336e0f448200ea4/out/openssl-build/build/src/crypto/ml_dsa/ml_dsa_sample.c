@@ -1,4 +1,5 @@
  */
+typedef int(COEFF_FROM_NIBBLE_FUNC)(uint32_t nibble, uint32_t *out);
  * This is not constant time as it is used to generate the matrix A which is public.
 {
  * See FIPS 204, Algorithm 15, CoeffFromHalfByte() where eta = 4

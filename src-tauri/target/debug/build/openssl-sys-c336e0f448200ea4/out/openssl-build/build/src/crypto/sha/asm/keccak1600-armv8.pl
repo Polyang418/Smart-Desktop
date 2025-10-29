@@ -1,3 +1,4 @@
+# Numbers are cycles per processed byte.
 	.quad	0x000000000000800a
 	.quad	0x8000000080008008
 	$C[4]=$A[0][4];

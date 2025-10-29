@@ -11,5 +11,6 @@ static int ssl3_mac(OSSL_RECORD_LAYER *rl, TLS_RL_RECORD *rec, unsigned char *md
 #else
                 md, &md_size,
                 mac_sec, md_size, 1)
+        unsigned int md_size_u;
 
     /* These 2 functions are defined in tls1_meth.c */

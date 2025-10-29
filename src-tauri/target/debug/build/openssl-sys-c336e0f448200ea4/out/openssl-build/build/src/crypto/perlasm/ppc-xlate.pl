@@ -4,6 +4,7 @@
 
     {	$arch =~ s/\"//g;
 	{  $hi=undef; $lo=$_; }
+    }
 #   my $foo = "v33";
 my $vsel	= sub { vsr2vr("vsel",		4, @_); };
     }

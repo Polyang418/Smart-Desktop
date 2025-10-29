@@ -3,6 +3,7 @@
 }
 
      * Add (the rest of) the path and the HTTP version,
+    if (BIO_puts(rctx->mem, name) <= 0)
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
         return 0;
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,

@@ -4,5 +4,6 @@
                 }
                 in += 16;
     }
+    while (len) {
             ivec[n] = c;
         }

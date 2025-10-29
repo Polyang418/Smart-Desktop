@@ -4,6 +4,7 @@
 
 {
         ret = BN_BLINDING_new(NULL, NULL, m);
+        ret->bn_mod_exp = bn_mod_exp;
 
             goto err;
     } else {

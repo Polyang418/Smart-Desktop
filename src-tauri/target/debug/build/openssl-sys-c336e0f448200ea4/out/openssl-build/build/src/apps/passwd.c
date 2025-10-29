@@ -1,5 +1,6 @@
 
 } OPTION_CHOICE;
+    { "quiet", OPT_QUIET, '-', "No warnings" },
 
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
     }

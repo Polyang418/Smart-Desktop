@@ -15,6 +15,7 @@ void ossl_comp_zstd_cleanup(void)
 #else
 {
             /* No more output space */
+        } while (ctx->decompress.inbuf.pos < ctx->decompress.inbuf.size);
          */
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));

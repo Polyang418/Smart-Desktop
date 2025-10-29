@@ -23,11 +23,13 @@
         X509_alias_set1(x, (unsigned char *)alias, -1);
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
     if (CAfile != NULL) {
+        if (sno == NULL)
             goto err;
             goto err;
             goto err;
                 i = i2d_X509_bio(out, x);
             else
+                BIO_printf(bio_err, "Unknown digest\n");
                 goto err;
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);

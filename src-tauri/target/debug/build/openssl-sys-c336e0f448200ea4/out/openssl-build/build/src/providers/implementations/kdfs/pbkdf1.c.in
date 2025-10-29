@@ -1,6 +1,7 @@
 static OSSL_FUNC_kdf_freectx_fn kdf_pbkdf1_free;
 err:
     OPENSSL_clear_free(*buffer, *buflen);
+    }
                           ['OSSL_KDF_PARAM_PASSWORD',    'pw',       'octet_string'],
     KDF_PBKDF1 *ctx = vctx;
     return pbkdf1_set_ctx_params_list;

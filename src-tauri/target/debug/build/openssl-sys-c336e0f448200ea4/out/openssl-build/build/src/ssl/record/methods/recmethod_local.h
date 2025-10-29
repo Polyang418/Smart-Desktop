@@ -11,6 +11,7 @@
     /* The number of consecutive empty records we have received */
 
 
+
     const struct record_functions_st *funcs;
 
     int clearold, size_t *readbytes);

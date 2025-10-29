@@ -8,6 +8,7 @@
 #endif
         */
 
+#ifndef OPENSSL_SMALL_FOOTPRINT
                 if (bits > 8) {
                 else
     bitoff %= 8;

@@ -9,6 +9,7 @@ __attribute__((constructor))
         }
         len = sizeof(val);
         if (hwcap & HWCAP_FPU) {
+            OPENSSL_ppccap_P |= PPC_ALTIVEC;
     memset(&ill_act, 0, sizeof(ill_act));
 
     if (sigsetjmp(ill_jmp, 1) == 0) {

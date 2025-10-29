@@ -9,3 +9,4 @@
 
 	&mov	("esi",&wparam(0));		# A[][]
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
+	&mov	("ecx",&DWP(-8,"ebp"));		# pull len

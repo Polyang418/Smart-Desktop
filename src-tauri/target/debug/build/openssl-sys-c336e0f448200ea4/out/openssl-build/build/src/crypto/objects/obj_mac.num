@@ -13,6 +13,7 @@ id_regCtrl_protocolEncrKey		320
 id_cmc_identityProof		329
 id_cmc_recipientNonce		333
 id_cmc_popLinkWitness		345
+id_cmc_confirmCertAcceptance		346
 id_aca_role		358
 X500algorithms		378
 aRecord		478
@@ -44,6 +45,7 @@ gost89_ctr		1011
 auth_gost01		1050
 sha512_256		1095
 hmacWithDstu34311		1156
+NAIRealm		1211
 modp_4096		1215
 modp_6144		1216
 id_mod_cmp2021_88		1252

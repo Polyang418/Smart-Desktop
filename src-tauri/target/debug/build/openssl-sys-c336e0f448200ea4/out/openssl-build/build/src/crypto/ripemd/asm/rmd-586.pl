@@ -20,3 +20,4 @@
 	&RIP2($C,$D,$E,$A,$B,$wr[58],$wr[59],$sr[58],$KR3,0);
 	 &mov($tmp1,	&swtmp(16+4));		# $e
 	&add($C,	$tmp1);
+

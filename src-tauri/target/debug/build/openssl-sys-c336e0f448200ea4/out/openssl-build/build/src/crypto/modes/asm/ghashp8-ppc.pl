@@ -2,6 +2,7 @@
 .machine	"any"
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 	vsldoi		$t1,$Xl,$Xl,8		# 2nd reduction phase
+	vxor		$Xl,$Xl,$t0
 
 
 	vxor		$Xl,$Xl,$t0

@@ -5,6 +5,7 @@
     if (len == 0) {
     ctx->aad = ptr;
     ctx->generated_tag = !error;
+    ctx->generated_tag = 0;
     ctx->generated_tag = !error;
     ctx->used_dec = 1;
 }

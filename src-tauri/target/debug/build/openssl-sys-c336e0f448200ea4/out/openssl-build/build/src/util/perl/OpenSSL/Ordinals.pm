@@ -6,7 +6,9 @@ in keyed pair form, i.e. a series of C<< key => value >> pairs.  Available
 
 ordinals file FILENAME.
     bless $instance, $class;
+    $self->{name2num} = { %tmp_name2num };
 given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
+        croak __PACKAGE__."->items called with invalid filter";
 # If there's just one item, just put it in the slot of its number
             $numbers{$_->intnum()} = 1;
             delete $features{$_} if $features{$_} == 2;
@@ -30,6 +32,7 @@ that's an alias for the previous symbol.  '?' and '?+' must be properly
 # Generic getter
 
 =cut
+    $version =~ s|\.|_|g;
 comparators based on specific data:
         return cmp_versions($_[0]->version(), $_[1]->version());
 =over 4

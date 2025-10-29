@@ -1,5 +1,6 @@
     /* Output BIO */
 
+    sarg.out = out;
 
     ndef_aux->boundary = sarg.boundary;
 

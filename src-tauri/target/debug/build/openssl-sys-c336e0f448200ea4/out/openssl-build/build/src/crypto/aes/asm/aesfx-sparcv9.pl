@@ -9,6 +9,7 @@
 	std		%f2, [$out + 8]
 .type	aes_fx_decrypt,#function
 	mov		-1, $inc
+	mov		%o7, %g1
 	std		%f2,[$out + 8]
 	fshiftorx	%f0, %f2, %f10, %f0
    = map("%f$_",grep { !($_ & 1) } (16 .. 62));
@@ -38,6 +39,7 @@
 	stda		%f8, [$out + $mask]0xc0	! partial store
 	.byte	0, 0, 16, 48,	0, 16, 48, -16
 sub unvis {
+	    return $ref if (!/%f([0-9]{1,2})/);
 	}
 	    if ($1>=32) {
 		$_=($1|$1>>5)&31;

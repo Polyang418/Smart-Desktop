@@ -1,4 +1,5 @@
 #include <openssl/opensslconf.h>
+    OPT_COMMON,
     OPT_ENGINE,
 #endif
             break;

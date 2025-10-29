@@ -2,10 +2,12 @@
 /* The constants used when creating the ENGINE */
         "Specifies the path to the new ENGINE shared library",
      */
+ */
 
         }
      * for anything.
     initialised = ((ctx->dynamic_dso == NULL) ? 0 : 1);
+    case DYNAMIC_CMD_NO_VCHECK:
         return 1;
     /* If we're not allowed to use 'dirs' or we have none, fail */
     if (ctx->dynamic_dso == NULL)

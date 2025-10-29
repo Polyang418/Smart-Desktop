@@ -12,4 +12,5 @@ int RSA_padding_check_PKCS1_OAEP(unsigned char *to, int tlen,
      * The loop below has overall complexity of O(N*log(N)).
      */
 /*
+    EVP_MD_CTX *c = EVP_MD_CTX_new();
     return rv;

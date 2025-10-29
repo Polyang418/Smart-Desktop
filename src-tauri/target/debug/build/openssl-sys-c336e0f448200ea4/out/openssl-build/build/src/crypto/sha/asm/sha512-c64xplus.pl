@@ -1,6 +1,7 @@
 #! /usr/bin/env perl
 	ADDAW	SP,2,$Xihi
 	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
+||	MVD	$Hlo,$Hctxlo
 ||	SHL	$Ehi,32-14,$S1lo
 ||	SHRU	$Ehi,41-32,$t0lo
 ||	ROTL	$Dhi,0,$Ehi

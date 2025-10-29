@@ -17,6 +17,7 @@
         bn_add_words(&(r[n]), &(r[n]), &(t[0]), n);
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);
+    bl = b->top;
     top = al + bl;
             rr->top = 16;
             if (i >= 0) {

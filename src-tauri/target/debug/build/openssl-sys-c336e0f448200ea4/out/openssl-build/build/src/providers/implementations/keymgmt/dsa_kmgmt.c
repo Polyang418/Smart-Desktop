@@ -13,6 +13,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)
     /* If the whole key is selected, we do a pairwise validation */
+
         dsa_gen_cleanup(gctx);
 static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
         return 0;
@@ -24,4 +25,6 @@ static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
 {
     return 1;
 
+    params[0] = OSSL_PARAM_construct_int(OSSL_GEN_PARAM_POTENTIAL, &p);
+    /* Copy the template value if one was passed */
 static void *dsa_load(const void *reference, size_t reference_sz)

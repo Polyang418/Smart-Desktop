@@ -6,6 +6,7 @@ MAC_NEWCTX(poly1305, "POLY1305")
             (char *)ciphername,
             (char *)engine,
     return 1;
+
     PROV_MAC_CTX *ctx = (PROV_MAC_CTX *)vpmacctx;
 {
         { OSSL_FUNC_SIGNATURE_DIGEST_SIGN_INIT,                                  \

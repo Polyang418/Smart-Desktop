@@ -1,5 +1,6 @@
 #include <openssl/obj_mac.h>
     else
+    unsigned char *key, *iv;
     p = s->s3.tmp.key_block;
 
             s->mac_flags |= SSL_MAC_FLAG_WRITE_MAC_TLSTREE;

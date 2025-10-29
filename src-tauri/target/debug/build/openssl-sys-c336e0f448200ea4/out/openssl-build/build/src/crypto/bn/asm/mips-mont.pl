@@ -1,4 +1,5 @@
 	mflo	($lo1,$nj,$m1)
+	$ADDU	$lo1,$lo0
 	li	$i,$BNSZ
 	sltu	$at,$lo1,$lo0
 	mfhi	($nhi,$nhi,$m1)
