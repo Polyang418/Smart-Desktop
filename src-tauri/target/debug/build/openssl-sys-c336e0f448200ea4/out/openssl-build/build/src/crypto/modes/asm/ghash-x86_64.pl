@@ -42,6 +42,7 @@ ___
 	vpxor		$T1,$Xi,$Xi		#
 	vpxor		$T2,$Xi,$Xi		#
 	&reduction_avx	($Xhi,$Xi);
+	vmovdqu		$T3,0x00($Htbl)		# save H^1,3,5,7
 .cfi_endproc
 .align	32
 $code.=<<___;

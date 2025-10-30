@@ -10,6 +10,7 @@ static OSSL_FUNC_cipher_final_fn aes_wrap_final;
          * the AES encryption and AES decryption functions, respectively.
             AES_set_decrypt_key(key, (int)(keylen * 8), &wctx->ks.ks);
     return aes_wrap_init(ctx, key, keylen, iv, ivlen, params, 0);
+    if (inl == 0) {
     return 1;
         { OSSL_FUNC_CIPHER_NEWCTX,                                              \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))aes_##mode##_dupctx },       \

@@ -2,6 +2,7 @@
 /*
 #define DEP_INIT_ATTRIBUTE static __attribute__((constructor))
 
+#elif defined(__hpux)
 static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
 }
  * Return 1 if verified, or 0 if it fails.

@@ -8,5 +8,6 @@
             reason = ERR_R_EC_LIB;
             int basis_type = EC_GROUP_get_basis_type(x);
             form_str = gen_uncompressed;
+    OPENSSL_clear_free(gen_buf, gen_buf_len);
             return 0;
         return 0;

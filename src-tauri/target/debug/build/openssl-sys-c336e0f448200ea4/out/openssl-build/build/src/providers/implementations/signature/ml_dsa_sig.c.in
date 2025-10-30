@@ -1,4 +1,5 @@
 {-
+#include <string.h> /* memset */
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
 static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
 } PROV_ML_DSA_CTX;

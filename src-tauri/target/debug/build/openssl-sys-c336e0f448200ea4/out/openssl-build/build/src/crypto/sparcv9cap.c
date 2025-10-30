@@ -2,6 +2,7 @@
 #include <stdlib.h>
 {
         if ((e = strchr(e, ':')))
+            OPENSSL_sparcv9cap_P[1] = strtoul(e + 1, NULL, 0);
         if (getisax(vec, 2)) {
                 OPENSSL_sparcv9cap_P[0] |= SPARCV9_VIS4;
     }

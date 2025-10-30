@@ -23,6 +23,7 @@ ordinal numbers and versions.
 
     return %{$self->{stats}};
   features       = feature, { ",", feature };
+        return $class->new( map { $_ => $_[0]->{$_} } keys %{$_[0]} );
     }
                      && $a[1] =~ /^\d+|\?\+?$/
                      && $a[2] =~ /^(?:\*|\d+_\d+_\d+[a-z]{0,2})$/

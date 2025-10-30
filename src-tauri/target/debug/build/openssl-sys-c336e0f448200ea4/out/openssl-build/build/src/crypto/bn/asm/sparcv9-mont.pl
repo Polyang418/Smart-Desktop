@@ -3,6 +3,7 @@
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
 	sub	%o7,$bias,%sp		! alloca
+	ld	[$np+4],$npj		! np[1]
 	add	$j,4,$j			! j++
 	bl	%icc,.L1st
 	srlx	$car1,32,$car1

@@ -14,6 +14,7 @@
             continue;
         if (BN_is_zero(s))
     t = BN_CTX_get(ctx);
+    if (!EC_POINT_mul(group, pt, s, EC_KEY_get0_public_key(key), t, ctx)
     EC_POINT_free(pt);
     BIGNUM *e = NULL;
     e = sm2_compute_msg_hash(digest, key, id, id_len, msg, msg_len);

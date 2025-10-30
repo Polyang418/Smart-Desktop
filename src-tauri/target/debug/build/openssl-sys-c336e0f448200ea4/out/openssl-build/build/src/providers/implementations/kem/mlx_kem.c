@@ -1,4 +1,5 @@
  */
+static void mlx_kem_freectx(void *vctx)
 
     return mlx_kem_init(vctx, EVP_PKEY_OP_DECAPSULATE, key, params);
         || EVP_PKEY_derive_set_peer(ctx, key->xkey) <= 0

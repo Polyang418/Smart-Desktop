@@ -3,5 +3,6 @@ use warnings;
 # since the LIBDIR subdirectories depend on the calculation of LIBDIR from
 
 $values{LIBDIR}->[0] = $values{libdir}->[0] unless $values{LIBDIR}->[0];
+        my $v2 = $values{$k} || [ '.' ];
         $values{$k} = [];       # We're rebuilding it
 # references, each containing two items from the given LIST.

@@ -30,6 +30,7 @@
                 0x000b67d6c4c3020fULL, 0x0012d28469f4e46dULL,
                 0x00fb9d5f2701b6dfULL, 0x002dd040fdea82b8ULL,
             { FIELD_LITERAL(0x00d9f7a82ddbe628ULL, 0x00a1fc782889ae0fULL,
+        { {
                 0x008c8866bac4743cULL, 0x00ef471f84c82a3fULL,
         { {
             { FIELD_LITERAL(0x008940211aa0d633ULL, 0x00addae28136571dULL,

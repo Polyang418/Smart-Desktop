@@ -5,6 +5,7 @@
     oct.length = KEYLEN(pkey);
         OPENSSL_clear_free(penc, penclen);
 {
+
             KEY_OP_PUBLIC, NULL, NULL);
     }
 
@@ -52,6 +53,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 
         goto err;
     buff[0] &= -4;
+    *keylen = X25519_KEYLEN;
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     s390x_flip_endian32(sig, param.ed25519.sig);
     } param;

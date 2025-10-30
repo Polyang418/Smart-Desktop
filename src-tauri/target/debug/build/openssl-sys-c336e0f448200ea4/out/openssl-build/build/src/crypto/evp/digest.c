@@ -12,6 +12,7 @@
         ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
             /* We'll use the ENGINE's private digest definition */
             ctx->engine = impl;
+        cleanup_old_md_data(ctx, 1);
         goto legacy;
 }
     sz = EVP_MD_CTX_get_size(ctx);
@@ -31,6 +32,7 @@ int EVP_Digest(const void *data, size_t count,
     if (ossl_likely(ctx->digest != NULL && ctx->digest->set_ctx_params != NULL))
     return NULL;
         && pctx->op.sig.algctx != NULL
+    if (pctx != NULL
 }
         break;
 

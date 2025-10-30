@@ -24,6 +24,7 @@ static const OSSL_RECORD_METHOD quic_tls_record_method = {
     quic_free,
     quic_get_max_record_overhead, /* Never called */
     quic_increment_sequence_ctr, /* Never called */
+    quic_free_buffers
     void *add_arg)
 {
 

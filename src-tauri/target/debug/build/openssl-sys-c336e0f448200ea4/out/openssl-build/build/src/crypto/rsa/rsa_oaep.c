@@ -4,6 +4,7 @@
  * Perform the padding as per NIST 800-56B 7.2.2.3
  *      from (K) is the key material.
  * Step numbers are included here but not in the constant time inverse below
+    /* step 3i: EM = 00000000 || maskedMGF || maskedDB */
     if (RAND_bytes_ex(libctx, seed, mdlen, 0) <= 0)
 
         goto err;

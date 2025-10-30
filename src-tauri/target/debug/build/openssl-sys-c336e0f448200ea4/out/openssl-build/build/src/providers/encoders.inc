@@ -12,3 +12,4 @@ ENCODER_w_structure( "SLH-DSA-SHA2-256f", slh_dsa_sha2_256f, yes, der, PrivateKe
 ENCODER_w_structure("SLH-DSA-SHAKE-192s", slh_dsa_shake_192s, yes, der, SubjectPublicKeyInfo),
 ENCODER_w_structure("ML-KEM-768", ml_kem_768, yes, der, EncryptedPrivateKeyInfo),
  * on libcrypto functionality in any way.
+ENCODER_w_structure("RSA", rsa, yes, pem, PKCS1),

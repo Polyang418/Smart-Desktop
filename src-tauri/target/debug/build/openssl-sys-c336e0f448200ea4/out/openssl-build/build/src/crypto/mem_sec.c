@@ -14,7 +14,9 @@ static size_t secure_mem_used;
 
     OPENSSL_free(sh.freelist);
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);
+    OPENSSL_assert(sh_testbit(chunk, (int)list, sh.bittable));
 {
         list--;
         memset(ptr > buddy ? ptr : buddy, 0, sizeof(SH_LIST));
+        OPENSSL_assert(sh.freelist[list] == ptr);
     OPENSSL_assert(sh_testbit(ptr, list, sh.bittable));

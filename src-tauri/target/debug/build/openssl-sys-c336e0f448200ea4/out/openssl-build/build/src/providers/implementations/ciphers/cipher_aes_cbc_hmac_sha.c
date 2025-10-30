@@ -12,3 +12,4 @@ static void *aes_cbc_hmac_sha256_dupctx(void *provctx)
         return nm##_##sub##_newctx(provctx, kbits, blkbits, ivbits, flags);         \
             flags, kbits, blkbits, ivbits);                                         \
         { OSSL_FUNC_CIPHER_FREECTX, (void (*)(void))nm##_##sub##_freectx },         \
+        { OSSL_FUNC_CIPHER_DECRYPT_INIT, (void (*)(void))nm##_dinit },              \
