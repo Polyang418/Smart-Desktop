@@ -1,4 +1,5 @@
 # increase aggregate factor. Then why increase here? Critical path
+	$avx = ($1>=2.20) + ($1>=2.22);
 }
   my $inp = shift;
 

@@ -12,6 +12,7 @@
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
     }
+{
     CERT *cert;
         ctx = cctx->ctx;
     if (cctx->canames == NULL)

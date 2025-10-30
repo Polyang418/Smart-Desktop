@@ -3,6 +3,7 @@
 	andcm	tmp1=$d,$b
 
 
+	shrp	$b=tmp6,tmp6,2		}   // b=ROTATE(b,30)
 { .mmi;	or	tmp1=tmp1,tmp5		    // ROTATE(a,5)
 else {
 	add	$h3=$h3,$c		};; // wrap up

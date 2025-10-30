@@ -12,6 +12,7 @@
     break;                       \
     const char *name;
      *   '>' output file
+     * The 'l', 'n' and 'u' value types include the values zero,
      * the 'p' value type does not.
      */
     int retval;

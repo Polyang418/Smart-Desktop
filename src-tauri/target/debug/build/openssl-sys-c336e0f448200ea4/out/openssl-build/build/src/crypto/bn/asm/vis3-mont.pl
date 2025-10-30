@@ -1,5 +1,6 @@
 $frame = "STACK_FRAME";
 #include "crypto/sparc_arch.h"
+
 	(map("%g$_",(1..5)),map("%o$_",(0..5,7)));
 	add	%sp,	$bias,	%g4	! real top of stack
 	addxc	%g0,	$hi1,	$hi1

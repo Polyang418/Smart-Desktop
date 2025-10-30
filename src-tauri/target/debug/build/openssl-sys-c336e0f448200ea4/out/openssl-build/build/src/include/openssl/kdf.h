@@ -1,4 +1,5 @@
  *
+ * https://www.openssl.org/source/license.html
 #include <openssl/types.h>
 void EVP_KDF_CTX_free(EVP_KDF_CTX *ctx);
     void (*fn)(const char *name, void *data),

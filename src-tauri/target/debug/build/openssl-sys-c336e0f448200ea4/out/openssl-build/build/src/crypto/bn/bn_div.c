@@ -9,6 +9,7 @@
 #define bn_div_words(n0, n1, d0)        \
             "divl   %4"                 \
 /*
+            : "a"(n1), "d"(n0), "r"(d0) \
     bn_check_top(num);
      * inner loop iterations is invariant of dividend value, and that one
 

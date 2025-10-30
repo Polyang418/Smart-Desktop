@@ -4,6 +4,7 @@ $output and open STDOUT,">$output";
 	.SUBSPA	\$CODE\$,QUAD=0,ALIGN=8,ACCESS=0x2C,CODE_ONLY
 	.ENTRY
 	.PROCEND
+	and,*<>		$inp,%r1,%r28
 L\$ot
 	xor		$rv,$rv,$rv
 ___

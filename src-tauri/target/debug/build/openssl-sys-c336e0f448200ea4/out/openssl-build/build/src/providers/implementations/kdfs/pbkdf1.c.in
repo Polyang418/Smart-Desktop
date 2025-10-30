@@ -8,4 +8,5 @@ err:
     return pbkdf1_set_ctx_params_list;
                          )); -}
 {
+    OSSL_PARAM import_params[2] = { OSSL_PARAM_END, OSSL_PARAM_END };
     { OSSL_FUNC_KDF_DERIVE, (void (*)(void))kdf_pbkdf1_derive },

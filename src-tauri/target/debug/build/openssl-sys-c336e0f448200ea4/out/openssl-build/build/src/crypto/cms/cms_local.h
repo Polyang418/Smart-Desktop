@@ -6,6 +6,7 @@ struct CMS_SignerInfo_st {
 struct CMS_KeyAgreeRecipientInfo_st {
     ASN1_GENERALIZEDTIME *date;
     CMS_OtherKeyAttribute *other;
+    /* Extra info: password to use */
     size_t passlen;
     const CMS_CTX *cms_ctx;
 

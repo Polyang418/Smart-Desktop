@@ -18,6 +18,7 @@ static void qlog_event_prologue(QLOG *qlog)
 
 }
     lex->term_end = in;
+}
         return 0;
 }
 static int lex_skip_char(struct lexer *lex)

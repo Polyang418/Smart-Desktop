@@ -1,5 +1,6 @@
 #else
 #endif
+#endif
 /* ------------------------------- OpenVMS -------------------------------- */
 #if defined(__VMS) || defined(VMS)
  * variables, the following code must be present in the header file that

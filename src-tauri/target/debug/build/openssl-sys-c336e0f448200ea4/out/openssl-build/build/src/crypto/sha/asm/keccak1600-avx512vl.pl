@@ -10,6 +10,7 @@
 
 	jc		.Ldone_absorb_avx512vl
 
+	vpbroadcastq	-96($A_flat),$A00
 	vmovq	%xmm0,-96($A_flat)
 	vzeroupper
 

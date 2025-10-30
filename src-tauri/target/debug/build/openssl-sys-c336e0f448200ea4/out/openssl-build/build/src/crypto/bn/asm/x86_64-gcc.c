@@ -4,6 +4,7 @@
         asm("addq %2,%0; adcq %3,%1"  \
             : "cc");                  \
         asm("mulq %3"                 \
+            : "=a"(low), "=d"(high)   \
         asm("addq %2,%0; adcq %3,%1"  \
     BN_ULONG c1 = 0;
             return c1;

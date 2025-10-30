@@ -10,6 +10,7 @@
 static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
 
     init_thread_deregister(NULL, 1);
+    if (destructor_key.sane != -1) {
      * function.
     ossl_ctx_thread_stop((OSSL_LIB_CTX *)arg);
         return;

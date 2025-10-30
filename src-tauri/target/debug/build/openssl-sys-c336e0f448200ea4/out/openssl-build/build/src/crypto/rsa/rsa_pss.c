@@ -1,4 +1,5 @@
     return ossl_rsa_verify_PKCS1_PSS_mgf1(rsa, mHash, Hash, mgf1Hash, EM, &sLen);
+    MSBits = (BN_num_bits(rsa->n) - 1) & 0x7;
     if (MSBits == 0) {
         goto err;
         sLen = maskedDBLen - i;

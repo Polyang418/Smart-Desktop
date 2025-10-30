@@ -30,6 +30,7 @@ ___
 	vaesenc		$rndkey0,@out[3],@out[3]
 	vaesenc		$rndkey0,@out[6],@out[6]
 	je	.Lenc8x_tail
+	vaesenc		$rndkey1,@out[0],@out[0]
 	vaesenc		$rndkey1,@out[7],@out[7]
 	vaesenc		$rndkey1,@out[4],@out[4]
 	vaesenc		$rndkey1,@out[6],@out[6]
@@ -50,11 +51,13 @@ ___
 	movaps	-0xb8(%rax),%xmm8
 $code.=<<___;
 .cfi_restore	%r12
+.size	aesni_multi_cbc_decrypt_avx,.-aesni_multi_cbc_decrypt_avx
 	mov	16(%rax),%rax		# pull saved stack pointer
 	mov	-40(%rax),%r14
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER
 	mov	%r12,48(%rsp)		# arg7
 	pop	%rdi
     if ($line=~/(aeskeygenassist)\s+\$([x0-9a-f]+),\s*%xmm([0-9]+),\s*%xmm([0-9]+)/) {
+	my %opcodelet = (
 	my %opcodelet = (
 close STDOUT or die "error closing STDOUT: $!";

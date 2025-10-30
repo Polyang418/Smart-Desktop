@@ -5,6 +5,7 @@
 ||	EXTU	$s[1],EXT2,24,$Te2[1]
 ||	ROTL	$Te2[1],TBL2,$Te2[1]		; t3
 	.endasmfunc
+||	MVKL	(AES_Td-__decrypt),$TEA
 ||	ADDKPC	__decrypt,B0
 ||	MV	B8,$s[2]
 	LDW	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0

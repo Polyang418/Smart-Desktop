@@ -1,1 +1,2 @@
+identifier = "allow-name"
 description = "Enables the name command without any pre-configured scope."

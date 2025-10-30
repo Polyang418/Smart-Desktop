@@ -53,6 +53,7 @@ $code .= <<___;
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
     @{[vle32_v $V12, $KEYP]}
+    ret
     @{[vle32_v $V18, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vse32_v $V1, $OUTP]}
@@ -60,6 +61,7 @@ $code .= <<___;
     ret
     # Load number of rounds
 .size L_dec_128,.-L_dec_128
+    @{[vaesdm_vs $V1, $V13]}   # with round key w[12,15]
 .size L_dec_192,.-L_dec_192
     @{[vle32_v $V20, $KEYP]}
     @{[vaesdm_vs $V1, $V11]}   # with round key w[ 4, 7]

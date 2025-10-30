@@ -31,6 +31,7 @@
 .align	32
 	add		$rounds, $key, $end
 .Loop_ctr32:
+	ldd		[$end + 16], %f10	! round[last-1]
 	faesencx	%f2, %f6, %f0
 
 	brz		$len, .Lctr32_unaligned_out_done

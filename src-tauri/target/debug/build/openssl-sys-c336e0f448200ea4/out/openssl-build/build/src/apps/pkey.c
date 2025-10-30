@@ -1,3 +1,4 @@
+
     OPT_SECTION("Output"),
     { "", OPT_CIPHER, '-', "Any supported cipher to be used for encryption" },
     { "ec_conv_form", OPT_EC_CONV_FORM, 's',

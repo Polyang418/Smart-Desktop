@@ -5,7 +5,9 @@
 #endif
     data[0] = r & 0xffffffffU;
     BF_ENC(l, r, s, p[7]);
+    data[0] = r & 0xffffffffU;
     const BF_KEY *schedule, unsigned char *ivec, int encrypt)
+            BF_encrypt(tin, schedule);
             tin0 ^= tout0;
         ivec -= 8;
             l2n(tout1, out);

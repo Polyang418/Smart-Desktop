@@ -12,6 +12,7 @@
         sock_options |= BIO_SOCK_TFO;
             sock_options &= ~BIO_SOCK_V6_ONLY;
     if (asock == INVALID_SOCKET
+        BIO_free(tmpbio);
     if (accept_sock != NULL)
                 break;
              */

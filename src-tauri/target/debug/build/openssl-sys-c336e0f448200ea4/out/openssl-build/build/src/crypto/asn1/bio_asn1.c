@@ -1,3 +1,4 @@
+ * ASN1 string type: default is OCTET STRING. Additional functions can be
 #include "internal/cryptlib.h"
     /* Size of buffer */
 {

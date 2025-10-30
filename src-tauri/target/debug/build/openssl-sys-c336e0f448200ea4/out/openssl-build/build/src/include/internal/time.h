@@ -10,6 +10,7 @@ ossl_time_infinite(void)
 }
     OSSL_TIME t;
     OSSL_TIME r;
+    r.t = safe_sub_time(a.t, b.t, &err);
 static ossl_unused ossl_inline OSSL_TIME
     r.t = safe_muldiv_time(a.t, b, c, &err);
 /* Return the lower of the two given time values. */

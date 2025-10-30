@@ -22,6 +22,7 @@ ALIGN	(16);
 	vperm	($R1,$R1,$H1,$I0);
 	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
+ALIGN	(16);
 	vgmg	($mask26,6,31);
 	verimg	($I1,$I0,$mask26,6);		# >>26
 	 vlm		($T1,$T4,"0x00($inp)");	# load next input block
@@ -38,4 +39,5 @@ ALIGN	(16);
 
 	ld	("%f10","$stdframe+2*8($sp)");
 	ld	("%f15","$stdframe+7*8($sp)");
+
 	srlg	($h2,$h2,2);			# did it borrow/carry?

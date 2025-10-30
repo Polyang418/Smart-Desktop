@@ -16,6 +16,7 @@
 	mov	$bsz,%rax
 .Loop_squeeze_avx2:
 	vmovq	%xmm0,-96($A_flat)
+
 	lea	(%r11),%rsp
 	.quad	45,	6,	56,	39	# [3][1] [1][2] [4][3] [2][4]
 	.quad	64-1,	64-62,	64-28,	64-27

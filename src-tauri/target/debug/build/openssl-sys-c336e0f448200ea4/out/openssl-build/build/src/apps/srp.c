@@ -18,6 +18,7 @@ static int get_index(CA_DB *db, char *id, char type)
     }
         BIO_printf(bio_err, "Error getting passwords\n");
                     "trying to read " ENV_DEFAULT_SRP
+
             if (userindex < 0) {
                     "user \"%s\" does not exist, operation ignored.\n",
                         if (verbose)

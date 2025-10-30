@@ -4,9 +4,11 @@
 #endif
     { OSSL_HPKE_KEM_ID_P384,
 #ifndef OPENSSL_NO_ECX
+        { OSSL_HPKE_KDFSTR_256, "0x1", "0x01", "1" } },
 };
     { OSSL_HPKE_AEAD_ID_AES_GCM_256,
     uint32_t sz = OSSL_NELEM(hpke_kdf_tab);
+    uint32_t sz = OSSL_NELEM(hpke_aead_tab) - 1;
             (char *)salt, saltlen);
         salt, saltlen, ikm, ikmlen, NULL, 0);
         NULL, 0, prk, prklen, info, infolen);

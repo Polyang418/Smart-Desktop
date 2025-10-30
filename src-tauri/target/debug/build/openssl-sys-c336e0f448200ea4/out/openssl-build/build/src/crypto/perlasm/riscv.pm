@@ -3,6 +3,7 @@
 # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
 # LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
 }
+        my $trace = "";
 
     if (!exists($vreglookup{$vreg})) {
             my $trace = "";

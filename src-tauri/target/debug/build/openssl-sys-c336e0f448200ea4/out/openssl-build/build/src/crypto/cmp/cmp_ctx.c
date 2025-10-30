@@ -17,7 +17,9 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         return 1; /* silently drop message */
                 "%s:%s:%d:" OSSL_CMP_LOG_PREFIX "%s: ",
             if (printed > 0 && (size_t)printed < sizeof(hugebuf)) {
+    }
 
+#define DEFINE_OSSL_CMP_CTX_get1_certs(FIELD)                          \
     int OSSL_CMP_CTX_set1_##FIELD(OSSL_CMP_CTX *ctx, const TYPE *val) \
         if (ctx == NULL) {                                                       \
         }                                                                        \

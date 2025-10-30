@@ -15,6 +15,7 @@
 	add	$tmp0,$car0,$car0
 	and	$car0,$mask,$acc0
 	bl,a	%icc,.Louter
+	sub	%g0,$num,%o7
 .Lcopy:
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0

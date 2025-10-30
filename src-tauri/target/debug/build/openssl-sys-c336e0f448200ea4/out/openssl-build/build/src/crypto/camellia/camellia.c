@@ -17,3 +17,4 @@ int Camellia_Ekeygen(int keyBitLength, const u8 *rawKey, KEY_TABLE_TYPE k)
         s1 ^= LeftRotate(s0 & k[0], 1);
     s2 = GETU32(ciphertext + 8) ^ k[2];
          * This is the same function as the diffusion function D of the
+    s2 ^= k[0], s3 ^= k[1], s0 ^= k[2], s1 ^= k[3];

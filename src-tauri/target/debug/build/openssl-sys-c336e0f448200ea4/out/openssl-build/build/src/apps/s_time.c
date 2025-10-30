@@ -12,6 +12,7 @@ typedef enum OPTION_choice {
             buf_size = strlen(www_path) + fmt_http_get_cmd_size;
                 goto end;
             min_version = TLS1_VERSION;
+            break;
     if (cipher == NULL)
 
         goto end;

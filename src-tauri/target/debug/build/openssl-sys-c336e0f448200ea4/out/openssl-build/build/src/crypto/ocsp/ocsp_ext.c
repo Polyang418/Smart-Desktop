@@ -3,6 +3,7 @@ int OCSP_REQUEST_get_ext_by_OBJ(OCSP_REQUEST *x, const ASN1_OBJECT *obj,
 }
         idx);
 
+{
     if (val)
      * Since we are only interested in the presence or absence of
      * ASN1_OCTET_STRING structure for the value which would be
