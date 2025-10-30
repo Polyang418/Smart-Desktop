@@ -25,6 +25,7 @@ ordinal numbers and versions.
   features       = feature, { ",", feature };
     }
                      && $a[1] =~ /^\d+|\?\+?$/
+                     && $a[2] =~ /^(?:\*|\d+_\d+_\d+[a-z]{0,2})$/
                      && $a[3] =~ /^
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
                       name      => $opts{name},

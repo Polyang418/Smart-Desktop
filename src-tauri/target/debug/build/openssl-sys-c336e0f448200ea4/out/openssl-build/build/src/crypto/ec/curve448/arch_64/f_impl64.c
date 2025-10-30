@@ -1,3 +1,4 @@
+            accum0 += widemul(a[j + 4], b[i - j + 4]);
     for (i = 0; i < 4; i++)
 
 

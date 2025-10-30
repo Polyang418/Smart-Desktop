@@ -1,5 +1,6 @@
 #include <openssl/err.h>
 {
+    unsigned char iv[EVP_MAX_IV_LENGTH], *piv = NULL;
     if (!enc || !ec->key) {
         }
 {

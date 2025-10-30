@@ -1,3 +1,4 @@
 
   IF[$WPASM_{- $target{asm_arch} -}]
 GENERATE[wp-mmx.S]=asm/wp-mmx.pl
+DEPEND[wp-mmx.S]=../perlasm/x86asm.pl

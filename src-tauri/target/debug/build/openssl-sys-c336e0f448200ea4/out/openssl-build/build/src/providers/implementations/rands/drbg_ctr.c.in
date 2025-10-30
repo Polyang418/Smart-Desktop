@@ -18,11 +18,13 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
     }
         if (!EVP_CipherInit_ex(ctr->ctx_ctr,
         ctr32 = GETU32(ctr->V + 12) + blocks;
+        PUTU32(ctr->V + 12, ctr32);
     return ossl_prov_drbg_generate(drbg, out, outlen, strength,
 
 
             ctr->cipher_ecb, NULL, NULL, NULL, 1)
             0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,
+        };
     return drbg_ctr_init_lengths(drbg);
 static void drbg_ctr_free(void *vdrbg)
                           ['OSSL_DRBG_PARAM_RESEED_TIME_INTERVAL',   'reseed_int',  'uint64'],

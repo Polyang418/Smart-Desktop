@@ -15,6 +15,8 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         if (n <= 0 || memchr(p, '\n', n) == 0) {
                 return 0;
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */
+            /* dump all response header line */
+                        return 0;
         }
              */
     } /* otherwise take the explicitly given port */

@@ -8,6 +8,7 @@
     if (ivlen < 0) {
     size_t finished_size = TLS1_FINISH_MAC_LENGTH;
     if (!ssl3_digest_cached_records(s, 0)) {
+    return finished_size;
             BIO_dump(trc_out, (char *)hash, (int)hashlen);
         OSSL_TRACE_END(TLS);
             /* SSLfatal() already called */

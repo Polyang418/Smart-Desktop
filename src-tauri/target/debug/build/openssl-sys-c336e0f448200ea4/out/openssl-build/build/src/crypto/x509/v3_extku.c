@@ -1,1 +1,2 @@
+IMPLEMENT_ASN1_FUNCTIONS(EXTENDED_KEY_USAGE)
         if (val->value)

@@ -7,6 +7,7 @@
 
 static int table_cmp(const ASN1_STRING_TABLE *a, const ASN1_STRING_TABLE *b)
     }
+    /* "stable" can be impacted by config, so load the config file first */
  * Return a string table pointer which can be modified: either directly from
 static ASN1_STRING_TABLE *stable_get(int nid)
         rv->minsize = tmp->minsize;

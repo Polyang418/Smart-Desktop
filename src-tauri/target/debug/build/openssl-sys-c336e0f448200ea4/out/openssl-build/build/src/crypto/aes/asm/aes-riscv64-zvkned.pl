@@ -7,6 +7,7 @@
     @{[vsetivli "zero", 4, "e32", "m1", "ta", "ma"]}
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
+    addi $KEYP, $KEYP, 16
     @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
 }
 
@@ -56,6 +57,7 @@ $code .= <<___;
     @{[vse32_v $V1, $OUTP]}
     @{[vaesem_vs $V1, $V16]}
     ret
+    # Load number of rounds
 .size L_dec_128,.-L_dec_128
 .size L_dec_192,.-L_dec_192
     @{[vle32_v $V20, $KEYP]}

@@ -6,6 +6,7 @@
     /* we are going to be doing some buffering */
             i = BIO_write(b->next_bio, &(ctx->obuf[ctx->obuf_off]),
     }
+                return ((num > 0) ? num : i);
         if (b->next_bio == NULL)
         }
         memcpy(ctx->ibuf, ptr, (int)num);

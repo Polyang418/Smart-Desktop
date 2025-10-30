@@ -26,6 +26,7 @@ static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
     return 1;
 
     params[0] = OSSL_PARAM_construct_int(OSSL_GEN_PARAM_POTENTIAL, &p);
+    DSA *dsa = NULL;
     /*
     /* Copy the template value if one was passed */
         goto end;

@@ -35,6 +35,7 @@ X9_62_onBasis		681
 X9_62_c2pnb163v1		684
 secp160k1		708
 sect193r1		724
+wap_wsg_idm_ecid_wtls1		735
 id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 id_GostR3410_2001_cc		851

@@ -22,6 +22,7 @@
             ebcdic2ascii(tmp_buf, tmp_buf, strlen(tmp_buf));
     if (strlen(out_buf) > 3 + 17 * rounds_custom + salt_len)
     if (md2 == NULL
+    }
     for (cp = p_bytes, n = passwd_len; n > buf_size; n -= buf_size, cp += buf_size)
                 goto err;
         b64_from_24bit(buf[15], buf[36], buf[57], 4);

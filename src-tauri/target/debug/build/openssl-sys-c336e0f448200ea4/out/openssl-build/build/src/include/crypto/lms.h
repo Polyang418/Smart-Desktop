@@ -1,5 +1,6 @@
  * Numeric identifiers associated with Leighton-Micali Signatures (LMS)
  */
+#define OSSL_LM_OTS_TYPE_SHAKE_N32_W4 0x0000000B
 
     /*
     uint32_t n; /* The Digest size (either 24 or 32), Useful for setting up SHAKE */

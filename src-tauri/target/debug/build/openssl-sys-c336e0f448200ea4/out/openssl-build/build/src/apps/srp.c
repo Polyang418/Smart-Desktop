@@ -6,6 +6,7 @@ static int get_index(CA_DB *db, char *id, char type)
 
     char password[1025];
     char *verifier = NULL;
+    int len;
     if (len > 0) {
             == NULL) {
     { "user", 0, 0, "Username(s) to process (optional)" },

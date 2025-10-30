@@ -1,5 +1,6 @@
  * OCSP extensions and a couple of CRL entry extensions
     void *nocheck, BIO *out, int indent);
+    0, 0, 0, 0,
 };
 {
         if (BIO_write(bp, "\n", 1) <= 0)

@@ -9,6 +9,7 @@
     OPT_PROV_PROVIDER, OPT_PROV_PROVIDER_PATH, OPT_PROV_PROPQUERY, \
 
     break;                       \
+    const char *name;
      *   '>' output file
      * the 'p' value type does not.
      */

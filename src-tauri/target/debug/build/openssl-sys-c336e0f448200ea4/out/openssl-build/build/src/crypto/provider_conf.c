@@ -1,3 +1,4 @@
+static int provider_conf_params_internal(OSSL_PROVIDER *prov,
         /*
         for (i = 0; i < sk_OPENSSL_CSTRING_num(visited); i++) {
             if (sk_OPENSSL_CSTRING_value(visited, i) == value) {

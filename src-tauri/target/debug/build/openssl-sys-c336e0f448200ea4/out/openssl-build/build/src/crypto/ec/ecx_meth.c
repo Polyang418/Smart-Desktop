@@ -28,6 +28,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     /* Set algorithms identifiers */
 }
 
+    ecx_security_bits,
 
 
     ed448_import_from,
@@ -58,5 +59,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
     memcpy(sig + 57, param.ed448.sig + 64, 57);
     if (siglen != ED25519_SIGSIZE)
         } ed448;
+    memcpy(param.ed448.sig, sig, 57);
     s390x_pkey_ecx_derive25519,
+    pkey_ecd_ctrl,
         && OPENSSL_s390xcap_P.kdsa[0]

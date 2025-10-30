@@ -7,6 +7,7 @@ __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
     size_t binderoffset, const unsigned char *binderin,
 int tls_parse_ctos_server_name(SSL_CONNECTION *s, PACKET *pkt,
     X509 *x, size_t chainidx);
+#endif
 EXT_RETURN tls_construct_stoc_cryptopro_bug(SSL_CONNECTION *s, WPACKET *pkt,
     unsigned int context,
 #ifndef OPENSSL_NO_SRP

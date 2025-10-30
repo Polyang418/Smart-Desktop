@@ -3,6 +3,8 @@
 }
     tag_exp_arg asn1_tags;
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);
+    cpy_start = orig_der;
+        cpy_len -= (int)(cpy_start - orig_der);
         /*
         if (etmp->exp_pad)
 

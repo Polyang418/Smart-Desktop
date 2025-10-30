@@ -19,4 +19,5 @@ static int ec_pkey_public_check(const EVP_PKEY *pkey)
 
          * soon as possible, so that any processing of this BIGNUM might opt for
          * in this case.
+    ret = EVP_PKEY_assign_EC_KEY(to, dupkey);
     ec_cmp_parameters,

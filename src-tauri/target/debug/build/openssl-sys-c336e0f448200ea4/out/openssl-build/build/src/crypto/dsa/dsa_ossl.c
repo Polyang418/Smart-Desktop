@@ -1,4 +1,5 @@
     unsigned int nonce_type, const char *digestname,
+static int dsa_init(DSA *dsa);
     dsa_sign_setup_no_digest,
     dsa_init,
         goto err;
@@ -7,6 +8,7 @@
      * We will blind this to protect against side channel attacks
      * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.
     BN_set_flags(tmp, BN_FLG_CONSTTIME);
+    if (BN_mod_inverse(blind, blind, dsa->params.q, ctx) == NULL)
             reason = DSA_R_TOO_MANY_RETRIES;
         goto redo;
 

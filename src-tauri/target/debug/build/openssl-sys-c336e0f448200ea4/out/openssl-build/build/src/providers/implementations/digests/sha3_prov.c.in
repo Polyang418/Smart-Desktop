@@ -1,4 +1,5 @@
 /* clang-format off */
+#include "internal/cryptlib.h"
 
         inp += rem;
         ctx->meth.absorb(ctx, ctx->buf, bsz);
@@ -24,5 +25,6 @@
         { OSSL_FUNC_DIGEST_GET_CTX_PARAMS, (void (*)(void))shake_get_ctx_params }, \
 {
     /* Size is an alias of xoflen but separate them for compatibility */
+    ossl_unused void *provctx)
         0 /* no default md length */, '\x1f')                   \
 IMPLEMENT_SHA3_functions(512)

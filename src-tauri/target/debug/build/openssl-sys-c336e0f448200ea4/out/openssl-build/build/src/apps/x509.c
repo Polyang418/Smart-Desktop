@@ -34,6 +34,7 @@
             else
                 BIO_printf(bio_err, "Unknown digest\n");
                 goto err;
+            EVP_MD_free(fdig);
         } else if (i == ext) {
     EVP_PKEY_free(pubkey);
     BIGNUM *serial = NULL;

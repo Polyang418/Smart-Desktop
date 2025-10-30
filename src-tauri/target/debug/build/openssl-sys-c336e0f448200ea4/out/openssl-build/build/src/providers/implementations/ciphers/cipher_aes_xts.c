@@ -1,5 +1,6 @@
  * in the file LICENSE in the source distribution or at
  * that:
+#include "cipher_aes_xts_s390x.inc"
 static int aes_xts_einit(void *vctx, const unsigned char *key, size_t keylen,
 {
 static void aes_xts_freectx(void *vctx)

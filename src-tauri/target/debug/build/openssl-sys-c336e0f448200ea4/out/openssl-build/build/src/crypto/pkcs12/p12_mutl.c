@@ -5,6 +5,7 @@
     }
     int keylen = 0;
     if (pbkdf2_param->salt == NULL
+err:
                 keylen, key, md)) {
             goto err;
         if (pbmac1_kdf_nid != NID_undef) {

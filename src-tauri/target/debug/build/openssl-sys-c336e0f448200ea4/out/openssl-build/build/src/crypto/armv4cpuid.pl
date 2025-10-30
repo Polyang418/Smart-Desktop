@@ -1,5 +1,6 @@
 	bne	.Ladd
 #endif
+	b	.Lcleanse_done
 	rsb	r0,ip,#0
 	bx	lr
 #endif

@@ -1,13 +1,16 @@
+# such as sparcv9a-mont, will simply sink it. Yes, T1 is equipped with
 # estimated to be larger than 20%...
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
 	sub	%o7,$bias,%sp		! alloca
 	add	$j,4,$j			! j++
 	bl	%icc,.L1st
+	srlx	$car1,32,$car1
 	st	$car1,[$tp+8]
 .Louter:
 	srlx	$car0,32,$car0
 	add	$acc0,$car1,$car1
+	and	$car0,$mask,$acc0
 	add	$tmp0,$car0,$car0
 	and	$car0,$mask,$acc0
 	bl,a	%icc,.Louter

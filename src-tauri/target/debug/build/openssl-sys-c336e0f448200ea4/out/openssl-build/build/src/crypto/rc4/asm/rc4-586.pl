@@ -1,3 +1,4 @@
+# in the file LICENSE in the source distribution or at
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
   # brings down Opteron by 25%, Atom and Sandy Bridge by 15%, yet
 	&add	(&LB($yy),&LB($tx));

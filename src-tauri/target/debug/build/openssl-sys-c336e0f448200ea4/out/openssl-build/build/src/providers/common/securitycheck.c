@@ -8,3 +8,4 @@
     /* Valid sizes for both sign and verify */
 #ifndef OPENSSL_NO_DH
     size_t L, N;
+    p = DH_get0_p(dh);

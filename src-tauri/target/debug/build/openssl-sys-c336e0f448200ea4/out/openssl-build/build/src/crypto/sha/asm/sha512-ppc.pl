@@ -1,3 +1,4 @@
+# Copyright 2006-2025 The OpenSSL Project Authors. All Rights Reserved.
 # project. The module is, however, dual licensed under OpenSSL and
 # with X vector in register bank.
 if ($flavour =~ /64/) {

@@ -16,3 +16,4 @@ int ossl_bn_rsa_fips186_4_gen_prob_primes(BIGNUM *p, BIGNUM *Xpout,
         goto err;
         i = 0;
         }
+    ret = 1;

@@ -6,6 +6,7 @@
 }
 #endif /* FIPS_MODULE */
     }
+
                     "Algorithm %s cannot be found", name);
          * If we never were in the constructor, the algorithm to be fetched
 }

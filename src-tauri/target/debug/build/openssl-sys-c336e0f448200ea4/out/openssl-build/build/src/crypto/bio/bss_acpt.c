@@ -7,6 +7,7 @@
                     b->num = (int)INVALID_SOCKET;
             OPENSSL_free(c->cache_peer_serv);
             }
+                bio = dbio;
             }
             if (b->next_bio == NULL) {
 

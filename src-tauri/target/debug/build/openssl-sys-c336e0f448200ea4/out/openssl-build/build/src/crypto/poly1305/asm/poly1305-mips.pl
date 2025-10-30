@@ -3,6 +3,7 @@
 # supported flavours are o32,n32,64,nubi32,nubi64, default is o32
 
 #else
+#endif
 	 dsll	$in1,32
 	ldl	$in1,8+MSB($inp)
 	and	$tmp1,$in0,$tmp0	# byte swap

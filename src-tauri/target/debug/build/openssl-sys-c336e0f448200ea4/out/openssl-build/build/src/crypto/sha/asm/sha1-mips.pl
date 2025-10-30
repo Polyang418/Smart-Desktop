@@ -1,6 +1,7 @@
 # this file except in compliance with the License.  You can obtain a copy
 # <https://github.com/dot-asm>
 
+$num=$a2;
 $code.=<<___;
 	srl	$t1,$a,27
 	addu	$e,$t1

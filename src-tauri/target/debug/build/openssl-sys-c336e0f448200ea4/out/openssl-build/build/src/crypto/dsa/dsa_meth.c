@@ -11,4 +11,5 @@ void DSA_meth_free(DSA_METHOD *dsam)
     return dsam->dsa_mod_exp;
 int (*DSA_meth_get_init(const DSA_METHOD *dsam))(DSA *)
 int DSA_meth_set_finish(DSA_METHOD *dsam, int (*finish)(DSA *))
+int (*DSA_meth_get_keygen(const DSA_METHOD *dsam))(DSA *)
 

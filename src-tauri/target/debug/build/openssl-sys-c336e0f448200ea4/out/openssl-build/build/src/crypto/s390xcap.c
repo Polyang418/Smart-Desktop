@@ -19,3 +19,4 @@ __attribute__((visibility("hidden")))
                 /* CPU model tokens */
 
                 if (!ossl_isspace(*tok_begin))
+    rc = 1;

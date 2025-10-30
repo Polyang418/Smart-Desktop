@@ -10,10 +10,12 @@
                   * a least significant chunk first order.
     BIGNUM N; /* The modulus */
 };
+        : "=a"(low), "=d"(high)        \
 #if defined(__GNUC__) && __GNUC__ >= 2
             *(++ftl) = 0x0;                    \
 #define mul(r, a, w, c)               \
         (c) = high;                        \
+
         high = BN_UMULT_HIGH(w, tmp);       \
 #define LBITS(a) ((a) & BN_MASK2l)
     {                                      \

@@ -7,9 +7,11 @@
     size_t num_iov = OSSL_NELEM(iov);
 
     if (!qss->have_final_size || final_size != qss->ring_buf.head_offset)
+    UINT_RANGE r;
     return 1;
 {
     /*
+     */
             qss->cleanse);
 }
 {

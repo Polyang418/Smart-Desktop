@@ -37,6 +37,7 @@ $Eoff=&DWP(20,"esp");
 	  eval(shift(@insns));
 	 &movdqa	($t2,$t3);
 	 '&xor	("edi","esi");',	# Ch(e,f,g)
+	&mov	("ecx",&DWP(12,"esp"));
 	&add	("edi",&DWP(28,"esi"));
 	&vmovdqu	(@X[2],&QWP(32,"edi"));
 	 '&vpaddd	(@X[0],@X[0],$t3);',	# X[0..3] += X[9..16]

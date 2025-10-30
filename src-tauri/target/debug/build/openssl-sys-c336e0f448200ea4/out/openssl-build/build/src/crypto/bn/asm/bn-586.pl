@@ -9,6 +9,7 @@
 	&pop("ecx");	# clear variable from
 		&sub($c,1);
 	}
+	&set_label("mw_loop",0);
 	&add($r,32);
 	&function_end($name);
 	$a="edx";
@@ -23,4 +24,5 @@
 		&adc($c,$c);
 	&add($a,32);
 	}
+	&sub($tmp2,$num);
 	    &mov(&DWP($i*4,$r,"",0),$tmp1); 	# *r

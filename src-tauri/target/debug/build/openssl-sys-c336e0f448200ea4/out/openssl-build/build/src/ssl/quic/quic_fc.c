@@ -10,5 +10,6 @@
      * We leave the division by b on the LHS to reduce the risk of overflowing
         rxfc->cwm = new_cwm;
     }
+    return r;
 {
     return 1;

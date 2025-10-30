@@ -1,6 +1,7 @@
 /*
 
 static OSSL_FUNC_mac_final_fn hmac_final;
+    struct hmac_data_st *dst;
         return NULL;
         dst->key = OPENSSL_malloc(src->keylen > 0 ? src->keylen : 1);
     }

@@ -7,6 +7,7 @@ static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,
     ossl_unused void *provctx)
         return NULL;
     ctx = OPENSSL_zalloc(sizeof(*ctx));
+}
 static void *aes_cbc_hmac_sha256_dupctx(void *provctx)
         return nm##_##sub##_newctx(provctx, kbits, blkbits, ivbits, flags);         \
             flags, kbits, blkbits, ivbits);                                         \
