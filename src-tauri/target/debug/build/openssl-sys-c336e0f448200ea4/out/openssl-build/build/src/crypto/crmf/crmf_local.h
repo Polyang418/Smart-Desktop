@@ -1,5 +1,6 @@
  *                  --  used only if EncryptedValue might be re-examined
  * encValue      BIT STRING
+ *                  -- the encrypted value itself
 struct ossl_crmf_encryptedvalue_st {
  *     version                       INTEGER,
 DECLARE_ASN1_FUNCTIONS(OSSL_CRMF_ENCKEYWITHID)

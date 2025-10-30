@@ -7,4 +7,5 @@ int X509_REQ_print_fp(FILE *fp, X509_REQ *x)
                 }
                 ASN1_OBJECT *obj;
                 if (!X509V3_EXT_print(bp, ex, cflag, 20)) {
+    if (!(cflag & X509_FLAG_NO_SIGDUMP)) {
             goto err;

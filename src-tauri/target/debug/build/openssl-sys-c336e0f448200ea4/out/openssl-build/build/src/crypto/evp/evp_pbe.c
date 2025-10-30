@@ -1,3 +1,4 @@
+
     int pbe_type;
     EVP_PBE_KEYGEN *keygen;
     { EVP_PBE_TYPE_OUTER, NID_pbe_WithSHA1And40BitRC4,
@@ -17,6 +18,7 @@
     int cipher_nid, md_nid;
     if (cipher)
     pbelu.pbe_type = type;
+        sk_EVP_PBE_CTL_sort(pbe_algs);
     if (pbetmp == NULL)
         *pcnid = pbetmp->cipher_nid;
     if (pmnid != NULL)

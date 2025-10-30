@@ -13,4 +13,5 @@ static OSSL_FUNC_cipher_final_fn aes_wrap_final;
     return 1;
         { OSSL_FUNC_CIPHER_NEWCTX,                                              \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))aes_##mode##_dupctx },       \
+            (void (*)(void))ossl_cipher_generic_get_ctx_params },               \
 IMPLEMENT_cipher(wrap, wrapinv, WRAP, WRAP_FLAGS_INV, 128, 64, AES_WRAP_NOPAD_IVLEN * 8);

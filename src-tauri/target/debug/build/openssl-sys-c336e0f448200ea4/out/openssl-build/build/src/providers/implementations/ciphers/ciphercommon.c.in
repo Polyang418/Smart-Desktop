@@ -1,5 +1,6 @@
                          )); -}
 /* clang-format on */
+    return cipher_generic_get_ctx_params_list;
 {- produce_param_decoder('cipher_generic_set_ctx_params',
                           ['OSSL_CIPHER_PARAM_TLS_MAC_SIZE', 'tlsmacsize',  'size_t'],
     return 1;

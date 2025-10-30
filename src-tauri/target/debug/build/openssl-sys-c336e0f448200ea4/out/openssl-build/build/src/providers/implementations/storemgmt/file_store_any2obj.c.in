@@ -3,6 +3,7 @@
  * an object abstraction, leaving it to the callback to figure out what it
     struct any2obj_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
 
+        *p = OSSL_PARAM_construct_end();
     if (in == NULL)
     BIO_free(in);
     BUF_MEM_free(mem);

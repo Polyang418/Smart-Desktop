@@ -1,3 +1,4 @@
+{
 
     return RUN_ONCE(&ensure_wsa_startup_once, do_wsa_startup);
 }

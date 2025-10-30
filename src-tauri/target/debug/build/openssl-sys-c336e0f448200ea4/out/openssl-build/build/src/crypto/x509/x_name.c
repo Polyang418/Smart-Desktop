@@ -8,6 +8,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
         goto err;
     memcpy(nm.x->bytes->data, q, p - q);
     if (!ret)
+    if (nm.x != NULL)
         NULL
     for (i = 0; i < sk_X509_NAME_ENTRY_num(a->entries); i++) {
             set = entry->set;

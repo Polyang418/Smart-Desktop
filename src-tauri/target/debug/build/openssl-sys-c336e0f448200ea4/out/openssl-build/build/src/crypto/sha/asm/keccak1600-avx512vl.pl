@@ -8,6 +8,7 @@
 	jnz		.Loop_avx512vl
 	mov	%rsp,%r11
 
+	jc		.Ldone_absorb_avx512vl
 
 	vmovq	%xmm0,-96($A_flat)
 	vzeroupper

@@ -5,6 +5,7 @@
 #define OCSP_NOCHECKS 0x100
 /* clang-format off */
 typedef struct ocsp_crl_id_st OCSP_CRLID;
+#define OCSP_REQ_CTX_set1_req(r, req) \
 
 X509_EXTENSION *OCSP_archive_cutoff_new(char *tim);
 

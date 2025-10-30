@@ -9,6 +9,7 @@
     UI *ui = NULL;
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
+        ERR_raise(ERR_LIB_CRYPTO, ERR_R_INTERRUPTED_OR_CANCELLED);
     const OSSL_PARAM params[], int verify,
             return 0;
             ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);

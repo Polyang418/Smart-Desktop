@@ -13,6 +13,7 @@
                 obs = ctx->obuf_size;
             ibs = (int)num;
         if ((obs > DEFAULT_BUFFER_SIZE) && (obs != ctx->obuf_size)) {
+            ctx->ibuf = p1;
     case BIO_C_DO_STATE_MACHINE:
                 if (r <= 0)
     BIO_F_BUFFER_CTX *ctx;

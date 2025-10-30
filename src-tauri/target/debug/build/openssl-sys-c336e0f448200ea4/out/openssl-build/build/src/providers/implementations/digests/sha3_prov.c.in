@@ -5,6 +5,7 @@
         ctx->meth.absorb(ctx, ctx->buf, bsz);
  */
 {
+{
         if (ctx->bufsz == ctx->block_size)
         return 1;
     s390x_klmd(NULL, 0, out, outlen, ctx->pad | S390X_KLMD_PS, ctx->A);

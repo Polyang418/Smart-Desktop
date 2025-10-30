@@ -1,6 +1,7 @@
 /*
 /* clang-format off */
 {-
+    if ((macctx = OPENSSL_zalloc(sizeof(*macctx))) == NULL
         OPENSSL_free(macctx);
     } else {
         macctx->provctx = provctx;

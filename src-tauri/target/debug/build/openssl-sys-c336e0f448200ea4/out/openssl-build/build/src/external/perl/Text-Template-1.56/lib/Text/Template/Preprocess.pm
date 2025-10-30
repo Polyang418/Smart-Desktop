@@ -4,4 +4,5 @@
 
 	  	  // etc.
 JavaScript program with executable Perl code.  One strategy:
+L<Text::Template>
 

@@ -18,6 +18,7 @@ static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
 
         return ml_dsa_verifymsg_set_ctx_params_list;
         return ml_dsa_set_ctx_params_list;
+                         (['OSSL_SIGNATURE_PARAM_ALGORITHM_ID', 'id', 'octet_string'],
     PROV_ML_DSA_CTX *ctx = (PROV_ML_DSA_CTX *)vctx;
     {                                                                          \
         { OSSL_FUNC_SIGNATURE_SIGN_MESSAGE_INIT,                               \

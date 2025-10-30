@@ -12,3 +12,4 @@ static int bio_core_new(BIO *bio)
     if (corebiometh == NULL
         || !BIO_meth_set_destroy(corebiometh, bio_core_free)) {
     if ((outbio = BIO_new(corebiometh)) == NULL)
+        return NULL;

@@ -8,6 +8,7 @@ static CONF_MODULE *module_load_dso(const CONF *cnf, const char *name,
             ERR_raise_data(ERR_LIB_CONF,
     return 1;
     ERR_set_mark();
+    /* Need to load ENGINEs */
     DSO *dso = NULL;
     ifunc = (conf_init_func *)DSO_bind_func(dso, DSO_mod_init_name);
 

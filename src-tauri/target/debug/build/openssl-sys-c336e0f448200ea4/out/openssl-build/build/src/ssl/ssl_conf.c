@@ -1,4 +1,5 @@
     unsigned int name_flags;
+#define SSL_TFLAG_TYPE_MASK 0xf00
 /*
         return 0;
         rv = SSL_set1_sigalgs_list(cctx->ssl, value);

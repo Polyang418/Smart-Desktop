@@ -1,4 +1,5 @@
 #if !defined(OPENSSL_NO_ENGINE) && !defined(FIPS_MODULE)
+static int s390x_fc_from_md(const EVP_MD *md)
     int fc;
 {
     if (impl == NULL)
@@ -6,6 +7,7 @@
 
         case S390X_HMAC_SHA_384:
             return 0;
+                return 0;
                 return 0;
 
     if (!ossl_assert(len <= ctx->plat.s390x.size))

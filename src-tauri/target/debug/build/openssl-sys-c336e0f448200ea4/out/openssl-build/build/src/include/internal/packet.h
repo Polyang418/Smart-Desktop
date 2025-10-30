@@ -16,6 +16,7 @@
 {
         *data = (size_t)i;
  */
+        return 0;
 
 
  * done with a given PACKET).

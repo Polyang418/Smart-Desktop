@@ -1,8 +1,10 @@
 
 
+    void (*group_clear_finish)(EC_GROUP *);
     /*
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */
+     * poly[k+1]=-1. All elliptic curve irreducibles have at most 5 non-zero
     g->pre_comp_type = PCT_##type, g->pre_comp.type = pre
     EC_POINT *pub_key;
 #endif

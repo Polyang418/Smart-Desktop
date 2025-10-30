@@ -1,5 +1,6 @@
     OPT_SECTION("Output"),
         *size = ((len + expand - 1) / expand) * expand;
+
         if (len > *size) {
         if (started)
             BIO_printf(out, "|");

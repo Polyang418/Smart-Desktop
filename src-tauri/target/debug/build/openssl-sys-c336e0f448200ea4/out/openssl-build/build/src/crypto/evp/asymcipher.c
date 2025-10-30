@@ -1,5 +1,6 @@
  * Copyright 2006-2026 The OpenSSL Project Authors. All Rights Reserved.
 #include <stdio.h>
+#include <openssl/objects.h>
 
             || ctx->pkey->keymgmt == ctx->keymgmt)) {
         EVP_KEYMGMT *tmp_keymgmt_tofree;
@@ -13,6 +14,7 @@
     if (ret <= 0)
     default:
     }
+
             "%s encrypt:%s", cipher->type_name, desc);
     }
     return ret;

@@ -1,5 +1,6 @@
  */
 
+#include <openssl/bn.h>
 #include <openssl/srp.h>
          */
 

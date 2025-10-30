@@ -25,6 +25,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
  *  \param  ctx    BN_CTX object (optional)
  */
 
+    BN_CTX *ctx);
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 
 #ifndef OPENSSL_NO_STDIO

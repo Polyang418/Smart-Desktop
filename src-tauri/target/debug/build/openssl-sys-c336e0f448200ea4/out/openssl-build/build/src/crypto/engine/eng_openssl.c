@@ -15,6 +15,7 @@ static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))
 }
     else {
+
 static EVP_PKEY *openssl_load_privkey(ENGINE *eng, const char *key_id,
     return 1;
     if (!ossl_hmac_init(dst))

@@ -1,4 +1,5 @@
 
+-}
     tls  => [{- dump_data(\@tls, indent => 0) -}],
         use gentemplate;
 use lib '{- sourcedir('util', 'perl') -}';

@@ -18,6 +18,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         }
     unsigned char *out, size_t blocks,
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
+
         break;
         *cipher = padlock_aes_128_cbc();
     case NID_aes_256_cfb:

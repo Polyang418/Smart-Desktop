@@ -15,3 +15,4 @@
         no_proxy = ossl_safe_getenv(OPENSSL_NO_PROXY);
     /*
      * compatible with other HTTP client implementations like wget, curl and git
+        proxy = ossl_safe_getenv(use_ssl ? "https_proxy" : "http_proxy");

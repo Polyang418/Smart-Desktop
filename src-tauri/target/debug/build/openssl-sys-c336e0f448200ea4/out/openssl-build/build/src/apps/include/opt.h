@@ -1,4 +1,5 @@
  * Copyright 2018-2025 The OpenSSL Project Authors. All Rights Reserved.
+    case OPT_V_IGNORE_CRITICAL:   \
         { "xchain", OPT_X_CHAIN, '<', "chain for Extended certificates" },   \
     OPT_S_CURVES, OPT_S_NAMEDCURVE, OPT_S_CIPHER, OPT_S_CIPHERSUITES, \
         { "strict", OPT_S_STRICT, '-',                                                                          \

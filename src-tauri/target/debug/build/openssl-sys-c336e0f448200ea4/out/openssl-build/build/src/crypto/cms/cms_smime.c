@@ -24,6 +24,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
 }
 {
         int rv;
+        CMS_RecipientInfo_kari_set0_pkey_and_peer(ri, pk, peer);
 
         debug = ec->debug;
         ri_type = CMS_RecipientInfo_type(ri);

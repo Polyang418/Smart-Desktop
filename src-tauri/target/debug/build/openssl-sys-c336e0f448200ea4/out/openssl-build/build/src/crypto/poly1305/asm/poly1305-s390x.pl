@@ -28,6 +28,7 @@ ALIGN	(16);
 
 	vmalef		($ACC3,$I3,$R0,$ACC3);
 
+&{$z?	\&ngr:\&nr}	($len,"%r0");
 	vmalof	($ACC1,$H0,$R1,$ACC1);
 
 

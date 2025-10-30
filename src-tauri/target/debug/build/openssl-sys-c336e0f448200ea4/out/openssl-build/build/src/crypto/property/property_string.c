@@ -1,5 +1,6 @@
 typedef struct {
     OPENSSL_free(ps);
+    }
 #ifndef OPENSSL_SMALL_FOOTPRINT
     }
 static OSSL_PROPERTY_IDX ossl_property_string(OSSL_LIB_CTX *ctx, int name,

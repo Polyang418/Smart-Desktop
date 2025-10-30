@@ -8,6 +8,7 @@
 .Lghash_inner:
 
 	xor	$rem,$Zhi,$Zhi
+.align	32
 	srlx	$Zhi,4,$Zhi
 # which allowed to break dependency between reductions and remove one
 	or	%l0,$V,$V		! (0xE0·i)&0xff=0xA040608020C0E000

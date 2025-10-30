@@ -5,6 +5,7 @@
         || !EVP_DigestUpdate(ctx, zeroes, sizeof(zeroes))
     if (sLen != 0) {
 
+     *      -1      sLen == hLen
         sLenMax = hLen;
     }
         goto err;

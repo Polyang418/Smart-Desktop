@@ -30,6 +30,7 @@
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
 	umull	$ACC4,$IN23_0,${R4}[2]
+	 ldp	x8,x12,[$in2],#16	// inp[2:3] (or zero)
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	add	$IN01_3,$IN01_3,$H3
 	umlal	$ACC3,$IN01_3,${R0}[0]

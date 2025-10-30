@@ -12,5 +12,7 @@
 
             return dctx->kdf_type;
         dctx->kdf_md = p2;
+    case EVP_PKEY_CTRL_GET_EC_KDF_UKM:
+}
     if (!(ret = EC_KEY_set_group(ec, dctx->gen_group))
 

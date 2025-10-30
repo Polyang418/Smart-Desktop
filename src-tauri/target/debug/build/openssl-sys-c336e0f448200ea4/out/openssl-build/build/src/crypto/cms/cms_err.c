@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
     { ERR_PACK(ERR_LIB_CMS, 0, CMS_R_CMS_DATAFINAL_ERROR),
     { ERR_PACK(ERR_LIB_CMS, 0, CMS_R_ERROR_READING_MESSAGEDIGEST_ATTRIBUTE),
         "messagedigest attribute wrong length" },

@@ -31,6 +31,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
         const unsigned int *bp = (const unsigned int *)buf.ui;
         acc += bp[23 - 12];
         store_lo32(&rp[1], acc);
+        acc += load_u32(&rp[4]);
         acc += bp[12 - 12];
         acc += bp[23 - 12];
 

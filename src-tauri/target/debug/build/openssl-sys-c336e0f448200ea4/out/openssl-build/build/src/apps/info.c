@@ -2,6 +2,7 @@
     OPT_SECTION("General"),
     { "dirnamesep", OPT_DIRNAMESEP, '-', "Directory-filename separator" },
     { "seeds", OPT_SEEDS, '-', "Seed sources" },
+    { NULL }
 {
             opt_help(info_options);
         case OPT_MODULESDIR:

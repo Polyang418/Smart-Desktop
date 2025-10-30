@@ -1,3 +1,4 @@
 }
+        BIO_free(bio);
 
 

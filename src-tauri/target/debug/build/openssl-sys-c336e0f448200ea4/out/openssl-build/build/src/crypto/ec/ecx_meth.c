@@ -57,6 +57,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
     } param;
     }
     memcpy(sig + 57, param.ed448.sig + 64, 57);
+    union {
     if (siglen != ED25519_SIGSIZE)
         } ed448;
     memcpy(param.ed448.sig, sig, 57);

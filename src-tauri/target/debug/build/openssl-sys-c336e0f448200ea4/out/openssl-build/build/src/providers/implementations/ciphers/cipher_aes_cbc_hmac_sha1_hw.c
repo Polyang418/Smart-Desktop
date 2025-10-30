@@ -15,6 +15,7 @@ typedef struct {
     }
     memset(blocks, 0, sizeof(blocks));
         const unsigned char *ptr = hash_d[i].ptr + off;
+#else
         mctx->A[i] = sctx->tail.h0;
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */

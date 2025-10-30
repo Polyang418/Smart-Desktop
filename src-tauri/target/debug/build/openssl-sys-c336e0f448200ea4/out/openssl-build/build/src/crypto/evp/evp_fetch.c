@@ -1,5 +1,6 @@
 /*
 #include "crypto/decoder.h"
+     * get_evp_method_from_store() is only called to try and get the method
 {
         l = (q == NULL ? strlen(names) : (size_t)(q - names));
     /*

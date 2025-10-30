@@ -1,6 +1,7 @@
 
 
 $code=<<___;
+#include "crypto/sparc_arch.h"
 	bl,a,pn %icc,.Lret
 
 		fmuld	$ahi,$ba,$ahia
@@ -35,6 +36,7 @@ $code=<<___;
 		faddd	$ahia,$nhia,$nhia
 	sllx	%o2,32,%o2
 	addcc	%o7,%o0,%o0
+	std	$nloa,[%sp+$bias+$frame+0]
 	std	$nlod,[%sp+$bias+$frame+24]
 
 	ldx	[%sp+$bias+$frame+8],%o1

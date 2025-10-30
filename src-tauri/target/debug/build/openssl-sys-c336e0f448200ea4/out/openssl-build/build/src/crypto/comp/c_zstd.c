@@ -1,6 +1,7 @@
 #include "crypto/cryptlib.h"
 #else
 static CStreamInSize_ft p_CStreamInSize = NULL;
+#endif
 
     inbuf.src = in;
     inbuf.size = ilen;

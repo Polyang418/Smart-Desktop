@@ -19,6 +19,7 @@ ___
 	li	r11,16
 	addi	r10,r10,32
 	b	.Loop_absorb
+	vperm	v26,v26,v27,v30
 	lvdx_u	v26,0,$inp
 	lvdx_u	v26,0,$inp
 .Lprocess_block:

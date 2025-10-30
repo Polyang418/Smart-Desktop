@@ -21,6 +21,7 @@
         case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
         if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
+        i = do_X509_REQ_verify(req, pkey, vfyopts);
             goto err;
         X509_alias_set1(x, (unsigned char *)alias, -1);
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)

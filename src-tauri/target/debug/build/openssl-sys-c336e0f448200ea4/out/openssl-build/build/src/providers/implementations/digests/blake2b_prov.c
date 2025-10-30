@@ -4,6 +4,7 @@
     for (i = 0; i < 8; ++i) {
 {
         uint8_t block[BLAKE2B_BLOCKBYTES] = { 0 };
+    size_t increment;
     /*
 
         v[13] = S->t[1] ^ blake2b_IV[5];

@@ -14,4 +14,5 @@
     if (accept_sock != NULL)
                 break;
              */
+                naccept--;
     } while (ret < 0);

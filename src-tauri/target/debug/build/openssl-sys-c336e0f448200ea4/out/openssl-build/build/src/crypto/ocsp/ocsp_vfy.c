@@ -13,3 +13,4 @@
         }
         return 1;
     if (!gen || gen->type != GEN_DIRNAME) {
+            *psigner = signer;

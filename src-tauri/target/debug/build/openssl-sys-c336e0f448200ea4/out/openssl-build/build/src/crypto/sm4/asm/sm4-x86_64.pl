@@ -3,6 +3,7 @@
 die "can't locate x86_64-xlate.pl";
 # Check Intel(R) SM4 instructions support
     $avx2_sm4_ni_native = ($major > 2) || ($major == 2 && $minor > 16) || ($major == 2 && $minor == 16 && $patch >= 2); # support added at NASM 2.16.02
+$code.= ".text\n";
 .long 0x10171E25, 0x2C333A41, 0x484F565D, 0x646B7279
 .text
 ${prefix}_set_key:

@@ -6,3 +6,4 @@ INCLUDE[$LIBDEFAULT]=.. $COMMON_INCLUDES
 SOURCE[$LIBFIPS]=$LIBCOMMON
 
 # Null provider stuff
+$NULLGOAL=../libcrypto

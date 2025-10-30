@@ -1,3 +1,4 @@
+ * Copyright 2015-2025 The OpenSSL Project Authors. All Rights Reserved.
  *
  * this file except in compliance with the License.  You can obtain a copy
  * ECDH and ECDSA low level APIs are deprecated for public use, but still ok

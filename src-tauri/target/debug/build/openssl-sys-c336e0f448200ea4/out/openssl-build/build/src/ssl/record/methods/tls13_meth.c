@@ -8,8 +8,10 @@
     }
     }
     /*
+            <= 0
     /* Nothing to be done in the case of a plaintext alert */
         if (rl->padding != NULL) {
+            /* do not allow the record to exceed max plaintext length */
             }
 const struct record_functions_st tls_1_3_funcs = {
 };

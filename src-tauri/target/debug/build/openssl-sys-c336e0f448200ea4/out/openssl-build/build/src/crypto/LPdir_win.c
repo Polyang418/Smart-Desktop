@@ -5,5 +5,6 @@
             (*ctx)->handle = FindFirstFile(wdir, &(*ctx)->ctx);
                 strcpy(buf, directory);
                 if (buf[dirlen - 1] != '/' && buf[dirlen - 1] != '\\')
+            }
             return 0;
     if (ctx != NULL && *ctx != NULL) {
