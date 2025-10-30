@@ -5,6 +5,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 }
 
 {
+        X509_free(ret);
 
     if (PKCS12_SAFEBAG_get_nid(bag) != NID_crlBag)
         ASN1_ITEM_rptr(X509_CRL), libctx, propq);

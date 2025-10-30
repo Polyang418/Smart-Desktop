@@ -1,5 +1,6 @@
 
 # define __ASSEMBLER__ 1
+.register	%g2,#scratch
 
 	retl
 	add	%sp,STACK_BIAS+STACK_FRAME,$tab

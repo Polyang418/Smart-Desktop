@@ -1,6 +1,7 @@
 #include "s390x_arch.h"
 #endif
 #define STR_(S) #S
+            goto ret;                                                    \
     }
         && !strcmp(tok[0], #NAME))               \
 __attribute__((visibility("hidden")))

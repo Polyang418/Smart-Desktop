@@ -10,6 +10,7 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
     if (pdestlen != NULL)
 }
     return param->flags;
+
 }
     return param->purpose;
     ASN1_OBJECT *policy)

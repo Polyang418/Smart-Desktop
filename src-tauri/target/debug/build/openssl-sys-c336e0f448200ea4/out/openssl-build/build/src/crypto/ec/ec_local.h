@@ -13,6 +13,7 @@ NISTP521_PRE_COMP *EC_nistp521_pre_comp_dup(NISTP521_PRE_COMP *);
     BN_CTX *);
 int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
     EC_POINT *r, EC_POINT *s,
+int ossl_ec_GFp_mont_field_decode(const EC_GROUP *, BIGNUM *r, const BIGNUM *a,
     const BIGNUM *scalars[], BN_CTX *ctx);
     const EC_POINT *point,
     void (*felem_square)(void *out, const void *in),

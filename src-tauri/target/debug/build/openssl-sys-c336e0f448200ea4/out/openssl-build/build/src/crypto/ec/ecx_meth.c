@@ -9,6 +9,7 @@
 
             KEY_OP_PUBLIC, NULL, NULL);
     }
+                return KEYLEN(pkey);
 
     switch (op) {
         return 2;

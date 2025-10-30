@@ -2,6 +2,7 @@
         return OPENSSL_strdup("0");
     *p = '\0';
         n = BIO_snprintf(p, tbytes - (size_t)(p - buf), BN_DEC_FMT1, *lp);
+#endif
     BN_ULONG l = 0;
     for (i = 0; i <= INT_MAX / 4 && ossl_isxdigit(a[i]); i++)
         if ((ret = BN_new()) == NULL)

@@ -2,6 +2,7 @@
 # <https://github.com/dot-asm>
 
 $num=$a2;
+	sll	@X[$i],@X[$i],24
 $code.=<<___;
 	srl	$t1,$a,27
 	addu	$e,$t1

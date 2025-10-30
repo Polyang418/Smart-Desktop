@@ -8,6 +8,7 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
 
         ctr += i + tail;
     {
+            ctr[12] = (unsigned char)(actx->len.text >> 32);
         actx->key.counter[0] = 1;
 
                 return -1;

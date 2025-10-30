@@ -9,4 +9,5 @@
             return 0;
      * plaintext.
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.
+        }
              * The final bytes of one of the blocks contains the length.

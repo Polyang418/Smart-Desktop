@@ -2,6 +2,7 @@
 
         at = X509_ATTRIBUTE_get0_type(a, i);
                 goto err;
+        mlch = '\n';
         const GENERAL_NAMES *holderEntities;
 
 

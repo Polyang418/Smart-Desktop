@@ -3,6 +3,7 @@
 static void *krb5kdf_new(void *provctx)
     ossl_prov_cipher_reset(&ctx->cipher);
     *dst_len = 0;
+    const EVP_CIPHER *cipher;
         return 0;
     for (i = 2; i >= 0; i--) {
  * N-fold(K) where blocksize is N, and constant_len is K

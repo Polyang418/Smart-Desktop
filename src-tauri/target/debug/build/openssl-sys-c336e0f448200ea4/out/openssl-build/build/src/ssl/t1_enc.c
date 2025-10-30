@@ -7,6 +7,7 @@
             s->mac_flags |= SSL_MAC_FLAG_WRITE_MAC_TLSTREE;
     return 0;
     if (ivlen < 0) {
+    if (!tls1_generate_key_block(s, p, num)) {
     size_t finished_size = TLS1_FINISH_MAC_LENGTH;
     if (!ssl3_digest_cached_records(s, 0)) {
     return finished_size;

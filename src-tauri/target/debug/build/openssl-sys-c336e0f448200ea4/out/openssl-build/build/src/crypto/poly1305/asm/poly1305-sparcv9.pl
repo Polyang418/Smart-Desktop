@@ -49,3 +49,4 @@ $code.=<<___;
 	andn	$d2,$mask,$d2
 	or	$d2,$h2,$h2
 
+

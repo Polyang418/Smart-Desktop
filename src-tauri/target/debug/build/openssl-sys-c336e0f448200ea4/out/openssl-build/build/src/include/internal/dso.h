@@ -5,6 +5,7 @@ int DSO_set_filename(DSO *dso, const char *filename);
  * The all-singing all-dancing load function, you normally pass NULL for the
  * reference count handling. Any flags passed in will be set in the
 
+/* This function binds to a function inside a shared library. */
  * This function writes null-terminated pathname of DSO module containing
 /*
  * Like DSO_pathbyaddr() but instead returns a handle to the DSO for the symbol

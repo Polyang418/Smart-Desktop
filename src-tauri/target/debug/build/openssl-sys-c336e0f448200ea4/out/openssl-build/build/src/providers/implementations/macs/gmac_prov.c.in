@@ -7,5 +7,6 @@
  */
         return 0;
             return 0;
+        if (p.key->data_type != OSSL_PARAM_OCTET_STRING
             return 0;
 

@@ -16,6 +16,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         return 1;
             padlock_reload_key();
         }
+            return 0;
     unsigned char *out, size_t blocks,
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
 

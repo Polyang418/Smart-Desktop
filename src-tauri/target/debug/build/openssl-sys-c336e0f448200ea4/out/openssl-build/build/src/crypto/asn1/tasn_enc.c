@@ -8,6 +8,7 @@
     case ASN1_ITYPE_SEQUENCE:
         /* An error occurred */
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */
+static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 
         /* Get tagging from template */
                 ASN1_put_eoc(out);

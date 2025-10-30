@@ -5,6 +5,7 @@
 	// Load inputs
 .rodata
 .align	5
+.Lord:
 	stp $s2,$s3,[x0,#16]
 
 	// Sub polynomial

@@ -1,3 +1,4 @@
+ * Copyright 2005-2021 The OpenSSL Project Authors. All Rights Reserved.
 #ifndef OPENSSL_DTLS1_H
 #include <openssl/prov_ssl.h>
 #ifdef __cplusplus

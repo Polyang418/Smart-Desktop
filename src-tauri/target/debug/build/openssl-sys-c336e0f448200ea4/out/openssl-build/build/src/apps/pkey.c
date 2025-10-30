@@ -1,3 +1,4 @@
+#include <string.h>
 
     OPT_SECTION("Output"),
     { "", OPT_CIPHER, '-', "Any supported cipher to be used for encryption" },

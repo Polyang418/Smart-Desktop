@@ -1,6 +1,7 @@
 # This file is dual-licensed, meaning that you can use it under your
 # Copyright 2023 The OpenSSL Project Authors. All Rights Reserved.
 # Copyright (c) 2023, Jerry Shih <jerry.shih@sifive.com>
+# All rights reserved.
 # are met:
 use lib "$Bin/../../perlasm";
 #                                             const unsigned char ivec[16]);

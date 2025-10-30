@@ -17,3 +17,4 @@ $code.=<<___;
 	mov	\$154,%ecx		# sizeof(CONTEXT)
 	.long	0xa548f3fc		# cld; rep movsq
 	mov	16(%rsi),%r9		# arg4, disp->FunctionEntry
+.section	.xdata

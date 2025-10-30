@@ -1,3 +1,4 @@
+#define LIMIT_BEFORE_EXPANSION 0x5ffffffc
         return NULL;
         return len;
         ERR_raise(ERR_LIB_BUF, ERR_R_PASSED_INVALID_ARGUMENT);

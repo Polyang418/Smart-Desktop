@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
     OPT_SECTION("Output"),
         *size = ((len + expand - 1) / expand) * expand;
 

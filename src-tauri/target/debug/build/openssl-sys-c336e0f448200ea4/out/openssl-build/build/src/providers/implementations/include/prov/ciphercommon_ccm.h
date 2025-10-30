@@ -1,4 +1,5 @@
 /*-
 } S390X_KMAC_PARAMS;
 OSSL_FUNC_cipher_cipher_fn ossl_ccm_cipher;
+int ossl_ccm_generic_setiv(PROV_CCM_CTX *ctx, const unsigned char *nonce,
 int ossl_ccm_generic_gettag(PROV_CCM_CTX *ctx, unsigned char *tag, size_t tlen);

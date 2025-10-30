@@ -29,6 +29,7 @@ typedef struct {
     SSL_CONF_CMD(ClientCAPath, NULL,
         if (ssl_conf_cmd_allowed(cctx, t)) {
         }
+    const ssl_conf_cmd_tbl *runcmd;
             return ctrl_switch_option(cctx, runcmd);
         const ssl_conf_cmd_tbl *runcmd;
     size_t i;

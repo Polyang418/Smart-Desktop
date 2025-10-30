@@ -1,4 +1,5 @@
  * OCSP extensions and a couple of CRL entry extensions
+static void ocsp_nonce_free(void *a);
     void *nocheck, BIO *out, int indent);
     0, 0, 0, 0,
 };

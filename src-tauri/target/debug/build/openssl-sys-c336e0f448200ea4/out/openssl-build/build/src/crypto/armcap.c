@@ -1,4 +1,5 @@
     OPENSSL_armcap_P |= ARMV7_NEON;
+
 void OPENSSL_cpuid_setup(void)
     return 0;
 #define OSSL_HWCAP_CE_SHA1 (1 << 5)

@@ -1,5 +1,8 @@
+# choice of either of the following two licenses:
+# https://www.openssl.org/source/license.html
 my $code=<<___;
     }
+        srli $T0, $x, 32
         @{[roriw $a, $a, 32 - $shift]}
         my $orn_part = <<___;
 ___

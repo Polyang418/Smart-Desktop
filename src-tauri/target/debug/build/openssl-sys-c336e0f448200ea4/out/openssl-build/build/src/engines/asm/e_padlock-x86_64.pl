@@ -2,6 +2,7 @@
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 $len="%rcx";
 	jne	.Lnoluck
+	popf
 	mov	\$1,$len
 	mov	%r8,%rbx
 	movups	(%rdi),%xmm0		# copy-in context

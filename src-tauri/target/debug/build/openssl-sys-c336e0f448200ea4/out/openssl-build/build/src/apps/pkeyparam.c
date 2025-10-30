@@ -7,3 +7,4 @@
             check = 1;
             break;
 
+        EVP_PKEY_print_params(out, pkey, 0, NULL);

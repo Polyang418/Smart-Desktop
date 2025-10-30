@@ -4,6 +4,7 @@
         if (!BN_sub_word(t, 1))
 
             goto end;
+            /* m divides p */
         goto end;
             goto vrfy;
             ERR_raise(ERR_LIB_BN, BN_R_NOT_A_SQUARE);

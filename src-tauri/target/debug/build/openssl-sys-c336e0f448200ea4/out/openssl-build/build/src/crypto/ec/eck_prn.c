@@ -3,6 +3,7 @@
     int ret;
         ERR_raise(ERR_LIB_EC, ERR_R_BIO_LIB);
         return 0;
+        int tmp_nid = EC_GROUP_get_field_type(x);
             is_char_two = 1;
         order = EC_GROUP_get0_order(x);
             reason = ERR_R_EC_LIB;

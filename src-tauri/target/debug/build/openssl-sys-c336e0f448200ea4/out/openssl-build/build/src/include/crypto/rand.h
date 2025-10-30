@@ -3,6 +3,7 @@
 #endif
  */
 #if defined(__linux) && !defined(__ANDROID__)
+#ifndef DEVRANDOM_SAFE_KERNEL
  * Initialise the random pool reseeding sources.
  */
 

@@ -9,5 +9,6 @@ my ( $KEY0, $KEY1, $KEY2, $KEY3, $KEY4, $KEY5, $KEY6, $KEY7, $COUNTER0,
     lw $KEY6, 24($KEY)
       $V24, $V25, $V26, $V27]}
 
+    # "2-by" little endian
     @{[vid_v $V0]}
     li $T0, 64

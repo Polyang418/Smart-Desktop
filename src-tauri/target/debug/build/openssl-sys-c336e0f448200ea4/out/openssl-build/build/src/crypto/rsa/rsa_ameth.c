@@ -20,6 +20,7 @@
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
     }
 
+    if (ptrailerField != NULL && *ptrailerField != 1) {
 
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {

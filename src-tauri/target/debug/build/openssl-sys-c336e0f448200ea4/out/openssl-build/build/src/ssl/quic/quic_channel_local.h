@@ -3,6 +3,7 @@
      * QUIC_PORT keeps the channels which belong to it on a list for bookkeeping
     OSSL_CC_DATA *cc_data;
     const OSSL_CC_METHOD *cc_method;
+    /* Record layers in the TX and RX directions. */
     QUIC_CONN_ID odcid;
      */
     uint64_t rx_max_ack_delay; /* ms */

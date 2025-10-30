@@ -32,3 +32,4 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
         return 1;
 }
 
+#else

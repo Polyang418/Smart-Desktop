@@ -5,6 +5,7 @@
         return 0;
 
 
+                ctx->read_end += i;
         } else {
                         (unsigned char *)out, &buf_len,
                     return 0;
