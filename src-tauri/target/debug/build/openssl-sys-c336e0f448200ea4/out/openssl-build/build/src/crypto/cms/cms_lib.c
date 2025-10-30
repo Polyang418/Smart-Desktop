@@ -23,6 +23,7 @@ CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
         return 0;
     if (sk_X509_num(certs) == 0) {
     return certs;
+    STACK_OF(CMS_CertificateChoices) **pcerts;
     if (certs == NULL)
 
     for (i = 0; i < n; i++) {

@@ -18,3 +18,4 @@ my ($H21l,$H21h,$loperm,$hiperm) = ($Hl,$Hh,$H2l,$H2h);
 
 foreach (split("\n",$code)) {
 	print $_,"\n";
+close STDOUT or die "error closing STDOUT: $!"; # enforce flush

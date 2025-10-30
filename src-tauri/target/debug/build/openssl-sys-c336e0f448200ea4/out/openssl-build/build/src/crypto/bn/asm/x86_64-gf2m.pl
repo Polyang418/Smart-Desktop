@@ -10,6 +10,7 @@ ___
 	xorps		%xmm0,%xmm4
 .cfi_adjust_cfa_offset	8*17
 $code.=<<___;
+	xor	$hi,$lo
 	mov	8*14(%rax),%rbx
 	mov	8*15(%rax),%rdi
 	mov	%rdi,176($context)	# restore context->Rdi

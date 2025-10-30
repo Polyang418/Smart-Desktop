@@ -2,6 +2,7 @@
      * NB: The caller is specifically setting a method, so it's not up to us
         mtmp->finish(dh);
 {
+
 {
         ret->meth = ENGINE_get_DH(ret->engine);
 

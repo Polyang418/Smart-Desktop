@@ -30,5 +30,6 @@
 
     my $vs2 = read_vreg shift;
     my $vd = read_vreg shift;
+    return ".word ".($template | ($vs2 << 20) | ($vd << 7));
     # vaesef.vs vd, vs2
 

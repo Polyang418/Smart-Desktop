@@ -10,6 +10,7 @@
 	mflo	($d0,$r0,$h0)
 	sltu	$tmp2,$d1,$tmp2
 	sltu	$tmp0,$h0,$tmp0
+	daddu	$h1,$d1,$tmp0
 .end	poly1305_blocks_internal
 my ($ctx,$mac,$nonce) = ($a0,$a1,$a2);
 	or	$in0,$tmp0

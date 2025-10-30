@@ -3,6 +3,7 @@ use OpenSSL::paramnames qw(produce_param_decoder);
 #include <openssl/core_object.h>
         ctx->provctx = provctx;
     struct epki2pki_ctx_st *ctx = vctx;
+ * PrivateKeyInfo.
     BIO_free(in);
     ERR_set_mark();
         }

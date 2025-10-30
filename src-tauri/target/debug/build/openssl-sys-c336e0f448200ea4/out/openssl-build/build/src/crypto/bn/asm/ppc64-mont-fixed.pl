@@ -1,6 +1,7 @@
 #
 #
 }
+my $rp	= "r3";
 {
 		die "Can't unroll for BN length ${n} (maximum 10)"
 	return $self->{code};

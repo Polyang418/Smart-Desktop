@@ -9,6 +9,7 @@
 #define __NR_getrandom 355
 #if defined(__ILP32__)
 #endif
+#define __NR_getrandom 278
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
                 close(fd);

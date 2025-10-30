@@ -7,5 +7,6 @@
 $code.=<<___;
 # endif
 	bl	mul_1x1_ialu		@ a1·b1
+
 	moveq	pc,lr			@ be binary compatible with V4, yet
 .hidden	OPENSSL_armcap_P

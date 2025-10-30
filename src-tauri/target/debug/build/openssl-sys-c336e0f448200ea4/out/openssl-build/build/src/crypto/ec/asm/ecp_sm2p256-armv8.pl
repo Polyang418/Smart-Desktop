@@ -10,6 +10,7 @@
 	// Sub polynomial
 	csel $s2,$s2,$t2,cs
 	adcs $s3,$s3,$s7
+	sbcs $s2,$s2,$s6
 
 	AARCH64_VALID_CALL_TARGET
 	// t3=s4+s5+t2

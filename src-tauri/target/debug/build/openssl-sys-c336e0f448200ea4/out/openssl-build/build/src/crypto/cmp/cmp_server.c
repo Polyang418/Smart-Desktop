@@ -4,6 +4,7 @@
     ctx->polling = 0;
 {
         return 0;
+    if (srv_ctx == NULL) {
         return NULL;
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
 

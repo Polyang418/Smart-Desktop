@@ -14,6 +14,7 @@
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
     if (n == 8) {
             } else {
+                        break;
                             &(a[n]), &(b[n]),
                 *p = ln;
         bn_add_words(&(r[n]), &(r[n]), &(t[0]), n);

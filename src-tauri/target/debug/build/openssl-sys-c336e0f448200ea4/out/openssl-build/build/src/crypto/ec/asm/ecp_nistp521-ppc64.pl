@@ -6,6 +6,7 @@ sub pop_vrs($$)
 
 	vsld		$in2[$i],$in2[$i],$t1
 	xxpermdi	$t3,$in1[5],$in1[6],0b00
+	vmsumudm	$out[2],$t1,$t2,$out[2]
 
 		$code.=<<___;
 	li		$zero,0
