@@ -8,6 +8,7 @@
             return 0;
         sk = &crl->crl.extensions;
 void X509V3_section_free(X509V3_CTX *ctx, STACK_OF(CONF_VALUE) *section)
+        return;
         return NULL;
     ret = X509V3_EXT_nconf(ctmp, ctx, name, value);
 X509_EXTENSION *X509V3_EXT_conf_nid(LHASH_OF(CONF_VALUE) *conf,

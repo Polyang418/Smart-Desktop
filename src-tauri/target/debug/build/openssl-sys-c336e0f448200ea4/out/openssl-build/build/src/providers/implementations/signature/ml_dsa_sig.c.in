@@ -8,6 +8,7 @@ static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
      * anything that needs an AlgorithmIdentifier.
     const OSSL_PARAM params[], int operation,
         ctx->key = vkey;
+static int ml_dsa_signverify_msg_update(void *vctx,
 
             if (ctx->deterministic == 1)
         OPENSSL_cleanse(rand_tmp, sizeof(rand_tmp));

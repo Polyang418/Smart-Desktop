@@ -9,6 +9,7 @@
     return ossl_prov_bio_ctrl(BIO_get_data(bio), cmd, num, ptr);
 static int bio_core_new(BIO *bio)
 {
+{
     if (corebiometh == NULL
         || !BIO_meth_set_destroy(corebiometh, bio_core_free)) {
     if ((outbio = BIO_new(corebiometh)) == NULL)

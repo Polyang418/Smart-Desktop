@@ -1,3 +1,4 @@
+# April 2016
 # Switch from faligndata to fshiftorx, which allows to omit alignaddr
 .align	32
 	and		$inp, 7, $tmp		! is input aligned?

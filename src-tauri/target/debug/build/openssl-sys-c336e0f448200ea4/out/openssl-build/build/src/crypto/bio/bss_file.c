@@ -11,5 +11,6 @@
         break;
             : fflush((FILE *)b->ptr);
             ret = 0;
+    default:
 {
     return -1;

@@ -5,4 +5,5 @@
 void OSSL_ENCODER_CTX_free(OSSL_ENCODER_CTX *ctx);
     pem_password_cb *cb, void *cbarg);
     void *cbarg);
+    OSSL_LIB_CTX *libctx, const char *propq);
 int OSSL_ENCODER_CTX_get_num_encoders(OSSL_ENCODER_CTX *ctx);

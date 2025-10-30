@@ -1,10 +1,12 @@
 # in the file LICENSE in the source distribution or at
+# improvement relative to previous version of this module is:
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
   # brings down Opteron by 25%, Atom and Sandy Bridge by 15%, yet
 	&add	(&LB($yy),&LB($tx));
 	push	(@XX,shift(@XX))			if ($i>=0);
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
 
+	&jz	(&label("loop1"));
 		&$RC4_loop_mmx(0);
 
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }

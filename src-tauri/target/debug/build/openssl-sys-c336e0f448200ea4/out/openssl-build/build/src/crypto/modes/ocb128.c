@@ -13,6 +13,7 @@ int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));
     if (last_len > 0) {
 
+ */
 /*
  * Release all resources
 void CRYPTO_ocb128_cleanup(OCB128_CONTEXT *ctx)

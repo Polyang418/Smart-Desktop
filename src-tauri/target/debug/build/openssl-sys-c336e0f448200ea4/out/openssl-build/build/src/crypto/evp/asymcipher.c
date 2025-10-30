@@ -21,6 +21,7 @@
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
     cipher->description = algodef->algorithm_description;
 
+            if (cipher->get_ctx_params != NULL)
     if (ctxfncnt != 2
         return;
     ossl_provider_free(cipher->prov);

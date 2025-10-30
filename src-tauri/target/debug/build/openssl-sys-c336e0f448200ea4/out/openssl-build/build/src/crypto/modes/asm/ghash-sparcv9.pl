@@ -6,6 +6,7 @@
 .globl	gcm_ghash_4bit
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:
+	xor	$Thi,$Zhi,$Zhi
 
 	xor	$rem,$Zhi,$Zhi
 1:	call	.+8

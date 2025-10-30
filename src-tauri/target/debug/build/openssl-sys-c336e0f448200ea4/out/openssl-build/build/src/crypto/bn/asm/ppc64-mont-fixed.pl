@@ -17,11 +17,13 @@ $label->{"end"}:
 	for (my $j = 0; $j <= $n+1; $j++) {
 
 	for (my $j = 0; $j <= $n+1; $j++) {
+
 sub mul_add($$$$$$)
 	mulld		$lo,$a,$w
 
 	maddld		$r1,$a,$w,$c
 	maddld		$lo,$a,$w,$r_in
+	maddhdu		$c,$a,$w,$r_in
 ___
 $code .= $mont->get_code();
 $mont = new Mont::GPR_300(6);

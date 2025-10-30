@@ -2,6 +2,7 @@ static OSSL_FUNC_signature_newctx_fn mac_hmac_newctx;
 static OSSL_FUNC_signature_dupctx_fn mac_dupctx;
     char *propq;
     EVP_MAC *mac = NULL;
+MAC_NEWCTX(siphash, "SIPHASH")
 MAC_NEWCTX(poly1305, "POLY1305")
     const char *ciphername = NULL, *engine = NULL;
 #if !defined(OPENSSL_NO_ENGINE) && !defined(FIPS_MODULE)

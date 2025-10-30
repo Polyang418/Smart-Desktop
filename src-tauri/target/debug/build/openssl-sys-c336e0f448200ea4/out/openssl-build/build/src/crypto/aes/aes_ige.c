@@ -7,4 +7,5 @@
                     tmp2.data[n] ^= iv2.data[n];
  * NB: The implementation of AES_bi_ige_encrypt has a bug. It is supposed to use
          */
+            len -= AES_BLOCK_SIZE;
              * hexdump(stdout,"enc", out, AES_BLOCK_SIZE);

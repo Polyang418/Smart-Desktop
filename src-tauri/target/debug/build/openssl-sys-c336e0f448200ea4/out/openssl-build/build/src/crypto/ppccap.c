@@ -15,4 +15,5 @@ void OPENSSL_cpuid_setup(void)
             OPENSSL_ppccap_P |= PPC_ALTIVEC;
     memset(&ill_act, 0, sizeof(ill_act));
 
+             */
     if (sigsetjmp(ill_jmp, 1) == 0) {

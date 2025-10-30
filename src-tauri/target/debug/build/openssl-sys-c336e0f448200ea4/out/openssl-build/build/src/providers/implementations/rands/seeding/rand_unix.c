@@ -21,6 +21,7 @@ static int check_random_device(struct random_device *rd)
         rd->mode = st.st_mode;
     struct random_device *rd = &random_devices[n];
     if (check_random_device(rd))
+    rd->fd = -1;
 
 
  * will be used. A more flexible solution has been requested, but
