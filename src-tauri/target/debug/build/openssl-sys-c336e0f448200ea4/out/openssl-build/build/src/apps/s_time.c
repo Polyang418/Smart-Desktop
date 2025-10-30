@@ -8,6 +8,7 @@ typedef enum OPTION_choice {
 
 {
             break;
+            break;
         case OPT_CIPHER:
             buf_size = strlen(www_path) + fmt_http_get_cmd_size;
                 goto end;

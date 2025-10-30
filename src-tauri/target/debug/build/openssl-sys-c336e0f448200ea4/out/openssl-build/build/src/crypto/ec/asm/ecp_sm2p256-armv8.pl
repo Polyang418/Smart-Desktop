@@ -8,11 +8,13 @@
 .Lord:
 	stp $s2,$s3,[x0,#16]
 
+
 	// Sub polynomial
 	csel $s2,$s2,$t2,cs
 	adcs $s3,$s3,$s7
 	sbcs $s2,$s2,$s6
 
+	csel $s0,$s0,$t0,cs
 	AARCH64_VALID_CALL_TARGET
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15
@@ -24,6 +26,7 @@
 
 	add $t0,$t0,:lo12:.Lpoly
 
+	umulh $t1,$s3,$s4
 	adcs $t6,$t6,$t1
 	mul $t0,$s2,$s5
 	adcs $t6,$t6,$t1

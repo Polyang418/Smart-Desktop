@@ -1,3 +1,4 @@
+ */
 #define FIPS_STATE_INIT 0
 /*
 #define DEP_INIT_ATTRIBUTE static __attribute__((constructor))

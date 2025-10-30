@@ -8,6 +8,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	#  |  |  |  |a2*a1|  |  |  |
 	adde	$acc4,$acc4,$t3
 .align	5
+	subfe	$t1,$t1,$t1		# carry -> ~mask
 	add	$a0,$a0,$t0
 	ld	$bp,24($bp)
 	ld	$bi,16($bp)

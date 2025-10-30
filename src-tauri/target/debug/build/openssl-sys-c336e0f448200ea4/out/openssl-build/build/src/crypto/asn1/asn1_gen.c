@@ -2,6 +2,7 @@
     ASN1_TYPE *ret = generate_v3(str, cnf, 0, &err);
 }
     tag_exp_arg asn1_tags;
+    /* If no tagging return base type */
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);
     cpy_start = orig_der;
         cpy_len -= (int)(cpy_start - orig_der);

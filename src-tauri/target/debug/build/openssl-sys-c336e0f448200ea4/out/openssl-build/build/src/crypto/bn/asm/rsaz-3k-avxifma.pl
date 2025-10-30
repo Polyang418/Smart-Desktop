@@ -23,6 +23,7 @@ ossl_rsaz_amm52x30_x2_avxifma256:
 ___
 
     mov    \$30, $iter
+    vmovapd   $zero, $R0_0
     lea  48(%rax),%rsp
 #
 .align 32

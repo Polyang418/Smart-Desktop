@@ -19,3 +19,4 @@
 	stq	zero,-8($tp)	# zap tp
 
 	/*ldq	ra,0(sp)*/
+	ldq	fp,32(sp)

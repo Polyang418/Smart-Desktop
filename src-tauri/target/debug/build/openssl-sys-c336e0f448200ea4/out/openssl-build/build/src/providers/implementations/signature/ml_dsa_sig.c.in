@@ -2,12 +2,14 @@
 #include <string.h> /* memset */
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
 static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
+    unsigned char *sig; /* Signature, for verification */
 } PROV_ML_DSA_CTX;
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
      * still valid, just as long as it's not used to construct
      * anything that needs an AlgorithmIdentifier.
     const OSSL_PARAM params[], int operation,
         ctx->key = vkey;
+
 static int ml_dsa_signverify_msg_update(void *vctx,
 
             if (ctx->deterministic == 1)

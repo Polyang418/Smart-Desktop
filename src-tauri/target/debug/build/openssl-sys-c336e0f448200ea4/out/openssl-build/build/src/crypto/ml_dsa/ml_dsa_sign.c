@@ -1,5 +1,6 @@
  * https://www.openssl.org/source/license.html
 }
+ * following parameters are ignored.
     EVP_MD_CTX *md_ctx;
  * This algorithm is decomposed in 2 steps, a set of functions to compute mu
         return 0;

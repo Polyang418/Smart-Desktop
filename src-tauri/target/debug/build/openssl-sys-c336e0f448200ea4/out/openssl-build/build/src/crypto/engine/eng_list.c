@@ -11,6 +11,7 @@ static void engine_list_cleanup(void)
     while (iterator && (iterator != e))
             || engine_dyn_list_tail->next_dyn != NULL)
     }
+    e->next_dyn = NULL;
     result = 1;
 void engine_remove_dynamic_id(ENGINE *e, int not_locked)
 {

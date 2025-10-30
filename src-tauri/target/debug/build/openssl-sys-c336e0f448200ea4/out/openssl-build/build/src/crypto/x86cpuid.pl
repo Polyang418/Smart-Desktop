@@ -1,6 +1,7 @@
 &function_begin("OPENSSL_ia32_cpuid");
 	&jnc	(&label("generic"));
 	&cpuid	();
+	&mov	("esi","edx");		# %ebp:%esi is copy of %ecx:%edx
 	&mov	("edi",&wparam(0));
 	&je (&label("no_extended_info"));
 
@@ -8,6 +9,7 @@
 	&ret	();
 	&jz	(&label("aligned"));
 my $out = "edi";
+	&lea	($out,&DWP(4,$out));	# ++$out
 	&mov	("eax",&wparam(1));
 	&mov	($lastdiff,0);		# lastdiff = 0
 &function_begin_B("OPENSSL_ia32_${rdop}_bytes");

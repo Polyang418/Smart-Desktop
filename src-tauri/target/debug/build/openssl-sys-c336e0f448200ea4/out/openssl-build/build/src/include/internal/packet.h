@@ -6,6 +6,7 @@
         return 0;
 
 }
+}
 
 
     *data |= ((uint64_t)(*(pkt->curr + 1))) << 48;

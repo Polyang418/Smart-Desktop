@@ -3,3 +3,4 @@
     { "c2tnb239v1", NID_X9_62_c2tnb239v1 },
 
                 return curve_list[i].nid;
+

@@ -12,8 +12,10 @@
     return 1;
 {
     /*
+    /*
      */
             qss->cleanse);
 }
 {
+        return 0;
 }

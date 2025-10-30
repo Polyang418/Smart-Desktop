@@ -1,3 +1,4 @@
+static int bits2int(BIGNUM *out, int qlen_bits,
 {
         || !bits2int(z, qlen_bits, in, inlen))
  *

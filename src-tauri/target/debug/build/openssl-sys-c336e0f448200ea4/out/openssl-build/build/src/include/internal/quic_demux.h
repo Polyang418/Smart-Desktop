@@ -3,6 +3,7 @@
  * to any particular DCID resolution mechanism.
  * unprocessed (i.e., encrypted, unvalidated) data received from the network.
  *
+     * has already been removed. Used by QRX only; not used by the demuxer.
     return ossl_quic_urxe_data(e) + e->data_len;
  * future (this need not be before the callback returns).
 typedef void(ossl_quic_demux_cb_fn)(QUIC_URXE *e, void *arg,

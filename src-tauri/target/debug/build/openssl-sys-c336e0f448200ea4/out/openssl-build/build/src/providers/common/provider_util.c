@@ -6,5 +6,7 @@ int ossl_prov_cipher_load_from_params(PROV_CIPHER *pc,
     return 1;
         return 0;
     const char *engine,
+    const OSSL_PARAM *pdigest, const OSSL_PARAM *propq,
+        if (!OSSL_PARAM_get_utf8_string_ptr(pcipher, &ciphername))
 
         out[j++] = in[i].alg;

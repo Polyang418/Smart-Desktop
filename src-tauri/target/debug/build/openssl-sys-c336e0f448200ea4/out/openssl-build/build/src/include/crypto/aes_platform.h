@@ -1,5 +1,6 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
+#include <openssl/aes.h>
 void ossl_bsaes_xts_encrypt(const unsigned char *inp, unsigned char *out,
 size_t ppc_aes_gcm_decrypt(const unsigned char *in, unsigned char *out,
 #define VPAES_CAPABLE (OPENSSL_armcap_P & ARMV7_NEON)

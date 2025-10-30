@@ -6,6 +6,7 @@
     plen -= pad;
     if (ret > INT_MAX) {
         return 0;
+    if (pp != NULL)
 
 static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
     if (neg) {

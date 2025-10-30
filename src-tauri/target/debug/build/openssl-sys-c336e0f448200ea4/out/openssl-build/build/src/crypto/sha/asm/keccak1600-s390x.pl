@@ -11,6 +11,7 @@ $output and open STDOUT,">$output";
 	xgr	@C[2],@D[0]
 	xgr	@C[1],@C[4]		#	    C[4] ^ (C[1] &  C[0])
 	 rllg	@C[1],@C[1],$rhotates[1][2]
+	lg	@C[0],$A[0][4]($src)
 	 rllg	@C[3],@C[3],$rhotates[3][2]
 	 rllg	@D[2],@D[2],$rhotates[0][2]
 $code.=<<___;

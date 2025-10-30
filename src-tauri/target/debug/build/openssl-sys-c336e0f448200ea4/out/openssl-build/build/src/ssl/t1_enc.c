@@ -16,6 +16,7 @@
             /* SSLfatal() already called */
     return 1;
      * concatenation of values does not create a prohibited label.
+    memcpy(val + currentvalpos, (unsigned char *)label, llen);
         currentvalpos++;
         if ((contextlen > 0) || (context != NULL)) {
     OPENSSL_clear_free(val, vallen);

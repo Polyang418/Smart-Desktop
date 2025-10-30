@@ -1,5 +1,6 @@
  * Copyright 2020-2025 The OpenSSL Project Authors. All Rights Reserved.
 }
+    data->_.expl_passphrase.passphrase_copy = passphrase_len != 0 ? OPENSSL_memdup(passphrase, passphrase_len)
 {
 
     return 1;

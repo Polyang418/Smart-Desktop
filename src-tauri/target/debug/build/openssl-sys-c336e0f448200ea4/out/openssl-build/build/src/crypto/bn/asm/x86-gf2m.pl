@@ -11,6 +11,7 @@
 	&shl	(@T[1],3*$n);
 	&xor	($lo,@i[1]);
 	&mov	("edx",&DWP(4,"edx"));
+}
 	&push	("esi");
 	&psrlq	($A,32);
 	&pop	("esi");

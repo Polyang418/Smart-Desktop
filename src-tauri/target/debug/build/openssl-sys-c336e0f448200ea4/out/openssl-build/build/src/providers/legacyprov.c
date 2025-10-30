@@ -9,4 +9,6 @@ static const OSSL_PARAM *legacy_gettable_params(void *provctx)
     ALG(PROV_NAMES_PVKKDF, ossl_kdf_pvk_functions),
 {
         }
+        || (libctx = OSSL_LIB_CTX_new_child(handle, in)) == NULL) {
+
 }

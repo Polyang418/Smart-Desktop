@@ -7,6 +7,7 @@ struct x509_attributes_st {
     X509_STORE *store_ctx; /* who owns us */
     /* Callbacks for various operations */
     /* called to verify a certificate */
+    /* Check revocation status of chain */
         const X509_NAME *nm);
     CRYPTO_EX_DATA ex_data;
 };

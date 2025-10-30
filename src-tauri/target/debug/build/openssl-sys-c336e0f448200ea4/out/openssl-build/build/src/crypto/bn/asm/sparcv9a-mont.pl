@@ -4,6 +4,7 @@ $code=<<___;
 #include "crypto/sparc_arch.h"
 	bl,a,pn %icc,.Lret
 
+	! transfer ap[0]*b[0]*n0 to FPU as 4x16-bit values
 		fmuld	$ahi,$ba,$ahia
 	std	$nloa,[%sp+$bias+$frame+0]
 	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
@@ -24,6 +25,7 @@ $code=<<___;
 	add	$i,8,$i
 	mulx	$n0,%o0,%o0		! (ap[0]*bp[i]+t[0])*n0
 	ldda	[%o4+6]%asi,$bc
+	ldda	[%o4+4]%asi,$bd
 		fmuld	$alo,$bd,$alod
 	faddd	$alob,$nlob,$nlob
 		fmuld	$alo,$bc,$aloc

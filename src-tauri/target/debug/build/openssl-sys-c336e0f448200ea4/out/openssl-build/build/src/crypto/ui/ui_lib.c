@@ -9,6 +9,7 @@ void UI_free(UI *ui)
         if (ui->strings == NULL) {
     int ret = -1;
             }
+    const char *prompt,
     char *result_buf, int minsize, int maxsize)
 
 
@@ -19,6 +20,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
 
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
     }
+            && (ui->meth->ui_write_string(ui,
             ok = -2;
 
             &ui_method->ex_data)) {

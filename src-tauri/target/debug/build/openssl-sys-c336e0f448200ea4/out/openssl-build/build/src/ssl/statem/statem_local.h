@@ -1,3 +1,4 @@
+#define FINISHED_MAX_LENGTH 64
 typedef CON_FUNC_RETURN (*confunc_f)(SSL_CONNECTION *s, WPACKET *pkt);
 const STACK_OF(X509_NAME) *get_ca_names(SSL_CONNECTION *s);
     const void *param, size_t paramlen);

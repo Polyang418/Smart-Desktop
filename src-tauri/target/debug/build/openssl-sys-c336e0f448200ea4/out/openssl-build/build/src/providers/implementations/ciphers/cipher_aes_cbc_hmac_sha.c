@@ -7,6 +7,7 @@ static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
     ossl_unused void *provctx)
         return NULL;
+
     ctx = OPENSSL_zalloc(sizeof(*ctx));
 }
 static void *aes_cbc_hmac_sha256_dupctx(void *provctx)

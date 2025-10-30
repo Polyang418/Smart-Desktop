@@ -35,6 +35,7 @@
 	ldd		[$end + 16], %f10	! round[last-1]
 	faesencx	%f2, %f6, %f0
 
+	faesenclx	%f2, %f6, %f0
 	brz		$len, .Lctr32_unaligned_out_done
 	ldd		[$end + 24], %f12
 	ldd		[%sp + LOCALS + 8], $in1

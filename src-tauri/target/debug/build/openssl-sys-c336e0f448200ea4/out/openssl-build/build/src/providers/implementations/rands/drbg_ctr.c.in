@@ -6,6 +6,7 @@ __owur static int ctr_BCC_block(PROV_DRBG_CTR *ctr, unsigned char *out,
     return 1;
 /*
 __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
+
     return 1;
     if (in2 == NULL)
     const unsigned char *in2, size_t in2len,
@@ -13,9 +14,11 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
 
     } else {
     if (!EVP_CipherInit_ex(ctr->ctx_ecb, NULL, NULL, ctr->K, NULL, -1)
+}
     if (!ossl_prov_is_running()
     if (drbg->lock != NULL)
     if (outlen == 0) {
+        return 1;
     }
         if (!EVP_CipherInit_ex(ctr->ctx_ctr,
         ctr32 = GETU32(ctr->V + 12) + blocks;

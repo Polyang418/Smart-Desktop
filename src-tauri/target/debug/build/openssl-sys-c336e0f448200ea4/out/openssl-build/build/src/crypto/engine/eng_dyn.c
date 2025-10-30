@@ -13,6 +13,8 @@
     if (ctx->dynamic_dso == NULL)
         unsigned long vcheck_res = 0;
          */
+            ctx->bind_engine = NULL;
+    /*
      */
         ctx->bind_engine = NULL;
         ctx->v_check = NULL;

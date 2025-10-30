@@ -4,6 +4,7 @@
     /* do not free rctx->rbio */
 }
 
+    }
      * Add (the rest of) the path and the HTTP version,
     if (BIO_puts(rctx->mem, name) <= 0)
     if (content_type == NULL) {
@@ -11,6 +12,7 @@
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
         return 0;
 int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type,
+        if (!OSSL_HTTP_REQ_CTX_add1_header(rctx, hdr->name, hdr->value))
     rctx->free_wbio = free_wbio;
         for (end = reason + strlen(reason) - 1; ossl_isspace(*end); end--)
     }

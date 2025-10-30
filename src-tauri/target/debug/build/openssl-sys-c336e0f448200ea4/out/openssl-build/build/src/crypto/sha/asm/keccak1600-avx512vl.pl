@@ -1,4 +1,5 @@
 #
+	mov		\$24,%eax
 	vpxor		$D00,$A00,$A00		# ^= D[0..0]
 	vprolvq		$R41,$A41,$A41
 	vprolvq		$R01,$A01,@T[2]		# $A01 -> future $A20

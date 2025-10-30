@@ -11,5 +11,6 @@
 size_t ossl_quic_sstream_get_buffer_used(QUIC_SSTREAM *qss);
  * Frees a QUIC_RSTREAM and any associated storage.
 
+ * Adds received stream frame data to `qrs`. The `pkt_wrap` refcount is
  * times without calling ossl_quic_rstream_get_record() in between.
  */

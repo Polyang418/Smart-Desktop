@@ -12,6 +12,7 @@
 1:	call	.+8
 .align	32
 	srlx	$Zhi,4,$Zhi
+# Straightforward 128x128-bit multiplication using Karatsuba algorithm
 # which allowed to break dependency between reductions and remove one
 	or	%l0,$V,$V		! (0xE0·i)&0xff=0xA040608020C0E000
 

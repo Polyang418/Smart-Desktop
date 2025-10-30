@@ -1,5 +1,6 @@
 
     /* Argument */
+            OPENSSL_free(tname->cmds[j].arg);
     }
     ssl_module_free(md);
         ssl_name->cmd_count = cnt;

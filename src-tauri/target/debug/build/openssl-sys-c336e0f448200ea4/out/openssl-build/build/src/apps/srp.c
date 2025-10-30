@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * this file except in compliance with the License.  You can obtain a copy
 static int get_index(CA_DB *db, char *id, char type)
+        return -1;
     }
 
 }

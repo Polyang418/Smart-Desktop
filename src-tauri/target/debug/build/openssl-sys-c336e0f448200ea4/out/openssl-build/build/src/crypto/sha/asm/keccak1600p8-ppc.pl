@@ -11,6 +11,7 @@ if ($flavour =~ /64/) {
 	lvx_4w	v0,0,r3			; load A[5][5]
 	li	r10,32
 	lvx_u	v15,r10,r12
+	stvx_4w	v2,r10,r3
 	stvx_4w	v9,r11,r3
 	lvx	v23,r11,$sp
 ___
@@ -32,6 +33,7 @@ ___
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
 	.long	0
+	.quad	1,  44
 	.quad	0x0000000080000001,0
 	.quad	0x8000000000008009,0
 	.quad	0x0000000080008009,0

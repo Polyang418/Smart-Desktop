@@ -1,5 +1,6 @@
  *
 }
+}
 /* j is the 'cofactor' that is optionally output for ASN1. */
             return 1;
 {
