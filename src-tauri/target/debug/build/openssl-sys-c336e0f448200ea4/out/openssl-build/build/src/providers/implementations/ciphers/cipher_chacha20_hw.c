@@ -1,4 +1,5 @@
 {
+        }
 
         /*
         ChaCha20_ctr32(out, in, blocks, ctx->key.d, ctx->counter);

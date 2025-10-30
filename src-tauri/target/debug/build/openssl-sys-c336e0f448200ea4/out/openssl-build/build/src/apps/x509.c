@@ -12,6 +12,7 @@
                 goto opthelp;
             if (!sk_ASN1_OBJECT_push(trust, objtmp))
             trustout = 1;
+            break;
             email = ++num;
             break;
             break;

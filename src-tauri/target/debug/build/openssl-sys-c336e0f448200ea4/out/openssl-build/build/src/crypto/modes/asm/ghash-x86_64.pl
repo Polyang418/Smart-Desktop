@@ -34,6 +34,7 @@ $code.=<<___;
 	 pxor		$Xm,$Xmn
 $code.=<<___;
 .Lskip4x:
+	pxor		$T1,$Xi			# Ii+Xi
 	  psllq		\$1,$Xi
 	  psllq		\$57,$Xi		#
 $code.=<<___;

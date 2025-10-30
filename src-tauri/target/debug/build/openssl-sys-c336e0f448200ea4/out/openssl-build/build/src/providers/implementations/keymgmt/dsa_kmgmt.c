@@ -12,6 +12,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
     OSSL_PARAM_BN(OSSL_PKEY_PARAM_PRIV_KEY, NULL, 0)
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)
+static int dsa_validate_public(const DSA *dsa)
     /* If the whole key is selected, we do a pairwise validation */
 
         dsa_gen_cleanup(gctx);

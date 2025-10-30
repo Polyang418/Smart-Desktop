@@ -10,5 +10,6 @@
     int atrtype, const void *data,
     return NULL;
      * This is a bit naughty because the attribute should really have at
+
     if (attr == NULL) {
     return ttmp->value.ptr;

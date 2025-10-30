@@ -22,5 +22,6 @@ void ossl_comp_zstd_cleanup(void)
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
         return 1;
+            return 0;
         break;
             ret = 1;

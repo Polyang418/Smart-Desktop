@@ -6,6 +6,7 @@
 
 	&xor($tmp2,	$d);
 		{
+	&rotl($c,	10);
 		}
 	# parameter 1 is the RIPEMD160_CTX structure.
 			  # that the top of the stack gets fairly

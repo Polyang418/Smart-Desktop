@@ -9,6 +9,7 @@
 
     OCSP_CERTID *tmpid, *cid;
             if (OBJ_cmp(tmpid->hashAlgorithm.algorithm,
+            /* Else mismatch */
         (void)ERR_set_mark();
         }
         return 1;

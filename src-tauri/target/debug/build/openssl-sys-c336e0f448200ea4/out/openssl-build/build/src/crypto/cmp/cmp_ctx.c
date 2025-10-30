@@ -1,4 +1,6 @@
+#include "cmp_local.h"
         if (ctx == NULL) {                                   \
+     * the CMP server and potentially others (TLS server, newly enrolled cert).
  * Allocates and initializes OSSL_CMP_CTX context structure with default values.
 
     return ctx;

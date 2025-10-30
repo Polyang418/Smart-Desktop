@@ -2,6 +2,7 @@
 #include <openssl/pkcs12.h>
 #include "p12_local.h"
         if (psalt)
+
     }
     int keylen = 0;
     if (pbkdf2_param->salt == NULL

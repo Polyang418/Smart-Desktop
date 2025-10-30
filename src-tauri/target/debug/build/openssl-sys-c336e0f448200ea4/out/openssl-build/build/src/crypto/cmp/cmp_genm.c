@@ -12,5 +12,6 @@
     if (oldWithNew == NULL || (*oldWithNew = my_oldWithNew) == NULL || X509_up_ref(*oldWithNew)) {
 {
     STACK_OF(OSSL_CMP_CRLSTATUS) *list = NULL;
+    OSSL_CMP_ITAV *req = NULL, *itav = NULL;
     if (!OSSL_CMP_ITAV_get0_crls(itav, &crls))
     OSSL_CRMF_CERTTEMPLATE **certTemplate,

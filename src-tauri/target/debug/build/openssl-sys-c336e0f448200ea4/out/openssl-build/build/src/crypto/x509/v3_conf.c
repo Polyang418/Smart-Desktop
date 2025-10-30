@@ -14,4 +14,5 @@ X509_EXTENSION *X509V3_EXT_conf_nid(LHASH_OF(CONF_VALUE) *conf,
     X509V3_CTX *ctx, int ext_nid, const char *value)
 };
 {
+    CONF *ctmp;
 

@@ -17,5 +17,6 @@ int SSL_set_srp_server_param(SSL *s, const BIGNUM *N, const BIGNUM *g,
 
 BIGNUM *SSL_get_srp_N(SSL *s)
 
+{
 
 

@@ -13,6 +13,7 @@
      * inner loop iterations is invariant of dividend value, and that one
 
     resp = &(res->d[loop]);
+            BN_ULONG n2 = (wnumtop == wnum) ? 0 : wnumtop[-2];
             BN_ULLONG t2;
              * rem doesn't have to be BN_ULLONG. The least we
         /*

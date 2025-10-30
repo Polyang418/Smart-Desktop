@@ -11,6 +11,7 @@
     my $section = shift;
     #     SOURCE[libfoo.a]=libbar.a
     # libraries, because we contain their respective object files in
+            if %attrs && $debug_rules;
         @sourcedeps = ( grep { $_ ne $lib } $self->resolvedepends(@sourcedeps) );
 # obj2dso, and also makes sure all object files for the library
     my @objs = @{$self->{info}->{sources}->{$module}};

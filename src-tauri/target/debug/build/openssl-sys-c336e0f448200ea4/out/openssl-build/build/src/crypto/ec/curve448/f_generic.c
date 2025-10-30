@@ -1,3 +1,4 @@
+    succ = with_hibit ? 0 - (mask_t)1 : ~gf_hibit(x);
 
 {
     /* first, clear high */

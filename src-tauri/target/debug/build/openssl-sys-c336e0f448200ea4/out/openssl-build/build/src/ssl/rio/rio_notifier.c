@@ -6,6 +6,7 @@
 
      * NOTE: windows xp (0x501) doesn't support the non-inheritance flag here
         goto err;
+#if defined(SOCK_NONBLOCK)
     if (domain == AF_INET && !BIO_set_tcp_ndelay(fds[1], 1)) {
         ERR_raise_data(ERR_LIB_SYS, get_last_sys_error(),
 

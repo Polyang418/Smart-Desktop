@@ -3,3 +3,4 @@
 #endif
 
 #elif defined(NAME_MAX)
+        if (*ctx == NULL) {

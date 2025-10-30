@@ -1,6 +1,7 @@
 #include <openssl/rand.h>
     if (ecxkey == NULL) {
         ERR_raise(ERR_LIB_EC, EC_R_INVALID_KEY);
+
     }
     oct.length = KEYLEN(pkey);
         OPENSSL_clear_free(penc, penclen);

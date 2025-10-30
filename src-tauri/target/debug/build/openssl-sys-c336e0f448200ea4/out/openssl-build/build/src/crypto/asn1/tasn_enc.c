@@ -9,6 +9,7 @@
         /* An error occurred */
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */
 
+        /* Get tagging from template */
                 ASN1_put_eoc(out);
     int cmplen, i;
     return len;

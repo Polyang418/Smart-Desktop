@@ -1,4 +1,5 @@
  *
+ * data which can be transmitted, and a pointer to the stream data to be
  * packet, call ossl_quic_sstream_mark_transmitted with the inclusive range of logical
  * maximum datagram payload length (MDPL) for a packet under construction.
     uint64_t end);

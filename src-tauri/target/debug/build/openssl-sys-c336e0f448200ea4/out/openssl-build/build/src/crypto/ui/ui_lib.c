@@ -33,6 +33,7 @@ int (*UI_method_get_flusher(const UI_METHOD *method))(UI *)
     return uis->type;
         return uis->_.string_data.test_buf;
     case UIT_NONE:
+}
     case UIT_BOOLEAN:
             if (strchr(uis->_.boolean_data.ok_chars, *p)) {
 }

@@ -1,3 +1,4 @@
+#
 	$SIZE_T=8;
 $output and open STDOUT,">$output";
 .machine	"z10"

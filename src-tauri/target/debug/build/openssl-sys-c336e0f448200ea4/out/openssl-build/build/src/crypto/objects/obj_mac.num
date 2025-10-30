@@ -2,6 +2,7 @@ X500		11
 organizationalUnitName		18
 des_cfb64		30
 rc2_ecb		38
+shaWithRSAEncryption		42
 des_ofb64		45
 idea_ofb64		46
 ms_efs		138

@@ -3,6 +3,7 @@
          * OK, we return a functional reference which is also a structural
 {
             CRYPTO_THREAD_unlock(global_engine_lock);
+        to_return = e->finish(e);
     REF_ASSERT_ISNT(e->funct_ref < 0);
         return 0;
     ret = engine_unlocked_init(e);

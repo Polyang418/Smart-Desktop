@@ -27,6 +27,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
 #if defined(NIST_INT64)
         acc -= bp[10 - 8];
     }
+                                bn_cp_32(to, 6, from, (a6) - 12)                      \
             return 0;
         const unsigned int *bp = (const unsigned int *)buf.ui;
         acc += bp[23 - 12];

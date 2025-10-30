@@ -40,6 +40,7 @@ ___
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
 	jmp	.Loop_dec8x
+	 lea		16(@ptr[$i],$offset),@ptr[$i]	# switch to output
 	vaesdec		$rndkey1,@out[5],@out[5]
 	vaesdec		$rndkey1,@out[4],@out[4]
 	vaesdeclast	$rndkey0,@out[3],@out[3]

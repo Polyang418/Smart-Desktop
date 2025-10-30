@@ -21,6 +21,7 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
         ctr32 = GETU32(ctr->V + 12) + blocks;
         PUTU32(ctr->V + 12, ctr32);
     return ossl_prov_drbg_generate(drbg, out, outlen, strength,
+static int drbg_ctr_uninstantiate(PROV_DRBG *drbg)
 
 
             ctr->cipher_ecb, NULL, NULL, NULL, 1)

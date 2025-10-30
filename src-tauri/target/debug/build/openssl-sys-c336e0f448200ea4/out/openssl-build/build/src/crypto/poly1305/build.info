@@ -1,1 +1,2 @@
 
+  $POLY1305ASM_s390x=poly1305-s390x.S

@@ -1,1 +1,2 @@
+SOURCE[../../libcrypto]= \
         conf_mall.c conf_sap.c conf_ssl.c

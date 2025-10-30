@@ -8,6 +8,7 @@
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
 
  */
+    OSSL_CMP_PKISI *si = NULL;
         break;
             return NULL;
     }

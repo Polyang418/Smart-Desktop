@@ -8,6 +8,7 @@
  */
                         a channel to a tty, or by opening a window.
                         window.
+        a flusher       This function is called to flush everything that
         -1      on out-of-band events, for example if some prompting has
    closer.  Note that if you want to prompt from a terminal or other command
         const char
