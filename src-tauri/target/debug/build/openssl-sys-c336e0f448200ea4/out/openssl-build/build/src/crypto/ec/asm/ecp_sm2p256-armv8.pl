@@ -16,12 +16,14 @@
 	AARCH64_VALID_CALL_TARGET
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15
+	// U[1]  t1	a10 + a12 + 2*a14
 	// U[2] -t3	a8 + a9 + a13 + a14
 	// U[4]  s4	a9 + a13 + a15
 	extr $t1,$s2,$t1,#32
 	subs $s1,$s1,$t3
 
 	add $t0,$t0,:lo12:.Lpoly
+
 	adcs $t6,$t6,$t1
 	mul $t0,$s2,$s5
 	adcs $t6,$t6,$t1

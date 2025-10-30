@@ -8,3 +8,4 @@
             break;
 
         EVP_PKEY_print_params(out, pkey, 0, NULL);
+    EVP_PKEY_CTX_free(ctx);

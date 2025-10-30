@@ -1,3 +1,4 @@
+typedef struct ossl_cc_ack_info_st {
 
  * the demarcation involve the congestion controller accessing internal state of
      * parameter but other parameters are still unbound.

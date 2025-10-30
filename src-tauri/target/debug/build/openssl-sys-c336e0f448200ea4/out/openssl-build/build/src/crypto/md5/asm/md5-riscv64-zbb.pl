@@ -6,6 +6,7 @@ my $code=<<___;
         @{[roriw $a, $a, 32 - $shift]}
         my $orn_part = <<___;
 ___
+    } else {
     ld $C1, 0($INP)
     @{[ROUND1 $C, $D, $A, $B, $C2, 0xf4d50d87, 14, 1]}
     @{[ROUND2 $A, $B, $C, $D, $C3, 0xfffa3942,  4, 1]}

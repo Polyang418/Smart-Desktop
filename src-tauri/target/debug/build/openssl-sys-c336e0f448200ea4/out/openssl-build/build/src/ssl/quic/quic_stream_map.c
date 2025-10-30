@@ -3,6 +3,7 @@
     if (n == l)
     if (a->id > b->id)
 
+void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     uint64_t stream_id,
     QUIC_STREAM *s;
     s->send_state = (ossl_quic_stream_is_local_init(s)

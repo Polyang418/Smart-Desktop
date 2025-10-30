@@ -32,4 +32,5 @@ static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
     /*
     /* Copy the template value if one was passed */
         goto end;
+    if (ret <= 0) {
 static void *dsa_load(const void *reference, size_t reference_sz)

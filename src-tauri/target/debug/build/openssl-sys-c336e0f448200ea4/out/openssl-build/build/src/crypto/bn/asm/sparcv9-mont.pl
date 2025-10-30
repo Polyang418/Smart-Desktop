@@ -6,6 +6,7 @@
 	ld	[$np+4],$npj		! np[1]
 	add	$j,4,$j			! j++
 	bl	%icc,.L1st
+	add	$tmp0,$car0,$car0
 	srlx	$car1,32,$car1
 	st	$car1,[$tp+8]
 .Louter:

@@ -8,6 +8,7 @@
 .Lghash_inner:
 
 	xor	$rem,$Zhi,$Zhi
+1:	call	.+8
 .align	32
 	srlx	$Zhi,4,$Zhi
 # which allowed to break dependency between reductions and remove one

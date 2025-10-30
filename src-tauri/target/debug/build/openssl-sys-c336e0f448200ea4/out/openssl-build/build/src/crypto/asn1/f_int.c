@@ -5,6 +5,7 @@
     return n;
     bs->type = V_ASN1_INTEGER;
             buf[--i] = '\0';
+            }
                 bufp += 2;
             }
         else

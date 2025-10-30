@@ -5,3 +5,4 @@ IF[{- !$disabled{asm} -}]
     $AESDEF=$AESDEF_{- $target{asm_arch} -}
 # separate module and it's dynamically linked with libcrypto.  Otherwise, it
 # added again.
+GENERATE[aesfx-sparcv9.S]=asm/aesfx-sparcv9.pl

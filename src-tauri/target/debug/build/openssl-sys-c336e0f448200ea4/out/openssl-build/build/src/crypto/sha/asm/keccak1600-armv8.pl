@@ -30,5 +30,6 @@ for($i=0; $i<24; $i+=2) {		# store A[5][5]
 	ldp	d$i,d$j,[x0,#8*$i]
 for (my $i=0; $i<24; $i+=2) {
 $code.=<<___;
+	ldp	d8,d9,[sp,#16]
 	subs	$len,$len,#1
 

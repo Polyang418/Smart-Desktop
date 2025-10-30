@@ -7,6 +7,7 @@ static ossl_inline ossl_unused int
     /*
     /*
      * packets are allowed to have this unset, so this will always be 1 for all
+     * other packet types (decode will fail if it is not set). Ignored when
     QUIC_CONN_ID dst_conn_id;
 } QUIC_PKT_HDR;
  * known contextually, and should be passed as short_conn_id_len. If

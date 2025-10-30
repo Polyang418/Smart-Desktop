@@ -22,6 +22,7 @@
 
 
 		&adc($c,$c);
+	&jz(&label("aw_finish"));
 	&add($a,32);
 	}
 	&sub($tmp2,$num);

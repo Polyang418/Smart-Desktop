@@ -1,4 +1,5 @@
  *
+#ifdef S390X_EC_ASM
         break;
         ret->keylen = ED448_KEYLEN;
     CRYPTO_DOWN_REF(&key->references, &i);

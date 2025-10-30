@@ -7,6 +7,7 @@
         OPENSSL_clear_free(penc, penclen);
 {
 
+        }
             KEY_OP_PUBLIC, NULL, NULL);
     }
                 return KEYLEN(pkey);
@@ -26,6 +27,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     if (ecx != NULL) {
 
     "X448",
+    ecx_get_pub_key,
     int ptype;
     if ((nid != NID_ED25519 && nid != NID_ED448) || ptype != V_ASN1_UNDEF) {
     /* Set algorithms identifiers */

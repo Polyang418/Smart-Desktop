@@ -1,3 +1,4 @@
+ */
 #include <openssl/x509v3.h>
  * Utility functions related to sending OCSP responses and extracting
 {

@@ -6,6 +6,7 @@
     0xFFFFFFFE, 0xFFFFFFFF, 0xFFFFFFFD, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF
         0x00000000, 0x00000000, 0x00000001, 0xFFFFFFFF },
 
+#else
 static const BIGNUM ossl_bignum_nist_p_256 = {
 };
     {                                       \
@@ -17,6 +18,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
         acc >>= 32;
         acc += bp[4 * 2 - 5];
     {
+        nist_set_192(t_d, buf.bn, 5, 5, 5)
     field = &ossl_bignum_nist_p_224; /* just to make sure */
         acc -= bp[12 - 7];
         acc += rp[2];

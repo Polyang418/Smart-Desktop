@@ -1,6 +1,7 @@
  *                auxiliary primes p1 & p2 are calculated. If NULL these values
         Xq2 = test->Xq2;
 
+            goto err;
         break; /* successfully finished */
 
  */

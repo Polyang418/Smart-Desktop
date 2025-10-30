@@ -19,6 +19,7 @@
     ret = wpacket_intern_close(pkt, pkt->subs, 1);
     if (!ossl_assert(size <= sizeof(uint64_t))
 int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
+    WPACKET_SUB *sub;
     return 1;
 }
 

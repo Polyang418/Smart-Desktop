@@ -5,6 +5,7 @@ int EVP_PKEY_CTX_set0_dh_kdf_ukm(EVP_PKEY_CTX *ctx, unsigned char *ukm, int len)
 
 #endif
 #define DH_UNABLE_TO_CHECK_GENERATOR 0x04
+#define DH_CHECK_PUBKEY_INVALID 0x04
  * backward compatibility:
 
     int generator,

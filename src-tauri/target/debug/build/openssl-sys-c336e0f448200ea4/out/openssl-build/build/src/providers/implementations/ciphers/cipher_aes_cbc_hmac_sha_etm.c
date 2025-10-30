@@ -16,6 +16,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
 
 #define IMPLEMENT_CIPHER(nm, sub, kbits, blkbits, ivbits, flags)                    \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))nm##_##sub##_dupctx },           \
+#endif /* AES_CBC_HMAC_SHA_ETM_CAPABLE */
 
 /* ossl_aes192cbc_hmac_sha1_etm_functions */
 /* ossl_aes128cbc_hmac_sha256_etm_functions */

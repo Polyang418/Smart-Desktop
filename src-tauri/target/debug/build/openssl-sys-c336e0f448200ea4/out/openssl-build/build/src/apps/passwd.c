@@ -4,6 +4,7 @@
 
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
     }
+    if (*argv != NULL) {
         mode = passwd_md5;
         /* longer than necessary so that we can warn about truncation */
  * Apache password algorithm. (Apparently, the Apache password algorithm is

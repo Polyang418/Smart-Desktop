@@ -7,6 +7,7 @@
             BIO_printf(out, "|");
 struct util_store_cap_data {
     struct util_store_cap_data *ctx = arg;
+    STACK_OF(OPENSSL_STRING) *post_cmds = sk_OPENSSL_STRING_new_null();
     BIO *out;
         case OPT_VV:
                 goto end;

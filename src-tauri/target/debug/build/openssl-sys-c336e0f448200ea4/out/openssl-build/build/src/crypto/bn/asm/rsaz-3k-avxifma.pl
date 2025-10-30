@@ -1,6 +1,7 @@
 # Licensed under the Apache License 2.0 (the "License").  You may not use
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # the next AMM iteration.  This post-condition is true, provided the correct
+my $Bi_xmm   = "%xmm1";
 
     vmovdqu $_R0h,  `32*1`(%rsp)
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
@@ -23,9 +24,11 @@ ___
 
     mov    \$30, $iter
     lea  48(%rax),%rsp
+#
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
     vpbroadcastq    $tmp_xmm, $idx2
+foreach (0..7) {
 $code.=<<___;
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
 foreach (8..15) {

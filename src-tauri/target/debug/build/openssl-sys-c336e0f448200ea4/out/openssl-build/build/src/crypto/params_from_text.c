@@ -1,5 +1,6 @@
     *ishex = CHECK_AND_SKIP_PREFIX(key, "hex");
          * 2's complement negate, part 1
+    }
             break;
     *to = *paramdef;
  * @p:        Array of OSSL_PARAM structures containing keys and values.

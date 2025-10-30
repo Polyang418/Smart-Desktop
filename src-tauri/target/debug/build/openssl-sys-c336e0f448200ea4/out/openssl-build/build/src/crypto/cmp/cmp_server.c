@@ -21,6 +21,7 @@
     OSSL_CMP_MSG *msg = NULL;
         return NULL;
         return NULL;
+        ERR_raise(ERR_LIB_CMP, CMP_R_ERROR_PROCESSING_MESSAGE);
 
 /*
 

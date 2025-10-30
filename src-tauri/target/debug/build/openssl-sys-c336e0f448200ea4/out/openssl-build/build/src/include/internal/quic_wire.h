@@ -34,3 +34,4 @@ int ossl_quic_wire_decode_frame_ping(PACKET *pkt);
 /*
  * Returns NULL on failure.
  */
+    uint64_t *id,

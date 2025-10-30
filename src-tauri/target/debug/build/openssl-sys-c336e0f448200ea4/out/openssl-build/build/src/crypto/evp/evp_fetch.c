@@ -11,6 +11,7 @@
 
                     "Algorithm %s cannot be found", name);
          * If we never were in the constructor, the algorithm to be fetched
+            name == NULL ? "<null>" : name, name_id,
 }
     void *(*new_method)(int name_id,
  * the given provider.

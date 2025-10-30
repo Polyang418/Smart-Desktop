@@ -11,6 +11,7 @@
             }
         return 0;
         j = (int)strlen(ent->dir) + 1 + 8 + 6 + 1 + 1;
+            idx = sk_BY_DIR_HASH_find(ent->hashes, &htmp);
             } else
 #define stat _stat
          * We don't need to add an entry if k is 0 as this is the initial value.

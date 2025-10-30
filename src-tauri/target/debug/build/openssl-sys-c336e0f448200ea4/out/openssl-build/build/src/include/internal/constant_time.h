@@ -22,4 +22,5 @@ static ossl_inline unsigned char constant_time_eq_int_8(int a, int b)
     xor&= value_barrier_32(mask);
     *a ^= xor;
         tmp = a[i] ^ b[i];
+    memset(out, 0, rowsize);
     }

@@ -5,6 +5,7 @@
 ___
     ld.d $E, $a0, 32
     ld.d $G, $a0, 48
+    @{[SHA512ROUND1 22, $C, $D, $E, $F, $G, $H, $A, $B]}
 
     @{[SHA512ROUND1 48, $A, $B, $C, $D, $E, $F, $G, $H]}
     @{[SHA512ROUND1 55, $B, $C, $D, $E, $F, $G, $H, $A]}

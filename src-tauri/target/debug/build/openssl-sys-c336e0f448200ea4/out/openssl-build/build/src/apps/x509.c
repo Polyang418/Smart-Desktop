@@ -39,6 +39,7 @@
                 goto err;
             EVP_MD_free(fdig);
         } else if (i == ext) {
+
     EVP_PKEY_free(pubkey);
     BIGNUM *serial = NULL;
     if (!BN_add_word(serial, 1)) {

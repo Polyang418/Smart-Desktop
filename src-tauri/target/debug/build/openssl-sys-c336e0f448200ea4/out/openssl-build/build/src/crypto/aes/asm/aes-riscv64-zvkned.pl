@@ -49,6 +49,8 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     li a0, 1
     @{[vaeskf2_vi $V24, $V23, 14]}
+    addi $KEYP, $KEYP, 16
+___
 
 .globl rv64i_zvkned_encrypt
     beq $ROUNDS, $T6, L_enc_192

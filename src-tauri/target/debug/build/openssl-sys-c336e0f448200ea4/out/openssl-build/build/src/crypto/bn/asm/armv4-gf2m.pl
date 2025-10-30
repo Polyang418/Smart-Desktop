@@ -5,6 +5,7 @@
 	eor	$lo,$lo,$t1,lsl#21
 	mov	pc,lr
 $code.=<<___;
+# if !defined(_WIN32)
 # endif
 	bl	mul_1x1_ialu		@ a1·b1
 

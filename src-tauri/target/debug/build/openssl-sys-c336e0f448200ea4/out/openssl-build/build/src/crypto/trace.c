@@ -5,8 +5,10 @@
     }
     return 0;
 
+
     return 0;
             trace_attach_cb, trace_detach_cb);
+        return category;
 {
                 (void)BIO_puts(channel, suffix);
             (void)BIO_ctrl(channel, OSSL_TRACE_CTRL_END,

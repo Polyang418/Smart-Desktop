@@ -2,4 +2,5 @@ cargo:rerun-if-env-changed=CC_FORCE_DISABLE
 LIB = None
 CC_x86_64-pc-windows-msvc = None
 CRATE_CC_NO_DEFAULTS = None
+LIB = None
 WindowsSDKVersion = None

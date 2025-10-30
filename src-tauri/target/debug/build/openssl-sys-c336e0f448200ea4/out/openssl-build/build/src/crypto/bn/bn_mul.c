@@ -22,6 +22,7 @@
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     bl = b->top;
     top = al + bl;
+#endif
             rr->top = 16;
             if (i >= 0) {
                 if (bn_wexpand(t, k * 2) == NULL)

@@ -1,3 +1,4 @@
+    {
 #endif /* AES_CTR_ASM */
         if (ctx->ctr != NULL) {
     } else {

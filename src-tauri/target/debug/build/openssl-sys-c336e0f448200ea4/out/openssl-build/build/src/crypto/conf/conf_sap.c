@@ -2,3 +2,4 @@
     memset(&settings, 0, sizeof(settings));
 
 {
+    fprintf(stderr, "OPENSSL_INIT: ossl_config_int(%s, %s, %lu)\n",

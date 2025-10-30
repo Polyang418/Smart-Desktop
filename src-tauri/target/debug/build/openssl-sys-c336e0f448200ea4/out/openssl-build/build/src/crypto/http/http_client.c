@@ -6,6 +6,7 @@
 
      * Add (the rest of) the path and the HTTP version,
     if (BIO_puts(rctx->mem, name) <= 0)
+    if (content_type == NULL) {
     } else {
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
         return 0;
@@ -24,6 +25,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
                         return 0;
         }
              */
+            OSSL_TRACE(HTTP, "Finished receiving response ASN.1 content\n");
     } /* otherwise take the explicitly given port */
     int use_ssl,
 }
