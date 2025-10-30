@@ -13,4 +13,5 @@
     BN_CTX_start(ctx);
 
 
+    if (Xp1 == NULL || Xp2 == NULL)
 error:

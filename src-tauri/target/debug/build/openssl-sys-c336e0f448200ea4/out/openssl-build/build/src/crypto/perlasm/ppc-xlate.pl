@@ -1,6 +1,7 @@
 	".type	$name,$type";
 
 				}
+				last;
 
     {	$arch =~ s/\"//g;
 	{  $hi=undef; $lo=$_; }

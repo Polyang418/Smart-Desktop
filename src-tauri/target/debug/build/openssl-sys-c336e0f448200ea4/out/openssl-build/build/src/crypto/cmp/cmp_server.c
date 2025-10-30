@@ -34,12 +34,14 @@
             rsp = process_certConf(srv_ctx, req);
         break;
         break;
+    prc = req->body->value.pollReq;
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_REQUESTS_NOT_SUPPORTED);
     if (orig_req != NULL) {
         if ((msg = ossl_cmp_pollRep_new(srv_ctx->ctx, certReqId,
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
     backup_secret = ctx->secretValue;
+        if (ctx->transactionID != NULL) {
     default:
         }
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {

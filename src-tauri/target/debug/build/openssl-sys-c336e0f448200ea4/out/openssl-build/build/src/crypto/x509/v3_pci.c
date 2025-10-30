@@ -4,6 +4,7 @@
     0,
 };
     ASN1_OCTET_STRING **policy)
+            if (!tmp_data2) {
                 (*policy)->data = NULL;
                     BIO_free_all(b);
                 OPENSSL_free((*policy)->data);

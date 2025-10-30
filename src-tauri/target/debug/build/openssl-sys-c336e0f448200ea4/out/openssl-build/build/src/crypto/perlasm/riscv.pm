@@ -24,6 +24,7 @@
     my $vtypei = ($mask_policy << 7) | ($tail_policy << 6) | ($sew << 3) | $lmul;
 
     my $vs2 = read_vreg shift;
+    my $vs2 = read_vreg shift;
     # vzext.vf2 vd, vs2, vm
     my $vs2 = read_vreg shift;
 

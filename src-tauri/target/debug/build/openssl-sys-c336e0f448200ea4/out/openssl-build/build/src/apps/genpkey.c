@@ -7,6 +7,8 @@
             conf = app_load_config_modules(opt_arg());
         case OPT_PROV_CASES:
         if (!init_gen_str(&ctx, algname, e, do_param, libctx, app_get0_propq()))
+            ERR_print_errors(bio_err);
+    }
 
         ERR_print_errors(bio_err);
             if (!rv)

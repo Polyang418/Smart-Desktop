@@ -8,6 +8,7 @@
 EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 /** Returns the montgomery data for order(Generator)
+point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
     const BIGNUM *p,
  *  \param  ctx    BN_CTX object (optional)
  *  \param  p      BIGNUM with the prime number (GFp) or the polynomial

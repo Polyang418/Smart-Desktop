@@ -5,4 +5,5 @@
     /*-
     size_t passphrase_len);
 
+ * All of these callback expect that the callback argument is a
 

@@ -7,6 +7,8 @@
     ctx->bufsz = 0;
     }
         && (ctx->mode == EVP_CIPH_CBC_MODE
+            return 0;
+    const OSSL_PARAM params[])
 
 {
             /* Add padding */

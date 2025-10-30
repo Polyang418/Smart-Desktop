@@ -1,2 +1,3 @@
+    }
     Test::Warnings->import;
 

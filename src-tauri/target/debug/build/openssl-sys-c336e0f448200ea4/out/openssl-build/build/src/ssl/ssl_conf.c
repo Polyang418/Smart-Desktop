@@ -36,4 +36,6 @@ typedef struct {
         OPENSSL_free(cctx->cert_filename[i]);
     return cctx->flags;
     if (pre) {
+{
+    cctx->ctx = ctx;
         cctx->poptions = NULL;

@@ -4,6 +4,7 @@
 # All rights reserved.
 # are met:
 use lib "$Bin/../../perlasm";
+use riscv;
 #                                             const unsigned char ivec[16]);
 {
 my ($VL) = ("t4");

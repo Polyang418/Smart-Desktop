@@ -2,6 +2,7 @@
 
     pool = (async_pool *)CRYPTO_THREAD_get_local_ex(CRYPTO_THREAD_LOCAL_ASYNC_POOL_KEY,
         CRYPTO_THREAD_NO_CONTEXT);
+
 static void async_release_job(ASYNC_JOB *job)
 void async_start_func(void)
 

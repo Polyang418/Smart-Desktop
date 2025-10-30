@@ -3,6 +3,7 @@
 #endif
 # ifndef OPENSSL_NO_ECX
  *     OSSL_ENCODER_CTX_new_for_pkey(pkey, selection, "DER", "type-specific",
+ *
 /* DH and X9.42 DH only support key parameters output. */
 ENCODER_w_structure("EC", ec, yes, pem, type_specific_no_pub),
 ENCODER_w_structure("EC", ec, yes, pem, PrivateKeyInfo),

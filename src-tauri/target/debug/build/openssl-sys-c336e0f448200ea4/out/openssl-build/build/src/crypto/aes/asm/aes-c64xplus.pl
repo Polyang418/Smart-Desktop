@@ -2,6 +2,7 @@
 ||	MVKL	(AES_Te-__encrypt),$TEA
 ||	MV	B8,$s[2]
 ||	LDW	*${TEB}[$Te2[3]],$Te2[3]	; Te2[s3>>16],	t1
+||	EXTU	$s[2],EXT1,24,$Te1[2]
 ||	EXTU	$s[1],EXT2,24,$Te2[1]
 ||	ROTL	$Te2[1],TBL2,$Te2[1]		; t3
 	.endasmfunc

@@ -57,6 +57,7 @@ ms_ntds_sec_ext		1292
 tcg_at_cryptographicAnchors		1362
 tcg_kp_EKCertificate		1368
 tcg_tr_cat_componentStatus		1427
+tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_ISO9000		1444
 SLH_DSA_SHAKE_256s		1470

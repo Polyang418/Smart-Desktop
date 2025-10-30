@@ -8,6 +8,7 @@
 #endif
 /* Check availability of the engine */
 #define AES_set_encrypt_key padlock_aes_set_encrypt_key
+    struct padlock_cipher_data *ctx);
 void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 {
 #endif
@@ -20,6 +21,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
     unsigned char *out, size_t blocks,
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
 
+    /* No specific cipher => return a list of supported nids ... */
         break;
         *cipher = padlock_aes_128_cbc();
     case NID_aes_256_cfb:

@@ -2,6 +2,7 @@
 #include <openssl/dh.h>
 
 
+            ERR_clear_last_mark();
 {
                 bp, cb, u)) {
 

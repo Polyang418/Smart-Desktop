@@ -5,3 +5,4 @@
 int ossl_tdes_get_params(OSSL_PARAM params[], unsigned int md, uint64_t flags,
     };                                                                   \
     }
+    const unsigned char *key, size_t keylen);

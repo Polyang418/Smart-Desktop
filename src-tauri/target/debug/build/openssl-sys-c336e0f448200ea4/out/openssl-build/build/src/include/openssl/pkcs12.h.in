@@ -13,4 +13,5 @@ int PKCS12_add1_attr_by_txt(PKCS12_SAFEBAG *bag, const char *attrname, int type,
     const ASN1_ITEM *it,
 
 int PKCS12_parse(PKCS12 *p12, const char *pass, EVP_PKEY **pkey, X509 **cert,
+
 int PKCS12_newpass(PKCS12 *p12, const char *oldpass, const char *newpass);

@@ -10,5 +10,6 @@ round4_step( 0,'%ecx','%edx','%eax','%ebx', '5','0xab9423a7','15');
 .cfi_adjust_cfa_offset	-40
 
 	mov	16(%rax),%rsi
+	mov	40(%rsi),%r10		# disp->ContextRecord
 	call	*__imp_RtlVirtualUnwind(%rip)
 	pop	%r13

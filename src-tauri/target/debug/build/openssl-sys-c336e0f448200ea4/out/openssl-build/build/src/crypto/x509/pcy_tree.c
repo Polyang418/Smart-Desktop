@@ -13,6 +13,7 @@ static void expected_print(BIO *channel,
     X509_POLICY_NODE *node, X509_POLICY_TREE *tree)
         }
         return 0;
+}
             node = sk_X509_POLICY_NODE_value(nodes, i);
             /* If we zapped anyPolicy at top then tree is empty */
  * used as a store for the set of policy nodes used to calculate the user set.

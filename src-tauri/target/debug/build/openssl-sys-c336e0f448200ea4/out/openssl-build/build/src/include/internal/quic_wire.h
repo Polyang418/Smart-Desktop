@@ -1,5 +1,6 @@
 
 #define OSSL_QUIC_FRAME_TYPE_PATH_RESPONSE 0x1B
+#define OSSL_QUIC_FRAME_TYPE_CONN_CLOSE_APP 0x1D
 #define QUIC_TPARAM_MAX_UDP_PAYLOAD_SIZE 0x03
 #define QUIC_TPARAM_INITIAL_SCID 0x0F
  * ==================================
@@ -12,6 +13,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * allocates space for f->len bytes of data after the header, creating a
  * it is automatically copied to the target buffer, otherwise the caller
  * streams.
+ *
 
  *
  * should fill the buffer using the returned pointer.
@@ -21,6 +23,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
  * decode the ack_delay field. This must match the ack_delay_exponent value used
 /*
+ */
  * Decodes a QUIC STREAM frame.
 
  * *max_data.

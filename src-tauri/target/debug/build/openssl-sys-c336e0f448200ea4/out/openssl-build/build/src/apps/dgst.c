@@ -16,6 +16,7 @@ struct doall_dgst_digests {
             for (i = 0; i < sk_OPENSSL_STRING_num(macopts); i++) {
             strlen(hmac_key));
 
+        } else if (BIO_get_md_ctx(bmd, &mctx) <= 0) {
             BIO_printf(bio_err, "Error setting digest\n");
 
             BIO_printf(bio_err, "Length can only be specified for XOF\n");

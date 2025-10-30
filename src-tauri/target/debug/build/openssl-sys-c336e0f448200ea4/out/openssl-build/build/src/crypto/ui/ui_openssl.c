@@ -2,10 +2,12 @@
 
 #if defined(_LIBC)
 #endif
+#else
 /* Declare static functions */
 
         if ((ok = read_string_inner(ui, uis,
             return ok;
+        if (GetEnvironmentVariableW(L"OPENSSL_WIN32_UTF8", NULL, 0) != 0) {
 
         goto error;
 #if defined(TTY_get) && !defined(OPENSSL_SYS_VMS)

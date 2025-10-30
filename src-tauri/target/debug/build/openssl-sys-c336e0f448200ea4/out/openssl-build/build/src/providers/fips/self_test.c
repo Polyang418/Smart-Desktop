@@ -13,5 +13,6 @@ static void set_fips_state(int state)
     EVP_RAND *testrand = NULL;
 
         || !verify_integrity(bio_module, st->bio_read_ex_cb,
+    ok = 1;
     if (type != NULL) {
 {

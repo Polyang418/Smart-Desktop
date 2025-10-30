@@ -4,6 +4,7 @@
      */
  */
 
+ * to check for a race - if so, all but one of the threads "racing" will have
         }
      * for anything.
     initialised = ((ctx->dynamic_dso == NULL) ? 0 : 1);

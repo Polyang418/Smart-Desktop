@@ -1,3 +1,4 @@
+} BNRAND_FLAG;
     OSSL_LIB_CTX *libctx = ossl_bn_get_libctx(ctx);
             } else {
     return bnrand(NORMAL, rnd, bits, top, bottom, strength, ctx);

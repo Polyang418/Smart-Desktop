@@ -5,3 +5,4 @@
 GENERATE[keccak1600-x86_64.s]=asm/keccak1600-x86_64.pl
 GENERATE[sha512p8-ppc.s]=asm/sha512p8-ppc.pl
 GENERATE[sha256-s390x.S]=asm/sha512-s390x.pl
+

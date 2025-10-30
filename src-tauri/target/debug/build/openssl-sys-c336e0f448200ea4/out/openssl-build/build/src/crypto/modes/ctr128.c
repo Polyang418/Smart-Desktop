@@ -6,4 +6,5 @@
         /* did addition carry? */
  * ecount_buf.  Both *num and ecount_buf must be initialised with zeros
     unsigned char ecount_buf[16], unsigned int *num,
+    unsigned int n;
             if (len) {

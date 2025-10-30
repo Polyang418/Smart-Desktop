@@ -12,6 +12,7 @@
             X(10) = W[10];
             BODY_00_15(13, T, A, B, C, D, E, X(13));
             (void)HOST_c2l(data, l);
+            X(2) = l;
         BODY_20_31(27, D, E, T, A, B, C, X(11), X(11), X(13), X(3), X(8));
         BODY_32_39(36, A, B, C, D, E, T, X(4), X(6), X(12), X(1));
         BODY_40_59(53, B, C, D, E, T, A, X(5), X(7), X(13), X(2));

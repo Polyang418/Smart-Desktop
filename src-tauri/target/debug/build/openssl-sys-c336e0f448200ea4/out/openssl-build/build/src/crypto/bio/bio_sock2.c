@@ -1,4 +1,5 @@
 #define MAX_LISTEN SO_MAXCONN
+#define MAX_LISTEN 32
  * Creates a socket.  This should be called before calling any
     if (sock == -1) {
 

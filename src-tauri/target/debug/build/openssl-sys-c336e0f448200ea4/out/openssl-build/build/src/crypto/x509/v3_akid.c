@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
         OPENSSL_free(tmp);
         tmp = i2s_ASN1_OCTET_STRING(NULL, akeyid->serial);
+            OPENSSL_free(tmp);
 err:
                 "name=%s option=%s", cnf->name, cnf->value);
             ERR_raise_data(ERR_LIB_X509V3, X509V3_R_BAD_VALUE,

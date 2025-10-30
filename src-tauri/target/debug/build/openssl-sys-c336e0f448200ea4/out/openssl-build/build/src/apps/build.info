@@ -1,2 +1,3 @@
 SUBDIRS=lib
 ENDIF
+IF[{- !$disabled{'cmp'} -}]

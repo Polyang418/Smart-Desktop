@@ -14,6 +14,7 @@
 #endif
 
 }
+            E_SEED(t0, t1, x3, x4, x1, x2, i + 2);
     E_SEED(t0, t1, x3, x4, x1, x2, 28);
     word2char(x3, d);
     word2char(x4, d + 4);

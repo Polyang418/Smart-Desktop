@@ -17,6 +17,7 @@
             T1 = X[2] = W[2];
             T1 = X[5] = W[5];
             ROUND_00_15(5, d, e, f, g, h, a, b, c);
+            T1 = X[15] = W[15];
 
             (void)HOST_c2l(data, l);
             ROUND_00_15(13, d, e, f, g, h, a, b, c);

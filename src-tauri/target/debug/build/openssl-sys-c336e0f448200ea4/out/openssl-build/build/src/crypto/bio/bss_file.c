@@ -14,3 +14,4 @@
     default:
 {
     return -1;
+static int file_puts(BIO *bp, const char *str)

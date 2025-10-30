@@ -5,6 +5,7 @@
 	&mov	("edi",&wparam(0));
 	&je (&label("no_extended_info"));
 
+
 	&picmeup("ecx","OPENSSL_ia32cap_P");
 	&ret	();
 	&jz	(&label("aligned"));

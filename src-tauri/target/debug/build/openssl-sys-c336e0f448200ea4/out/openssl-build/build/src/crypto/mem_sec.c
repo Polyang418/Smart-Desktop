@@ -6,6 +6,7 @@ static size_t secure_mem_used;
 #ifndef OPENSSL_NO_SECURE_MEMORY
 #ifndef OPENSSL_NO_SECURE_MEMORY
         return 0;
+
     size_t map_size;
     ossl_ssize_t freelist_size;
 

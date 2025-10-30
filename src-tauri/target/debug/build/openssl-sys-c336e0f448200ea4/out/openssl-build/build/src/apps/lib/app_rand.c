@@ -2,3 +2,4 @@
 #include <openssl/rand.h>
 
 {
+        return;

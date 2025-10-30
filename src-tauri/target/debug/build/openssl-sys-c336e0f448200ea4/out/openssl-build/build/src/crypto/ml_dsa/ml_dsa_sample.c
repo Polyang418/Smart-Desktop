@@ -12,5 +12,6 @@ int ossl_ml_dsa_matrix_expand_A(EVP_MD_CTX *g_ctx, const EVP_MD *md,
 
     int offset = 8;
         /* rejection sample in {0..end} to choose an index to place -1 or 1 into */
+                offset = 0;
         out_c->coeff[end] = out_c->coeff[index];
 }

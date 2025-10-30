@@ -27,6 +27,7 @@ $code.=<<___;
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)
 
+___
 	movdqu		0x20($Htbl),$HK
 	#
 	 movdqu		0x20($inp),$Xl

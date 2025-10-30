@@ -1,3 +1,4 @@
+package gentemplate;
         disabled => $opts{disabled} // {},
     print $fh "{-\n ", $name, '(', dump_data(\%opts), ');', " \n-}"
 # collectdepends, expanddepends and reducedepends work together to make
@@ -11,6 +12,7 @@
 
     my $section = shift;
     #     SOURCE[libfoo.a]=libbar.a
+    # The indirect object files must be kept in a separate array so they
     # libraries, because we contain their respective object files in
             if %attrs && $debug_rules;
         @sourcedeps = ( grep { $_ ne $lib } $self->resolvedepends(@sourcedeps) );

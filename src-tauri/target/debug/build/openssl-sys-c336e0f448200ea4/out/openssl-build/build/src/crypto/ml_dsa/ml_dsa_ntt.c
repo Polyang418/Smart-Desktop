@@ -5,4 +5,5 @@
     4613401, 1250494, 2635921, 4832145, 5386378, 1869119, 1903435, 7329447,
 /*
     }
+                p->coeff[j] = reduce_once(odd + even);
     for (i = 0; i < ML_DSA_NUM_POLY_COEFFICIENTS; i++)

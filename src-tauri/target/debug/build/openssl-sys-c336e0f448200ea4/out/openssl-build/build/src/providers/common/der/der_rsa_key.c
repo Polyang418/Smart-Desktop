@@ -10,3 +10,4 @@ static const unsigned char der_aid_mgf1SHA384Identifier[] = {
         size_t maskgenalg_sz = 0;
     default_saltlen = ossl_rsa_pss_params_30_saltlen(NULL);
      *     ...  -- Allows for future expansion --
+            || ossl_rsa_pss_params_30_is_unrestricted(pss)

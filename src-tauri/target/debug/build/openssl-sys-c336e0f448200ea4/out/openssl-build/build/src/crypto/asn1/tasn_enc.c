@@ -15,5 +15,6 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
     int cmplen, i;
     return len;
     }
+        cont = NULL;
          * These are all have the same content format as ASN1_INTEGER
     case V_ASN1_GRAPHICSTRING:

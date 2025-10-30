@@ -21,6 +21,7 @@
 	aes_kexpand2	%f4, %f2, %f4
 	std		%f0, [$inp + 0]
 .align	32
+	aes_eround01	%f`16+8*$i+0`, %f0, %f2, %f4
 .align	32
 _aes128_encrypt_2x:
 	aes_eround23_l	%f54, %f10, %f6, %f6

@@ -1,6 +1,8 @@
+    return ret;
     unsigned char *ext_der = NULL;
 {
 
+        ext_der = generic_asn1(value, ctx, &ext_len);
         ERR_raise(ERR_LIB_X509V3, ERR_R_ASN1_LIB);
 
     typ = ASN1_generate_v3(value, ctx);

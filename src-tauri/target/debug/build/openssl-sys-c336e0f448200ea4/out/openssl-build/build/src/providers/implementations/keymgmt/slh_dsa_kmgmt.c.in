@@ -13,3 +13,4 @@
         void *vp = gctx->entropy;
 #define MAKE_KEYMGMT_FUNCTIONS(alg, fn)                                                 \
         return slh_dsa_new_key(provctx, alg);                                           \
+MAKE_KEYMGMT_FUNCTIONS("SLH-DSA-SHAKE-192s", shake_192s);

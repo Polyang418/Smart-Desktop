@@ -10,6 +10,7 @@
         OPENSSL_free(meth);
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 {
+        const ECDSA_SIG *sig,
 {
 {
 void EC_KEY_METHOD_get_compute_key(const EC_KEY_METHOD *meth,

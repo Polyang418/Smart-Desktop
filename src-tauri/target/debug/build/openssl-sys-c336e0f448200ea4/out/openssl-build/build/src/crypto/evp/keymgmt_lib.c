@@ -7,6 +7,7 @@
         }
     int selection, const OSSL_PARAM params[])
         if (keymgmt2 != NULL
+            void *tmp_keydata = NULL;
             if (ok) {
     if (keydata1 == NULL || keydata2 == NULL)
     /*

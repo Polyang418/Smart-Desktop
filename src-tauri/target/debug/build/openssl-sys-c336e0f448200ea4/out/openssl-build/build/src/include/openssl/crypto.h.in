@@ -27,4 +27,5 @@ int OPENSSL_isservice(void);
 
 #define OPENSSL_INIT_ENGINE_DYNAMIC 0x00000400L
 
+OSSL_LIB_CTX *OSSL_LIB_CTX_new_child(const OSSL_CORE_HANDLE *handle,
 #endif
