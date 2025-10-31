@@ -3,6 +3,7 @@
         return 0;
 {
         assert(txfc->parent->parent == NULL);
+}
 
 {
 {

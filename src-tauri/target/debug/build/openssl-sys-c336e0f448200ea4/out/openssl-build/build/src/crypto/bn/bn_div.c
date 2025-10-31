@@ -4,6 +4,7 @@
         if (!BN_lshift1(dv, dv))
     BN_CTX_end(ctx);
     return ret;
+ */
 #define BN_DIV3W
 #endif
 #define bn_div_words(n0, n1, d0)        \

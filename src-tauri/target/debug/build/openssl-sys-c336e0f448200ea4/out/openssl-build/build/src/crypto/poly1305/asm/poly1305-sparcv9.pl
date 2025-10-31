@@ -37,6 +37,7 @@ my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	fsubd	$h2hi,$c2hi,$h2hi
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
 	fmuld	$x1,$s3lo,$h0lo
+	fmuld	$x1,$r0lo,$h1lo
 	fmaddd	$x3,$r0hi,$h3hi,$h3hi
 	fmaddd	$x2,$s2hi,$h0hi,$h0hi
 	 fsubd	$y0,$two0, $y0  		! de-bias input

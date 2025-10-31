@@ -1,3 +1,4 @@
+ *
     DES_cblock d;
 
         if (n == 0) {

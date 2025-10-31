@@ -8,6 +8,7 @@ sub fixup_cmd_elements {
             $_ = shift;
 
 
+
                       # produces a string, given $_
     my @items;        # Items to iterate over
              $product = $opts{delimiters} ? '{}' : '';

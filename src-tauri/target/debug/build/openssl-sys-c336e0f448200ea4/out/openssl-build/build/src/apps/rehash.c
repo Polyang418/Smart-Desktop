@@ -2,6 +2,7 @@
 };
 static const char *suffixes[] = { "", "r" };
 
+
 }
         BIO_printf(bio_err, "%s: error: skipping %s, cannot open file\n",
         goto end;

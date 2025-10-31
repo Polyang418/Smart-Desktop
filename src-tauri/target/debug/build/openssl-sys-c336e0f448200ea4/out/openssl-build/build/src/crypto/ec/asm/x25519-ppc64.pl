@@ -6,6 +6,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	adde	$acc2,$acc2,$t1
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
+	 mulld	$t2,$a2,$a2		# a[2]*a[2]
 	adde	$acc4,$acc4,$t3
 .align	5
 	subfe	$t1,$t1,$t1		# carry -> ~mask
@@ -17,6 +18,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	sradi	$t0,$a3,63		# most significant bit -> mask
 
 	xor	$zero,$zero,$zero
+	srdi	$t0,@a[0],8
 	std	r28,`$FRAME-8*4`($sp)
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 	unshift(@a,pop(@a));

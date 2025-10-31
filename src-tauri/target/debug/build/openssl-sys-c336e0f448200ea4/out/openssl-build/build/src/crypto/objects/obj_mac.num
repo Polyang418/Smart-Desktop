@@ -62,6 +62,7 @@ tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_ISO9000		1444
+ML_DSA_44		1457
 SLH_DSA_SHAKE_256s		1470
 SLH_DSA_SHAKE_192s_WITH_SHAKE256		1483
 SLH_DSA_SHAKE_192f_WITH_SHAKE256		1484

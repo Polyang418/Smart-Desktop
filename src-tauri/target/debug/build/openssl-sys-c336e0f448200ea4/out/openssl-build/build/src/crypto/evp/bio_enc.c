@@ -10,6 +10,7 @@
                         (unsigned char *)out, &buf_len,
                     return 0;
                 outl -= buf_len;
+                    ctx->read_start, i)) {
         }
             return i;
         while (n > 0) {

@@ -1,3 +1,4 @@
+ * Copyright 2000-2025 The OpenSSL Project Authors. All Rights Reserved.
 #include <openssl/sha.h>
 
 } OPTION_CHOICE;

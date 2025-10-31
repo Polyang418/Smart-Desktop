@@ -3,6 +3,7 @@
 
         type b,                                                      \
     }
+ * Safe subtraction helpers
         type r;                                                      \
         *err |= 1;                                                   \
             *err |= 1;                                               \

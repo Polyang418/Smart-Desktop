@@ -3,4 +3,5 @@ if ($flavour =~ /3[12]/) {
 	stg	@T[0],`$stdframe+0*8`($sp)	# tab[0]=0
 	 xgr	$a48,$a8
 
+.align	16
 	la	$sp,0(%r1,$sp)			# alloca

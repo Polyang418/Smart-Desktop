@@ -7,6 +7,7 @@
     }
     }
 #endif
+
 #ifdef OPENSSL_KTLS_AES_GCM_256
             return 0;
         memcpy(crypto_info->gcm256.iv, eiv, TLS_CIPHER_AES_GCM_256_IV_SIZE);

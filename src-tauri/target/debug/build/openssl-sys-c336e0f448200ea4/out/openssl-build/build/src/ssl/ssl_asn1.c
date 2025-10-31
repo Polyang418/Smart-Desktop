@@ -9,6 +9,7 @@
 #endif /* OPENSSL_NO_PSK */
         return 0;
     id = 0x03000000L | ((unsigned long)as->cipher->data[0] << 8L)
+    if (!ssl_session_strndup(&ret->psk_identity_hint, as->psk_identity_hint))
         ret->ext.tick = NULL;
     }
     if (as->ticket_appdata != NULL) {

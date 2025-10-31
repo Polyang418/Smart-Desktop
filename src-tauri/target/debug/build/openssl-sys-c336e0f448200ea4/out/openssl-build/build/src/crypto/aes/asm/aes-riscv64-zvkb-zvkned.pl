@@ -22,4 +22,5 @@ ___
 
     @{[vle32_v $V10, $KEYP]}
     @{[vle32_v $V20, $INP]}
+    @{[vaesem_vs $V24, $V8]}
 close STDOUT or die "error closing STDOUT: $!";

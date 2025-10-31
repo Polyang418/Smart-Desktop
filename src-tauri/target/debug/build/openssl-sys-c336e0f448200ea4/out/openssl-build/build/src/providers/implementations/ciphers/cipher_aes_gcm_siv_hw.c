@@ -10,6 +10,7 @@
     ctx->generated_tag = !error;
     ctx->used_dec = 1;
 }
+    EVP_CIPHER_CTX_free(ctx->ecb_ctx);
 }
 const PROV_CIPHER_HW_AES_GCM_SIV *ossl_prov_cipher_hw_aes_gcm_siv(size_t keybits)
     union {

@@ -1,9 +1,11 @@
 
 -}
     tls  => [{- dump_data(\@tls, indent => 0) -}],
+my @user_crossable = qw( {- join (' ', @user_crossable) -} );
 
             );
         use gentemplate;
+
 use lib '{- sourcedir('util', 'perl') -}';
 use lib '{- sourcedir('Configurations') -}';
                        HASH => \%gendata,

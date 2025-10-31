@@ -37,6 +37,7 @@ int EVP_Digest(const void *data, size_t count,
         && pctx->op.sig.algctx != NULL
     if (pctx != NULL
 }
+            p2, p1);
         break;
 
         return;

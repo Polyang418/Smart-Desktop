@@ -33,6 +33,7 @@ ___
 	vaesenc		$rndkey,@out[2],@out[2]
 	vaesenc		$rndkey0,@out[1],@out[1]
 	vaesenc		$rndkey0,@out[3],@out[3]
+	vaesenc		$rndkey0,@out[5],@out[5]
 	vaesenc		$rndkey0,@out[6],@out[6]
 	je	.Lenc8x_tail
 	vaesenc		$rndkey1,@out[0],@out[0]

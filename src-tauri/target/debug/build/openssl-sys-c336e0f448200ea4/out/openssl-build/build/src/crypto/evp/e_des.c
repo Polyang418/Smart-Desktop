@@ -1,3 +1,4 @@
+        OSSL_UNION_ALIGN;
     const DES_key_schedule *ks, unsigned char iv[8]);
     return 1;
         int num = EVP_CIPHER_CTX_get_num(ctx);

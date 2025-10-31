@@ -9,6 +9,7 @@ static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
 }
  * Return 1 if verified, or 0 if it fails.
     if (!integrity_self_test(ev, libctx))
+        status = read_ex_cb(bio, buf, sizeof(buf), &bytes_read);
 static void set_fips_state(int state)
     EVP_RAND *testrand = NULL;
 

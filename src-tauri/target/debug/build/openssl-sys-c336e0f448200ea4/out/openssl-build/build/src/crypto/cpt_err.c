@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
 
         "hex string too short" },
         "no space for terminating null" },

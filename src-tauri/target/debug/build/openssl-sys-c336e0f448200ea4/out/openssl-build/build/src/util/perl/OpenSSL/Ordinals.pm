@@ -20,6 +20,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
         $items[0]->{platforms} = { %alias_platforms };
 
 
+sub set_version {
     my $self = shift;
         if ($baseversion ne '*') {
 =item B<< $ordinals->invalidate >>

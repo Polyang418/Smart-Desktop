@@ -50,6 +50,7 @@
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");
             BIO_printf(bio, "Yes\n");
+
         if (*q != ',' && *q != '\0') {
         }
         BIO_printf(bio_err, "No extensions in certificate\n");

@@ -4,6 +4,7 @@
 # ====================================================================
 # $flavour is the first argument if it doesn't look like a file
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
+    die "can't locate arm-xlate.pl";
 $len="r3";
 	nop
 	ldmia	r12,{r4-r11}		@ copy rem_4bit ...

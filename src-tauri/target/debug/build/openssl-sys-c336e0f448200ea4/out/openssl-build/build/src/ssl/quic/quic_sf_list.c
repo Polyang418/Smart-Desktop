@@ -7,5 +7,6 @@
     int *fin)
 
 
+
         if (data != NULL) {
 

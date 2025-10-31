@@ -1,6 +1,7 @@
 
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_PARAM_AEAD_MAC_KEY);
             ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_GET_PARAMETER);
+        ctx->taglen = sz;
 static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
         && !OSSL_PARAM_set_octet_string(p, ctx->base.oiv, ctx->base.ivlen)

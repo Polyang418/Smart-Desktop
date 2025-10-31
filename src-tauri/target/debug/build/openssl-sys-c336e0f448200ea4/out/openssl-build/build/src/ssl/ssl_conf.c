@@ -17,6 +17,7 @@
     CERT *cert;
         ctx = cctx->ctx;
     if (cctx->canames == NULL)
+    return SSL_add_store_cert_subjects_to_stack(cctx->canames, value);
 {
         if (BIO_read_filename(in, value) <= 0)
     char *endptr = NULL;
@@ -33,6 +34,7 @@ typedef struct {
     const ssl_conf_cmd_tbl *runcmd;
             return ctrl_switch_option(cctx, runcmd);
         const ssl_conf_cmd_tbl *runcmd;
+
     size_t i;
         OPENSSL_free(cctx->cert_filename[i]);
     return cctx->flags;

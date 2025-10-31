@@ -16,5 +16,6 @@ typedef u64 u64_a1 __attribute((__aligned__(1)));
     union {
     ctx->nonce.c[0] = L = flags0 & 7;
         return -2; /* too much data */
+        len -= n;
     if (len) {
 

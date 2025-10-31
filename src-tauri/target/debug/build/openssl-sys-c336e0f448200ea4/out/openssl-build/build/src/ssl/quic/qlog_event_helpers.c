@@ -15,6 +15,7 @@
             QLOG_U64("ect0", ack.ect1);
         OSSL_QUIC_FRAME_RESET_STREAM f;
             goto unknown;
+    case OSSL_QUIC_FRAME_TYPE_STOP_SENDING: {
 
     case OSSL_QUIC_FRAME_TYPE_CRYPTO: {
     } break;

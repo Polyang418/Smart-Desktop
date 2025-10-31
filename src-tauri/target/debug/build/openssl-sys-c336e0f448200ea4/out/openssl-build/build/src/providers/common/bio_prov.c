@@ -1,6 +1,7 @@
  * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
  *
 #include <assert.h>
+    for (; fns->function_id != 0; fns++) {
             break;
         case OSSL_FUNC_BIO_READ_EX:
                 c_bio_up_ref = OSSL_FUNC_BIO_up_ref(fns);

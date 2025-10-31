@@ -17,6 +17,7 @@
 }
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:
     if (pss == NULL)
+    /* Decode PSS parameters */
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
     }

@@ -1,4 +1,5 @@
  * Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
     pthread_attr_destroy(&attr);
 CRYPTO_MUTEX *ossl_crypto_mutex_new(void)
 
