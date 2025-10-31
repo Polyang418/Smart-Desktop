@@ -61,6 +61,7 @@ OSSL_DEPRECATEDIN_3_0 int ECDSA_sign_ex(int type, const unsigned char *dgst,
  *  \param  sig      pointer to the DER encoded signature
  */
     int (*keygen)(EC_KEY *key));
+        const BIGNUM *in_r,
         int sig_len, EC_KEY *eckey),
         EC_KEY *eckey));
         EC_KEY *eckey),

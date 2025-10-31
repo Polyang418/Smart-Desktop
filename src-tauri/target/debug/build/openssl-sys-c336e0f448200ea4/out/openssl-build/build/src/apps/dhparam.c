@@ -3,6 +3,7 @@
 #ifndef OPENSSL_NO_ENGINE
     char *infile = NULL, *outfile = NULL, *prog;
         case OPT_DSAPARAM:
+        case OPT_2:
             verbose = 1;
                 "Error, unable to initialise %s parameters\n",
         }

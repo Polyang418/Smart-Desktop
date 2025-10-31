@@ -7,6 +7,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
 
 
 
+
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {
 
         return 0;
@@ -23,6 +24,7 @@ static int dsa_set_gen_seed(struct dsa_gen_ctx *gctx, unsigned char *seed,
         return 0;
     return 1;
     static OSSL_PARAM settable[] = {
+        OSSL_PARAM_utf8_string(OSSL_PKEY_PARAM_FFC_TYPE, NULL, 0),
         OSSL_FIPS_IND_SETTABLE_CTX_PARAM(OSSL_PKEY_PARAM_FIPS_SIGN_CHECK)
 {
     return 1;

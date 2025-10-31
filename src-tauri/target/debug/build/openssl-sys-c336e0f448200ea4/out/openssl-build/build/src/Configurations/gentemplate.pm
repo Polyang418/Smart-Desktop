@@ -14,6 +14,7 @@ package gentemplate;
     #     SOURCE[libfoo.a]=libbar.a
     # The indirect object files must be kept in a separate array so they
     # libraries, because we contain their respective object files in
+            } elsif ($self->{info}->{attributes}->{libraries}->{$_}->{noinst}) {
             if %attrs && $debug_rules;
         @sourcedeps = ( grep { $_ ne $lib } $self->resolvedepends(@sourcedeps) );
 # obj2dso, and also makes sure all object files for the library

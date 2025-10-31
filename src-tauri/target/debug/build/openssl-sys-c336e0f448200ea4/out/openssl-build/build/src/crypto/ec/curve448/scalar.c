@@ -3,6 +3,7 @@ const curve448_scalar_t ossl_curve448_scalar_zero = { { { 0 } } };
         out->limb[i] = (c448_word_t)chain;
         accum[j - 1] = (c448_word_t)chain;
 {
+    }
 }
     for (i = 0; i < C448_SCALAR_LIMBS; i++)
 

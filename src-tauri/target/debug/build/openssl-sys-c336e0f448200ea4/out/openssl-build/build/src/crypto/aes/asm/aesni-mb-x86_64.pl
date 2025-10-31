@@ -6,6 +6,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 }
 	aesenc		$rndkey0,@out[0]
 	 movdqu		-0x78($key),$zero	# reload 0-round key
+	 movdqu		(@inptr[1],$offset),@inp[1]
 	 pxor		@inp[0],@out[0]
 	dec	$num
 	#pxor	@inp[2],@out[2]

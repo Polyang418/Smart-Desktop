@@ -29,6 +29,7 @@
 	ldx		[$inp - 16], %o0
 	ldd		[$key + 16], %f10	! round[1]
 	faesdeclx	%f4, %f8, %f2
+my $one = "%f14";
 .align	32
 	add		$rounds, $key, $end
 .Loop_ctr32:

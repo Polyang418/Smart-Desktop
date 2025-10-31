@@ -11,6 +11,7 @@
     for (i = dlen; i > 0; i -= 3) {
             goto end;
         }
+    }
 }
     if (eof < -1 || eof > 2)
 

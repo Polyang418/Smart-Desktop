@@ -11,6 +11,7 @@
     UINT_RANGE r;
     return 1;
 {
+    struct ring_buf old_ring_buf = qss->ring_buf;
     /*
     /*
      */

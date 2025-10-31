@@ -3,4 +3,5 @@
          * deadline
     ossl_crypto_mutex_unlock(m);
     qta->cv = ossl_crypto_condvar_new();
+    return 1;
 

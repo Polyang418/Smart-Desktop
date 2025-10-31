@@ -6,6 +6,7 @@
 	&je (&label("no_extended_info"));
 
 
+	&xor	("eax","eax");
 	&picmeup("ecx","OPENSSL_ia32cap_P");
 	&ret	();
 	&jz	(&label("aligned"));

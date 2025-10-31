@@ -13,6 +13,7 @@ extern "C" {
  * Set the timestamp of an SCT (epoch time in milliseconds).
  * NID_ecdsa_with_SHA256 (or NID_undef if incorrect/unset).
 /*
+ * Set the extensions of an SCT.
 
 __owur int SCT_set_source(SCT *sct, sct_source_t source);
 void SCT_print(const SCT *sct, BIO *out, int indent, const CTLOG_STORE *logs);
@@ -24,3 +25,4 @@ void SCT_print(const SCT *sct, BIO *out, int indent, const CTLOG_STORE *logs);
  * Should be deleted by the caller using CTLOG_free when no longer needed.
  */
 int CTLOG_new_from_base64_ex(CTLOG **ct_log, const char *pkey_base64,
+ * Should be deleted by the caller using CTLOG_STORE_free when no longer needed.

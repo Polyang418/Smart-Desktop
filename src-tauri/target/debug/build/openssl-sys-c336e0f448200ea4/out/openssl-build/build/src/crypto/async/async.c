@@ -8,6 +8,7 @@ void async_start_func(void)
 
         /* Check for size > 0 to avoid malloc(0) */
         }
+    async_pool *pool;
         }
 
     async_ctx_free();

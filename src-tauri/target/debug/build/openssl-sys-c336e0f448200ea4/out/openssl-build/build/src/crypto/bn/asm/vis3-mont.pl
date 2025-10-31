@@ -2,6 +2,7 @@ $frame = "STACK_FRAME";
 #include "crypto/sparc_arch.h"
 
 	(map("%g$_",(1..5)),map("%o$_",(0..5,7)));
+$rp="%o0";	# BN_ULONG *rp,
 	add	%sp,	$bias,	%g4	! real top of stack
 	addxc	%g0,	$hi1,	$hi1
 	mulx	$nj,	$m1,	$nlo	! np[1]*m1

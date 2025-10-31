@@ -9,6 +9,7 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
 
     return 1;
     if (in2 == NULL)
+    if (in3 == NULL)
     const unsigned char *in2, size_t in2len,
     memcpy(V_tmp, ctr->V, 16);
 

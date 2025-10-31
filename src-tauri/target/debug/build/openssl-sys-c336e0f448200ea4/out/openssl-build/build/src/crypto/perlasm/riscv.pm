@@ -18,6 +18,7 @@
     my $template = 0b0101110_00000_00000_000_00000_1010111;
     return ".word ".($template | ($vm << 25) | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7))
 
+    my $vd = read_vreg shift;
 
     my $template = 0b0101111_00000_00000_100_00000_1010111;
     # vor.vv vd, vs2, vs1

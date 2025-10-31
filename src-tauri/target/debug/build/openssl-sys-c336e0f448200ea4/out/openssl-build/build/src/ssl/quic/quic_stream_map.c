@@ -9,6 +9,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     s->send_state = (ossl_quic_stream_is_local_init(s)
                         || ossl_quic_stream_is_bidi(s))
 
+    OPENSSL_free(stream);
 
     QUIC_STREAM key;
          * We can still have data to send in DATA_SENT due to retransmissions,

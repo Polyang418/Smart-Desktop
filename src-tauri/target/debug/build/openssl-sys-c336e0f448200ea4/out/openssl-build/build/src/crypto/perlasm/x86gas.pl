@@ -10,5 +10,6 @@ $align=16;
 .long	$f
 ___
     elsif ($::elf)
+    {   $initseg.=<<___;	# applies to both Cygwin and Mingw
     elsif ($::macosx)
     elsif ($::aout)

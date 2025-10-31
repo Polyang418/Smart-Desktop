@@ -7,5 +7,6 @@ $t0 ="r15";
 	add	$f,$f,@X[$i%16]
 Lcross_page:
 	$POP	r28,`$FRAME-$SIZE_T*4`($sp)
+# This is private block function, which uses tailored calling
 	ori	$K,$K,0xbcdc
 ___

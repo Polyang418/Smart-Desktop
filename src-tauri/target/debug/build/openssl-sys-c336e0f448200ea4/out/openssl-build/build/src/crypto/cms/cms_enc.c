@@ -4,3 +4,4 @@
     if (!enc || !ec->key) {
         }
 {
+        if (!cms->d.encryptedData) {

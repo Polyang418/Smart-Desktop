@@ -25,3 +25,4 @@ static void expected_print(BIO *channel,
  * Return codes:
  *  X509_PCY_TREE_FAILURE:  Failure to satisfy explicit policy
 
+    if (init_ret & X509_PCY_TREE_EXPLICIT) {

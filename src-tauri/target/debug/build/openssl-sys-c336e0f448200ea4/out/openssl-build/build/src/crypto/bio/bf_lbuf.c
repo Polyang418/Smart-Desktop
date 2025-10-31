@@ -3,6 +3,7 @@ static int linebuffer_read(BIO *h, char *buf, int size);
 
 };
 {
+    char *obuf; /* the output char array */
 
     ctx->obuf_len = 0;
             i = ctx->obuf_size - ctx->obuf_len;

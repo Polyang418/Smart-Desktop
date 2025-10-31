@@ -11,6 +11,7 @@
 ||	ADDKPC	__decrypt,B0
 ||	MV	B8,$s[2]
 	LDW	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
+||	XOR	$s[3],$Td2[1],$s[3]
 ||	XOR.L	$s[2],$Td1[2],$s[2]
 	LDBU	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
 ||	LDBU	*${TEA}[$Td1[2]],$Td1[2]	; Td1[s2>>8],	t3

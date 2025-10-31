@@ -5,6 +5,7 @@
 /*
 #define X(i) XX[i]
 {
+    C = c->h2;
 
     for (;;) {
             X(3) = W[3];

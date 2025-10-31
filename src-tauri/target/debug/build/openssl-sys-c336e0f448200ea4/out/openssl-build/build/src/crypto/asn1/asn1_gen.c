@@ -12,6 +12,7 @@
 
 static int asn1_cb(const char *elem, int len, void *bitstr)
     for (i = 0, p = elem; i < len; p++, i++) {
+        if (*p == ':') {
 
             return -1;
             return -1;

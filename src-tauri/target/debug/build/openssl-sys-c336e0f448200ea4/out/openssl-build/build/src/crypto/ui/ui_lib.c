@@ -28,6 +28,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
         return 0;
 }
         method->ui_read_string = reader;
+    void *(*duplicator)(UI *ui, void *ui_data),
     return -1;
 int (*UI_method_get_opener(const UI_METHOD *method))(UI *)
 int (*UI_method_get_flusher(const UI_METHOD *method))(UI *)

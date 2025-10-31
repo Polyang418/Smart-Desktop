@@ -1,4 +1,5 @@
 typedef struct {
+    STACK_OF(OPENSSL_CSTRING) *prop_namelist;
     OPENSSL_free(ps);
     }
 #ifndef OPENSSL_SMALL_FOOTPRINT

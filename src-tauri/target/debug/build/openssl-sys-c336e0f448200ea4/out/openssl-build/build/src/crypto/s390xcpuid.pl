@@ -15,6 +15,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 my ($in,$len,$fc,$param) = map("%r$_",(2..5));
 $code.=<<___;
 	lr	%r0,$fc
+
 s390x_kmo:
 
 	lr	%r0,$fc

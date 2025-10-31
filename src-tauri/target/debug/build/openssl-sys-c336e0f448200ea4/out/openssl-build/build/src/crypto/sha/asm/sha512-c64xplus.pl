@@ -1,6 +1,7 @@
 #! /usr/bin/env perl
 # zero it upon entry.
 ($S1lo,$CHlo,$S0lo,$t0lo)=map("B$_",(10..13));
+|| [A0]	MVKH	0x60000,B1
 	ADDAW	SP,2,$Xihi
 	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
 ||	MVD	$Hlo,$Hctxlo

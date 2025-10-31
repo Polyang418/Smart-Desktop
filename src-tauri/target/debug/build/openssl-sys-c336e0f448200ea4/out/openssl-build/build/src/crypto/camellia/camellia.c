@@ -1,3 +1,4 @@
+ * The Camellia Code included herein is developed by
  * Camellia low level APIs are deprecated for public use, but still ok for
 /* S-box data */
         0x6f6f6f00, 0x4b4b4b00, 0x13131300, 0xbebebe00, 0x63636300, 0x2e2e2e00,

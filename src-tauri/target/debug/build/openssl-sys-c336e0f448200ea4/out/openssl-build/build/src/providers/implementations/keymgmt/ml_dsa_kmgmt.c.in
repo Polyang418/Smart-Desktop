@@ -22,6 +22,8 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     }
     return gctx;
     ML_DSA_KEY *key = NULL;
+        return NULL;
     }
 /* clang-format off */
+    }
 

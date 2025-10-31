@@ -5,6 +5,7 @@
 
     {	$arch =~ s/\"//g;
 	{  $hi=undef; $lo=$_; }
+	if (defined($hi))
     }
 #   my $foo = "v33";
 }

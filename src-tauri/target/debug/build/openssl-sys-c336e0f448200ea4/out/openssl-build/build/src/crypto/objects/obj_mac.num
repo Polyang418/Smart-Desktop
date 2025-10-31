@@ -49,6 +49,7 @@ aes_192_ocb		959
 gost89_ctr		1011
 auth_gost01		1050
 sha512_256		1095
+sm4_cfb8		1138
 hmacWithDstu34311		1156
 NAIRealm		1211
 modp_4096		1215
@@ -63,4 +64,5 @@ tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_ISO9000		1444
 SLH_DSA_SHAKE_256s		1470
 SLH_DSA_SHAKE_192s_WITH_SHAKE256		1483
+SLH_DSA_SHAKE_192f_WITH_SHAKE256		1484
 aes_128_cbc_hmac_sha1_etm		1487

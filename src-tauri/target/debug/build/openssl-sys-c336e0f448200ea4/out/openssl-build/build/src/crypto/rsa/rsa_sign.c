@@ -11,6 +11,7 @@ ENCODE_DIGESTINFO_SHA(sha384, 0x02, SHA384_DIGEST_LENGTH)
         MD_NID_CASE(md2, MD2_DIGEST_LENGTH)
 #endif
 /* Size of an SSL signature: MD5+SHA1 */
+ *
 
 #ifndef FIPS_MODULE
          * NID_md5_sha1 corresponds to the MD5/SHA1 combination in TLS 1.1 and

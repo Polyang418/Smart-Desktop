@@ -5,6 +5,7 @@
             out[n] = inp[n] ^ key->buf[n];
 #define POLY1305_ctx(actx) ((POLY1305 *)(actx + 1))
 static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
+        actx->key.partial_len = 0;
 
         ctr += i + tail;
     {

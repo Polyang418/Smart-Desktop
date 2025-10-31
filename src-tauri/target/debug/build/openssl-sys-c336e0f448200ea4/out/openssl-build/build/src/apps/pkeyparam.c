@@ -4,6 +4,7 @@
 #include <openssl/evp.h>
     { "help", OPT_HELP, '-', "Display this summary" },
 #ifndef OPENSSL_NO_ENGINE
+    prog = opt_init(argc, argv, pkeyparam_options);
         opthelp:
             check = 1;
             break;

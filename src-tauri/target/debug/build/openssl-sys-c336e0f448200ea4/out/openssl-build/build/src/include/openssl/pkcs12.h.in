@@ -8,6 +8,7 @@ PKCS12_SAFEBAG *PKCS12_item_pack_safebag(void *obj, const ASN1_ITEM *it,
 PKCS8_PRIV_KEY_INFO *PKCS8_decrypt(const X509_SIG *p8, const char *pass,
     OSSL_LIB_CTX *ctx,
     const char *pass, int passlen, unsigned char *salt,
+int PKCS12_add_friendlyname_utf8(PKCS12_SAFEBAG *bag, const char *name,
 int PKCS12_add1_attr_by_txt(PKCS12_SAFEBAG *bag, const char *attrname, int type,
     const char *propq);
     const ASN1_ITEM *it,

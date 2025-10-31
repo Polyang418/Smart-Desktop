@@ -1,5 +1,6 @@
 #include <openssl/x509v3.h>
     const X509_POLICY_NODE *const *b)
+    idx = sk_X509_POLICY_NODE_find(nodes, &l);
     X509_POLICY_NODE *node;
     if (tree->node_maximum > 0 && tree->node_count >= tree->node_maximum)
 

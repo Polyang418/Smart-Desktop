@@ -21,4 +21,6 @@
 OPENSSL_instrument_bus2:
 	.byte	0xf0		# lock
 	lea	($out,%rdx,4),$out	# conditional ++$out
+	ret
+
 

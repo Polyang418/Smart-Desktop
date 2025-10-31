@@ -8,6 +8,7 @@
     addi $KEYP, $KEYP, 16
     @{[vle32_v $V6, $KEYP]}
     addi $KEYP, $KEYP, 16
+    @{[vaesdm_vs $V24, $V4]}   # with round key w[12,15]
     @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
 }
 
@@ -20,6 +21,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     ret
     @{[aes_192_load_key $KEYP]}
 
+    @{[vxor_vv $V24, $V24, $V17]}
     @{[vse32_v $V24, $OUTP]}
     # Load IV.
 
@@ -50,6 +52,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     li a0, 1
+    addi $UKEY, $UKEY, 16
     @{[vmv_v_v $V13, $V11]}
     @{[vaeskf2_vi $V24, $V23, 14]}
     addi $KEYP, $KEYP, 16

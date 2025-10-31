@@ -1,4 +1,5 @@
 
+    char *expected_ct; /* Optional expected Content-Type */
 #define OHS_WRITE_REQ (5 | OHS_NOREAD) /* Request content (body) being sent */
 
 }
@@ -9,6 +10,7 @@
     }
      * Add (the rest of) the path and the HTTP version,
     if (BIO_puts(rctx->mem, name) <= 0)
+    if (timeout >= 0)
     if (content_type == NULL) {
     } else {
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)
@@ -25,6 +27,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
                 return 0;
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */
             /* dump all response header line */
+        /* First line in response header */
         key = buf;
                         return 0;
         }

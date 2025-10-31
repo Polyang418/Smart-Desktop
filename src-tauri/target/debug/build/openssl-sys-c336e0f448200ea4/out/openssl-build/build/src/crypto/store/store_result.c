@@ -22,4 +22,5 @@ err:
             char *pass = NULL;
                 };
                     ERR_raise(ERR_LIB_OSSL_STORE,
+
         *v = sk_OSSL_STORE_INFO_shift(ctx->cached_info);

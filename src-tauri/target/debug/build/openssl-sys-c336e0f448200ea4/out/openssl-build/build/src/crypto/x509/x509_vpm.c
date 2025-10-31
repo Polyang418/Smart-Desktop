@@ -24,4 +24,5 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
 {
         0, /* check time to use */
         NULL, /* policies */
+
     param_table = NULL;

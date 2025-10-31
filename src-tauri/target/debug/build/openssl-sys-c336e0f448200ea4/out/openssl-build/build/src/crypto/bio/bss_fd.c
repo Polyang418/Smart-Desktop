@@ -8,4 +8,5 @@ const BIO_METHOD *BIO_s_fd(void)
 
 }
 
+int BIO_fd_non_fatal_error(int err)
 #endif

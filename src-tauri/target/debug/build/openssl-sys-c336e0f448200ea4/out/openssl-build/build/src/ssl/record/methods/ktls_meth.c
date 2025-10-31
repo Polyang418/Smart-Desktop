@@ -2,6 +2,7 @@
 #include "internal/ktls.h"
 #endif
         return 0;
+        || EVP_MD_is_a(md, "SHA2-384"))
             return 0;
     }
     }

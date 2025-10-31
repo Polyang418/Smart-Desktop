@@ -54,6 +54,7 @@ $code.=<<___;
 	 vpshufb	$bswap,$Ij,$Ij
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
 	 vpclmulqdq	\$0x10,$HK,  $T1,$Zmi
+
 	vmovdqu		0x20-0x40($Htbl),$HK
 	vpxor		$Ij,$T1,$T1
 	vpsrldq		\$8,$HK,$HK

@@ -1,6 +1,7 @@
 #! /usr/bin/env perl
 	stq	fp,32(sp)
 	ldq	$nj,8($np)
+	umulh	$aj,$bi,$ahi
 .align	4
 	addl	$j,1,$j
 	addq	$alo,$hi0,$lo0

@@ -4,6 +4,7 @@
     { "quiet", OPT_QUIET, '-', "No warnings" },
 
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
+            break;
     }
     if (*argv != NULL) {
         mode = passwd_md5;
@@ -32,3 +33,4 @@
         b64_from_24bit(buf[15], buf[36], buf[57], 4);
     if ((strlen(passwd) > pw_maxlen)) {
             /*
+        passwd[pw_maxlen] = 0;
