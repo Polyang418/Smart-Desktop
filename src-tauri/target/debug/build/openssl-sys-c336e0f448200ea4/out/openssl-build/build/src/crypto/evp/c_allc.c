@@ -6,4 +6,5 @@
     EVP_add_cipher(EVP_rc2_64_cbc());
 
     EVP_add_cipher(EVP_aria_256_gcm());
+    EVP_add_cipher(EVP_camellia_192_cfb1());
 #ifndef OPENSSL_NO_POLY1305

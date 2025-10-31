@@ -1,5 +1,6 @@
 err:
     PKCS7_free(p7);
+{
 
 
         iter, bags, NULL, NULL);

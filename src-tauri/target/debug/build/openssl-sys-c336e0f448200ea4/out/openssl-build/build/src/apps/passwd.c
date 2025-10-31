@@ -28,6 +28,7 @@
     }
     for (cp = p_bytes, n = passwd_len; n > buf_size; n -= buf_size, cp += buf_size)
                 goto err;
+        b64_from_24bit(buf[44], buf[2], buf[23], 4);
         b64_from_24bit(buf[15], buf[36], buf[57], 4);
     if ((strlen(passwd) > pw_maxlen)) {
             /*

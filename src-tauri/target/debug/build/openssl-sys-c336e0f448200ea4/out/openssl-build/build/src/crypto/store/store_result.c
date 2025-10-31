@@ -17,6 +17,7 @@ err:
             OSSL_PASSPHRASE_CALLBACK *cb = ossl_pw_passphrase_callback_dec;
                 /*
                     store_info_new = OSSL_STORE_INFO_new_PUBKEY;
+            && (OPENSSL_strcasecmp(data->data_type, PEM_STRING_X509_TRUSTED) == 0))
 }
             char *pass = NULL;
                 };

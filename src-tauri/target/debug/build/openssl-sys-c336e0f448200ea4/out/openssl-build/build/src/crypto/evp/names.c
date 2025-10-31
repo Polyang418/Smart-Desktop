@@ -4,6 +4,7 @@
 
 {
         ERR_set_mark();
+
 {
      * in turn.
             return NULL;

@@ -1,5 +1,6 @@
 
 
+        if (ctx->mode == EVP_CIPH_CBC_MODE) {
         in += MAXCHUNK;
         inl -= MAXCHUNK;
 static int ossl_cipher_hw_tdes_cfb1(PROV_CIPHER_CTX *ctx, unsigned char *out,

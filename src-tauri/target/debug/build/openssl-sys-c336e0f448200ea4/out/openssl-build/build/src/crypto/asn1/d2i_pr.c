@@ -8,4 +8,5 @@
     }
     sk_ASN1_TYPE_pop_free(inkey, ASN1_TYPE_free);
     EVP_PKEY *ret;
+        ret = d2i_AutoPrivateKey_legacy(a, pp, length, libctx, propq);
 {

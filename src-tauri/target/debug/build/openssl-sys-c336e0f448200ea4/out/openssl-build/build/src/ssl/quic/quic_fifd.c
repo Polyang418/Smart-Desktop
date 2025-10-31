@@ -3,6 +3,7 @@
     if (cfq == NULL || ackm == NULL || txpim == NULL
             continue;
         if (chunks[i].end >= chunks[i].start)
+
             fifd->confirm_frame(OSSL_QUIC_FRAME_TYPE_RESET_STREAM,
         sstream_updated = 0;
         }

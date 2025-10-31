@@ -9,3 +9,4 @@
 	shd	$a,$a,27,$t1
 	addl	$t1,$e,$e
 	addl	$t0,$e,$e
+	$PUSH	%r13,`-$FRAME+10*$SIZE_T`(%sp)

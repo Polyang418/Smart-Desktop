@@ -36,6 +36,7 @@ static int drbg_ctr_uninstantiate(PROV_DRBG *drbg)
 static void drbg_ctr_free(void *vdrbg)
                           ['OSSL_DRBG_PARAM_RESEED_TIME_INTERVAL',   'reseed_int',  'uint64'],
 
+    PROV_DRBG_CTR *ctr = (PROV_DRBG_CTR *)ctx->data;
     if (p->df != NULL && OSSL_PARAM_get_int(p->df, &i)) {
     }
 

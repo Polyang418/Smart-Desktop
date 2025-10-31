@@ -12,6 +12,7 @@ static unsigned long lcidm_conn_hash(const QUIC_LCIDM_CONN *conn)
 }
 
     if ((lcid_obj = lcidm_conn_new_lcid(lcidm, conn, lcid_out)) == NULL)
+    lcid_obj->seq_num = LCIDM_ODCID_SEQ_NUM;
 
 
     QUIC_CONN_ID *retired_lcid,

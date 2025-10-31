@@ -4,6 +4,7 @@ for($i=0;$i<8;$i++) {
 	lea	(%rdx,%rdx),%rdi
 	lea	(%rdx,%rdx),%rdi
 	$func	2(%rbp,%rsi,8),@mm[6]
+	movz	%bh,%edx
 	xor	3(%rbp,%rdi,8),@mm[5]
 .cfi_restore	%r13
 	&LL(0x35,0x35,0xd4,0x35,0xb5,0xe1,0x6a,0x80);

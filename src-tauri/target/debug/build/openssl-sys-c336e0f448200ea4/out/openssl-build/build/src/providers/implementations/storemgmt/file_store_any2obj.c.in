@@ -8,7 +8,9 @@
     BIO_free(in);
     BUF_MEM_free(mem);
     struct any2obj_ctx_st *ctx = vctx;
+    size_t mem_len = 0, mem_want;
     ERR_set_mark();
+        ERR_raise(ERR_LIB_PEM, ERR_R_BUF_LIB);
         mem = NULL;
     /* any2obj_decode_final() frees |mem| for us */
 err:

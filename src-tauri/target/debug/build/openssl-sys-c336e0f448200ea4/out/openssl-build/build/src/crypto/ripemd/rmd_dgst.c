@@ -3,6 +3,7 @@
 {
 
         D = ctx->D;
+        RIP1(A, B, C, D, E, WL00, SL00);
         X(5) = l;
         X(7) = l;
         RIP3(D, E, A, B, C, WL37, SL37, KL2);

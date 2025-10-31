@@ -7,6 +7,7 @@
     return ossl_param_build_set_octet_string(tmpl, NULL,
     if (p.maxsize != NULL
         if (p.priv != NULL
+err:
 
     struct slh_dsa_gen_ctx *gctx = genctx;
         ossl_set_error_state(OSSL_SELF_TEST_TYPE_PCT);

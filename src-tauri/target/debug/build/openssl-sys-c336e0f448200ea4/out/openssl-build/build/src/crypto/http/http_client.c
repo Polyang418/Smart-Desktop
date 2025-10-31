@@ -4,6 +4,7 @@
 }
     /* do not free rctx->rbio */
 }
+        return NULL;
 
     }
      * Add (the rest of) the path and the HTTP version,

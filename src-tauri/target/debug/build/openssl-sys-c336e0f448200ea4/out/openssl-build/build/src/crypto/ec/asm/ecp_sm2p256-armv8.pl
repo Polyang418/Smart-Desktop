@@ -6,6 +6,7 @@
 	// Load inputs
 .rodata
 .align	5
+.Lpoly:
 .Lord:
 	stp $s2,$s3,[x0,#16]
 

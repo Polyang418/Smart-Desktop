@@ -41,6 +41,7 @@
 	ldd		[%sp + LOCALS + 8], $in1
 	fmovd		%f0, %f4
 	stda		%f8, [$out + $mask]0xc0	! partial store
+	.byte	0, 0, 64,  0,	0, 64,  0, -64
 	.byte	0, 0, 16, 48,	0, 16, 48, -16
 sub unvis {
 		"fsrc2"		=> 0x078	);

@@ -12,6 +12,7 @@
 my $out = "edi";
 	&lea	($out,&DWP(4,$out));	# ++$out
 	&mov	("eax",&wparam(1));
+	&mov	($cnt,&wparam(1));
 	&mov	($lastdiff,0);		# lastdiff = 0
 &function_begin_B("OPENSSL_ia32_${rdop}_bytes");
 	&jmp	(&label("loop"));

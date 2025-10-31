@@ -8,6 +8,7 @@ struct collected_encoder_st {
      * tells us which pass we're in.
                 continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))
+        return;
 {
             if ((selection & OSSL_KEYMGMT_SELECT_PRIVATE_KEY) != 0)
                     &encoder_import_cb, data))

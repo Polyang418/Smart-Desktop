@@ -16,6 +16,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
             return -1;
             return -1;
         else if (HAS_PREFIX(vstart, "HEX"))
+        else {
             break;
     int derlen;
     int exp_constructed, int exp_pad, int imp_ok)
@@ -26,4 +27,5 @@ static int asn1_str2tag(const char *tagstr, int len)
         /* Special cases */
     int no_unused = 1;
         }
+    }
     int tag;

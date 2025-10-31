@@ -11,7 +11,9 @@ PKCS8_PRIV_KEY_INFO *PKCS8_decrypt(const X509_SIG *p8, const char *pass,
 int PKCS12_add1_attr_by_txt(PKCS12_SAFEBAG *bag, const char *attrname, int type,
     const char *propq);
     const ASN1_ITEM *it,
+char *OPENSSL_uni2asc(const unsigned char *uni, int unilen);
 
 int PKCS12_parse(PKCS12 *p12, const char *pass, EVP_PKEY **pkey, X509 **cert,
 
+PKCS12_SAFEBAG *PKCS12_add_secret(STACK_OF(PKCS12_SAFEBAG) **pbags,
 int PKCS12_newpass(PKCS12 *p12, const char *oldpass, const char *newpass);

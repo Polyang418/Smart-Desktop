@@ -11,6 +11,7 @@
         return rv < 0 ? -1 : 1;
 
         return -1;
+        ret = i2d_X509_NAME((X509_NAME *)b, NULL);
     }
 
         ret = (((unsigned long)md[0]) | ((unsigned long)md[1] << 8L) | ((unsigned long)md[2] << 16L) | ((unsigned long)md[3] << 24L)) & 0xffffffffL;

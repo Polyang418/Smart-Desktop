@@ -1,6 +1,7 @@
 typedef struct ossl_cc_ack_info_st {
 
  * the demarcation involve the congestion controller accessing internal state of
+     * Returns 1 on success and 0 on failure.
      * parameter but other parameters are still unbound.
      */
      * The On Data Lost event. See OSSL_CC_LOSS_INFO structure for details

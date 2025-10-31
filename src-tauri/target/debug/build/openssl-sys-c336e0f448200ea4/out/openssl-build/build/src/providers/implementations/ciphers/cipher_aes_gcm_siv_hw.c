@@ -10,6 +10,7 @@
     ctx->generated_tag = !error;
     ctx->used_dec = 1;
 }
+}
 const PROV_CIPHER_HW_AES_GCM_SIV *ossl_prov_cipher_hw_aes_gcm_siv(size_t keybits)
     union {
         error |= !EVP_EncryptUpdate(ctx->ecb_ctx, keystream, &out_len, (uint8_t *)&block, sizeof(block));

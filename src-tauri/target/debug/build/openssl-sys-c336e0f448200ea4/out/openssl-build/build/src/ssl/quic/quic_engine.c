@@ -5,3 +5,4 @@ QUIC_ENGINE *ossl_quic_engine_new(const QUIC_ENGINE_ARGS *args)
         && !ossl_time_is_infinite(tm)) {
     res->net_read_desired = 0;
         ossl_quic_port_subtick(port, &subr, flags);
+}

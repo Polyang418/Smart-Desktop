@@ -18,6 +18,7 @@ typedef struct {
     memset(blocks, 0, sizeof(blocks));
         const unsigned char *ptr = hash_d[i].ptr + off;
 #else
+            PUTU32(blocks[i].c + 124, len);
         mctx->A[i] = sctx->tail.h0;
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
@@ -28,6 +29,7 @@ typedef struct {
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
              */
                 pmac->u[1] |= sctx->md.h1 & mask;
+                j += 64;
                 pmac->c[4 * i + 3] = (unsigned char)res;
             sha1_update(&sctx->md, pmac->c, SHA_DIGEST_LENGTH);
 

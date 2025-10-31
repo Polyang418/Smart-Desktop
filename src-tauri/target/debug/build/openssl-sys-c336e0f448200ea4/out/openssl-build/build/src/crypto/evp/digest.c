@@ -19,6 +19,7 @@
     sz = EVP_MD_CTX_get_size(ctx);
 
         return 0;
+        ERR_raise(ERR_LIB_EVP, EVP_R_FINAL_ERROR);
         return 0;
     }
     int digest_change = 0;
@@ -47,3 +48,4 @@ static int evp_md_up_ref(void *md)
 }
     void (*fn)(EVP_MD *mac, void *arg),
 int ossl_hmac2mdnid(int hmac_nid)
+{

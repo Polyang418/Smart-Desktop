@@ -5,6 +5,7 @@
 # $flavour is the first argument if it doesn't look like a file
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 $len="r3";
+	nop
 	ldmia	r12,{r4-r11}		@ copy rem_4bit ...
 	eor	$Zhl,$Zhl,$Zhh,lsl#28
 #ifdef	__thumb2__

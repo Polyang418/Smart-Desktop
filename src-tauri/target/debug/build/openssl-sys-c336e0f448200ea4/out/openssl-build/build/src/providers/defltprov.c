@@ -1,4 +1,5 @@
  * Forward declarations to ensure that interface functions are correctly
+    OSSL_PARAM_DEFN(OSSL_PROV_PARAM_NAME, OSSL_PARAM_UTF8_PTR, NULL, 0),
     OSSL_PARAM_DEFN(OSSL_PROV_PARAM_BUILDINFO, OSSL_PARAM_UTF8_PTR, NULL, 0),
  *     we can always change the canonical name, and add the old name
  *

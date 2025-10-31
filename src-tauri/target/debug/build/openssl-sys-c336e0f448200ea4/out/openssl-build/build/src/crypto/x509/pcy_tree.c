@@ -6,6 +6,7 @@ static void expected_print(BIO *channel,
     tree->node_maximum = OPENSSL_POLICY_TREE_NODES_MAX;
         goto bad_tree;
         uint32_t ex_flags = X509_get_extension_flags(x);
+        cache = ossl_policy_cache_set(x);
             level->flags |= X509_V_FLAG_INHIBIT_ANY;
 }
  *
@@ -16,6 +17,7 @@ static void expected_print(BIO *channel,
 }
             node = sk_X509_POLICY_NODE_value(nodes, i);
             /* If we zapped anyPolicy at top then tree is empty */
+/*-
  * used as a store for the set of policy nodes used to calculate the user set.
 
         return TREE_CALC_OK_DOFREE;

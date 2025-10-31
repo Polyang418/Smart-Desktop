@@ -7,4 +7,5 @@ int set_ext_copy(int *copy_type, const char *arg);
 #define DB_TYPE_SUSP 'S' /* Suspended  */
 
 
+extern char *psk_key;
 int app_isdir(const char *);

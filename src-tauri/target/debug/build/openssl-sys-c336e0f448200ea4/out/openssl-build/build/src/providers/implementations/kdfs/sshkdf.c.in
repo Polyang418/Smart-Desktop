@@ -17,3 +17,4 @@
 };
     if (!EVP_DigestUpdate(md, key, key_len))
             goto out;
+    OPENSSL_cleanse(digest, EVP_MAX_MD_SIZE);

@@ -1,5 +1,6 @@
  *
  * https://www.openssl.org/source/license.html
+void ossl_synchronize_rcu(CRYPTO_RCU_LOCK *lock)
 {
     lock->cb_items = item;
 

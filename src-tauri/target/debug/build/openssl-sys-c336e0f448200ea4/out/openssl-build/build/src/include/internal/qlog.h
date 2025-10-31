@@ -1,3 +1,4 @@
+
 void ossl_qlog_group_begin(QLOG *qlog, const char *name);
 void ossl_qlog_group_end(QLOG *qlog);
     }

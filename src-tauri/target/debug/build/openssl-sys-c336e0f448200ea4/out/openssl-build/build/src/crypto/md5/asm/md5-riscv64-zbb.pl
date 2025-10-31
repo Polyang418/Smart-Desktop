@@ -3,6 +3,7 @@
 my $code=<<___;
     }
         srli $T0, $x, 32
+        @{[roriw_rv64i $a, $a, $T1, $T2, 32 - $shift]}
         @{[roriw $a, $a, 32 - $shift]}
         my $orn_part = <<___;
 ___

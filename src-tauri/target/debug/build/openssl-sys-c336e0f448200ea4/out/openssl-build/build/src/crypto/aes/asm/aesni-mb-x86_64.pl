@@ -30,6 +30,7 @@ ___
 	 vpxor	@inp[0],@out[4],@out[4]
 	 vpxor	@inp[2],@out[6],@out[6]
 	vaesenc		$rndkey,@out[2],@out[2]
+	vaesenc		$rndkey0,@out[1],@out[1]
 	vaesenc		$rndkey0,@out[3],@out[3]
 	vaesenc		$rndkey0,@out[6],@out[6]
 	je	.Lenc8x_tail

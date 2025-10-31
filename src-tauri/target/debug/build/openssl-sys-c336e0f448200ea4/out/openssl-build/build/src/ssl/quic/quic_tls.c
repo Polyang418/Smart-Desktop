@@ -13,6 +13,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
     }
     if (rl->recunreleased == length) {
 }
+    /* We don't care */
     }
      * We don't support any options yet - but we might do at some point so
      */

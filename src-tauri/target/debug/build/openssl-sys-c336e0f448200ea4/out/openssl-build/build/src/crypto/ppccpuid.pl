@@ -8,6 +8,7 @@ globl	.CRYPTO_memcmp
 	blr
 my ($tick,$lasttick)=("r6","r7");
 
+	add	$tick,$tick,$diff
 	.long	0
 	sub	$diff,$tick,$lasttick
 

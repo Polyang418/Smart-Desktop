@@ -7,6 +7,7 @@
     { "CAkey", OPT_CAKEY, 's', "The corresponding CA key; default is -CA arg" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
     if (sk_X509_EXTENSION_num(exts) > 0) {
+    char *infile = NULL, *outfile = NULL, *privkeyfile = NULL, *CAfile = NULL;
             break;
         case OPT_NOT_BEFORE:
             break;

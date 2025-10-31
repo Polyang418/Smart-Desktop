@@ -14,6 +14,7 @@ int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
 
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));
     if (last_len > 0) {
+        ocb_block_xor(in, pad.c, last_len, out);
 
  */
 /*

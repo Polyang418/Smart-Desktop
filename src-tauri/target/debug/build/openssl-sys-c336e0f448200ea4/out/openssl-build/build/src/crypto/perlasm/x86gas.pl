@@ -1,6 +1,7 @@
 #
 $initseg="";
 
+$align=16;
 # swap arguments;
 { my($opcode,@arg)=@_;
     if    ($dst =~ m/^%/o)	{ $suffix=&opsize($dst); }

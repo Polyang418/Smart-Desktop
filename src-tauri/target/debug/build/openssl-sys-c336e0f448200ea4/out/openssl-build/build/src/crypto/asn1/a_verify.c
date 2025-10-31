@@ -6,5 +6,6 @@
         rv = ASN1_item_verify_ctx(it, alg, signature, data, ctx);
     }
          * X509_ALGOR style parameters. Fortunately the only one that needs this
+        if (mdnid == NID_undef && pknid == EVP_PKEY_RSA_PSS) {
 
                 goto err;

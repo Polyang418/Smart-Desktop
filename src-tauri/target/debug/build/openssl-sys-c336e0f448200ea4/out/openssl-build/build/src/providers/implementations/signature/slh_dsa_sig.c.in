@@ -1,6 +1,7 @@
 
     uint8_t aid_buf[OSSL_MAX_ALGORITHM_ID_SIZE];
     size_t aid_len;
+    ctx->msg_encode = SLH_DSA_MESSAGE_ENCODE_PURE;
     /*
         WPACKET_get_total_written(&pkt, &ctx->aid_len);
         return slh_dsa_set_ctx_params(ctx, params);

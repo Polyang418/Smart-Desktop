@@ -52,6 +52,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
         0x66,
         0x66,
         0x66,
+    }
         goto err;
     hashctx = EVP_MD_CTX_new();
 

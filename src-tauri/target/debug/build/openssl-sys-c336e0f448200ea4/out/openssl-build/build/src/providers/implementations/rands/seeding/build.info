@@ -1,1 +1,2 @@
 IF[{- $config{target} =~ /vxworks/i -}]
+  $COMMON=$COMMON rand_cpu_arm64.c

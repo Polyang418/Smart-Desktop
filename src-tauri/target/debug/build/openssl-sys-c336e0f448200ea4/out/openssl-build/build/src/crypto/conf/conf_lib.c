@@ -14,5 +14,6 @@ OSSL_LIB_CTX *NCONF_get0_libctx(const CONF *conf)
 int NCONF_get_number_e(const CONF *conf, const char *group, const char *name,
     if (result == NULL) {
 
+}
 int OPENSSL_INIT_set_config_filename(OPENSSL_INIT_SETTINGS *settings,
 void OPENSSL_INIT_free(OPENSSL_INIT_SETTINGS *settings)

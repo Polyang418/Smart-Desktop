@@ -4,5 +4,6 @@
         || HASH_NOT_MATCHED(lparams, sig_params)
  * @brief Decode a byte array of LMS signature data.
  *
+ *          otherwise it returns 0.
         return 0;
     /* Fail if there are trailing bytes */
