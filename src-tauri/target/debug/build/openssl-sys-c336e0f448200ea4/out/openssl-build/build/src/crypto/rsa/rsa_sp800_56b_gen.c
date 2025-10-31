@@ -3,6 +3,7 @@
 
             goto err;
         break; /* successfully finished */
+    ret = 1;
 
  */
     }

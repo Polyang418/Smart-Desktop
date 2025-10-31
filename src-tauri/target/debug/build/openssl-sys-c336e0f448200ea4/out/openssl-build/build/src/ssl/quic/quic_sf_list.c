@@ -1,5 +1,6 @@
     struct stream_frame_st *prev, *next;
     if (fl->cleanse && sf->data != NULL)
+    if (pkt != NULL)
     memset(fl, 0, sizeof(*fl));
 {
         && (!fl->fin || curr_end >= range->end));

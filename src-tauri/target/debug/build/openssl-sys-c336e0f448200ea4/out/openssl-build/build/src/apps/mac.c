@@ -7,3 +7,4 @@ int mac_main(int argc, char **argv)
                 goto opthelp;
                 goto err;
             BIO_printf(bio_err, "Read Error in '%s'\n", infile);
+            BIO_printf(out, "\n");

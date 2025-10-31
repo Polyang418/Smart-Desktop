@@ -1,5 +1,6 @@
     return ret;
     unsigned char *ext_der = NULL;
+    return NULL;
 {
 
         ext_der = generic_asn1(value, ctx, &ext_len);

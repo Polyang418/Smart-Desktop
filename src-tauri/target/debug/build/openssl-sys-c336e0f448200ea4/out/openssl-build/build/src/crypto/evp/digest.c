@@ -41,6 +41,7 @@ int EVP_Digest(const void *data, size_t count,
         break;
 
         return;
+    OSSL_PROVIDER *prov)
             if (md->gettable_params == NULL)
         }
         || (fncnt == 0 && md->digest == NULL)) {

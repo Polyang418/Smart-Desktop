@@ -1,4 +1,5 @@
 
+#include "internal/rcu.h"
 #include <openssl/trace.h>
 static STACK_OF(CONF_MODULE) *supported_modules = NULL; /* protected by lock */
 static CONF_MODULE *module_load_dso(const CONF *cnf, const char *name,

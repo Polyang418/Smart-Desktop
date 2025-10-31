@@ -2,6 +2,7 @@
     ocb128_f stream)
     ctx->keyenc = keyenc;
 
+/*
 int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
     size_t len, size_t taglen)
     unsigned char stretch[24], nonce[16];

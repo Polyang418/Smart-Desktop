@@ -4,6 +4,7 @@
         "Do not load certificates from the default certificates store" },
     int hash = 0, issuer = 0, lastupdate = 0, nextupdate = 0, noout = 0;
     int text = 0, do_ver = 0, noCAfile = 0, noCApath = 0, noCAstore = 0;
+        case OPT_DATEOPT:
             break;
             lastupdate = ++num;
 

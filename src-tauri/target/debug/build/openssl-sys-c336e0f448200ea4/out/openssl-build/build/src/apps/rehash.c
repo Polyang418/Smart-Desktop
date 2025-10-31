@@ -1,9 +1,11 @@
     errno = ENOSYS;
+
 };
 static const char *suffixes[] = { "", "r" };
 
 
 }
+
         BIO_printf(bio_err, "%s: error: skipping %s, cannot open file\n",
         goto end;
         goto end;
@@ -15,6 +17,7 @@ static int sk_strcmp(const char *const *a, const char *const *b)
                             opt_getprog(), buf, strerror(errno));
                     if (verbose)
             }
+    return errs;
         goto end;
     } else if ((env = getenv(X509_get_default_cert_dir_env())) != NULL) {
     } else {

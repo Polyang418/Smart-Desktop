@@ -4,6 +4,7 @@
 	.long	`0xE100<<16`,0,`0xFD20<<16`,0,`0xD940<<16`,0,`0xC560<<16`,0
 .size	rem_4bit,(.-rem_4bit)
 .globl	gcm_ghash_4bit
+	xor	$Tlo,$Zlo,$Zlo
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:
 	xor	$Thi,$Zhi,$Zhi

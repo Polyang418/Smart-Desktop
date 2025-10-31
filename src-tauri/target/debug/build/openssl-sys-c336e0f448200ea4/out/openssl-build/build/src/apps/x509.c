@@ -19,6 +19,7 @@
             email = ++num;
             break;
             break;
+        case OPT_STARTDATE:
             break;
             trustout = 1;
         case OPT_SUBJECT_HASH_OLD:
@@ -30,6 +31,7 @@
             goto err;
         X509_alias_set1(x, (unsigned char *)alias, -1);
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)
+
     if (CAfile != NULL) {
         if (sno == NULL)
             goto err;

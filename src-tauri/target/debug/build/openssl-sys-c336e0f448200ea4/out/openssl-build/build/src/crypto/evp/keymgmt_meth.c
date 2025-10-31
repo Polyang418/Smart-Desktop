@@ -19,6 +19,7 @@
 {
     return keymgmt->gen_settable_params(NULL, provctx);
 
+    return keymgmt->gen_gettable_params(NULL, provctx);
 
 void evp_keymgmt_gen_cleanup(const EVP_KEYMGMT *keymgmt, void *genctx)
 int evp_keymgmt_get_params(const EVP_KEYMGMT *keymgmt, void *keydata,

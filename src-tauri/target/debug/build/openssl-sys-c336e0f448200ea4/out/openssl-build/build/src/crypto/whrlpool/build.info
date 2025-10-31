@@ -1,4 +1,5 @@
 
   IF[$WPASM_{- $target{asm_arch} -}]
+IF[{- $disabled{'deprecated-3.0'} && !$disabled{module} && !$disabled{shared} -}]
 GENERATE[wp-mmx.S]=asm/wp-mmx.pl
 DEPEND[wp-mmx.S]=../perlasm/x86asm.pl

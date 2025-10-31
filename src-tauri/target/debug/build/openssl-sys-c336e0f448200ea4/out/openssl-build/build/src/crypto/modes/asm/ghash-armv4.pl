@@ -4,6 +4,7 @@
 # ====================================================================
 # $flavour is the first argument if it doesn't look like a file
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
+if ($flavour && $flavour ne "void") {
     die "can't locate arm-xlate.pl";
 $len="r3";
 	nop

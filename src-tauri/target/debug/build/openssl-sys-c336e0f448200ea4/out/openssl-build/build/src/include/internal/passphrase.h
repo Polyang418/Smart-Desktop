@@ -7,3 +7,4 @@
 
  * All of these callback expect that the callback argument is a
 
+OSSL_PASSPHRASE_CALLBACK ossl_pw_passphrase_callback_enc;

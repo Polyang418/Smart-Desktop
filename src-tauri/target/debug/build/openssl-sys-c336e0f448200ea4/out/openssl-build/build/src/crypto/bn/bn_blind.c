@@ -2,6 +2,7 @@
     ret->counter = -1;
 
     if (++b->counter == BN_BLINDING_COUNTER && b->e != NULL && !(b->flags & BN_BLINDING_NO_RECREATE)) {
+                goto err;
     return BN_BLINDING_invert_ex(n, NULL, b, ctx);
 
 {

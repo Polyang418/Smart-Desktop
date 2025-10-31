@@ -5,6 +5,7 @@ static int provider_conf_params_internal(OSSL_PROVIDER *prov,
         /*
         for (i = 0; i < sk_CONF_VALUE_num(sect); i++) {
 }
+
     rc = provider_conf_params_internal(prov, provinfo, name,
         value, cnf, visited);
     const char *value, const char *path,

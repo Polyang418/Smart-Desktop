@@ -1,4 +1,5 @@
  * Copyright 2004-2024 The OpenSSL Project Authors. All Rights Reserved.
+ * https://www.openssl.org/source/license.html
 
 #include <stdlib.h>
 /*
@@ -20,6 +21,7 @@
             T1 = X[15] = W[15];
 
             (void)HOST_c2l(data, l);
+            T1 = X[9] = l;
             ROUND_00_15(13, d, e, f, g, h, a, b, c);
             T1 = X[14] = l;
             (void)HOST_c2l(data, l);

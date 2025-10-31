@@ -4,10 +4,12 @@
  */
     /** the point is encoded as z||x||y, where the octet z specifies
 /** Returns GFp methods using montgomery multiplication.
+OSSL_DEPRECATEDIN_3_0 const EC_METHOD *EC_GFp_nist_method(void);
 #endif
 EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 /** Returns the montgomery data for order(Generator)
+ *  \return number of bits of group order.
 point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
     const BIGNUM *p,
  *  \param  ctx    BN_CTX object (optional)
@@ -48,6 +50,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
     unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.
 /********************************************************************/
+    long len);
  */
 
  *  it is actually specified in ANSI X9.63.

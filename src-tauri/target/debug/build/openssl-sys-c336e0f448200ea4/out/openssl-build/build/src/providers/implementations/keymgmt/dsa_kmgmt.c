@@ -5,12 +5,14 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
     const BIGNUM *priv = NULL, *pub = NULL;
 }
 
+            const BIGNUM *pb = DSA_get0_pub_key(dsa2);
 
 
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0) {
 
         return 0;
+}
     OSSL_PARAM_BN(OSSL_PKEY_PARAM_PRIV_KEY, NULL, 0)
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)

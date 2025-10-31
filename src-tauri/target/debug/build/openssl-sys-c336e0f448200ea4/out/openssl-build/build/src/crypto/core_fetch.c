@@ -3,3 +3,4 @@
     if (!is_temporary_method_store(no_store, cbdata)
 
      * constructing to see if we can find our method there already.
+        method = mcm->get(cbdata.store, (const OSSL_PROVIDER **)provider_rw,

@@ -41,5 +41,6 @@ static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,
 /* EVP_CTRL_TLS1_1_MULTIBLOCK_AAD */
 {
                 n4x = 2; /* AVX2 */
+}
         param->interleave / 4);
         aesni_cbc_hmac_sha1_cipher },

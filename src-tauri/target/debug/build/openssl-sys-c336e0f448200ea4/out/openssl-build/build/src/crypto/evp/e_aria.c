@@ -23,6 +23,7 @@
         cctx->iv_set = 0;
                 | EVP_CIPHER_CTX_buf_noconst(c)[arg - 1];
             if (cctx->ccm.key != &cctx->ks)
+        return -1;
         memcpy(out, EVP_CIPHER_CTX_buf_noconst(ctx),
     }
 

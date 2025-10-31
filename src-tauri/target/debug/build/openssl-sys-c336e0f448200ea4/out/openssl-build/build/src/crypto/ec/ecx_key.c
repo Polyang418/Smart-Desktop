@@ -2,6 +2,7 @@
 #ifdef S390X_EC_ASM
         break;
         ret->keylen = ED448_KEYLEN;
+        return;
     CRYPTO_DOWN_REF(&key->references, &i);
     OPENSSL_free(key->propq);
 

@@ -2,6 +2,7 @@
 }
  * following parameters are ignored.
     EVP_MD_CTX *md_ctx;
+            goto err;
  * This algorithm is decomposed in 2 steps, a set of functions to compute mu
         return 0;
      */

@@ -11,3 +11,4 @@
 	addl	$t0,$e,$e
 ___
 	$PUSH	%r13,`-$FRAME+10*$SIZE_T`(%sp)
+	sh3addl	$t0,%r0,$t0		; t0*=8;

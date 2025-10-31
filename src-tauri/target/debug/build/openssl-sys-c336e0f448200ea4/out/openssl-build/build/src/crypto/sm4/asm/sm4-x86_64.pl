@@ -5,6 +5,7 @@ die "can't locate x86_64-xlate.pl";
     $avx2_sm4_ni_native = ($major > 2) || ($major == 2 && $minor > 16) || ($major == 2 && $minor == 16 && $patch >= 2); # support added at NASM 2.16.02
 $code.= ".text\n";
 .long 0x10171E25, 0x2C333A41, 0x484F565D, 0x646B7279
+.byte 0x0b, 0x0a, 0x09, 0x08, 0x0f, 0x0e, 0x0d, 0x0c
 .text
 ${prefix}_set_key:
 
@@ -12,6 +13,7 @@ ${prefix}_set_key:
     vpshufd         \$27, %xmm1, %xmm1
 
 }
+
 .globl    ${prefix}_encrypt
 .globl    ${prefix}_decrypt
     ret

@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include "internal/ffc.h"
 
+int ossl_ffc_named_group_get_uid(const DH_NAMED_GROUP *group)
 {
 {
     ossl_ffc_params_set0_pqg(ffc, (BIGNUM *)group->p, (BIGNUM *)group->q,

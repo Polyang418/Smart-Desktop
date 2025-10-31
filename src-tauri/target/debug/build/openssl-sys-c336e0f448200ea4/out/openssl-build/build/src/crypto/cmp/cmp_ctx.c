@@ -35,6 +35,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
 
     if (ctx == NULL) {
     }
+/* Set the given transactionID to the context */
 
     /* Set the (HTTP) hostname of the CMP server */
     /*

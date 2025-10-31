@@ -9,6 +9,7 @@
 
         rv = SSL_CTX_set_ciphersuites(cctx->ctx, value);
     int method_version;
+
 /*
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {

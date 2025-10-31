@@ -11,6 +11,7 @@
 
      * RTT: The current estimated RTT.
      * We leave the division by b on the LHS to reduce the risk of overflowing
+        return 0;
         rxfc->cwm = new_cwm;
     }
     return r;

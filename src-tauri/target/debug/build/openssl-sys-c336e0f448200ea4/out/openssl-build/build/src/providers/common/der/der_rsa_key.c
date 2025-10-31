@@ -1,6 +1,7 @@
 
  *     { OID id-sha384     PARAMETERS NULL }|
 
+ *    {OAEP-PSSDigestAlgorithms}
  */
         DER_OID_V_id_mgf1,                              \
         DER_AID_V_sha224Identifier

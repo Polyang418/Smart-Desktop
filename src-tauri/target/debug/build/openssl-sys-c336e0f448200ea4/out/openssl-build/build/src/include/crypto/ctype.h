@@ -2,3 +2,4 @@
  * The ascii mask assumes that any other classification implies that
 #define ossl_fromascii(c) (c)
 #endif
+#define ossl_isgraph(c) (ossl_ctype_check((c), CTYPE_MASK_graph))

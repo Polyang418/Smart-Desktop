@@ -8,6 +8,7 @@
     g->pre_comp_type = PCT_##type, g->pre_comp.type = pre
     EC_POINT *pub_key;
 #endif
+    size_t dirty_cnt; /* If any key material changes, increment this */
     int Z_is_one; /* enable optimized point arithmetic for
 NISTP521_PRE_COMP *EC_nistp521_pre_comp_dup(NISTP521_PRE_COMP *);
     BN_CTX *);

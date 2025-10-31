@@ -3,6 +3,7 @@
 #define OPENSSL_CT_H
 extern "C" {
 #define SCT_MIN_RSA_BITS 2048
+    CT_LOG_ENTRY_TYPE_PRECERT = 1
  * context and property query string is used.
 
  * Sets the time to evaluate SCTs against, in milliseconds since the Unix epoch.

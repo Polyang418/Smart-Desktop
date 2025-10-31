@@ -27,3 +27,4 @@
 	}
 	&sub($tmp2,$num);
 	    &mov(&DWP($i*4,$r,"",0),$tmp1); 	# *r
+	    &dec($num) if ($i != 6);

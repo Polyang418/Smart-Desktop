@@ -8,6 +8,7 @@
 .align	5
 .Lpoly:
 .Lord:
+// (p + 1) / 2
 	stp $s2,$s3,[x0,#16]
 
 

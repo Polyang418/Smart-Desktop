@@ -27,6 +27,7 @@
 	ldd		[$end + 0], %f6
 	stda		%f6, [$out + $mask]0xc0	! partial store
 	ldx		[$inp - 16], %o0
+	ldx		[$inp - 8], %o1
 	ldd		[$key + 16], %f10	! round[1]
 	faesdeclx	%f4, %f8, %f2
 my $one = "%f14";

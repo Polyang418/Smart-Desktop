@@ -16,4 +16,5 @@
         return 1;
     const X509_NAME *nm;
     if (!gen || gen->type != GEN_DIRNAME) {
+    const X509_NAME *nm, STACK_OF(X509) *certs,
             *psigner = signer;

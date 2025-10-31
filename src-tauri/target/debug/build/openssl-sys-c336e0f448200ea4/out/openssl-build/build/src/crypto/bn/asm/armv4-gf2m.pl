@@ -4,6 +4,7 @@
 # by 18-40%.
 	and	$i1,$mask,$b,lsr#25
 	eor	$lo,$lo,$t1,lsl#21
+	tst	$a,#1<<30
 	mov	pc,lr
 $code.=<<___;
 # if !defined(_WIN32)

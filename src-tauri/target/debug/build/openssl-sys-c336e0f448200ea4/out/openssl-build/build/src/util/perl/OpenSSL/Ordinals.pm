@@ -46,4 +46,5 @@ that's an alias for the previous symbol.  '?' and '?+' must be properly
 comparators based on specific data:
         return cmp_versions($_[0]->version(), $_[1]->version());
 =over 4
+    croak "No version specified"
     my $name = shift;

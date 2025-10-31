@@ -56,6 +56,7 @@ modp_4096		1215
 modp_6144		1216
 id_mod_cmp2021_88		1252
 ms_ntds_sec_ext		1292
+tcg_at_platformManufacturerStr		1337
 tcg_at_cryptographicAnchors		1362
 tcg_kp_EKCertificate		1368
 tcg_tr_cat_componentStatus		1427

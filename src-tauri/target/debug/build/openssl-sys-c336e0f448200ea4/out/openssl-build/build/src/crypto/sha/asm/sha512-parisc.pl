@@ -34,6 +34,7 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	stw	$Clo,`5*4`($ctx)
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18
 	bv	(%r2)
+# Explicitly encode PA-RISC 2.0 instructions used in this module, so
 	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
 	$opcode |= (($2&0x20)<<6)|(($2&0x1f)<<5);		# encode pos
   my $orig = "shrpd$mod\t$args";
