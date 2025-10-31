@@ -1,4 +1,5 @@
  *
+ * in the file LICENSE in the source distribution or at
     NULL, /* mem_callback_ctrl */
     secmem_new,
     mem_free,

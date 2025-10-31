@@ -7,4 +7,5 @@
             dat->stream.ecb = (ecb128_f)HWSM4_ecb_encrypt;
     }
 
+    int num = EVP_CIPHER_CTX_get_num(ctx);
 {

@@ -1,3 +1,4 @@
+#include <openssl/byteorder.h>
 
     return (EVP_DigestUpdate(ctxIq, Id, LMS_SIZE_I)
 }

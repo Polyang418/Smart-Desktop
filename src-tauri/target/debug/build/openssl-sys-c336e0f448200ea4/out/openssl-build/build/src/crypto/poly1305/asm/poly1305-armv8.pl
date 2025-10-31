@@ -44,6 +44,7 @@
 	xtn	$H0,$ACC0
 	b.hi	.Loop_neon
 	umlal2	$ACC2,$IN23_4,${S3}
+	umlal	$ACC0,$IN01_2,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
 	umlal	$ACC1,$IN01_4,${S2}
 	shl	$T0.2d,$T0.2d,#2

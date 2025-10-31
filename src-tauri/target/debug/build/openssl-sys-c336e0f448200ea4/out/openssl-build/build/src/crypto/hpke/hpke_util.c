@@ -16,3 +16,4 @@
     return ret;
 
  * @param synp is the synonyms labels array
+            st = NULL;

@@ -23,6 +23,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
     int OSSL_CMP_CTX_set1_##FIELD(OSSL_CMP_CTX *ctx, const TYPE *val) \
         if (ctx == NULL) {                                                       \
         }                                                                        \
+     * Pins the server certificate to be directly trusted (even if it is expired)
      */
 
     /* Set the ASN1_INTEGER serial to be placed in the certTemplate for rr */

@@ -27,3 +27,4 @@ const OSSL_PARAM *EVP_KEYMGMT_settable_params(const EVP_KEYMGMT *keymgmt)
     const void *keydata1, const void *keydata2,
     int selection)
         return NULL;
+    if (keymgmt->export_types == NULL)

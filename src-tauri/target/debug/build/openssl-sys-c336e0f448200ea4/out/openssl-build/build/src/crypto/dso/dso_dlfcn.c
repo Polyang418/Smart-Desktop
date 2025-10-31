@@ -3,6 +3,7 @@
  * autoconf yet, I'm implementing a hack that could be hacked further
     int saveerrno = get_last_sys_error();
     if (filename == NULL) {
+        ERR_raise(ERR_LIB_DSO, DSO_R_NO_FILENAME);
         goto err;
      */
         return NULL;

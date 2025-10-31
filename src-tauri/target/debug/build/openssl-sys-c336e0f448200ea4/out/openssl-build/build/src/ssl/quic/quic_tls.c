@@ -10,6 +10,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
             }
     return quic_write_records(rl, &rl->template, 1);
          * For the purposes of the callback we "pretend" to be normal TLS,
+            ? SSL3_RT_HANDSHAKE
     }
     if (rl->recunreleased == length) {
 }

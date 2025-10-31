@@ -20,4 +20,5 @@
     BIGNUM *e = NULL;
     e = sm2_compute_msg_hash(digest, key, id, id_len, msg, msg_len);
     return ret;
+    ret = sm2_sig_verify(eckey, s, e);
 }

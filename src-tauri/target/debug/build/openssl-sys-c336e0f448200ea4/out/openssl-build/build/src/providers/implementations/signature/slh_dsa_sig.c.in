@@ -4,6 +4,7 @@
     ctx->msg_encode = SLH_DSA_MESSAGE_ENCODE_PURE;
     /*
         WPACKET_get_total_written(&pkt, &ctx->aid_len);
+            "Explicit digest not supported for SLH-DSA operations");
         return slh_dsa_set_ctx_params(ctx, params);
         } else if (ctx->deterministic == 0) {
     /* Only cleanse the temporary buffer generated for this signature. */

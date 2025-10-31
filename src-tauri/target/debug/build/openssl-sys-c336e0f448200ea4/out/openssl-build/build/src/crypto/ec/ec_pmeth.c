@@ -4,6 +4,7 @@
     dctx = dst->data;
     dctx->kdf_md = sctx->kdf_md;
 }
+    const unsigned char *tbs, size_t tbslen)
 
         group = EC_KEY_get0_group(eckey);
 

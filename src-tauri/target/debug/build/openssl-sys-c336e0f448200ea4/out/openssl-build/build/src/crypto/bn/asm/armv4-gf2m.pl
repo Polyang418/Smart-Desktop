@@ -12,4 +12,5 @@ $code.=<<___;
 
 	moveq	pc,lr			@ be binary compatible with V4, yet
 my ($r,$t0,$t1,$t2,$t3)=map("q$_",(0..3,8..12));
+.LOPENSSL_armcap:
 .hidden	OPENSSL_armcap_P

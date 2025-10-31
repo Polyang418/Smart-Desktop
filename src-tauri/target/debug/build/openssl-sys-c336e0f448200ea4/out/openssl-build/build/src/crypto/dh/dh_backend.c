@@ -3,6 +3,7 @@
     BN_free(pub_key);
 
 }
+        return NULL;
             || !dh_bn_dup_check(&dupkey->pub_key, dh->pub_key)))
         && ((selection & OSSL_KEYMGMT_SELECT_DOMAIN_PARAMETERS) == 0
         goto decerr;

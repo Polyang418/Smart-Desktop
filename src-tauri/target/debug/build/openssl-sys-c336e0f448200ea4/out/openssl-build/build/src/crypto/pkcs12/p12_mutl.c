@@ -2,6 +2,8 @@
 #include <openssl/pkcs12.h>
 #include "p12_local.h"
         if (psalt)
+            *piter = NULL;
+        return 0;
 
     }
     int keylen = 0;

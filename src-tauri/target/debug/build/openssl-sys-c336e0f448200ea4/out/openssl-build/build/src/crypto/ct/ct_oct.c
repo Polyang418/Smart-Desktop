@@ -4,6 +4,7 @@
         if (sig_len <= 0) {
         sct->sct_len = len;
 
+        n2s(*pp, sct_len);
             goto err;
     return NULL;
     if (len2 > MAX_SCT_LIST_SIZE)

@@ -13,4 +13,5 @@ void async_start_func(void)
     async_ctx_free();
 
     async_ctx *ctx;
+        return;
         /*

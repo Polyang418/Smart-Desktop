@@ -50,6 +50,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     li a0, 1
+    @{[vmv_v_v $V13, $V11]}
     @{[vaeskf2_vi $V24, $V23, 14]}
     addi $KEYP, $KEYP, 16
 ___
