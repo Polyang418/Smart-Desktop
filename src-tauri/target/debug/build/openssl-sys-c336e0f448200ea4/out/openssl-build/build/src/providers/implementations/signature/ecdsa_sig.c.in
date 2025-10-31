@@ -51,6 +51,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
         return 0;
     static const char *keytypes[] = { "EC", NULL };
 
+#define ecdsa_sigalg_set_ctx_params_st ecdsa_all_set_ctx_params_st
 /* clang-format on */
     ossl_unused void *provctx)
 {

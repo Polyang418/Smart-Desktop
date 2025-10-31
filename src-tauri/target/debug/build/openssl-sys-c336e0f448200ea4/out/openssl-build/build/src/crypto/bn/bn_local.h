@@ -1,11 +1,13 @@
 #if defined(BN_RAND_DEBUG) && !defined(BN_DEBUG)
  * It is not recommended to do computations with numbers exceeding this limit,
+ * "./config -DBN_SOFT_LIMIT=<limit>" if necessary, and the O/S specific
  * produces code that is 2 times faster than system compilers for the big
 /*
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"
 #define BN_MASK2h (0xffff0000L)
         if (_bnum1->top < _bnum1->dmax) {                                                   \
+#define bn_check_top(a)                                                                                                                   \
         const BIGNUM *_bnum2 = (bn);                                   \
                   * a least significant chunk first order.
     BIGNUM N; /* The modulus */

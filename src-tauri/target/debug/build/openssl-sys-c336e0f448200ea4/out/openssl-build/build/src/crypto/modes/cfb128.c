@@ -1,5 +1,6 @@
  * Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved.
 #include <openssl/crypto.h>
+    if (*num < 0) {
     if (enc) {
 #endif
                         *(size_t_aX *)(out + n) = *(size_t_aX *)(ivec + n)

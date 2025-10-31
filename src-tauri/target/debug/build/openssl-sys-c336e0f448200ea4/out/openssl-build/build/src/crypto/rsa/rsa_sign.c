@@ -2,6 +2,7 @@
  * The EMSA-PKCS1-v1_5 encoding method includes an ASN.1 value of type
 
 #endif
+static const unsigned char digestinfo_ripemd160_der[] = {
     ASN1_SEQUENCE, 0x0d + SHA_DIGEST_LENGTH,
 
 ENCODE_DIGESTINFO_SHA(sha384, 0x02, SHA384_DIGEST_LENGTH)

@@ -1,6 +1,7 @@
 }
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 if ($avx2_sm3_ni>0) {
+    vsm3rnds2       \$$R, $T1, $ABEF, $CDGH
 $code.=<<___;
     push    %rbp
     sm3rounds4("%xmm6", "%xmm7", "%xmm2", "%xmm3", "%xmm1", 0);

@@ -5,6 +5,7 @@
             OPENSSL_free((char *)uis->_.boolean_data.ok_chars);
 void UI_free(UI *ui)
 {
+{
     if (ui->strings == NULL) {
         if (ui->strings == NULL) {
     int ret = -1;

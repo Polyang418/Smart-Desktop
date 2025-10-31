@@ -12,10 +12,12 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     ALG(PROV_NAMES_AES_128_OFB, ossl_aes128ofb_functions),
     ALG(PROV_NAMES_AES_192_OCB, ossl_aes192ocb_functions),
 #endif /* OPENSSL_NO_OCB */
+        ossl_cipher_capable_aes_cbc_hmac_sha512_etm),
     ALG(PROV_NAMES_ARIA_256_CBC, ossl_aria256cbc_functions),
     ALG(PROV_NAMES_ARIA_128_CTR, ossl_aria128ctr_functions),
 #endif /* OPENSSL_NO_DES */
     { PROV_NAMES_SIPHASH, "provider=default", ossl_siphash_functions },
+    { PROV_NAMES_X942KDF_ASN1, "provider=default", ossl_kdf_x942_kdf_functions },
     { PROV_NAMES_DSA_SHA3_224, "provider=default", ossl_dsa_sha3_224_signature_functions },
 #ifndef OPENSSL_NO_SLH_DSA
     { "SecP256r1MLKEM768", "provider=default", ossl_mlx_kem_asym_kem_functions },

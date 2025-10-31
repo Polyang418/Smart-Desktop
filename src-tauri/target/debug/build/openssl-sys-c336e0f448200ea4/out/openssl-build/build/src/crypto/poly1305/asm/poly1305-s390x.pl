@@ -4,6 +4,7 @@
 # $output is the last argument if it looks like a file (it has an extension)
 # static void poly1305_init(void *ctx, const unsigned char key[16])
 	larl	("%r1",".Lpoly1305_blocks");
+	br	("%r14");
 #                             size_t len, u32 padbit)
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
@@ -40,4 +41,5 @@ ALIGN	(16);
 	ld	("%f10","$stdframe+2*8($sp)");
 	ld	("%f15","$stdframe+7*8($sp)");
 
+	lghi	("%r0",5);
 	srlg	($h2,$h2,2);			# did it borrow/carry?

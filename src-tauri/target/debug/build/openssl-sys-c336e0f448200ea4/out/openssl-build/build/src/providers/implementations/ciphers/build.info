@@ -3,6 +3,7 @@
   # appropriate one, and define the appropriate macros
 
         ciphercommon.c ciphercommon_hw.c ciphercommon_block.c \
+
 IF[{- !$disabled{des} -}]
 ENDIF
       cipher_aria_gcm.c cipher_aria_gcm_hw.c \

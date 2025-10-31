@@ -29,6 +29,7 @@ $Eoff=&DWP(20,"esp");
 	&pshufb		(@MSG[2],$TMP);
 	&paddd		(@MSG[0],$TMP);
 
+	&punpckhqdq	($ABEF,$CDGH);			# DCBA
 
 	&mov	("ecx",&DWP(8,"esi"));
 	&movdqa	($t3,&QWP(256,$K256));

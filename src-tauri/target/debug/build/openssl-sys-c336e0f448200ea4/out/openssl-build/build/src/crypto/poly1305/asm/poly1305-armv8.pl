@@ -26,6 +26,7 @@
 
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
+
 	csel	$in2,$zeros,$in2,lo
 	ubfx	x7,x9,#26,#26
 	rev	x8,x8
@@ -33,6 +34,7 @@
 	 ldp	x8,x12,[$in2],#16	// inp[2:3] (or zero)
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	 extr	x9,x13,x9,#52
+	 ubfx	x11,x13,#14,#26
 	add	$IN01_3,$IN01_3,$H3
 	umlal	$ACC3,$IN01_3,${R0}[0]
 	// and P. Schwabe

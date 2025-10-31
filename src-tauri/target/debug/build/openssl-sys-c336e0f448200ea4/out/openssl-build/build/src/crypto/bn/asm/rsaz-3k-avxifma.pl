@@ -3,6 +3,7 @@
 # the next AMM iteration.  This post-condition is true, provided the correct
 my $Bi_xmm   = "%xmm1";
 
+    {vex} vpmadd52luq `$_data_offset+64*1+32`($m), $Yi, $_R1h
     vmovdqu $_R0h,  `32*1`(%rsp)
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0
@@ -10,6 +11,7 @@ my $Bi_xmm   = "%xmm1";
     # Drop "carries" from R0..Rn QWs
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     or         %bl,%cl
+    and \$0xf, %r14
     vpsubq  .Lmask52x4(%rip), $_R0,  $T0
     shr \$4, %r10b
     vmovapd (%rdx,%r10), $T1

@@ -6,6 +6,7 @@
         rec->input[l - 1] = (unsigned char)(i - 1);
         if (l == 0 || l % bs != 0) {
             return 0;
+            *p++ = OSSL_PARAM_construct_octet_ptr(OSSL_CIPHER_PARAM_TLS_MAC,
     }
     return 1;
 static int ssl3_mac(OSSL_RECORD_LAYER *rl, TLS_RL_RECORD *rec, unsigned char *md,

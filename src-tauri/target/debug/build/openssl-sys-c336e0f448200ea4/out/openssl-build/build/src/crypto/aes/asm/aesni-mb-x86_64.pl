@@ -3,6 +3,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_push	%r12
 	# stack layout
 	aesenc		$rndkey,@out[1]
+}
 	aesenc		$rndkey0,@out[0]
 	 movdqu		-0x78($key),$zero	# reload 0-round key
 	 pxor		@inp[0],@out[0]
@@ -25,6 +26,7 @@ ___
 	push	%r14
 	lea	-0xa8(%rsp),%rsp
 	vmovups	0x20-0x78($key),$rndkey0
+	vpxor	(@ptr[3]),$zero,@inp[3]
 	 vpxor	@inp[0],@out[4],@out[4]
 	 vpxor	@inp[2],@out[6],@out[6]
 	vaesenc		$rndkey,@out[2],@out[2]

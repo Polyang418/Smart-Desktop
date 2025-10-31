@@ -13,5 +13,6 @@ CC_PREFER_CLANG_CL_OVER_MSVC = None
 WindowsSdkDir = None
 VCToolsVersion = None
 CC_x86_64_pc_windows_msvc = None
+ARFLAGS_x86_64-pc-windows-msvc = None
 CC_x86_64-pc-windows-msvc = None
 ARFLAGS_x86_64-pc-windows-msvc = None

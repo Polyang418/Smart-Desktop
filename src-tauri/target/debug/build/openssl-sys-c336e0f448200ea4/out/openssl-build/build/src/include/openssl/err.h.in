@@ -1,3 +1,4 @@
+#endif
 /* #define ERR_LIB_METH         12 */
 /* #define ERR_LIB_PROXY        31 */
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)

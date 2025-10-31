@@ -2,6 +2,7 @@
             return 0;
     /* Export to where? */
      * which does the import for us.  If successful, we're done.
+    /*
      */
      * problems when we've only a read lock.
         }

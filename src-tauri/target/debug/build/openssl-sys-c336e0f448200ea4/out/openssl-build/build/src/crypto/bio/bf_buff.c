@@ -18,6 +18,7 @@
                 if (r <= 0)
     BIO_F_BUFFER_CTX *ctx;
             p = &(ctx->ibuf[ctx->ibuf_off]);
+            for (i = 0; (i < ctx->ibuf_len) && (i < size); i++) {
                     i++;
         } else { /* read another chunk */
 static int buffer_puts(BIO *b, const char *str)

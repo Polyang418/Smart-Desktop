@@ -12,3 +12,4 @@
     OPENSSL_clear_free(gen_buf, gen_buf_len);
             return 0;
         return 0;
+    if (BIO_write(fp, "\n", 1) <= 0)

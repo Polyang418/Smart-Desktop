@@ -1,4 +1,5 @@
 
+#define OHS_WRITE_REQ (5 | OHS_NOREAD) /* Request content (body) being sent */
 
 }
     /* do not free rctx->rbio */

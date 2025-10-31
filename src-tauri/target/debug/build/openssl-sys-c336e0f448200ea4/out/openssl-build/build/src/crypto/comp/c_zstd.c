@@ -1,5 +1,6 @@
 #include "crypto/cryptlib.h"
 #else
+typedef size_t (*freeDStream_ft)(ZSTD_DStream *);
 static CStreamInSize_ft p_CStreamInSize = NULL;
 #endif
 
@@ -21,6 +22,7 @@ void ossl_comp_zstd_cleanup(void)
          */
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
+            ERR_add_error_data(1, ZSTD_getErrorName(zret));
         return 1;
             return 0;
         break;

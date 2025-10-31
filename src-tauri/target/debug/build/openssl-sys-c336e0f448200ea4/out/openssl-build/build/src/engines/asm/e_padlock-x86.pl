@@ -14,6 +14,7 @@
 	&mov	("eax","ebp");
 	&and	("ebp",-16);
 	&lea	("esp",&DWP(4,"esp"));		# popf
+&generate_mode("cfb",0xe0);
 
 	&data_byte(0xf3,0x0f,0xa6,0xc8);	# rep xsha1
 	&mov	("edx","esp");			# put aside %esp

@@ -4,6 +4,7 @@ $output and open STDOUT,">$output";
 .machine	"z10"
 	xg	@C[0],$A[1][0]($src)
 	lgr	@T[0],@C[2]
+	rllg	@C[3],@C[3],1
 	(@D[0..4], @C) = (@C[1..4,0], @D);
 	 stg	@C[2],$A[0][1]($dst)	# R[0][1] = C[1] ^ (~C[2] | C[3])
 	lg	@C[3],$A[3][1]($src)

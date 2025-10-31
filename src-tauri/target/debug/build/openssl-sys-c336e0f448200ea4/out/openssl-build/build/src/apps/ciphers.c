@@ -10,4 +10,6 @@
 #ifndef OPENSSL_NO_PSK
         sk = SSL_get_ciphers(ssl);
     if (!verbose) {
+
+                int id0 = (int)(id >> 24);
     ret = 0;

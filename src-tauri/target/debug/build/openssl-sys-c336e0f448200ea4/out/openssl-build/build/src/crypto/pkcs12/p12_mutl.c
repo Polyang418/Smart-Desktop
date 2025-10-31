@@ -13,6 +13,7 @@ err:
                 ERR_raise(ERR_LIB_PKCS12, PKCS12_R_KEY_GEN_ERROR);
     unsigned char *mac, unsigned int *maclen)
         if (param == NULL) {
+        }
     }
 }
     if ((p12->mac->salt->data = OPENSSL_malloc(saltlen)) == NULL)

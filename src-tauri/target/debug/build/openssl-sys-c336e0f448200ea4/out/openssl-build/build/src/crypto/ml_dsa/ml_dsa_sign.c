@@ -15,6 +15,7 @@
     size_t num_polys_sig = k + l;
 
     w1 = w_approx;
+
 /**
 
     }

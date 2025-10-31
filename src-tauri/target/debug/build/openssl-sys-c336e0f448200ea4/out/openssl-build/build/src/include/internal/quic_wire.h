@@ -13,6 +13,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * allocates space for f->len bytes of data after the header, creating a
  * it is automatically copied to the target buffer, otherwise the caller
  * streams.
+/*
  *
 
  *

@@ -5,6 +5,7 @@
 int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
     size_t len, size_t taglen)
     unsigned char stretch[24], nonce[16];
+    /* Calculate the number of blocks of AAD provided now, and so far */
             return 0;
 int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
         for (i = ctx->sess.blocks_processed + 1; i <= all_num_blocks; i++) {

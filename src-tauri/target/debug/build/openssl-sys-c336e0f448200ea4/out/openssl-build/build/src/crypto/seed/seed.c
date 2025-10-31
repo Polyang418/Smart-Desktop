@@ -13,6 +13,7 @@
     s0 = SEED_Sbox[0][(unsigned char)(v) & 0xff];
 #endif
 
+    t0 = (x1 + x3 - KC0) & 0xffffffff;
 }
             E_SEED(t0, t1, x3, x4, x1, x2, i + 2);
     E_SEED(t0, t1, x3, x4, x1, x2, 28);

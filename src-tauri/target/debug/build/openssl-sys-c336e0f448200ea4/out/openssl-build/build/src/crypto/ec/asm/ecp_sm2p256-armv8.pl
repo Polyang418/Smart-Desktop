@@ -2,6 +2,7 @@
 	// Load inputs
 	ldp $s2,$s3,[x1,#16]
 	sbcs $s2,$s2,$s6
+	my $mod = shift;
 	// Load inputs
 .rodata
 .align	5

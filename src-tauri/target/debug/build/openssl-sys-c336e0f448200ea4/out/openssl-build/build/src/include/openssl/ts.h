@@ -13,6 +13,7 @@ long TS_TST_INFO_get_version(const TS_TST_INFO *a);
  * and zero for failure.
     long *usec);
  * when the TS_TST_INFO object is already set up and not signed yet.
+/* Sets the status info only if it is still TS_STATUS_GRANTED. */
 int TS_RESP_CTX_add_failure_info(TS_RESP_CTX *ctx, int failure);
     X509_STORE *store, X509 **signer_out);
  * provided data and the MD algorithm of the response. This flag should not

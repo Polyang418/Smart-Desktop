@@ -1,3 +1,4 @@
+#endif
     OSSL_LIB_CTX *libctx;
     int flags;
         int *counter_ret, unsigned long *h_ret,

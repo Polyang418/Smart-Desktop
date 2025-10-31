@@ -13,6 +13,7 @@ void BN_MONT_CTX_init(BN_MONT_CTX *ctx)
         goto err;
         BIGNUM tmod;
          * is which.
+            tmod.top = 2;
         }
         BN_zero(R);
             goto err; /* R*Ri */

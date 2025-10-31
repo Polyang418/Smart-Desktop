@@ -4,6 +4,7 @@ static int readbuffer_new(BIO *bi)
     BIO_F_BUFFER_CTX *ctx = OPENSSL_zalloc(sizeof(*ctx));
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }
+{
         return 0;
             if (i > outl)
             /* Exit if we have read the bytes required out of the buffer */

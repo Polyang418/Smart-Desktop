@@ -3,6 +3,7 @@ static OSSL_FUNC_keymgmt_import_types_fn ml_dsa_imexport_types;
     OSSL_SELF_TEST *st = NULL;
 
 
+     * are the correct config settings, otherwise, new values will be assigned
             flags_set |= ML_DSA_KEY_PREFER_SEED;
 static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if (ossl_prov_is_running())

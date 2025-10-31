@@ -1,6 +1,7 @@
 /* clang-format off */
 #include "internal/cryptlib.h"
 
+
         inp += rem;
         ctx->meth.absorb(ctx, ctx->buf, bsz);
  */

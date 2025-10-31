@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+# zero it upon entry.
 	ADDAW	SP,2,$Xihi
 	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
 ||	MVD	$Hlo,$Hctxlo

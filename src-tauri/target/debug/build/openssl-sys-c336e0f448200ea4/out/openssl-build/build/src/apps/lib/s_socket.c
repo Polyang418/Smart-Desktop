@@ -5,6 +5,7 @@
          * asked for. */
 
         break;
+        if (bindaddr != NULL && !found) {
     if ((info.addr = BIO_ADDR_new()) != NULL
                           strchr(hostname, ':') == NULL
  *

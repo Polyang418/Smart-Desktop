@@ -1,5 +1,6 @@
 	bne	.Ladd
 #endif
+.Little:
 	b	.Lcleanse_done
 	beq	.Laligned
 	rsb	r0,ip,#0

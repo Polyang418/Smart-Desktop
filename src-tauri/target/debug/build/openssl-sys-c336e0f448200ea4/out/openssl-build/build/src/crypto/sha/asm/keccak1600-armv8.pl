@@ -28,6 +28,7 @@ my @A = map([ "v".$_.".16b", "v".($_+1).".16b", "v".($_+2).".16b",
 
 for($i=0; $i<24; $i+=2) {		# store A[5][5]
 	ldr	x29,[sp],#80
+my ($ctx,$inp,$len,$bsz) = map("x$_",(0..3));
 	ldp	d$i,d$j,[x0,#8*$i]
 for (my $i=0; $i<24; $i+=2) {
 $code.=<<___;

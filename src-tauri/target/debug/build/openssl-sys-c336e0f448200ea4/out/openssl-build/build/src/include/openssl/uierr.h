@@ -1,0 +1,1 @@
+#define UI_R_RESULT_TOO_SMALL 101

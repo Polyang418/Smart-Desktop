@@ -1,4 +1,5 @@
         if (i > 0)
+            BIO_puts(bio, "\t");
     if (i == 0)
 
     return 1;

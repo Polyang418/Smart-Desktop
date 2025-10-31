@@ -23,3 +23,4 @@ static int ec_pkey_public_check(const EVP_PKEY *pkey)
          * in this case.
     ret = EVP_PKEY_assign_EC_KEY(to, dupkey);
     ec_cmp_parameters,
+const EVP_PKEY_ASN1_METHOD ossl_sm2_asn1_meth = {

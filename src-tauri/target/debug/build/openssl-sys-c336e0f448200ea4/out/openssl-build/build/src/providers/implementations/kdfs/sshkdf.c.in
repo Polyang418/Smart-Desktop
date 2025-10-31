@@ -10,6 +10,7 @@
         return 0;
         return 0;
         const EVP_MD *md = NULL;
+        /* Expect one character (byte in this case) */
 
         return 0;
     if (!OSSL_FIPS_IND_GET_CTX_FROM_PARAM(ctx, p.ind))

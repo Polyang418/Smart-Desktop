@@ -1,3 +1,4 @@
+#include <openssl/sha.h>
 
 } OPTION_CHOICE;
     { "quiet", OPT_QUIET, '-', "No warnings" },
@@ -20,6 +21,7 @@
     /* Maximum salt string length.  */
 #define SALT_LEN_MAX 16
             else if (srounds < ROUNDS_MIN)
+    if (rounds_custom) {
             ebcdic2ascii(tmp_buf, tmp_buf, strlen(tmp_buf));
     if (strlen(out_buf) > 3 + 17 * rounds_custom + salt_len)
     if (md2 == NULL

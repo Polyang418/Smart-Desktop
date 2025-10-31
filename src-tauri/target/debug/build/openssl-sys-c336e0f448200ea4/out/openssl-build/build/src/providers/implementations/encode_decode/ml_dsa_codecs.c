@@ -21,6 +21,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
         goto end;
          * Either the tag/len were already included in |magic| or they require
          */
+        pos += params->sk_len;
     OPENSSL_free(fmt_slots);
         return 0;
 }

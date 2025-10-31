@@ -16,6 +16,7 @@ static const char *packet_type(int type)
 {
     uint64_t data = 0;
 
+    OSSL_QUIC_FRAME_CONN_CLOSE frame_data;
     if (!ossl_quic_wire_decode_frame_conn_close(pkt, &frame_data))
 
         break;

@@ -18,4 +18,5 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
     /* Choose output type for the format */
     if (pubout || pubin) {
     }
+        if ((!pubout && !pubin)
                 (const unsigned char *)passout,

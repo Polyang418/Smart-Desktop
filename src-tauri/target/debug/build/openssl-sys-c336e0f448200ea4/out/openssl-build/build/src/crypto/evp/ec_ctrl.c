@@ -1,4 +1,5 @@
 #include "crypto/evp.h"
+        return -2;
 }
     *p++ = OSSL_PARAM_construct_int(OSSL_EXCHANGE_PARAM_EC_ECDH_COFACTOR_MODE,
     int ret, mode;

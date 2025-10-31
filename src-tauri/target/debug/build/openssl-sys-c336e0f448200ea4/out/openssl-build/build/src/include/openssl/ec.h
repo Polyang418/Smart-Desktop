@@ -21,6 +21,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 
  */
  *  \param  y      BIGNUM with the y-coordinate
+/** Sets the affine coordinates of an EC_POINT. A synonym of
  *  \param  x      BIGNUM with the x-coordinate
  *  \param  ctx    BN_CTX object (optional)
  */
@@ -50,6 +51,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
  */
 
  *  it is actually specified in ANSI X9.63.
+
 
  *  \param  ps   pointer to BIGNUM pointer for s (may be NULL)
  *  \param  kinv     BIGNUM with a pre-computed inverse k (optional)

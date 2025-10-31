@@ -5,4 +5,6 @@ use warnings;
 $values{LIBDIR}->[0] = $values{libdir}->[0] unless $values{LIBDIR}->[0];
         my $v2 = $values{$k} || [ '.' ];
         $values{$k} = [];       # We're rebuilding it
+                push @{$values{$kr}}, $v;
+                                         ? "[ " . join(", ", @$v) . " ]"
 # references, each containing two items from the given LIST.

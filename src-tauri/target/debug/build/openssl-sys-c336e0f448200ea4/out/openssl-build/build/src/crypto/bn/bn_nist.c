@@ -20,6 +20,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
     {
         nist_set_192(t_d, buf.bn, 5, 5, 5)
     field = &ossl_bignum_nist_p_224; /* just to make sure */
+
         acc -= bp[12 - 7];
         acc += rp[2];
         acc += rp[6];
