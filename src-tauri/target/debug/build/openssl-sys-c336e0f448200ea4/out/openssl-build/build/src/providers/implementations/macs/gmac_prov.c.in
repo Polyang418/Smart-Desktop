@@ -1,3 +1,4 @@
+static OSSL_FUNC_mac_set_ctx_params_fn gmac_set_ctx_params;
 
 };
 }

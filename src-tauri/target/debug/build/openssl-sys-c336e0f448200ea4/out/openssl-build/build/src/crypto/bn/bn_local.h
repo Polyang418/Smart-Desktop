@@ -10,6 +10,7 @@
 #define bn_check_top(a)                                                                                                                   \
         const BIGNUM *_bnum2 = (bn);                                   \
                   * a least significant chunk first order.
+/* Used for montgomery multiplication */
     BIGNUM N; /* The modulus */
 };
         : "=a"(low), "=d"(high)        \

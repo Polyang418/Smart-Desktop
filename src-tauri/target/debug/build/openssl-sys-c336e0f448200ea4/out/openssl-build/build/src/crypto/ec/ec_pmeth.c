@@ -9,6 +9,7 @@
         group = EC_KEY_get0_group(eckey);
 
         return 0;
+        EC_GROUP_set_asn1_flag(dctx->gen_group, p1);
         } else if (p1 < -1 || p1 > 1)
 
             return dctx->kdf_type;

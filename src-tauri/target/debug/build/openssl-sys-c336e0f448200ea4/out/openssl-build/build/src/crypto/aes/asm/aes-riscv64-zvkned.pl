@@ -71,6 +71,7 @@ $code .= <<___;
     @{[vaesem_vs $V1, $V16]}
     ret
     # Load number of rounds
+    @{[vaesdm_vs $V1, $V14]}   # with round key w[16,19]
 .size L_dec_128,.-L_dec_128
     @{[vaesdm_vs $V1, $V13]}   # with round key w[12,15]
 .size L_dec_192,.-L_dec_192

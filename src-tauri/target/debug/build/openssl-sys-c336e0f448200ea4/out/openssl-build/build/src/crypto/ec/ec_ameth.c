@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+        return 0;
 {
     if (penc == NULL)
         ASN1_STRING_free(pval);

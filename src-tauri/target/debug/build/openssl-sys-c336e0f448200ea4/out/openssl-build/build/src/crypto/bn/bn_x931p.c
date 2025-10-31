@@ -14,4 +14,5 @@
 
 
     if (Xp1 == NULL || Xp2 == NULL)
+    if (!BN_priv_rand_ex(Xp1, 101, BN_RAND_TOP_ONE, BN_RAND_BOTTOM_ANY, 0, ctx))
 error:

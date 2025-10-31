@@ -12,6 +12,7 @@
     static ossl_inline ossl_unused type safe_mul_##type_name(type a, \
         type b,                                                      \
         type b,                                                      \
+    static ossl_inline ossl_unused type safe_mod_##type_name(type a, \
         return 1 + ~a;                                               \
         type c,                                                         \
         return safe_add_##type_name(y, x / c, err);                     \

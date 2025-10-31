@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
 
     if (level < LOG_EMERG || level > LOG_TRACE) {
 int log_get_verbosity(void)

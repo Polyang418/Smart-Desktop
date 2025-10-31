@@ -8,6 +8,7 @@
             "Explicit digest not supported for SLH-DSA operations");
         return slh_dsa_set_ctx_params(ctx, params);
         } else if (ctx->deterministic == 0) {
+        sig, siglen, sigsize);
     /* Only cleanse the temporary buffer generated for this signature. */
     return ret;
     const uint8_t *tbs, size_t tbslen)

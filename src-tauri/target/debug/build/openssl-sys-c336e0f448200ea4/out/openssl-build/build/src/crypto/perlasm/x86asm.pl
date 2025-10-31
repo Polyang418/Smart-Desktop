@@ -5,6 +5,7 @@ sub ::movz	{ &movzx(@_);	}
 sub ::pinsrd
 
 {
+
     $stack=0;
 
 EOF

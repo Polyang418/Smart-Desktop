@@ -30,5 +30,6 @@
 
 .Lsqr_inner2:
 	ld	[$tp+8],$tpj			! tp[j]
+	and	$car0,$mask,$acc0
 	bl	%icc,.Lsqr_last
 	st	$car1,[$tp]

@@ -6,3 +6,4 @@ IF[{- !$disabled{asm} -}]
 # separate module and it's dynamically linked with libcrypto.  Otherwise, it
 # added again.
 GENERATE[aesfx-sparcv9.S]=asm/aesfx-sparcv9.pl
+GENERATE[aes-ppc.s]=asm/aes-ppc.pl

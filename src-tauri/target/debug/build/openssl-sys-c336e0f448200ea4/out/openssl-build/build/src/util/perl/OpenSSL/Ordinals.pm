@@ -27,6 +27,7 @@ sub set_version {
 ordinal numbers and versions.
 
     return %{$self->{stats}};
+                   exist, ":", platforms, ":", type, ":", features;
   features       = feature, { ",", feature };
         return $class->new( map { $_ => $_[0]->{$_} } keys %{$_[0]} );
     }

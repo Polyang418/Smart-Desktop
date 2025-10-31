@@ -15,6 +15,7 @@ void BN_MONT_CTX_init(BN_MONT_CTX *ctx)
          * is which.
 
             tmod.top = 2;
+        if (!BN_lshift(Ri, Ri, 2 * BN_BITS2))
         }
         BN_zero(R);
             goto err; /* R*Ri */

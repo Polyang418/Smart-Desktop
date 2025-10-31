@@ -10,6 +10,7 @@
          * peer has up-to-date flow control data for the stream. Given that
 
         cfq_item_next = cfq_item->pkt_next;
+
 {
     pkt->ackm_pkt.on_discarded = on_discarded;
         pkt->retx_head = cfq_item->pkt_next;

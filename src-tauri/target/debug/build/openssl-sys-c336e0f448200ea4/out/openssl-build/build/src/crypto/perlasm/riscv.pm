@@ -12,6 +12,7 @@
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $template = 0b0011001_00000_00000_000_00000_0110011;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
+    # Encoding for aes64ks2 rd, rs1, rs2 instruction on RV64
     my $rd = read_reg shift;
     my $vm = read_mask_vreg shift;
     return ".word ".($template | ($vd << 7));

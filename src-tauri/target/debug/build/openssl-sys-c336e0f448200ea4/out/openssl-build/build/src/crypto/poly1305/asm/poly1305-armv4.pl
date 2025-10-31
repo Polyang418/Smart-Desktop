@@ -41,6 +41,7 @@ poly1305_emit:
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
 	vmlal.u32	$D2,$H1#lo,${R1}[0]
 # ifdef	__ARMEB__
+	vmovn.i64	$D3#lo,$D3
 	  vbic.i32	$H1,#0xfc000000
 
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi

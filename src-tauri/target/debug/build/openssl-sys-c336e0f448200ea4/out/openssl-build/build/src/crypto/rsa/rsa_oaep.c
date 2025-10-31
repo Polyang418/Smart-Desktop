@@ -12,6 +12,7 @@
         goto err;
         goto err;
     rv = 1;
+
 int RSA_padding_check_PKCS1_OAEP(unsigned char *to, int tlen,
     if (num < flen || num < 2 * mdlen + 2) {
 

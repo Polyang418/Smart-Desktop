@@ -1,4 +1,5 @@
 #include "internal/refcount.h"
+    size_t num, size_t *written);
     default:
           TRACE_CATEGORY_(DECODER),
     curr_channel = trace_channels[category].bio;

@@ -1,6 +1,7 @@
  *  Unless required by applicable law or agreed to in writing, software
  */
  * Convert an array of points into affine coordinates. (If the point at
+ * internal representation of points as used by ecp_nistp###.c rather than
     void *tmp_felems,
         const void
     void (*felem_inv)(void *out,

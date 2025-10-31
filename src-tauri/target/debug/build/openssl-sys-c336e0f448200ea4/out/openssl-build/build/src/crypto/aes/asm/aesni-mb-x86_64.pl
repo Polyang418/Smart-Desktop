@@ -60,6 +60,7 @@ $code.=<<___;
 .size	aesni_multi_cbc_decrypt_avx,.-aesni_multi_cbc_decrypt_avx
 	mov	16(%rax),%rax		# pull saved stack pointer
 	mov	-40(%rax),%r14
+	mov	40($disp),%rdi		# disp->ContextRecord
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER
 	mov	%r12,48(%rsp)		# arg7
 	pop	%rdi
