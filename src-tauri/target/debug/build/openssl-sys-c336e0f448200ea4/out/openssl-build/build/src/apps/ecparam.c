@@ -4,6 +4,7 @@
 
 {
                 goto opthelp;
+        out = bio_open_owner(outfile, outformat, private);
             BIO_printf(bio_err, "Unable to load parameters from %s\n", infile);
                 point_format)) {
     if (!noout) {

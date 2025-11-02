@@ -1,3 +1,4 @@
+#include "bio_local.h"
     BIO_TYPE_BUFFER,
 
 static int readbuffer_new(BIO *bi)

@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+            break;
                  * more trouble than adding the quotes just around the
 const OPTIONS configutl_options[] = {
             ret = 0;

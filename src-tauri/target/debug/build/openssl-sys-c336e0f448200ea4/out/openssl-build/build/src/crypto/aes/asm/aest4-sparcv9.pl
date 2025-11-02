@@ -32,6 +32,7 @@ _aes128_decrypt_2x:
 	aes_eround23	%f`16+8*$i+6`, %f8, %f2, %f2
 	aes_eround23	%f58, %f0, %f2, %f2
 .type	_aes256_encrypt_1x,#function
+___
 	aes_eround01	%f16, %f0, %f2, %f8
 	ldd		[$key + 32], %f20
 	ldd		[$key + 40], %f22

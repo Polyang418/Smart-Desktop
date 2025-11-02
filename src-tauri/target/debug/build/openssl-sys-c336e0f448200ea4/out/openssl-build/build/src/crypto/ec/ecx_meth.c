@@ -59,6 +59,7 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 
         goto err;
     buff[0] &= -4;
+    if (s390x_ed448_mul(x_dst, pubkey,
     *keylen = X25519_KEYLEN;
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     s390x_flip_endian32(sig, param.ed25519.sig);

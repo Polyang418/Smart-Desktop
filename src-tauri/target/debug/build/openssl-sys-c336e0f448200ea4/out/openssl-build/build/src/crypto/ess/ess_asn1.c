@@ -1,3 +1,4 @@
+#include <openssl/err.h>
     ASN1_SIMPLE(ESS_ISSUER_SERIAL, serial, ASN1_INTEGER)
 
 } ASN1_SEQUENCE_END(ESS_SIGNING_CERT_V2)

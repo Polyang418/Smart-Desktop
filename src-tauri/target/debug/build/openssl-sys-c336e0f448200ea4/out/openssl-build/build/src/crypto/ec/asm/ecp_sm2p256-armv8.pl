@@ -26,6 +26,7 @@
 	// U[4]  s4	a9 + a13 + a15
 
 	extr $t1,$s2,$t1,#32
+
 	subs $s1,$s1,$t3
 
 	add $t0,$t0,:lo12:.Lpoly

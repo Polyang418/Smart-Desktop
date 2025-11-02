@@ -24,6 +24,7 @@
     my $template = 0b0101111_00000_00000_100_00000_1010111;
     # vor.vv vd, vs2, vs1
     my $vtypei = ($mask_policy << 7) | ($tail_policy << 6) | ($sew << 3) | $lmul;
+}
 
     my $vs2 = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7));

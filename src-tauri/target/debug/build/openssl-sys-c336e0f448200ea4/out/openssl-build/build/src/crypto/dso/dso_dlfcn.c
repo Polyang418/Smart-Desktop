@@ -16,6 +16,7 @@
  */
 #include <sys/ldr.h>
 
+        dl->dli_fname = NULL;
             member = this_ldi->ldinfo_filename + buffer_sz;
                      * Need to respect a possible member name and not just
 }

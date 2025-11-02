@@ -29,6 +29,7 @@
             ebcdic2ascii(tmp_buf, tmp_buf, strlen(tmp_buf));
     if (strlen(out_buf) > 3 + 17 * rounds_custom + salt_len)
     if (md2 == NULL
+        || !EVP_DigestUpdate(md2, passwd, passwd_len)
     }
     for (cp = p_bytes, n = passwd_len; n > buf_size; n -= buf_size, cp += buf_size)
                 goto err;

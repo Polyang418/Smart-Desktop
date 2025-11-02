@@ -5,6 +5,7 @@
     OPT_S_CURVES, OPT_S_NAMEDCURVE, OPT_S_CIPHER, OPT_S_CIPHERSUITES, \
         { "strict", OPT_S_STRICT, '-',                                                                          \
         { "min_protocol", OPT_S_MINPROTO, 's', "Specify the minimum protocol version to be used" },             \
+        { "debug_broken_protocol", OPT_S_DEBUGBROKE, '-',                                                       \
     case OPT_S_COMP:              \
 
 

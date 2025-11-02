@@ -1,6 +1,7 @@
 # this file except in compliance with the License.  You can obtain a copy
 # <https://github.com/dot-asm>
 
+$MSB=$big_endian?0:3;
 $num=$a2;
 	sll	@X[$i],@X[$i],24
 $code.=<<___;

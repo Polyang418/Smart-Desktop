@@ -9,6 +9,7 @@ static void engine_list_cleanup(void)
     /* However it came to be, e is the last item in the list. */
         return 0;
     while (iterator && (iterator != e))
+    if (engine_dyn_list_head == NULL) {
             || engine_dyn_list_tail->next_dyn != NULL)
     }
     e->next_dyn = NULL;

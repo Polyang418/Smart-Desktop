@@ -1,6 +1,7 @@
     /* ENGINEs that implement this algorithm/mode. */
             }
             (void)lh_ENGINE_PILE_insert(&(*table)->piles, fnd);
+    /* Iterate the 'c->sk' stack removing any occurrence of 'e' */
 IMPLEMENT_LHASH_DOALL_ARG(ENGINE_PILE, ENGINE);
 #endif
 

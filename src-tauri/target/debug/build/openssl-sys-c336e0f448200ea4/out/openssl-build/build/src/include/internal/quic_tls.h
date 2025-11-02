@@ -3,6 +3,7 @@
      */
     int (*crypto_recv_rcd_cb)(const unsigned char **buf, size_t *bytes_read,
     /*
+     * Note: These parameters are not authenticated until the handshake is
 
 
 

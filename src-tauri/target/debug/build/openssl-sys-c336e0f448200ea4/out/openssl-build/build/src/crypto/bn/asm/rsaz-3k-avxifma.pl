@@ -20,6 +20,7 @@ my $Bi_xmm   = "%xmm1";
     vmovapd   %xmm8, `2*16`(%rsp)
 
     vmovapd   `1*16`(%rax),%xmm7
+.cfi_restore    %rbp
     .quad   0xffffffffffffffff
     .quad   0xffffffffffffffff
 

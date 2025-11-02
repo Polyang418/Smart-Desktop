@@ -7,6 +7,7 @@
             /* m divides p */
         goto end;
      */
+    /* x := a^((q-1)/2) */
             goto vrfy;
             ERR_raise(ERR_LIB_BN, BN_R_NOT_A_SQUARE);
         if (!BN_mod_mul(x, x, t, p, ctx))

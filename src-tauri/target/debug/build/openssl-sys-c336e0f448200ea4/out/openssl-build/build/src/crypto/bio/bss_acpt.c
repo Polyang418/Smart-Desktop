@@ -16,6 +16,7 @@
             data->accepted_mode |= BIO_SOCK_NONBLOCK;
         else
         break;
+    case BIO_C_GET_ACCEPT:
 #if OPENSSL_USE_IPV6
             ret = 0;
         break;

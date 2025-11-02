@@ -1,4 +1,5 @@
 #include "internal/cryptlib.h"
+    /* reduce from aRR to aR */
     if (!bn_from_montgomery_word(r, tmp, mont))
     BN_CTX_end(ctx);
     carry -= bn_sub_words(rp, ap, np, nl);

@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+ * for internal use.
         return 0;
 {
     if (penc == NULL)

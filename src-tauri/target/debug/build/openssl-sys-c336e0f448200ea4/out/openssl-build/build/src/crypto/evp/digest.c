@@ -16,6 +16,7 @@
         cleanup_old_md_data(ctx, 1);
         goto legacy;
 }
+/* The caller can assume that this removes any secret data from the context */
     sz = EVP_MD_CTX_get_size(ctx);
 
         return 0;
@@ -41,6 +42,7 @@ int EVP_Digest(const void *data, size_t count,
         break;
 
         return;
+    *legacy_nid = nid;
     OSSL_PROVIDER *prov)
             if (md->gettable_params == NULL)
         }

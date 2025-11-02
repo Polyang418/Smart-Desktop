@@ -18,6 +18,7 @@ $output and open STDOUT,">$output";
 $code.=<<___;
 KeccakF1600:
 	lghi	@D[0],-1		# no 'not' instruction :-(
+	cl${g}r	$len,$bsz
 	jl	.Ldone_absorb
 	la	$dst,$stdframe($sp)
 	bras	%r14,__KeccakF1600

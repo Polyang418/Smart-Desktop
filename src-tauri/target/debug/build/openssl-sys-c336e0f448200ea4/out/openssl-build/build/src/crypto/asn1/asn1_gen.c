@@ -29,4 +29,5 @@ static int asn1_str2tag(const char *tagstr, int len)
     int no_unused = 1;
         }
     }
+    ERR_add_error_data(2, "string=", str);
     int tag;

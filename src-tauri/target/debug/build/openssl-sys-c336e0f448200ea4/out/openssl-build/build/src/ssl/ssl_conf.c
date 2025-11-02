@@ -11,12 +11,14 @@
     int method_version;
 
 /*
+ * @cctx: config structure to save settings in
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
     }
 {
     CERT *cert;
         ctx = cctx->ctx;
+    } else if (cctx->ssl != NULL) {
     if (cctx->canames == NULL)
     return SSL_add_store_cert_subjects_to_stack(cctx->canames, value);
 {

@@ -12,6 +12,7 @@
                 outl -= buf_len;
                     ctx->read_start, i)) {
         }
+    return ((ret == 0) ? ctx->cont : ret);
             return i;
         while (n > 0) {
     BIO_copy_next_retry(b);

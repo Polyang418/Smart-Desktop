@@ -4,4 +4,5 @@
 
 #elif defined(NAME_MAX)
         if (*ctx == NULL) {
+
     strncpy((*ctx)->previous_entry_name, (*ctx)->entry_name,

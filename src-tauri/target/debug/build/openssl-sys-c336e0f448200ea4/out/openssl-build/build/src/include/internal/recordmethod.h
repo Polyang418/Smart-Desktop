@@ -15,6 +15,7 @@
     int (*get_alert_code)(OSSL_RECORD_LAYER *rl);
     /*
      * otherwise expect encrypted records. Ignored by protocol versions where
+     */
     void (*get_state)(OSSL_RECORD_LAYER *rl, const char **shortstr,
     void (*set_max_frag_len)(OSSL_RECORD_LAYER *rl, size_t max_frag_len);
     int (*increment_sequence_ctr)(OSSL_RECORD_LAYER *rl);

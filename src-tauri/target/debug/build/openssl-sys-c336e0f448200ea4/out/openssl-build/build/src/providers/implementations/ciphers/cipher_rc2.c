@@ -2,6 +2,7 @@
 
 {
     const unsigned char *iv, size_t ivlen,
+    if (p1 != NULL || p2 != NULL) {
         unsigned char **dd1 = d1 == NULL ? NULL : &d1;
             ASN1_TYPE_free(type);
 

@@ -3,6 +3,7 @@
 typedef size_t (*freeDStream_ft)(ZSTD_DStream *);
 static CStreamInSize_ft p_CStreamInSize = NULL;
 #endif
+    if (state->decompressor == NULL)
 }
 
     inbuf.src = in;

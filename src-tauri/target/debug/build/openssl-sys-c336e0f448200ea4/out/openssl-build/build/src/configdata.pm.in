@@ -6,6 +6,7 @@ my @user_crossable = qw( {- join (' ', @user_crossable) -} );
             );
         use gentemplate;
 
+        }
 use lib '{- sourcedir('util', 'perl') -}';
 use lib '{- sourcedir('Configurations') -}';
             or die "Trying to create $buildfile.new: $!";

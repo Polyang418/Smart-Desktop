@@ -25,6 +25,7 @@ sub set_version {
         if ($baseversion ne '*') {
 =item B<< $ordinals->invalidate >>
 ordinal numbers and versions.
+        } else {
 
     return %{$self->{stats}};
                    exist, ":", platforms, ":", type, ":", features;

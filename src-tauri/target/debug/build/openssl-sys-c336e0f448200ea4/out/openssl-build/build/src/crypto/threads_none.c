@@ -8,6 +8,7 @@ void ossl_synchronize_rcu(CRYPTO_RCU_LOCK *lock)
 void *CRYPTO_THREAD_get_local(CRYPTO_THREAD_LOCAL *key)
 }
 }
+    if (*key >= OPENSSL_CRYPTO_THREAD_LOCAL_KEY_MAX)
 }
 
 

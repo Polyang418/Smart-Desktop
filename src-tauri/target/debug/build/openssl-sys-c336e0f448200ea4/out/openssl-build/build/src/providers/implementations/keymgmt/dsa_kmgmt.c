@@ -17,6 +17,8 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
 
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) != 0)
 static int dsa_validate_public(const DSA *dsa)
+static int dsa_validate(const void *keydata, int selection, int checktype)
+        ok = ok && dsa_validate_domparams(dsa, checktype);
     /* If the whole key is selected, we do a pairwise validation */
 
         dsa_gen_cleanup(gctx);

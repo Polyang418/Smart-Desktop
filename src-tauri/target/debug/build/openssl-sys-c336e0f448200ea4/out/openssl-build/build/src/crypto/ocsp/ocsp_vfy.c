@@ -11,6 +11,7 @@
     OCSP_CERTID *tmpid, *cid;
             if (OBJ_cmp(tmpid->hashAlgorithm.algorithm,
             /* Else mismatch */
+    /* All IDs match: only need to check one ID */
         (void)ERR_set_mark();
         }
         return 1;

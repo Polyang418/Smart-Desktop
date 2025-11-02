@@ -9,6 +9,7 @@
     BN_ULONG c1 = 0;
             return c1;
     }
+{
         mul(rp[2], ap[2], w, c1);
 
         sqr(r[6], r[7], a[3]);

@@ -32,6 +32,7 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	ldw	`1*4`($ctx),$t0
 	addc	$t1,$Ehi,$Ehi
 	stw	$Clo,`5*4`($ctx)
+	ldo	`16*$SZ`($inp),$inp	; advance $inp
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18
 	bv	(%r2)
 # Explicitly encode PA-RISC 2.0 instructions used in this module, so

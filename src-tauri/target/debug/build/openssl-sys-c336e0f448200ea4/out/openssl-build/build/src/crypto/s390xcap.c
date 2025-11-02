@@ -4,6 +4,7 @@
             goto ret;                                                    \
     }
         && !strcmp(tok[0], #NAME))               \
+{
 __attribute__((visibility("hidden")))
         return;
     {

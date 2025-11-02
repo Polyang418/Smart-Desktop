@@ -1,3 +1,4 @@
+#include "ssl_local.h"
     const SSL_CONNECTION *sc = SSL_CONNECTION_FROM_CONST_SSL(s);
         return "SSLv3/TLS write next proto";
     case TLS_ST_SR_NEXT_PROTO:

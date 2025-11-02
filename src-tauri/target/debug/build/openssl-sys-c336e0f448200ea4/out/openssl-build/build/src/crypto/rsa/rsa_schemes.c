@@ -4,3 +4,4 @@
 }
 {
 
+const char *ossl_rsa_mgf_nid2name(int mgf)

@@ -1,4 +1,5 @@
     EVP_MD *md;
+    if (!ossl_prov_is_running())
 }
     PROV_LMS_CTX *ctx = (PROV_LMS_CTX *)vctx;
     if (pub == NULL)
