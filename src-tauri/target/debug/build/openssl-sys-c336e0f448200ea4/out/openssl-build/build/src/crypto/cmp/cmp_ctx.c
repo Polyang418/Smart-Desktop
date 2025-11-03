@@ -19,6 +19,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
             if (printed > 0 && (size_t)printed < sizeof(hugebuf)) {
     }
 
+        ASN1_OCTET_STRING_free(ctx->secretValue);
 #define DEFINE_OSSL_CMP_CTX_get1_certs(FIELD)                          \
     if (ctx == NULL) {
     DEFINE_OSSL_set1_certs(ossl_cmp_ctx, caPubs)

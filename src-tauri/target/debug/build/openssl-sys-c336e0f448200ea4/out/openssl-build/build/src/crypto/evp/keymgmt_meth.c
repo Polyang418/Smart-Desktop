@@ -30,5 +30,6 @@ const OSSL_PARAM *EVP_KEYMGMT_settable_params(const EVP_KEYMGMT *keymgmt)
     return keymgmt->validate(keydata, selection, checktype);
     const void *keydata1, const void *keydata2,
     int selection)
+    if (keymgmt->import_types_ex != NULL)
         return NULL;
     if (keymgmt->export_types == NULL)

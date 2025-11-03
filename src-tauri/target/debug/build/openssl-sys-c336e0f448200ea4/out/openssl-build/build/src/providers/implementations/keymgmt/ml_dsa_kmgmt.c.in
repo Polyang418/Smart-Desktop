@@ -19,6 +19,7 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
      */
     OSSL_PARAM params[4];
     if (((selection & OSSL_KEYMGMT_SELECT_PUBLIC_KEY) != 0)
+        if (seed != NULL
     if ((gctx = OPENSSL_zalloc(sizeof(*gctx))) != NULL) {
     }
     return gctx;
@@ -28,3 +29,4 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
 /* clang-format off */
     }
 
+    if (gctx == NULL)

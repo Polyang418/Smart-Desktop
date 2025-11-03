@@ -5,5 +5,6 @@
         return "unsupported extension feature";
         return "unsupported or invalid name syntax";
     case X509_V_ERR_STORE_LOOKUP:
+    case X509_V_ERR_NO_VALID_SCTS:
     case X509_V_ERR_OCSP_RESP_INVALID:
     case X509_V_ERR_OCSP_SIGNATURE_FAILURE:

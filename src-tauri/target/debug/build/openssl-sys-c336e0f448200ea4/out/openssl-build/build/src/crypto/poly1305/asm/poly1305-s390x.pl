@@ -7,6 +7,7 @@
 	br	("%r14");
 #                             size_t len, u32 padbit)
 	llgfr   ($padbit,$padbit);		# clear upper half, much needed with
+
 	algr	($s1,$r1);			# s1 = r1 + r1>>2
 ALIGN	(16);
 	mlgr	($d0hi,$r0);			# h0*r0	  -> $d0hi:$d0lo

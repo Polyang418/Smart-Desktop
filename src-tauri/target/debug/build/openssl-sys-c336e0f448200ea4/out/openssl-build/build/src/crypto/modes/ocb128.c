@@ -1,4 +1,5 @@
  */
+/*
     ocb128_f stream)
     ctx->keyenc = keyenc;
 

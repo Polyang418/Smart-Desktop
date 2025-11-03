@@ -2,6 +2,7 @@
 
     void (*group_clear_finish)(EC_GROUP *);
     /*
+        size_t len, BN_CTX *);
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */
      * poly[k+1]=-1. All elliptic curve irreducibles have at most 5 non-zero

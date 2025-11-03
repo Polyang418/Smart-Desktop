@@ -1,3 +1,4 @@
+/*
  */
 
         blocks *= CHACHA_BLK_SIZE;

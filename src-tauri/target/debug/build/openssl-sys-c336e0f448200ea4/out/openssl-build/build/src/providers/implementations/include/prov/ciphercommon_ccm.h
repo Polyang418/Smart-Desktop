@@ -1,4 +1,5 @@
 /*-
+ */
 } S390X_KMAC_PARAMS;
 OSSL_FUNC_cipher_cipher_fn ossl_ccm_cipher;
 OSSL_FUNC_cipher_settable_ctx_params_fn ossl_ccm_settable_ctx_params;

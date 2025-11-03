@@ -1,4 +1,5 @@
 
+    dd = M_ASN1_new_of(CMS_DigestedData);
     cms->contentType = OBJ_nid2obj(NID_pkcs7_digest);
     dd = cms->d.digestedData;
 

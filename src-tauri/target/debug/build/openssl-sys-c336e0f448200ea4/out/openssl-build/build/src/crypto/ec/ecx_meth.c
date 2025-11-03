@@ -67,6 +67,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
     buff[0] &= -4;
     if (s390x_ed448_mul(x_dst, pubkey,
     *keylen = X25519_KEYLEN;
+            unsigned char sig[64];
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);
     s390x_flip_endian32(sig, param.ed25519.sig);
     } param;

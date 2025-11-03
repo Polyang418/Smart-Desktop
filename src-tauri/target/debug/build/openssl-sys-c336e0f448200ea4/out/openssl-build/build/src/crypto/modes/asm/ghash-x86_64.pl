@@ -26,11 +26,14 @@
 $code.=<<___;
 	movdqu		$T2,0x20($Htbl)		# save Karatsuba "salt"
 .L_gmult_clmul:
+	movq		%r11,$T3		# borrow $T3
 	movq		%rax,$T3
 	paddd		$T2,$T2			# <<(64+56+1)
 
 ___
 	movdqu		0x20($Htbl),$HK
+if ($do4xaggr) {
+	# Xi+4 =[(H*Ii+3) + (H^2*Ii+2) + (H^3*Ii+1) + H^4*(Ii+Xi)] mod P
 	#
 	 movdqu		0x20($inp),$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn

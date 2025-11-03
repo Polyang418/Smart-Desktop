@@ -4,6 +4,7 @@
 #   define BZ_API(func) func
       bz_stream *strm 
 /*-- High(er) level library functions --*/
+#ifndef BZ_NO_STDIO
 #define BZ_MAX_UNUSED 5000
       int*  bzerror,   
       void* unused,    

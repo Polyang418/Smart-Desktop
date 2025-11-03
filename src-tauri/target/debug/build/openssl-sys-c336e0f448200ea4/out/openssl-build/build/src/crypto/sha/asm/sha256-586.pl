@@ -1,4 +1,5 @@
 # Performance in clock cycles per processed byte (less is better):
+# Core2		26	23	18/15.6		14.3	13.8
 
 			# fully unrolled loop was measured to run about
 			# adjusted for probability of code being evicted,

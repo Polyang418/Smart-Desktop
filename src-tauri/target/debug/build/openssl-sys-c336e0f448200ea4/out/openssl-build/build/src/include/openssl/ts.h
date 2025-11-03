@@ -2,6 +2,7 @@
 
 TS_REQ *d2i_TS_REQ_fp(FILE *fp, TS_REQ **a);
 
+DECLARE_ASN1_ALLOC_FUNCTIONS(TS_STATUS_INFO)
 DECLARE_ASN1_ENCODE_FUNCTIONS_only(TS_STATUS_INFO, TS_STATUS_INFO)
 TS_TST_INFO *d2i_TS_TST_INFO_fp(FILE *fp, TS_TST_INFO **a);
 int i2d_TS_TST_INFO_bio(BIO *bio, const TS_TST_INFO *a);
@@ -13,6 +14,7 @@ long TS_TST_INFO_get_version(const TS_TST_INFO *a);
 /*
  * and zero for failure.
     long *usec);
+#define TS_MAX_CLOCK_PRECISION_DIGITS 6
  * when the TS_TST_INFO object is already set up and not signed yet.
 /* Sets the status info only if it is still TS_STATUS_GRANTED. */
 int TS_RESP_CTX_add_failure_info(TS_RESP_CTX *ctx, int failure);

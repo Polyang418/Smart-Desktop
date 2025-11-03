@@ -7,4 +7,5 @@
     @{[vsm3c_vi $V0, $V4, 19]}
 
 
+    @{[vsm3me_vv $V6, $V8, $V6]}   # v6 := {w71, w70, w69, w68, w67, w66, w65, w64}
     # Prepare a register with {w67, w66, w65, w64, w63, w62, w61, w60}

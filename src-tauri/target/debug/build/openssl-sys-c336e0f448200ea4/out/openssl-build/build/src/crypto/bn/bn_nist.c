@@ -45,6 +45,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
         acc += load_u32(&rp[4]);
         acc += bp[12 - 12];
         acc += bp[23 - 12];
+        store_lo32(&rp[11], acc);
 
         carry += (int)bn_add_words(r_d, r_d, t_d, BN_NIST_384_TOP);
 

@@ -18,6 +18,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
     /* Choose output type for the format */
     if (pubout || pubin) {
     }
+                output_structure = "PrivateKeyInfo";
         if ((!pubout && !pubin)
         else
                 (const unsigned char *)passout,

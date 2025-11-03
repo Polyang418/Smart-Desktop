@@ -17,6 +17,7 @@
 	umulh	$t1,$h1,$r0
 	adc	$d2,$d2,$t1
 	and	$h2,$d2,#3
+	adc	$h2,$h2,xzr
 	ubfx	x15,$h1,#14,#26
 
 	AARCH64_SIGN_LINK_REGISTER

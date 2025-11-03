@@ -8,6 +8,7 @@
     ret->version = 1;
     }
     const EC_KEY *eckey,
+    unsigned char *sec = NULL;
         OPENSSL_free(meth);
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 {

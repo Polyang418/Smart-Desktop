@@ -14,6 +14,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
                 ASN1_put_eoc(out);
     }
     int cmplen, i;
+    else
     return len;
     }
         cont = NULL;

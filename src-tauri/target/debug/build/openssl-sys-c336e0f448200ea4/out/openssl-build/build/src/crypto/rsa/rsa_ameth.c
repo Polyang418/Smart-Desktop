@@ -38,6 +38,7 @@
         if (!ossl_rsa_pss_get_param_unverified(rsa->pss, &md, &mgf1md,
         if (!ossl_rsa_pss_params_30_set_defaults(&pss_params)
     if ((params = OSSL_PARAM_BLD_to_param(tmpl)) == NULL)
+    rv = importer(to_keydata, selection, params);
     OSSL_PARAM_BLD_free(tmpl);
     OSSL_FUNC_keymgmt_import_fn *importer,
 

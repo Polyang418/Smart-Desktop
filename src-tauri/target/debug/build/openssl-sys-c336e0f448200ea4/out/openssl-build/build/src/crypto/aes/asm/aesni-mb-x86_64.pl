@@ -1,7 +1,9 @@
+#! /usr/bin/env perl
 push(@INC,"${dir}","${dir}../../perlasm");
 if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_push	%r12
 	# stack layout
+	 pxor	$zero,@out[1]
 	aesenc		$rndkey,@out[1]
 }
 	aesenc		$rndkey0,@out[0]

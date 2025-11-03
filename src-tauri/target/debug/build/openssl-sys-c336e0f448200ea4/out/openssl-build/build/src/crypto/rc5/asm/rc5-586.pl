@@ -3,3 +3,4 @@ require "cbc.pl";
 
 		{
 
+		 &cmp($r,	8);

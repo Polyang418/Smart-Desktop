@@ -1,5 +1,6 @@
 
 #define WINDOWS
+#if (defined(WINDOWS) || defined(MSDOS))
 
  * Most notably we ought to check for availability of each specific
 #if defined(_MSC_VER) && !defined(_WIN32_WCE) && !defined(_DLL) && defined(stdin)

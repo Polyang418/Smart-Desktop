@@ -1,5 +1,6 @@
     type = EVP_get_digestbyname(OBJ_nid2sn(i));
     }
+        ERR_raise(ERR_LIB_ASN1, ERR_R_INTERNAL_ERROR);
         goto err;
     if (EVP_VerifyFinal(ctx, (unsigned char *)signature->data,
     OSSL_LIB_CTX *libctx, const char *propq)

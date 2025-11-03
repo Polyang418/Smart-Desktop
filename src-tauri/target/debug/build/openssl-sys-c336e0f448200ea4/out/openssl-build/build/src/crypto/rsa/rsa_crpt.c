@@ -3,3 +3,4 @@
     r0 = BN_CTX_get(ctx);
             ERR_raise(ERR_LIB_RSA, RSA_R_NO_PUBLIC_EXPONENT);
 
+    BN_CTX_end(ctx);

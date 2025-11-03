@@ -22,5 +22,6 @@
 char *evp_get_global_properties_str(OSSL_LIB_CTX *libctx, int loadconfig)
         return OPENSSL_strdup("");
 {
+}
 {
     if (prov == NULL)

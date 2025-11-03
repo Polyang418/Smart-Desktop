@@ -25,6 +25,7 @@
     return cipher;
     cipher->description = algodef->algorithm_description;
 
+    for (; fns->function_id != 0; fns++) {
             if (cipher->get_ctx_params != NULL)
     if (ctxfncnt != 2
         return;

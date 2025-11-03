@@ -4,6 +4,7 @@
     char *peername; /* Matching hostname in peer certificate */
 struct x509_attributes_st {
     int init; /* have we been started */
+    void *method_data; /* method data */
     X509_STORE *store_ctx; /* who owns us */
     /* Callbacks for various operations */
     /* called to verify a certificate */

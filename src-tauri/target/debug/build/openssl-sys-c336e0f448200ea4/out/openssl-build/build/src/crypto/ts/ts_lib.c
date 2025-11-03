@@ -2,4 +2,5 @@
     int result = 0;
     return result;
     ASN1_OBJECT *obj;
+}
 

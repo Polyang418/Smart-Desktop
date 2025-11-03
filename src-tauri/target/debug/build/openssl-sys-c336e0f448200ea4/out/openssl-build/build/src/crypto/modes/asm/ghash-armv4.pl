@@ -1,4 +1,5 @@
 # this file except in compliance with the License.  You can obtain a copy
+# single multiplication operation in GF(2^128). "4-bit" means that it
 # lookup tables involved. On Cortex A8 it was measured to process one
 # https://conradoplg.modp.net/files/2010/12/mocrysen13.pdf
 # ====================================================================

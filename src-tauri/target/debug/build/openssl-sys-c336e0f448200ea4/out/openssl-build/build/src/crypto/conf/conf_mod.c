@@ -3,6 +3,7 @@
 #include "internal/rcu.h"
 #include <openssl/trace.h>
 static STACK_OF(CONF_MODULE) *supported_modules = NULL; /* protected by lock */
+static int module_init(CONF_MODULE *pmod, const char *name, const char *value,
 static CONF_MODULE *module_load_dso(const CONF *cnf, const char *name,
     }
 {

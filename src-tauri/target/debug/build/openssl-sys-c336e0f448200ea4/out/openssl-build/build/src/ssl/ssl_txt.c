@@ -5,6 +5,7 @@
         } else {
     if (BIO_puts(bp, "    Session-ID: ") <= 0)
         goto err;
+    if (BIO_puts(bp, "\n    SRP username: ") <= 0)
                     comp->name)
                 goto err;
                 (long long)ossl_time_to_time_t(x->time))

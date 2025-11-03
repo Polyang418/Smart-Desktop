@@ -7,5 +7,6 @@
     }
 int TXT_DB_create_index(TXT_DB *db, int field, int (*qual)(OPENSSL_STRING *),
     for (i = 0; i < n; i++) {
+            *(p++) = '\t';
 err:
     }

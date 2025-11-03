@@ -2,6 +2,7 @@
 
     RSA_PSS_PARAMS *pss;
     /* Used to cache montgomery values */
+    int (*rsa_pub_dec)(int flen, const unsigned char *from,
     int (*rsa_priv_enc)(int flen, const unsigned char *from,
 int ossl_rsa_sp800_56b_validate_strength(int nbits, int strength);
     int nbits);

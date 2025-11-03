@@ -39,6 +39,7 @@ int EVP_Digest(const void *data, size_t count,
         && pctx->op.sig.algctx != NULL
     if (pctx != NULL
 }
+        return md->gettable_ctx_params(NULL, provctx);
             p2, p1);
         break;
 

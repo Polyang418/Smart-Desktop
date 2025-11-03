@@ -10,6 +10,7 @@
     @{[vle32_v $V6, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vaesdm_vs $V24, $V4]}   # with round key w[12,15]
+    @{[vaesdm_vs $V28, $V6]}   # with round key w[20,23]
     @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
 }
 

@@ -6,3 +6,5 @@
 #else
 {
 
+
+    OSSL_LIB_CTX_THREADS *t = (OSSL_LIB_CTX_THREADS *)vdata;

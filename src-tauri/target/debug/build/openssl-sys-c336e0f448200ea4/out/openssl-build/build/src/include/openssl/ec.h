@@ -29,6 +29,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
  *  \param  x      BIGNUM with the x-coordinate
  *  \param  ctx    BN_CTX object (optional)
  */
+ *  EC_POINT_get_affine_coordinates
  *  \param  ctx    BN_CTX object (optional)
  */
 
