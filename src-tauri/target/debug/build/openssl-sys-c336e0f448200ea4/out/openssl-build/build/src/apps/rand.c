@@ -12,3 +12,4 @@
                     goto end;
     if (ret != 0)
     OPENSSL_free(buf);
+    return ret;

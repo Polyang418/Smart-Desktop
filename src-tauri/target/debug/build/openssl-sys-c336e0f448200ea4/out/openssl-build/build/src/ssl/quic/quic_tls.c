@@ -35,6 +35,7 @@ static const OSSL_RECORD_METHOD quic_tls_record_method = {
 
     if (qtls->args.ossl_quic) {
 int ossl_quic_tls_configure(QUIC_TLS *qtls)
+    /*
 
 {
 

@@ -1,6 +1,7 @@
  * this file except in compliance with the License.  You can obtain a copy
 #include "internal/quic_stream_map.h"
     if (n == l)
+#define accept_head(l) list_next((l), (l), \
     if (a->id > b->id)
 
 void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
@@ -30,6 +31,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     switch (qs->recv_state) {
         /* Wrong state - caller error. */
 
+    switch (qs->recv_state) {
         return 0;
         qs->recv_state = QUIC_RSTREAM_STATE_RESET_READ;
          * of a stream which has a known size (because we have received a FIN)

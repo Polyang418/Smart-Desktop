@@ -7,6 +7,7 @@
             if (!tmp_data2) {
                 (*policy)->data = NULL;
                     BIO_free_all(b);
+                memcpy(&(*policy)->data[(*policy)->length],
                 OPENSSL_free((*policy)->data);
     if (free_policy) {
             X509V3_conf_err(cnf);

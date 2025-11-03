@@ -1,3 +1,4 @@
+use strict;
     F_NUMBER    => 2,
   }
 assigned number as well as other attributes to indicate if they only exist

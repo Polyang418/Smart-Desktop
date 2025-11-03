@@ -19,6 +19,7 @@
                             &(a[n]), &(b[n]),
                 *p = ln;
         bn_add_words(&(r[n]), &(r[n]), &(t[0]), n);
+        bn_mul_low_normal(&(t[n]), &(a[n]), &(b[0]), n);
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     bl = b->top;

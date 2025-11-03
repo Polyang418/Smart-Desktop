@@ -3,6 +3,7 @@ use strict;
 use OpenSSL::copyright;
 # The year the output file is generated.
     if ($v =~ /^SN_(.*)$/) {
+my $n = $a[$#a] + 1;
 my $lvalues = 0;
     my $sn = defined $sn{$nid{$i}} ? "$sn{$nid{$i}}" : "NULL";
     if ($ln eq "NULL") {

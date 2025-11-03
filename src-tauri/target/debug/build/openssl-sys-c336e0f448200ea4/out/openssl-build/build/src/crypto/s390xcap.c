@@ -20,6 +20,7 @@ __attribute__((visibility("hidden")))
                 | S390X_CAPBIT(S390X_STCKF)
             S390X_CAPBIT(S390X_MSA3)
                     goto ret;
+
                 /* CPU model tokens */
 
                 if (!ossl_isspace(*tok_begin))

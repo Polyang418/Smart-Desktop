@@ -6,6 +6,7 @@ $align=16;
 { my($opcode,@arg)=@_;
     if    ($dst =~ m/^%/o)	{ $suffix=&opsize($dst); }
 {   push(@out,".text\n");	}
+    &::endbranch();
 			{ push(@out,"\n"); }
 	{   &::lea($dst,&::DWP("_GLOBAL_OFFSET_TABLE_+[.-$reflabel]",
 .long	$f

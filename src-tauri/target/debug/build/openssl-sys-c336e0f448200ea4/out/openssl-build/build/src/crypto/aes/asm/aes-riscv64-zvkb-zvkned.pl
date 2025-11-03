@@ -12,6 +12,7 @@ my ($CTR) = ("t6");
     $V16, $V17, $V18, $V19, $V20, $V21, $V22, $V23,
     # Convert the big-endian counter into little-endian.
     @{[vaesz_vs $V16, $V31]}
+___
 .globl rv64i_zvkb_zvkned_ctr32_encrypt_blocks
 $code .= <<___;
 ___

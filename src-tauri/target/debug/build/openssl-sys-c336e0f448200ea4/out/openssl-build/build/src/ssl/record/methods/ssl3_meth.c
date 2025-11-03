@@ -14,5 +14,6 @@ static int ssl3_mac(OSSL_RECORD_LAYER *rl, TLS_RL_RECORD *rec, unsigned char *md
                 md, &md_size,
                 mac_sec, md_size, 1)
         unsigned int md_size_u;
+            || EVP_DigestUpdate(md_ctx, seq, 8) <= 0
 
     /* These 2 functions are defined in tls1_meth.c */

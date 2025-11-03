@@ -40,6 +40,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #define EC_FLAG_CHECK_NAMED_GROUP_NIST 0x4000
 
  *  \param  propq Any property query string
+ *  library context and property query string.
  *  \param  key  EC_KEY object
  *  \return a BIGNUM with the private key (possibly NULL).
  *  \return 1 on success and 0 if an error occurred.

@@ -6,6 +6,7 @@
     oct.length = KEYLEN(pkey);
         OPENSSL_clear_free(penc, penclen);
 {
+        return ED448_BITS;
 
         }
             KEY_OP_PUBLIC, NULL, NULL);

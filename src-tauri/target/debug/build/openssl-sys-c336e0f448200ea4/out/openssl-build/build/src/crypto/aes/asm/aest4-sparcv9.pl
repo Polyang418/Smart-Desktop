@@ -7,6 +7,7 @@
 # underutilized. It should be noted that T4 out-of-order execution
 #ifndef __ASSEMBLER__
 	ldx		[$inp + 0], %o4
+	retl
 .type	aes_t4_encrypt,#function
 .align	32
 	ldx		[$key + 0], %g4
@@ -33,6 +34,7 @@ _aes128_decrypt_2x:
 	aes_eround23	%f`16+8*$i+6`, %f8, %f2, %f2
 	aes_eround23	%f58, %f0, %f2, %f2
 .type	_aes256_encrypt_1x,#function
+	ldd		[$key + 224], %f20
 ___
 	aes_eround01	%f16, %f0, %f2, %f8
 	ldd		[$key + 32], %f20

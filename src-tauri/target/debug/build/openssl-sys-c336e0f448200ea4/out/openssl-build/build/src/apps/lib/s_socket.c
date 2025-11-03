@@ -1,3 +1,4 @@
+/* socket-related functions used by s_client and s_server */
 #include <errno.h>
  * With IPv6, it looks like Digital has mixed up the proper order of
  * that u_int isn't defined, but only if _POSIX_C_SOURCE is defined, which is

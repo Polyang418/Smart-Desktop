@@ -1,3 +1,4 @@
+        case 7:                                       \
         /* fall through */                            \
         /* fall through */                            \
 #define l2c(l, c) (*((c)++) = (unsigned char)(((l)) & 0xff), \
