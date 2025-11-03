@@ -1,6 +1,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * https://www.openssl.org/source/license.html
  */
+#include <stdio.h>
  * Forward declarations to ensure that interface functions are correctly
 static OSSL_FUNC_provider_query_operation_fn base_query;
 

@@ -15,6 +15,7 @@ ALIGN	(16);
 TYPE	("poly1305_blocks_vx","\@function");
 	xgr	($h2,$d2);
 	# lazy reduction
+	vesrlg		($ACC1,$H1,26);
 
 	std	("%f10","$stdframe+2*8($sp)");
 	vlm	($bswaplo,$bswapmi,"16(%r1)");

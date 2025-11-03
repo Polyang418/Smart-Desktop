@@ -14,3 +14,4 @@
             if (!rv)
     EVP_CIPHER_free(cipher);
     if (pkey == NULL) {
+{

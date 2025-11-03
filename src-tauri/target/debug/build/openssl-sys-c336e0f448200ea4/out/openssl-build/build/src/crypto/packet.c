@@ -24,6 +24,7 @@ int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
     WPACKET_SUB *sub;
     return 1;
 }
+{
 
 
     pkt->subs->flags |= WPACKET_FLAGS_QUIC_VLINT;

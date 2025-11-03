@@ -1,1 +1,2 @@
+[lib]
 tauri-build = { version = "2", features = [] }

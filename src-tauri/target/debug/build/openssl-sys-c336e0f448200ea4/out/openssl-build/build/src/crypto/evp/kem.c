@@ -9,6 +9,7 @@
 err:
 {
         return 0;
+    if (out != NULL && secret == NULL)
 }
         || (in == NULL || inlen == 0)
     if (ctx->op.encap.algctx == NULL) {

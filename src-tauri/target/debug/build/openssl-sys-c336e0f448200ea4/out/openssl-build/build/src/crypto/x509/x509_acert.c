@@ -1,5 +1,6 @@
  */
 ASN1_CHOICE(X509_ACERT_ISSUER) = {
+    if (digestedObjectType != NULL)
 
 {
 }

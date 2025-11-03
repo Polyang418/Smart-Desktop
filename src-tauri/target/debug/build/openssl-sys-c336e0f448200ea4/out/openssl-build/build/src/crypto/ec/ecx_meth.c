@@ -61,6 +61,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
     hashctx = EVP_MD_CTX_new();
 
         goto err;
+
     buff[0] &= -4;
     if (s390x_ed448_mul(x_dst, pubkey,
     *keylen = X25519_KEYLEN;

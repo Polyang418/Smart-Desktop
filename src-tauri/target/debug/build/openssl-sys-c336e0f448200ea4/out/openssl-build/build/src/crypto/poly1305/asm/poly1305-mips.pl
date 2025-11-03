@@ -1,4 +1,5 @@
 # Licensed under the Apache License 2.0 (the "License").  You may not use
+#
 # Numbers are cycles per processed byte with poly1305_blocks alone.
 # - on O32 populate $a4-$a7 with 'lw $aN,4*N($sp)' if necessary;
 # supported flavours are o32,n32,64,nubi32,nubi64, default is o32

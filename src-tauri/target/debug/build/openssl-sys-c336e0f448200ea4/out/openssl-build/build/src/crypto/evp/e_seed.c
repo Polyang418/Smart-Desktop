@@ -2,3 +2,4 @@
 #include "internal/deprecated.h"
 #include <openssl/err.h>
 
+typedef struct {

@@ -17,6 +17,7 @@
         while (n > 0) {
     BIO_copy_next_retry(b);
     int pend;
+             * progress writing pending data.
             if (ret <= 0)
         break;
         break;

@@ -26,6 +26,7 @@ OSSL_CRYPTO_ALLOC void *CRYPTO_zalloc(size_t num, const char *file, int line);
 OSSL_DEPRECATEDIN_3_0 int CRYPTO_mem_debug_push(const char *info,
     const char *file, int line);
 int OPENSSL_isservice(void);
+#ifndef OPENSSL_NO_DEPRECATED_3_0
  * contents of |a| and |b|. Unlike memcmp, it cannot be used to put elements
 
 #define OPENSSL_INIT_ENGINE_DYNAMIC 0x00000400L

@@ -9,6 +9,7 @@
 	&xor	("eax","eax");
 	&picmeup("ecx","OPENSSL_ia32cap_P");
 	&ret	();
+	&jmp	(&label("spin"));
 	&jz	(&label("aligned"));
 my $out = "edi";
 	&lea	($out,&DWP(4,$out));	# ++$out

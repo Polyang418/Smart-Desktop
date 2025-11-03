@@ -13,6 +13,7 @@
 	or	\$0x10000000,%edx	# 1<<28
 					# ZMM state support even if one uses
 	lea	8($arg1),$arg1
+	je	.Lno_data
 	cmovnz	$arg3,%rax
 	clflush	($out)
 	mov	$max,%rax

@@ -2,6 +2,7 @@
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 $len="%rcx";
 	jne	.Lnoluck
+.align	16
 	popf
 	mov	\$1,$len
 	mov	%r8,%rbx
@@ -15,6 +16,7 @@ $len="%rcx";
 	cmp	%rbp,%rsp
 .L${mode}_aligned_skip:
 ___
+	shr	\$4,$len		# len/=AES_BLOCK_SIZE
 	jmp	.L${mode}_loop
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:

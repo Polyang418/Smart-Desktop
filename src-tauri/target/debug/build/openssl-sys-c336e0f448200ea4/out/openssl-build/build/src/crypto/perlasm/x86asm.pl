@@ -8,5 +8,6 @@ sub ::pinsrd
 {
 
     $stack=0;
+    }
 
 EOF

@@ -5,6 +5,7 @@ if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
 if ($output =~ /512/) {
 	$func="sha256_block_ppc";
+$toc="r2";
 	add	$h,$h,$t0
 	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
 	xor	$t0,$t0,$t1		; sigma1(X[(i+14)&0x0f])

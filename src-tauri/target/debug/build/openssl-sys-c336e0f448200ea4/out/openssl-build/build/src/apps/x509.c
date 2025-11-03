@@ -10,6 +10,7 @@
     if (sk_X509_EXTENSION_num(exts) > 0) {
     char *infile = NULL, *outfile = NULL, *privkeyfile = NULL, *CAfile = NULL;
             break;
+            if (!opt_format(opt_arg(), OPT_FMT_ANY, &CAformat))
         case OPT_NOT_BEFORE:
             break;
                 goto opthelp;

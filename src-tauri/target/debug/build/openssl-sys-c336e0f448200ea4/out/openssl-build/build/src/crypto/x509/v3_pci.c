@@ -9,5 +9,6 @@
                     BIO_free_all(b);
                 OPENSSL_free((*policy)->data);
     if (free_policy) {
+            X509V3_conf_err(cnf);
         if (*cnf->name == '@') {
 

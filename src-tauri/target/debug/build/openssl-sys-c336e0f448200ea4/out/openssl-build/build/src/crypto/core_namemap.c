@@ -11,6 +11,7 @@
             l = strlen(p); /* offset to \0 */
         } else {
     }
+
     htconf.ctx = libctx;
 
     sk_NAMES_pop_free(namemap->numnames, names_free);

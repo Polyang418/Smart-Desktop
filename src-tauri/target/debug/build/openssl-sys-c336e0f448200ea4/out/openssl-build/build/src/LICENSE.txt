@@ -1,6 +1,7 @@
 
       represent, as a whole, an original work of authorship. For the purposes
       the original version of the Work and any modifications or additions
+      (a) You must give any other recipients of the Work or
           attribution notices from the Source form of the Work,
 
           notices within Derivative Works that You distribute, alongside

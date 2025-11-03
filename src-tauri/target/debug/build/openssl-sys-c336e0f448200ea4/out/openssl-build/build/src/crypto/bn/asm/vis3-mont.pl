@@ -9,6 +9,7 @@ $rp="%o0";	# BN_ULONG *rp,
 	or	$t2,	$nj,	$nj
 
 
+
 	ldx	[$anp+16],	$aj	! ap[1]
 .Linner:
 	addxc	%g0,	$hi1,	$hi1

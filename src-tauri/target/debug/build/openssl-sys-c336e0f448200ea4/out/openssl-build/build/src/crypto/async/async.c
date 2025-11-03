@@ -10,6 +10,7 @@ void async_start_func(void)
         }
     async_pool *pool;
         }
+{
 
     async_ctx_free();
 

@@ -1,6 +1,7 @@
 #define DYNAMIC_CMD_ID (ENGINE_CMD_BASE + 2)
 /* The constants used when creating the ENGINE */
         "Specifies the path to the new ENGINE shared library",
+        ENGINE_CMD_FLAG_STRING },
      */
  */
 
