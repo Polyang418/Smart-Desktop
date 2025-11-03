@@ -33,6 +33,7 @@ $code=<<___;
 		fmuld	$alo,$bc,$aloc
 		faddd	$alob,$nlob,$nlob
 	srlx	%o0,16,%o7
+	and	%o1,$mask,%o1
 	or	%o2,%o0,%o0
 	ba	.Linner
 	ldx	[%sp+$bias+$frame+0],%o0

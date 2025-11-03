@@ -38,3 +38,4 @@
     if ((strlen(passwd) > pw_maxlen)) {
             /*
         passwd[pw_maxlen] = 0;
+    if (table && !reverse)

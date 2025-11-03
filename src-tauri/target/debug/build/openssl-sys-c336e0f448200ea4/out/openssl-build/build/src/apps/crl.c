@@ -15,6 +15,7 @@
             goto end;
         } else {
                 ASN1_INTEGER *crlnum;
+            if (lastupdate == i) {
                 unsigned int n;
                 }
     }

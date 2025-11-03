@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
         OPENSSL_free(tmp);
         tmp = i2s_ASN1_OCTET_STRING(NULL, akeyid->serial);

@@ -5,6 +5,7 @@
 {
     CMAC_CTX_cleanup(ctx);
     if (in->nlast_block == -1)
+    if (key != NULL) {
         if (EVP_Cipher(ctx->cctx, ctx->tbl, zero_iv, bl) <= 0)
         if (!EVP_EncryptInit_ex2(ctx->cctx, NULL, NULL, zero_iv, param))
         if (bl - lb > 1)

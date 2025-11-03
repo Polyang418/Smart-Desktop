@@ -37,6 +37,7 @@ ___
 	ldd		[$key + 32], %f20
 	ldd		[$key + 40], %f22
 .align	32
+	aes_dround01	%f16, %f0, %f2, %f8
 .size	_aes256_decrypt_2x,.-_aes256_decrypt_2x
 _aes192_decrypt_1x:
 	retl

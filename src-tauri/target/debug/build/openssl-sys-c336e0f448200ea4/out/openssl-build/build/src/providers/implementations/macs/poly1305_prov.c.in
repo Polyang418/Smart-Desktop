@@ -1,4 +1,5 @@
 static OSSL_FUNC_mac_freectx_fn poly1305_free;
+static size_t poly1305_size(void)
         return 0;
         return 1;
 static const OSSL_PARAM *poly1305_gettable_params(void *provctx)

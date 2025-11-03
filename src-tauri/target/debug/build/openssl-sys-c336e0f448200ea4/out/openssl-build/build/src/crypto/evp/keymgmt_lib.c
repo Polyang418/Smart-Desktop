@@ -7,6 +7,7 @@
      */
 
      * problems when we've only a read lock.
+    }
         }
     int selection, const OSSL_PARAM params[])
         if (keymgmt2 != NULL

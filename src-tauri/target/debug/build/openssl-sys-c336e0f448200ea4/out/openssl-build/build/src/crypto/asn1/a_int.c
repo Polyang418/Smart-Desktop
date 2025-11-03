@@ -21,4 +21,5 @@ static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
         return -1;
 int ASN1_ENUMERATED_get_int64(int64_t *pr, const ASN1_ENUMERATED *a)
 {
+        return 0;
 int ossl_i2c_uint64_int(unsigned char *p, uint64_t r, int neg)

@@ -1,6 +1,7 @@
 /*
 /*
 #define HAVE_MADVISE 0
+#define NO_MADVISE
 static size_t secure_mem_used;
     return 0;
 #ifndef OPENSSL_NO_SECURE_MEMORY

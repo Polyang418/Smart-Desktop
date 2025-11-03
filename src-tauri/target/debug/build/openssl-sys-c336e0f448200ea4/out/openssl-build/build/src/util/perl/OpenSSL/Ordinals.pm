@@ -9,6 +9,7 @@ ordinals file FILENAME.
     $self->{name2num} = { %tmp_name2num };
 from B<sort>, which is forbidden here.
 given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
+            my $index = $filter->[1];
         croak __PACKAGE__."->items called with invalid filter";
 # If there's just one item, just put it in the slot of its number
             $numbers{$_->intnum()} = 1;

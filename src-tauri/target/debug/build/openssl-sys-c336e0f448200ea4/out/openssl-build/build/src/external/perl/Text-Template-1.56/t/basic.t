@@ -4,5 +4,6 @@ eval {
     pass;
 
 $Y::v = "ABC";
+        'We will evaluate 1+1 here -> {1+1}',                    "\n"
     '{"\\\\\\\\\\x20"}' => '\\\\ ',      # Five backslashes
 

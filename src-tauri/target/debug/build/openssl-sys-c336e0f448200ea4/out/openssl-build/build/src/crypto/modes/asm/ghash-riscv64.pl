@@ -6,6 +6,7 @@ gcm_gmult_rv64i_zbc__zbkb:
     lbu       $polymod, 0($polymod)
     @{[clmul  $z1, $x0, $y1]}
 
+.globl gcm_ghash_rv64i_zbc
     ld        $t1, 8($inp)
     xor       $z2, $z2, $t1
     bnez      $len, Lstep

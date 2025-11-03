@@ -1,1 +1,2 @@
 #define OPENSSL_CTERR_H
+#define CT_R_SCT_LOG_ID_MISMATCH 114

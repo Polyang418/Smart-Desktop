@@ -2,6 +2,7 @@ int OCSP_REQUEST_get_ext_by_OBJ(OCSP_REQUEST *x, const ASN1_OBJECT *obj,
 {
 }
         idx);
+{
 
 {
     if (val)

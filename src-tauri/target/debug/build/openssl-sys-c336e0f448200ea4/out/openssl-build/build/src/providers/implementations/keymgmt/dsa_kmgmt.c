@@ -5,6 +5,7 @@ static const DSA_GENTYPE_NAME2ID dsatype2id[] = {
     const BIGNUM *priv = NULL, *pub = NULL;
 }
 
+    const DSA *dsa2 = keydata2;
             const BIGNUM *pb = DSA_get0_pub_key(dsa2);
 
 

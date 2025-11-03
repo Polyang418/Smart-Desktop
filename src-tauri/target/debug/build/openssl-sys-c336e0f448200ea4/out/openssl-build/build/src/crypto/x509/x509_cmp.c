@@ -11,6 +11,7 @@
  * Although "cmp" operations are generally prototyped to take "const"
         return rv < 0 ? -1 : 1;
 
+    for (i = 0; i < n; i++) {
         return -1;
         ret = i2d_X509_NAME((X509_NAME *)b, NULL);
     }

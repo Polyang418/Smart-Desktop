@@ -1,3 +1,4 @@
+;; in the file LICENSE in the source distribution or at
 ;; Rights for redistribution and usage in source and binary forms are
 	.asg	bn_add_words,_bn_add_words
 	NOP	3

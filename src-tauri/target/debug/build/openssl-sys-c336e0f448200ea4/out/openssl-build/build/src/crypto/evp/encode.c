@@ -9,6 +9,7 @@
     if (inl != 0)
     *outl = (int)total;
     for (i = dlen; i > 0; i -= 3) {
+    ctx->num = 0;
             goto end;
         }
     }

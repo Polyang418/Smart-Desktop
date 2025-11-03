@@ -18,6 +18,7 @@
 	bl,a	%icc,.Louter
 	sub	%g0,$num,%o7
 .Lcopy:
+	mulx	$apj,$mul0,$tmp0		!prologue!
 	and	$car0,$mask,$acc0
 	srlx	$car0,32,$car0
 	srlx	$car0,1,$car0

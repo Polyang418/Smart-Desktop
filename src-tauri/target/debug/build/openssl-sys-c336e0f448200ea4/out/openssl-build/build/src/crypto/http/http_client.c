@@ -37,6 +37,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     int use_ssl,
 }
             return NULL;
+        char *proxy_host = NULL, *proxy_port = NULL;
     if (bio_update_fn != NULL) {
 
 

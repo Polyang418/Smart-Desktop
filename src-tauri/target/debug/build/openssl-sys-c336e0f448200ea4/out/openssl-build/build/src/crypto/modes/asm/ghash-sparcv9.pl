@@ -8,6 +8,7 @@
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:
 	xor	$Thi,$Zhi,$Zhi
+	xor	$xi1,$nlo,$nlo
 
 	xor	$rem,$Zhi,$Zhi
 1:	call	.+8

@@ -1,4 +1,5 @@
         return 0;
+    BIO_free(b);
         goto err;
                 <= 0)
         } else {

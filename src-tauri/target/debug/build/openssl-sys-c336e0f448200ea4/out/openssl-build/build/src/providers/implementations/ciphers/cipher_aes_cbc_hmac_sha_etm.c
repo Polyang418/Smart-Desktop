@@ -7,6 +7,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         && !OSSL_PARAM_set_octet_string(p, ctx->base.oiv, ctx->base.ivlen)
     return 1;
     OSSL_PARAM_END
+}
 static void *aes_cbc_hmac_sha256_etm_newctx(void *provctx, size_t kbits,
     uint64_t flags)
     if (ctx != NULL)

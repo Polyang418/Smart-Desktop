@@ -2,6 +2,7 @@
 # ====================================================================
 # referred below, which improves ECDH and ECDSA verify benchmarks
 # by 18-40%.
+	ldr	$t1,[sp,$i1]		@ tab[b >>  3 & 0x7]
 	and	$i1,$mask,$b,lsr#25
 	eor	$lo,$lo,$t1,lsl#21
 	tst	$a,#1<<30
