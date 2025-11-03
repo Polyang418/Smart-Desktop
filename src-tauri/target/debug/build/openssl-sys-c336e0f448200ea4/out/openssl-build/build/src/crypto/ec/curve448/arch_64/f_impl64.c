@@ -3,6 +3,7 @@
     c[5] += ((uint64_t)(accum0));
     for (i = 0; i < 4; i++)
 
+    accum0 += widemul(2 * a[4], a[5]);
 
 
     /* we could almost stop here, but it wouldn't be stable, so... */

@@ -1,4 +1,5 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
+#include <openssl/symhacks.h>
 #include <openssl/cryptoerr_legacy.h>
 #define RAND_R_ARGUMENT_OUT_OF_RANGE 105
 #define RAND_R_ERROR_ENTROPY_POOL_WAS_IGNORED 127

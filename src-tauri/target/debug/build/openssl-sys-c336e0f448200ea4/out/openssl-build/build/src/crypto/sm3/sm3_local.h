@@ -1,3 +1,4 @@
+ * this file except in compliance with the License.  You can obtain a copy
 
 #include "internal/sm3.h"
 #define HASH_CTX SM3_CTX

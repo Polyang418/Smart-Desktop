@@ -19,4 +19,5 @@ struct collected_encoder_st {
         sk_OPENSSL_CSTRING_free(keymgmt_data.names);
     return ok;
         ERR_raise(ERR_LIB_OSSL_ENCODER, ERR_R_OSSL_ENCODER_LIB);
+    if (OSSL_ENCODER_CTX_set_output_type(ctx, output_type)
             &save_parameters);

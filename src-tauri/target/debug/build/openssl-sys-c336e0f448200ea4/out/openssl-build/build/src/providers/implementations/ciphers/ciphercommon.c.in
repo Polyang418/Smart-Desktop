@@ -14,6 +14,7 @@
 {
             /* Add padding */
             nextblocks -= blksz;
+        }
     if (inl != 0
         return 0;
 }

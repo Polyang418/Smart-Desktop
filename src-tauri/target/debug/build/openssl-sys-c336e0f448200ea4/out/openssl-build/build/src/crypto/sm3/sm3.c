@@ -1,4 +1,5 @@
 
+        G = ctx->G;
 
         W03 = EXPAND(W03, W10, W00, W06, W13);
         R2(B, C, D, A, F, G, H, E, 0x53D43CEC, W11, W11 ^ W15);

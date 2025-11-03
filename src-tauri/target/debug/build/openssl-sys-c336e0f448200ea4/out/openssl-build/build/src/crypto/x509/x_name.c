@@ -2,6 +2,7 @@
 
      * representing the ASN1. Unfortunately X509_NAME uses a completely different
      */
+          x509_name_ex_d2i,
 
 IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
         ERR_raise(ERR_LIB_ASN1, ERR_R_CRYPTO_LIB);
@@ -17,9 +18,11 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
     if (sk_X509_NAME_ENTRY_num(a->entries) == 0) {
         if (tmpentry == NULL) {
             goto err;
+    sk_STACK_OF_X509_NAME_ENTRY_pop_free(intname,
 }
         return 1;
         /* Collapse multiple spaces */
+             * overflow.
     }
 }
     for (;;) {

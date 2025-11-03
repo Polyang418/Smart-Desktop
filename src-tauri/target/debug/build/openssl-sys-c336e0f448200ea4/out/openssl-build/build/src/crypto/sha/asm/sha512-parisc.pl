@@ -19,6 +19,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 $code.=<<___;
 ___
 $a1 ="%r18";
+	 and	$flo,$elo,$a0
 	add	$Xlo,$hlo,$hlo
 	xor	$t3,$t1,$t1
 	and	$blo,$clo,$a2

@@ -1,3 +1,4 @@
+    BIGNUM *d;
 
     RSA_PSS_PARAMS *pss;
     /* Used to cache montgomery values */

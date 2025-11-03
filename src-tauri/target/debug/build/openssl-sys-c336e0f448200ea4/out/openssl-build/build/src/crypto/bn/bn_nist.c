@@ -24,6 +24,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
     {
         nist_set_192(t_d, buf.bn, 5, 5, 5)
     field = &ossl_bignum_nist_p_224; /* just to make sure */
+        r_d = a_d;
 
         acc -= bp[12 - 7];
         acc += rp[2];

@@ -1,6 +1,7 @@
 
 # define __ASSEMBLER__ 1
 .register	%g2,#scratch
+SPARC_PIC_THUNK(%g1)
 
 	retl
 	add	%sp,STACK_BIAS+STACK_FRAME,$tab

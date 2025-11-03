@@ -19,6 +19,7 @@ err:
         if (param == NULL) {
         }
     }
+    int id, int iter, int keylen,
 }
     if ((p12->mac->salt->data = OPENSSL_malloc(saltlen)) == NULL)
     int prf_md_nid = NID_undef, prf_nid = NID_undef, hmac_nid;

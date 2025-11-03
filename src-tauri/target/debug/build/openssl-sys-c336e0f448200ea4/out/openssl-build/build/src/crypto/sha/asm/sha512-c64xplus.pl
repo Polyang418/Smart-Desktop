@@ -2,10 +2,12 @@
 # zero it upon entry.
 ($S1lo,$CHlo,$S0lo,$t0lo)=map("B$_",(10..13));
 || [A0]	MVKH	0x60000,B1
+   [A0]	STDW	A11:A10,*SP[1]
 	ADDAW	SP,2,$Xihi
 	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
 ||	MVD	$Hlo,$Hctxlo
 ||	SHL	$Ehi,32-14,$S1lo
+	XOR	$t0hi,$S1hi,$S1hi
 ||	SHRU	$Ehi,41-32,$t0lo
 ||	ROTL	$Dhi,0,$Ehi
 ||	OR	$t1lo,$MAJlo,$MAJlo			; Maj(a,b,c) = ((a|b)&c)|(a&b)

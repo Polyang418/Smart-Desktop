@@ -27,6 +27,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
     }
     dest->load_privkey = src->load_privkey;
     if (iterator != NULL) {
+            int ref;
             if (!CRYPTO_UP_REF(&iterator->struct_ref, &ref)) {
     CRYPTO_THREAD_unlock(global_engine_lock);
 }

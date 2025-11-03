@@ -4,6 +4,7 @@
 
 #define OCSP_NOEXPLICIT 0x20
 #define OCSP_NOCHECKS 0x100
+typedef struct ocsp_req_info_st OCSP_REQINFO;
 /* clang-format off */
 typedef struct ocsp_crl_id_st OCSP_CRLID;
 #define PEM_STRING_OCSP_REQUEST "OCSP REQUEST"

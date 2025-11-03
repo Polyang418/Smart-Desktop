@@ -20,6 +20,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
     }
 
 #define DEFINE_OSSL_CMP_CTX_get1_certs(FIELD)                          \
+    DEFINE_OSSL_set1_certs(ossl_cmp_ctx, caPubs)
     int OSSL_CMP_CTX_set1_##FIELD(OSSL_CMP_CTX *ctx, const TYPE *val) \
         if (ctx == NULL) {                                                       \
         }                                                                        \

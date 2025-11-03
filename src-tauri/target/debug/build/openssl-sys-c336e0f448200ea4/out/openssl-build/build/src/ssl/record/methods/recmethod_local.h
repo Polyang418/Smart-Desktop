@@ -7,6 +7,7 @@
      * TLS_RL_RECORD ready for that encryption.
         TLS_RL_RECORD *thiswr);
         OSSL_RECORD_TEMPLATE *thistempl,
+    TLS_BUFFER rbuf;
 
     unsigned char sequence[SEQ_NUM_SIZE];
     /* The number of consecutive empty records we have received */

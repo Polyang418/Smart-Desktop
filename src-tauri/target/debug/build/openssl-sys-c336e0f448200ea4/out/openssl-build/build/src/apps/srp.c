@@ -6,6 +6,7 @@ static int get_index(CA_DB *db, char *id, char type)
 
 }
 
+    char *srp_usersalt, const char *g, const char *N,
     char password[1025];
     char *verifier = NULL;
     int len;
@@ -32,4 +33,5 @@ static int get_index(CA_DB *db, char *id, char type)
                     if (row[DB_srpid] == NULL
         if (verbose)
     if (errors != 0)
+
     if (verbose)

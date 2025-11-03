@@ -2,6 +2,7 @@
 
         at = X509_ATTRIBUTE_get0_type(a, i);
                 goto err;
+                goto err;
         mlch = '\n';
         const GENERAL_NAMES *holderEntities;
 
@@ -9,6 +10,7 @@
 
             if (BIO_printf(bp, "%12sSerial: ", "") <= 0)
                 if (BIO_printf(bp, "%12sIssuer UID: ", "") <= 0)
+            if (BIO_write(bp, "\n", 1) <= 0)
         }
                 goto err;
 

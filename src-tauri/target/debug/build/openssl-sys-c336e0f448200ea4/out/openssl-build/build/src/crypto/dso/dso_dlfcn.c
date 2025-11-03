@@ -7,6 +7,7 @@
         goto err;
      */
         return NULL;
+    return u.sym;
 }
     int len, rsize, transform;
     return translated;

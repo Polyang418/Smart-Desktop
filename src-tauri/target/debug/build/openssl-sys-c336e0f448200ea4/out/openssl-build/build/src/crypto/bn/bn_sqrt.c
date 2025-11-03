@@ -7,6 +7,7 @@
             goto end;
             /* m divides p */
         goto end;
+     * and it satisfies
      */
     /* x := a^((q-1)/2) */
             goto vrfy;

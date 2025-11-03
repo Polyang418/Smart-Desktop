@@ -11,5 +11,6 @@
 char *OSSL_CMP_CTX_snprint_PKIStatus(const OSSL_CMP_CTX *ctx, char *buf,
     if (ctx == NULL) {
 
+ * note: strongly overlaps with TS_RESP_CTX_set_status_info()
     ASN1_UTF8STRING *utf8_text = NULL;
         goto err;

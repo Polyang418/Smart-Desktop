@@ -5,6 +5,7 @@
         || EVP_MD_is_a(md, "SHA2-384"))
             return 0;
     }
+static int ktls_int_check_supported_cipher(OSSL_RECORD_LAYER *rl,
     }
 #endif
 

@@ -2,6 +2,7 @@
 }
     BIO_set_init(bi, 1);
     if (out == NULL)
+}
         BIO_copy_next_retry(b);
     case BIO_CTRL_DUP:
     BIO *next;

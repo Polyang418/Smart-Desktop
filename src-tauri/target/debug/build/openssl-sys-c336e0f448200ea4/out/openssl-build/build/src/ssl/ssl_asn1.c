@@ -5,6 +5,7 @@
     ssl_session_oinit(&as.cipher, &cipher, cipher_data, 2);
     }
     peer_rpk.data = NULL;
+        ssl_session_oinit(&as.tlsext_tick, &tlsext_tick,
             in->ext.tick, in->ext.ticklen);
 #endif /* OPENSSL_NO_PSK */
         return 0;

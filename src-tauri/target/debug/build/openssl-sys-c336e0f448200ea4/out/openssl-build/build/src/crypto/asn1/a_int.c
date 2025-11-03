@@ -3,6 +3,7 @@
  *
                 /*
     *pp += ret;
+            else
     plen -= pad;
     if (ret > INT_MAX) {
         return 0;

@@ -6,6 +6,7 @@
     BUF_MEM *b;
     BIO_BUF_MEM *bb;
     ret->num = 0;
+    *bb->readp = *bb->buf;
 
 /*
         }

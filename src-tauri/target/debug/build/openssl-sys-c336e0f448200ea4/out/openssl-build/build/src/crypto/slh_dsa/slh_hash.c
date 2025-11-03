@@ -1,4 +1,5 @@
 #include <string.h>
+{
 
     int ret;
 static int

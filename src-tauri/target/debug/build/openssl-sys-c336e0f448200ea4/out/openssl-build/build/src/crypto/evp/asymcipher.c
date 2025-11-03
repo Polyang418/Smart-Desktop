@@ -10,6 +10,7 @@
     }
     /* No more legacy from here down to legacy: */
     }
+    case EVP_PKEY_OP_ENCRYPT:
             ERR_raise_data(ERR_LIB_EVP, EVP_R_PROVIDER_ASYM_CIPHER_NOT_SUPPORTED,
                 "%s encrypt_init:%s", cipher->type_name, desc);
     if (ret <= 0)

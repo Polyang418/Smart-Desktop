@@ -15,6 +15,7 @@ err:
     if (ctx->op.encap.algctx == NULL) {
         ERR_raise(ERR_LIB_EVP, ERR_R_EVP_LIB);
     kem->description = algodef->algorithm_description;
+            decfncnt++;
         case OSSL_FUNC_KEM_GET_CTX_PARAMS:
     return kem->description;
     evp_generic_do_all(libctx, OSSL_OP_KEM, (void (*)(void *, void *))fn, arg,

@@ -6,6 +6,7 @@
 } /* EVP_MAC_CTX */;
 } /* EVP_KDF_CTX */;
      * Opaque ctx returned from a providers rand algorithm implementation
+     * OSSL_FUNC_rand_newctx()
     int id; /* libcrypto internal */
     int legacy_alg;
     const char *description;

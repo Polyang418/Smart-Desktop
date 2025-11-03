@@ -1,3 +1,4 @@
+        { TS_INFO_UNACCEPTED_EXTENSION,
         if (i > 0)
             BIO_puts(bio, "\t");
     if (i == 0)

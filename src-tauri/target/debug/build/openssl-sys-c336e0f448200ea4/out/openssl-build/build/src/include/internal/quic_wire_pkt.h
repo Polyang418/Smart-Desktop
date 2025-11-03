@@ -1,5 +1,6 @@
     case QUIC_PKT_TYPE_INITIAL:
     case QUIC_ENC_LEVEL_HANDSHAKE:
+}
 static ossl_inline ossl_unused int
  *      This must be the "quic hp" key derived from a traffic secret.
  * first_byte:

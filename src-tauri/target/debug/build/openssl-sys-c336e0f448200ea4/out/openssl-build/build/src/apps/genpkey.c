@@ -1,5 +1,6 @@
     { NULL }
 
+    *ishex = 0;
     if (algname == NULL)
         goto cleanup;
     STACK_OF(OPENSSL_STRING) *keyopt = NULL;
@@ -8,6 +9,7 @@
         case OPT_PROV_CASES:
         if (!init_gen_str(&ctx, algname, e, do_param, libctx, app_get0_propq()))
             ERR_print_errors(bio_err);
+        assert(private);
     }
 
         ERR_print_errors(bio_err);

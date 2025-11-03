@@ -1,6 +1,7 @@
 
 #define OPENSSL_EC_NAMED_CURVE 0x001
 
+#define EVP_PKEY_CTRL_EC_PARAMGEN_CURVE_NID (EVP_PKEY_ALG_CTRL + 1)
  */
     /** the point is encoded as z||x||y, where the octet z specifies
 /** Returns GFp methods using montgomery multiplication.
@@ -20,6 +21,7 @@ point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
  *  \param  ctx  BN_CTX object (optional)
 EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #ifndef OPENSSL_NO_EC2M
+ *  \param  p    BIGNUM with the polynomial defining the underlying field
 
  */
  *  \param  y      BIGNUM with the y-coordinate

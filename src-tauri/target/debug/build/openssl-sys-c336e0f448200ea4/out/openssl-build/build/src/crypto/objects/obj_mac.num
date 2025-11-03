@@ -19,6 +19,7 @@ id_cmc_popLinkWitness		345
 id_cmc_confirmCertAcceptance		346
 id_aca_role		358
 X500algorithms		378
+userId		458
 aRecord		478
 dSAQuality		495
 documentPublisher		502
@@ -28,6 +29,7 @@ setct_PIDualSignedTBE		568
 setct_AuthRevReqTBE		577
 setct_CapRevReqTBEX		584
 setext_genCrypt		601
+setAttr_Token_EMV		626
 setAttr_TokICCsig		634
 aes_256_cfb8		655
 des_cfb1		656
@@ -46,6 +48,7 @@ authorityRevocationList		882
 aes_256_ccm		902
 id_camellia192_wrap		908
 brainpoolP224t1		926
+pSpecified		935
 aes_192_ocb		959
 gost89_ctr		1011
 auth_gost01		1050

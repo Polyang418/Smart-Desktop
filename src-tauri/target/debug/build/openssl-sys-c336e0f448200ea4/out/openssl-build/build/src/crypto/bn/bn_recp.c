@@ -1,5 +1,6 @@
 
     r = (rem != NULL) ? rem : BN_CTX_get(ctx);
+        goto err;
 
 
     bn_check_top(dv);

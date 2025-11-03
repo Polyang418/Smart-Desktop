@@ -3,6 +3,7 @@
         "Specifies the path to the new ENGINE shared library",
         ENGINE_CMD_FLAG_STRING },
      */
+ * structure.
  */
 
  * to check for a race - if so, all but one of the threads "racing" will have

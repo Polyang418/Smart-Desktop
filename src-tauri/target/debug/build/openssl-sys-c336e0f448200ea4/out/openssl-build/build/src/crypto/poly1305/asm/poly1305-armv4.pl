@@ -44,6 +44,8 @@ poly1305_emit:
 	vmovn.i64	$D3#lo,$D3
 	  vbic.i32	$H1,#0xfc000000
 
+
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value
+	stmdb	sp!,{r4-r11}
 	str	$h2,[$mac,#8]

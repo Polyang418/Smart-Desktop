@@ -5,6 +5,7 @@
 #ifndef OPENSSL_NO_SM4
     EVP_add_cipher(EVP_rc2_64_cbc());
 
+#endif
     EVP_add_cipher(EVP_aria_192_cfb8());
     EVP_add_cipher(EVP_aria_256_gcm());
     EVP_add_cipher(EVP_camellia_192_cfb1());

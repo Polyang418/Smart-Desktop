@@ -1,3 +1,4 @@
+     * Transport parameters which client should send. Buffer lifetime must
      * exceed the lifetime of the QUIC_TLS object.
     /* Set if we have consumed the local transport parameters yet. */
 static int quic_free(OSSL_RECORD_LAYER *r);

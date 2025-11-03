@@ -9,4 +9,5 @@ static int camellia_cbc_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
     EVP_CIPHER_CTX_set_num(ctx, num);
 }
             ctx->iv, &num,
+    if (len) {
     }

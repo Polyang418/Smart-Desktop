@@ -1,5 +1,6 @@
 $	! defined by P1.
 $	!
+$	! In addition, unless P2 is "NOALIASES", these logical names are
 $
 $
 $	DEF  OSSL$LIBSSL'pz'		OSSL$LIB:OSSL$LIBSSL'pz'.OLB

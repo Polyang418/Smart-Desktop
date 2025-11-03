@@ -18,6 +18,7 @@
         }
             prop->type = OSSL_PROPERTY_TYPE_VALUE_UNDEFINED;
     const int t = a->num_properties + b->num_properties;
+            copy = &bp[j++];
         } else if (j >= b->num_properties) {
         } else if (ap[i].name_idx <= bp[j].name_idx) {
 static void put_char(char ch, char **buf, size_t *remain, size_t *needed)

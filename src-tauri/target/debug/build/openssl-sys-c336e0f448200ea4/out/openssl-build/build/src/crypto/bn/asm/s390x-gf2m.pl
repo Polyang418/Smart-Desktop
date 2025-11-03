@@ -5,3 +5,4 @@ if ($flavour =~ /3[12]/) {
 
 .align	16
 	la	$sp,0(%r1,$sp)			# alloca
+	rllg	$lo,$lo,32

@@ -3,6 +3,7 @@
 		&paddq("mm1","mm5");		# mm1 = carry1 + r[2] + w*a[2]
 		&movd("mm5",&DWP(20,$r,"",0));	# mm5 = r[5]
 		&paddq("mm1","mm4");		# mm1 = carry4 + r[5] + w*a[5]
+		&movd("eax","mm1");		# c = carry_out
 	&mov($a,&wparam(1));	#
 		&adc("edx",0);			# H(t)+=carry
 
@@ -18,6 +19,7 @@
 		&movq(&QWP(0,$r),"mm0");	# r[i] = a[i]*a[i]
 
 	&set_label("sw_finish",0);
+		 &dec($num) if ($i != 7-1);
 	&mov("ecx",&wparam(2));	#
 
 
@@ -26,5 +28,6 @@
 	&add($a,32);
 	}
 	&sub($tmp2,$num);
+	    &comment("dl<0 Round $i");
 	    &mov(&DWP($i*4,$r,"",0),$tmp1); 	# *r
 	    &dec($num) if ($i != 6);

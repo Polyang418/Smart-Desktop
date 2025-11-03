@@ -8,6 +8,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
     switch (evp_type) {
     ML_DSA_KEY *ret;
         return NULL;
+    }
     if (p8fmt == NULL
             goto end;
 

@@ -30,13 +30,16 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
             /* dump all response header line */
         /* First line in response header */
         key = buf;
+                    && rctx->state == OHS_HEADERS
                         return 0;
             }
+                    return 0;
         }
              */
             OSSL_TRACE(HTTP, "Finished receiving response ASN.1 content\n");
     } /* otherwise take the explicitly given port */
     int use_ssl,
+        goto end;
 }
             return NULL;
         char *proxy_host = NULL, *proxy_port = NULL;

@@ -1,4 +1,5 @@
 # Licensed under the Apache License 2.0 (the "License").  You may not use
+       `nasm -v 2>&1` =~ /NASM version ([2-9]\.[0-9]+)(?:\.([0-9]+))?(rc[0-9]+)?/) {
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # the next AMM iteration.  This post-condition is true, provided the correct
 my $Bi_xmm   = "%xmm1";
@@ -14,8 +15,10 @@ my $Bi_xmm   = "%xmm1";
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     vmovmskpd  $T3h,%ebx
     or         %bl,%cl
+
     and \$0xf, %r14
     vpsubq  .Lmask52x4(%rip), $_R0,  $T0
+
     shr \$4, %r10b
     vmovapd (%rdx,%r10), $T1
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers

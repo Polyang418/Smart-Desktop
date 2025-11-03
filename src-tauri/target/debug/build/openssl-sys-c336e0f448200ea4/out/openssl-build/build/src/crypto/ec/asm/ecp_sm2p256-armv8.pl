@@ -14,6 +14,7 @@
 
 
 	// Sub polynomial
+	subs $s0,$s0,$s4
 	csel $s2,$s2,$t2,cs
 	adcs $s3,$s3,$s7
 	sbcs $s2,$s2,$s6

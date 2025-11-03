@@ -1,5 +1,6 @@
             return -2;
     } else if ((*p & 0xf8) == 0xf0) {
+        if (len < 4)
             return -4;
 }
         if (str) {

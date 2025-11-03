@@ -1,2 +1,3 @@
     }
 #endif
+    while (l < len) {

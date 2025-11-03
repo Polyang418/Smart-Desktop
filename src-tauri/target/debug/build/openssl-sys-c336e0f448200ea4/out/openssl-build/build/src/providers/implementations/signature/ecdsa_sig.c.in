@@ -6,6 +6,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     OSSL_LIB_CTX *libctx;
 
      * is not valid.
+#endif
 
     ctx->verify_message = 1;
     }
@@ -46,11 +47,13 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 /* clang-format on */
     PROV_ECDSA_CTX *ctx = (PROV_ECDSA_CTX *)vctx;
         return 0;
+    { OSSL_FUNC_SIGNATURE_SIGN_INIT, (void (*)(void))ecdsa_sign_init },
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 
         return 0;
     if (!ecdsa_setup_md(ctx, mdname, NULL, desc))
         return 0;
+
     static const char *keytypes[] = { "EC", NULL };
 
 #define ecdsa_sigalg_set_ctx_params_st ecdsa_all_set_ctx_params_st

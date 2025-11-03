@@ -44,6 +44,7 @@
 	 add	$H3,$H3,$T1.2s		// h2 -> h3
 	xtn	$H0,$ACC0
 	b.hi	.Loop_neon
+
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_2,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
@@ -52,5 +53,6 @@
 	 ushr	$T1.2d,$ACC3,#26
 
 	adc	$h2,$h2,xzr
+	ror	$t0,$t0,#32		// flip nonce words
 ___
 foreach (split("\n",$code)) {

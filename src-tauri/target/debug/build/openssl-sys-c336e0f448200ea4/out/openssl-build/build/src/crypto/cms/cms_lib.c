@@ -1,3 +1,4 @@
+    STACK_OF(CMS_CertificateChoices) **pcerts;
     ossl_cms_RecipientInfos_set_cmsctx(ci);
             cch = sk_CMS_CertificateChoices_value(*pcerts, i);
 {

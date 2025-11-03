@@ -1,5 +1,6 @@
 #if defined(BN_RAND_DEBUG) && !defined(BN_DEBUG)
  * It is not recommended to do computations with numbers exceeding this limit,
+ * limit.
  * "./config -DBN_SOFT_LIMIT=<limit>" if necessary, and the O/S specific
  * This mostly happens when the library is built with gcc and then linked
  * produces code that is 2 times faster than system compilers for the big

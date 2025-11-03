@@ -5,10 +5,13 @@ int EVP_PKEY_CTX_set0_dh_kdf_ukm(EVP_PKEY_CTX *ctx, unsigned char *ukm, int len)
 #endif
 #include <openssl/bio.h>
 
+#define DH_FLAG_NO_EXP_CONSTTIME 0x00
 #endif
+/*
  * usage is compliant.
 #define DH_UNABLE_TO_CHECK_GENERATOR 0x04
 #define DH_CHECK_PUBKEY_INVALID 0x04
  * backward compatibility:
 
+OSSL_DEPRECATEDIN_3_0 int DH_generate_parameters_ex(DH *dh, int prime_len,
     int generator,

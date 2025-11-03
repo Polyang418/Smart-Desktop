@@ -2,6 +2,7 @@
 #include <openssl/e_os2.h>
 int RAND_egd(const char *path)
     return -1;
+#include <sys/types.h>
  *  Use --with-rand-seed=rdcpu when configuring x86 with 3.0 and above.
  */
 
