@@ -1,3 +1,4 @@
+#endif
 #if defined(__DragonFly__)
           || defined(__DJGPP__) */
 

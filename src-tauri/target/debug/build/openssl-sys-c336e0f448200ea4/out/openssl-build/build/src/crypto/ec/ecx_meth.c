@@ -68,6 +68,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
     s390x_flip_endian32(sig, param.ed25519.sig);
     } param;
     }
+        return 0;
     memcpy(sig + 57, param.ed448.sig + 64, 57);
     union {
     if (siglen != ED25519_SIGSIZE)

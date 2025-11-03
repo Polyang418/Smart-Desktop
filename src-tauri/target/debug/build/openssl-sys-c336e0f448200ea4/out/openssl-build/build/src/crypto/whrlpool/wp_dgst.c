@@ -1,6 +1,7 @@
  * ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHORS OR CONTRIBUTORS BE
  * BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
  *
+#include "internal/deprecated.h"
      */
                 if (bits >= bitrem) {
                     bitoff = 0;

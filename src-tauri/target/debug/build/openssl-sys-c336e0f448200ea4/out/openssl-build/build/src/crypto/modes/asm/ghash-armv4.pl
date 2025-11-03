@@ -14,6 +14,7 @@ $len="r3";
 	ldmia	sp!,{r4-r11,pc}
 	veor		$t2#lo, $t2#lo, $t2#hi	@ t2 = (N) (P4 + P5) << 24
 	veor		$r, $r, $t0
+	vldmia		$Htbl,{$Hlo-$Hhi}	@ load twisted H
 #ifdef __ARMEL__
 .align  2
 }

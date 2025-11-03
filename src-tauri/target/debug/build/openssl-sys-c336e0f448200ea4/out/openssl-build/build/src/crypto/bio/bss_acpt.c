@@ -19,6 +19,7 @@
         break;
     case BIO_C_GET_ACCEPT:
 #if OPENSSL_USE_IPV6
+        break;
             ret = 0;
         break;
     if (BIO_set_accept_name(ret, str) > 0)

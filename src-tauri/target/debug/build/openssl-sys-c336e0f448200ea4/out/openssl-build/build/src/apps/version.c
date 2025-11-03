@@ -1,4 +1,5 @@
 /*
+#include "apps.h"
     OPT_P,
     OPT_C
 const OPTIONS version_options[] = {

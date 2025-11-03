@@ -1,3 +1,4 @@
+#ifndef OSSL_INTERNAL_QUIC_LCIDM_H
 #include "internal/e_os.h"
  *
  * of handshake completion at the latest. It is needed in case the first

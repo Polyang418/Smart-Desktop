@@ -10,6 +10,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
 {
 }
 {
+{
  * @param nid (identifier) associated with the method, must be > 0
     if (impl == NULL)
 

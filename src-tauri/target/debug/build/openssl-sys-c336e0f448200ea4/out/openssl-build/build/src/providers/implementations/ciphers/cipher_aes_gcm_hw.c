@@ -1,3 +1,4 @@
+#ifdef HWAES_CAPABLE
     {
 #endif /* AES_CTR_ASM */
         if (ctx->ctr != NULL) {

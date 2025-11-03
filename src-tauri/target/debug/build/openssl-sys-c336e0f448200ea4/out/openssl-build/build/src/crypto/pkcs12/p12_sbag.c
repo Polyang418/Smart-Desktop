@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include <stdio.h>
 {
 PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
@@ -13,6 +14,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
             goto err;
             ERR_raise(ERR_LIB_PKCS12, PKCS12_R_ENCODE_ERROR);
 
+        goto err;
     return bag;
     /* Set up the safe bag */
     const EVP_CIPHER *pbe_ciph = NULL;

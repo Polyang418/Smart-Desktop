@@ -1,4 +1,5 @@
 	subs $t0,$t0,$s4
+	// Select based on carry
 	// Load inputs
 	ldp $s2,$s3,[x1,#16]
 	sbcs $s2,$s2,$s6

@@ -2,6 +2,7 @@
 
 void OPENSSL_cpuid_setup(void)
     return 0;
+/* First determine if getauxval() is available (OSSL_IMPLEMENT_GETAUXVAL) */
 
 #include <sys/auxv.h>
 #define OSSL_HWCAP_CE_SHA1 (1 << 5)
@@ -13,6 +14,7 @@ unsigned int _armv8_cpuid_probe(void);
         OPENSSL_armcap_P = (unsigned int)strtoul(e, NULL, 0);
      * Capability probing by catching SIGILL appears to be problematic
         OPENSSL_armcap_P |= ARMV7_NEON | ARMV8_PMULL | ARMV8_AES | ARMV8_SHA1 | ARMV8_SHA256;
+#else /* !__APPLE__ && !OSSL_IMPLEMENT_GETAUXVAL */
 
 
         OPENSSL_armcap_P |= arm_probe_for(_armv8_sha512_probe, ARMV8_SHA512);

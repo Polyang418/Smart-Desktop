@@ -49,7 +49,9 @@ brainpoolP224t1		926
 aes_192_ocb		959
 gost89_ctr		1011
 auth_gost01		1050
+fips_none		1054
 sha512_256		1095
+sm4_ofb128		1135
 sm4_cfb8		1138
 hmacWithDstu34311		1156
 NAIRealm		1211
@@ -65,6 +67,7 @@ tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_PEMCertificate		1436
 tcg_tr_cat_ISO9000		1444
+tcg_tr_cat_networkMAC		1445
 ML_DSA_44		1457
 SLH_DSA_SHAKE_256s		1470
 SLH_DSA_SHAKE_192s_WITH_SHAKE256		1483

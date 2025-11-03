@@ -2,6 +2,7 @@
             BIO_puts(bio, "\t");
     if (i == 0)
 
+    }
     return 1;
         TS_ASN1_INTEGER_print_bio(bio, a->seconds);
 

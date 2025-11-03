@@ -1,4 +1,5 @@
     OPT_LASTUPDATE,
+    OPT_PROV_ENUM
     { "hash_old", OPT_HASH_OLD, '-', "Print old-style (MD5) hash value" },
     { "CAfile", OPT_CAFILE, '<', "Verify CRL using certificates in file name" },
         "Do not load certificates from the default certificates store" },

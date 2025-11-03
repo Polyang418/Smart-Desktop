@@ -1,6 +1,7 @@
  */
 #define FIPS_STATE_INIT 0
 /*
+#ifndef __CYGWIN__
 #define DEP_INIT_ATTRIBUTE static __attribute__((constructor))
 
 #pragma init(_init)

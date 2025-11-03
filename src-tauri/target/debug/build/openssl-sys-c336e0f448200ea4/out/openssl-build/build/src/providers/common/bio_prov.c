@@ -6,6 +6,7 @@
         case OSSL_FUNC_BIO_READ_EX:
                 c_bio_up_ref = OSSL_FUNC_BIO_up_ref(fns);
             if (c_bio_free == NULL)
+    }
 
 {
     return ossl_prov_bio_ctrl(BIO_get_data(bio), cmd, num, ptr);

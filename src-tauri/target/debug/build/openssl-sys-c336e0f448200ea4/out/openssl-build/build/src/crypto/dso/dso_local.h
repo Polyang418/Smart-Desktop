@@ -1,4 +1,5 @@
     DSO_METHOD *meth;
+     * Standard dlopen uses a (void *). Win32 uses a HANDLE. VMS doesn't use
     CRYPTO_REF_COUNT references;
      * loaded library or not, and (b) the filename with which it was actually
 

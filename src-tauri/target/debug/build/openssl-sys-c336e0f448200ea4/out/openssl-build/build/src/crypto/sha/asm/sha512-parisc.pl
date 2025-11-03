@@ -39,4 +39,5 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
 	$opcode |= (($2&0x20)<<6)|(($2&0x1f)<<5);		# encode pos
   my $orig = "shrpd$mod\t$args";
+    {	my $opcode=(0x34<<26)|($2<<21)|($1<<16)|(1<<10)|$4;
 

@@ -13,6 +13,7 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
         return 0;
     if (!ossl_prov_is_running() || key == NULL)
         }
+                          ['OSSL_PKEY_PARAM_SECURITY_BITS',     'secbits', 'int'],
     size_t len;
             len = ossl_ml_dsa_key_get_priv_len(key);
      */

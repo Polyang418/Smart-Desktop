@@ -10,5 +10,6 @@ IMPLEMENT_PEM_rw(RSAPublicKey, RSA, PEM_STRING_RSA_PUBLIC, RSAPublicKey)
     if (eckey) {
     EVP_PKEY *pktmp;
 }
+    return pkey_get_eckey(pktmp, eckey); /* will free pktmp */
 #endif
     char *nm = NULL;

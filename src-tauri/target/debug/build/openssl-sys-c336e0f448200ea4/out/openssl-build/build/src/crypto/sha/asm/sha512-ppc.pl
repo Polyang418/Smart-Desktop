@@ -16,6 +16,7 @@ $code.=<<___;
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	 rotlwi	@X[$i],$a1,8
 	$LD	r17,`1*$SZ`($ctx)
+	$LD	r22,`6*$SZ`($ctx)
 	add	$B,$B,r17
 
 	$ehi,$elo,$fhi,$flo,$ghi,$glo,$hhi,$hlo)=@_;
@@ -27,6 +28,7 @@ $code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32
 	lwz	$a0,`$LITTLE_ENDIAN^48`($ctx)
 	addc	@V[9],@V[9],$t1
+___
 }
 	.quad	0x4d2c6dfc5ac42aed,0x53380d139d95b3df
 	.quad	0x391c0cb3c5c95a63,0x4ed8aa4ae3418acb

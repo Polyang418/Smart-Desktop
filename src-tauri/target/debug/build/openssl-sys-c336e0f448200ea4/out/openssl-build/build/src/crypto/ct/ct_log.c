@@ -1,5 +1,6 @@
 #include <string.h>
  * A store for multiple CTLOG instances.
+
  * Deletes a CT log store load context.
 
 /* Converts a log's public key into a SHA256 log ID */

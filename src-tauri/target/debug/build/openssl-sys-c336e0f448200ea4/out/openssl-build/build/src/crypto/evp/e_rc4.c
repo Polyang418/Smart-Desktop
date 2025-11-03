@@ -4,3 +4,4 @@
 
     NULL,
 {
+    return 1;

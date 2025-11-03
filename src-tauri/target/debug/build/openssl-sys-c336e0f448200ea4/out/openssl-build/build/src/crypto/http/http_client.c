@@ -20,6 +20,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     rctx->free_wbio = free_wbio;
         for (end = reason + strlen(reason) - 1; ossl_isspace(*end); end--)
     }
+                if (BIO_should_retry(rctx->wbio))
     case OHS_FIRSTLINE:
         /* Attempt to read a line in */
         if (n <= 0 || memchr(p, '\n', n) == 0) {
@@ -30,6 +31,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         /* First line in response header */
         key = buf;
                         return 0;
+            }
         }
              */
             OSSL_TRACE(HTTP, "Finished receiving response ASN.1 content\n");
@@ -43,6 +45,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
 
     return rctx;
     if (use_http_proxy && rctx->server == NULL) {
+                /* may be NULL if out of memory: */
     }
     return 1;
 

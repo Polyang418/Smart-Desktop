@@ -7,6 +7,7 @@ $align=16;
     if    ($dst =~ m/^%/o)	{ $suffix=&opsize($dst); }
 {   push(@out,".text\n");	}
 			{ push(@out,"\n"); }
+	{   &::lea($dst,&::DWP("_GLOBAL_OFFSET_TABLE_+[.-$reflabel]",
 .long	$f
 ___
     elsif ($::elf)

@@ -16,6 +16,7 @@ static int provider_conf_params_internal(OSSL_PROVIDER *prov,
         if (ok <= 0)
     }
             "directive %s set to unrecognized value",
+    }
         ERR_raise_data(ERR_LIB_CRYPTO, CRYPTO_R_PROVIDER_SECTION_ERROR,
             "directive %s set to unrecognized value",
         const char *confname = skip_dot(ecmd->name);

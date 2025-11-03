@@ -1,4 +1,5 @@
 {
+    n = ctx->partial_len;
         }
 
         /*

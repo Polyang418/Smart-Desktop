@@ -31,6 +31,7 @@
 ||	LDW	*${KPB}[1],B17
 	STW	B19,*${KPA}[-1]
 ;;====================================================================
+	GMPY4	$K[0],A25,$KxD[0]		; ·0x0D
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16
 || [B0]	LDW	*${KPA}[6],$K[2]
 # (*)	Even though ABI doesn't specify GFPGFR as non-volatile, there

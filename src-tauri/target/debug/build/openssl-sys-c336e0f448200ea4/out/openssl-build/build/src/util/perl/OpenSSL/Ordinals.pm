@@ -20,6 +20,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
 
         $items[0]->{platforms} = { %alias_platforms };
 
+=over 4
 
 sub set_version {
     my $self = shift;

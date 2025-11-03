@@ -16,4 +16,5 @@ $code.=<<___;
 my ($r,$t0,$t1,$t2,$t3)=map("q$_",(0..3,8..12));
 	veor		$t0#lo, $t0#lo, $t0#hi
 .LOPENSSL_armcap:
+.align	5
 .hidden	OPENSSL_armcap_P

@@ -6,6 +6,7 @@
     return BN_BLINDING_invert_ex(n, NULL, b, ctx);
 
 {
+{
         ret = BN_BLINDING_new(NULL, NULL, m);
     if (bn_mod_exp != NULL)
         ret->bn_mod_exp = bn_mod_exp;

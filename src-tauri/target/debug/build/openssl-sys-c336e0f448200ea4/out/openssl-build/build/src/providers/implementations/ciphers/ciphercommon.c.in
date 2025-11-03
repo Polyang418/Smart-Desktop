@@ -10,6 +10,7 @@
             return 0;
     const OSSL_PARAM params[])
 
+    const unsigned char *iv, size_t ivlen,
 {
             /* Add padding */
             nextblocks -= blksz;

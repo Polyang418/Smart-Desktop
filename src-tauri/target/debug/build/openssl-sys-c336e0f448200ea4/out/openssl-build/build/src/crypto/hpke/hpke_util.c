@@ -18,4 +18,5 @@ static const OSSL_HPKE_AEAD_INFO hpke_aead_tab[] = {
     return ret;
 
  * @param synp is the synonyms labels array
+    }
             st = NULL;

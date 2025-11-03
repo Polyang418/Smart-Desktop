@@ -2,3 +2,4 @@
         OSSL_LIB_CTX *libctx,
 
  */
+    unsigned long cert_flags;

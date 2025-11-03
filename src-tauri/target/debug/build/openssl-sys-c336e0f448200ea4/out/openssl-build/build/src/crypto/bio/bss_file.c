@@ -1,3 +1,4 @@
+#if defined(__linux) || defined(__sun) || defined(__hpux)
  * Following definition aliases fopen to fopen64 on above mentioned
 #include <stdio.h>
     file_read,
@@ -5,6 +6,7 @@
         return 0;
             ERR_raise(ERR_LIB_BIO, ERR_R_SYS_LIB);
         break;
+        b->shutdown = (int)num & BIO_CLOSE;
             UP_fsetmod(b->ptr, (char)((num & BIO_FP_TEXT) ? 't' : 'b'));
             if (num & BIO_FP_TEXT)
     case BIO_C_SET_FILENAME:

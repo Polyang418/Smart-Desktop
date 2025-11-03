@@ -15,6 +15,7 @@
                 BIO_printf(bio_err, "'%s' is out of range\n",
             }
             tmplen = at->value.asn1_string->length;
+        goto end;
         }
         ERR_print_errors(bio_err);
         goto err;

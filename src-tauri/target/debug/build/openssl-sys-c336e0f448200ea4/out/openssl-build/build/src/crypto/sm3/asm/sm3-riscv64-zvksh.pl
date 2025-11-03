@@ -2,6 +2,7 @@
     @{[vle32_v $V8, $INPUT]} # v8 := {w15, ..., w8}
     @{[vsm3c_vi $V0, $V4, 2]}
 
+    @{[vsm3c_vi $V0, $V4, 17]}
     @{[vsm3c_vi $V0, $V4, 19]}
 
 

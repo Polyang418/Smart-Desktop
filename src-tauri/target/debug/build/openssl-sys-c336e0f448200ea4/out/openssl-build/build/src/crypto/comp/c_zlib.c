@@ -2,6 +2,7 @@
 }
     NID_zlib_compression,
     zlib_stateful_finish,
+    zlib_stateful_compress_block,
     const char *version, int stream_size);
 }
 

@@ -1,4 +1,5 @@
 
+# USIII&IV.
 
 $code=<<___;
 #include "crypto/sparc_arch.h"
@@ -30,6 +31,7 @@ $code=<<___;
 	ldda	[%o4+4]%asi,$bd
 		fmuld	$alo,$bd,$alod
 	faddd	$alob,$nlob,$nlob
+	fdtox	$nloc,$nloc
 		fmuld	$alo,$bc,$aloc
 		faddd	$alob,$nlob,$nlob
 	srlx	%o0,16,%o7
