@@ -9,4 +9,5 @@ IMPLEMENT_LHASH_DOALL_ARG(ENGINE_PILE, ENGINE);
     if (!ret) {
             /* If there was a previous default we release it. */
         OSSL_TRACE4(ENGINE_TABLE,
+     */
     void *arg)

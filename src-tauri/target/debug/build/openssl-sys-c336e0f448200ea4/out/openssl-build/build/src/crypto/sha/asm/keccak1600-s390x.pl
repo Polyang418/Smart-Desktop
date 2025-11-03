@@ -17,6 +17,7 @@ $output and open STDOUT,">$output";
 	 rllg	@D[2],@D[2],$rhotates[0][2]
 $code.=<<___;
 KeccakF1600:
+	lghi	@T[0],-1
 	lghi	@D[0],-1		# no 'not' instruction :-(
 	cl${g}r	$len,$bsz
 	jl	.Ldone_absorb

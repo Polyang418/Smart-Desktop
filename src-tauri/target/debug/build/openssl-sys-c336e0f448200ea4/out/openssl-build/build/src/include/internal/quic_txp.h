@@ -3,6 +3,7 @@
     QUIC_STREAM_MAP *qsm; /* QUIC Streams Map */
     void *now_arg;
      */
+} QUIC_TXP_STATUS;
  * might succeed even if it did not previously. This may return
  * ossl_quic_tx_packetiser_generate() (or after ACKM or CC state changes). Note
     const unsigned char *token,

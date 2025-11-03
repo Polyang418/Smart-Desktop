@@ -3,6 +3,7 @@ if ($flavour =~ /3[12]/) {
 	stg	@T[0],`$stdframe+0*8`($sp)	# tab[0]=0
 	 xgr	$a48,$a8
 
+	srlg	@T[1],@i[1],3
 .align	16
 	la	$sp,0(%r1,$sp)			# alloca
 	rllg	$lo,$lo,32

@@ -1,5 +1,6 @@
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\err\rerf.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\exponents\exp2f.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\exponents\exp2m1.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\gamma\gamma_p.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\gamma\lgamma.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\gamma\lgamma_rf.rs:

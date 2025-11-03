@@ -15,4 +15,5 @@ static int jitter_generate(void *vseed, unsigned char *out, size_t outlen,
                         )); -}
     size_t adin_len)
     size_t ret = 0;
+        *pout = ossl_rand_pool_detach(pool);
 }

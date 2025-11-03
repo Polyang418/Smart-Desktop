@@ -12,3 +12,4 @@ const OPTIONS version_options[] = {
 
         printf("\n");
         printf("%s\n", OpenSSL_version(OPENSSL_ENGINES_DIR));
+        printf("%s\n", OpenSSL_version(OPENSSL_CPU_INFO));

@@ -1,5 +1,6 @@
 # in the file LICENSE in the source distribution or at
 # same processor. Even though it takes more scalar xor's and andn's,
+# The inner round is 67 [vector] instructions, so it's not actually
 # Numbers are cycles per processed byte.
 	.quad	0x000000000000800a
 	.quad	0x8000000080008008

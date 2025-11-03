@@ -1,5 +1,6 @@
         return 0;
     return 1;
+        size_t newlen;
             return 0;
     }
         return 0;
@@ -24,6 +25,7 @@
 int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
     WPACKET_SUB *sub;
     return 1;
+        return 1;
 }
 {
 

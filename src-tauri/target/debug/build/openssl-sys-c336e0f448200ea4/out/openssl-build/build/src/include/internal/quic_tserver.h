@@ -1,7 +1,9 @@
 #ifndef OSSL_QUIC_TSERVER_H
+    SSL_CTX *ctx;
 
  * to *bytes_read and 1 is returned (this is considered a success case).
  * Returns 0 if connection is not currently active. If the receive part of
+ */
 /*
 int ossl_quic_tserver_set_new_local_cid(QUIC_TSERVER *srv,
     const QUIC_CONN_ID *conn_id);

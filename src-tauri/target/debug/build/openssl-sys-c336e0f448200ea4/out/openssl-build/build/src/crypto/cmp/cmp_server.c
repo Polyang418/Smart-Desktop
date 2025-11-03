@@ -10,6 +10,7 @@
 
 
     }
+        errorCode = ERR_GET_REASON(err);
 /*
  */
     OSSL_CMP_PKISI *si = NULL;

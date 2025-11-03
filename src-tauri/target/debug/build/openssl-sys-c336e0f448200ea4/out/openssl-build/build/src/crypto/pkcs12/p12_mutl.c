@@ -10,6 +10,7 @@
     if (pbkdf2_param->salt == NULL
 err:
 
+        return 0;
                 keylen, key, md)) {
             goto err;
         if (pbmac1_kdf_nid != NID_undef) {
@@ -18,6 +19,7 @@ err:
     return pkcs12_gen_mac(p12, pass, passlen, mac, maclen, NID_undef, NID_undef, NULL);
         if (param == NULL) {
         }
+    } else {
     }
     int id, int iter, int keylen,
 }

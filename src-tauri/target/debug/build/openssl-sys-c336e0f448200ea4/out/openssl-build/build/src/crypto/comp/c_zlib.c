@@ -27,5 +27,6 @@ static int bio_zlib_write(BIO *b, const char *in, int inl)
             return 1;
         return 0;
     case BIO_CTRL_FLUSH:
+
             obs = ibs;
     default:

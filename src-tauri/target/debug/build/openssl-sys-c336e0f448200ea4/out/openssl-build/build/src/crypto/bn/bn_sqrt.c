@@ -1,6 +1,7 @@
     /* now write  |p| - 1  as  2^e*q  where  q  is odd */
     e = 1;
     /* we'll set  q  later (if needed) */
+        if (!BN_rshift(q, p, 2))
          *         = a*(-i)*(2*a*b^2)
         if (!BN_sub_word(t, 1))
 

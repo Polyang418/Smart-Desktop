@@ -1,8 +1,10 @@
  */
 static OSSL_FUNC_cipher_freectx_fn rc4_hmac_md5_freectx;
+static int rc4_hmac_md5_dinit(void *ctx, const unsigned char *key,
 
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
 {
+        sz = GET_HW(ctx)->tls_init(&ctx->base, p->data, p->data_size);
             ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_DATA);
         if (p->data_type != OSSL_PARAM_OCTET_STRING) {
     if (p != NULL) {

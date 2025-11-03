@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
 
 #include "internal/sm3.h"
 #define HASH_CTX SM3_CTX

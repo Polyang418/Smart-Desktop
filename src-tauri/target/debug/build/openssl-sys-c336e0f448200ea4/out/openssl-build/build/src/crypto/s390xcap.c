@@ -9,8 +9,10 @@ __attribute__((visibility("hidden")))
         return;
     {
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
+        OPENSSL_s390xcap_P.kma[1] &= cap.kma[1];
      * Implements MSA and MSA1.
         /*.pcc    = */ { 0ULL, 0ULL },
+    /*-
      */
      * zEC12 (2012) - z/Architecture POP SA22-7832-09
         /*.kmac   = */ { S390X_CAPBIT(S390X_QUERY) | S390X_CAPBIT(S390X_AES_128) | S390X_CAPBIT(S390X_AES_192) | S390X_CAPBIT(S390X_AES_256), 0ULL },

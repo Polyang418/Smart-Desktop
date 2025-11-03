@@ -36,6 +36,7 @@ typedef struct {
         }
     const ssl_conf_cmd_tbl *runcmd;
             return ctrl_switch_option(cctx, runcmd);
+
         const ssl_conf_cmd_tbl *runcmd;
 
     size_t i;

@@ -11,6 +11,7 @@ static OSSL_FUNC_mac_final_fn hmac_final;
     size_t keylen, const OSSL_PARAM params[])
 
                 return 0;
+            macctx->tls_header,
 
 /* clang-format off */
 

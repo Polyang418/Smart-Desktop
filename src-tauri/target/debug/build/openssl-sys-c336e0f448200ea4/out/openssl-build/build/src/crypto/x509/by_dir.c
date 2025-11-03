@@ -9,6 +9,7 @@
             if (len == 0)
                 continue;
             }
+            }
         return 0;
         j = (int)strlen(ent->dir) + 1 + 8 + 6 + 1 + 1;
             idx = sk_BY_DIR_HASH_find(ent->hashes, &htmp);

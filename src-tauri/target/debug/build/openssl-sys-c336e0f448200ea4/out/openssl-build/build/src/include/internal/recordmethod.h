@@ -6,6 +6,7 @@
      * The created OSSL_RECORD_LAYER object is stored in *ret on success (or
      * other than EVP_CIPHER. Also mactype would not be a NID, but a string. For
         size_t mackeylen,
+        BIO_ADDR *peer,
      * to process in a single call to write_records. It is the caller's
     size_t (*get_max_records)(OSSL_RECORD_LAYER *rl, uint8_t type, size_t len,
      * retry_write_records() returns success.

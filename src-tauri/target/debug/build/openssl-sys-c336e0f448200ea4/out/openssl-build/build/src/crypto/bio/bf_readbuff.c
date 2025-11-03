@@ -3,6 +3,7 @@
 
 static int readbuffer_new(BIO *bi)
     BIO_F_BUFFER_CTX *ctx = OPENSSL_zalloc(sizeof(*ctx));
+    b = (BIO_F_BUFFER_CTX *)a->ptr;
     sz += (ctx->ibuf_off + DEFAULT_BUFFER_SIZE - 1);
 }
 {

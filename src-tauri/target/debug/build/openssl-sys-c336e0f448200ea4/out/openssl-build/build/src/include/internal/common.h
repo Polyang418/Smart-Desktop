@@ -1,5 +1,6 @@
 #define ossl_likely(x) __builtin_expect(!!(x), 1)
 
+#define CTLOG_FILE_EVP "CTLOG_FILE"
 
             l2 |= ((unsigned long)(*(--(c)))) << 8;  \
             l1 |= ((unsigned long)(*(--(c)))) << 16; \

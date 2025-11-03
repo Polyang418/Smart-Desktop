@@ -23,6 +23,7 @@
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);
     bl = b->top;
+    if ((al == 0) || (bl == 0)) {
     top = al + bl;
 #endif
             rr->top = 16;

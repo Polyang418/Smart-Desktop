@@ -24,6 +24,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     if (key == NULL || !mlx_get_params_decoder(params, &p))
 
     if (mlx_kem_have_prvkey(key)) {
+            if (prv->data_type != OSSL_PARAM_OCTET_STRING)
     const void *pubenc = NULL;
             return 0;
     }

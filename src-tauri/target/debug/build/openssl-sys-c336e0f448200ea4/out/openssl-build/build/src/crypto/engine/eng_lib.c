@@ -11,3 +11,4 @@ DEFINE_RUN_ONCE(do_engine_lock_init)
 }
 
 }
+ * eng_lib.o is pretty much linked into anything that touches ENGINE already,

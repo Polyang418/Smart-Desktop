@@ -1,4 +1,5 @@
  * https://www.openssl.org/source/license.html
+#include "internal/nelem.h"
             return 0;
     /* Export to where? */
         if (op != NULL && op->keymgmt != NULL) {

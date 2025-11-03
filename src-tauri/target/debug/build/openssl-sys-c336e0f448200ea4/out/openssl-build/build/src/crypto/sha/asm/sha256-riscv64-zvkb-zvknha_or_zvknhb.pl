@@ -3,4 +3,5 @@
     # Decrement length by 1
     @{[vsha2cl_vv $V7, $V6, $V5]}
     # Store {f,e,b,a},{h,g,d,c} back to {a,b,c,d},{e,f,g,h}.
+    .word 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174
     .word 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3

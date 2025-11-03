@@ -16,3 +16,4 @@ static int s390x_fc_from_md(const EVP_MD *md)
     dctx->plat.s390x.ikp = sctx->plat.s390x.ikp;
     dctx->plat.s390x.num = sctx->plat.s390x.num;
     ctx->plat.s390x.buf = NULL;
+

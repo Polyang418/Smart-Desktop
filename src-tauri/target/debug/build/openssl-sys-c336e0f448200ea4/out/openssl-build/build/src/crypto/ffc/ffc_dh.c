@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include "internal/ffc.h"
 
+    const BIGNUM *g;
 
 int ossl_ffc_named_group_get_uid(const DH_NAMED_GROUP *group)
 {

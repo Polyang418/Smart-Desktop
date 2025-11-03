@@ -18,6 +18,7 @@
     w1 = w_approx;
 
 /**
+ */
 
     }
     ret = ml_dsa_verify_internal(pub, mu_ptr, mu_len, sig, sig_len);

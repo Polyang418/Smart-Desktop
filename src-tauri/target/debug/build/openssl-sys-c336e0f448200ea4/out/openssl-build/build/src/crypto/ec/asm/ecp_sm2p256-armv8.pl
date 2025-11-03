@@ -10,6 +10,7 @@
 .Lpoly:
 .Lord:
 // (p + 1) / 2
+	// Load inputs
 	stp $s2,$s3,[x0,#16]
 
 

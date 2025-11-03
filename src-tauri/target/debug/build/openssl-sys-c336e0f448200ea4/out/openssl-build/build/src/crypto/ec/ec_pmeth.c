@@ -7,6 +7,7 @@
     const unsigned char *tbs, size_t tbslen)
 
         ERR_raise(ERR_LIB_EC, EC_R_KEYS_NOT_SET);
+    }
         group = EC_KEY_get0_group(eckey);
 
         return 0;

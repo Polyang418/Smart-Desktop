@@ -1,2 +1,3 @@
 /*
+#ifdef VPAES_CAPABLE
 

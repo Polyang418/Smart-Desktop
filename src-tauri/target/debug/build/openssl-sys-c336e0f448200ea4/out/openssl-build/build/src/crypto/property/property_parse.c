@@ -23,4 +23,5 @@
         } else if (ap[i].name_idx <= bp[j].name_idx) {
 static void put_char(char ch, char **buf, size_t *remain, size_t *needed)
         *buf += *remain;
+        if (prop->name_idx == 0)
     return needed;

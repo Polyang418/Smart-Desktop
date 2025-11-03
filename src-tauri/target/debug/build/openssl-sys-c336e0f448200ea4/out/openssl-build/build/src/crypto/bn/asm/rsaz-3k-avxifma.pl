@@ -4,6 +4,7 @@
 # the next AMM iteration.  This post-condition is true, provided the correct
 my $Bi_xmm   = "%xmm1";
 
+    movq    $_data_offset($a), %rdx
     {vex} vpmadd52luq `$_data_offset+64*1+32`($m), $Yi, $_R1h
     vmovdqu $_R0h,  `32*1`(%rsp)
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h

@@ -25,6 +25,7 @@ TYPE	("poly1305_blocks_vx","\@function");
 	vperm	($R1,$R1,$H1,$I0);
 	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
+	vzero	($H2);
 ALIGN	(16);
 	vgmg	($mask26,6,31);
 	verimg	($I1,$I0,$mask26,6);		# >>26
@@ -43,5 +44,6 @@ ALIGN	(16);
 	ld	("%f10","$stdframe+2*8($sp)");
 	ld	("%f15","$stdframe+7*8($sp)");
 
+	lcgr	("%r0","%r0");
 	lghi	("%r0",5);
 	srlg	($h2,$h2,2);			# did it borrow/carry?

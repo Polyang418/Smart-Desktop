@@ -8,6 +8,7 @@ static const OSSL_PARAM *legacy_gettable_params(void *provctx)
 #ifndef OPENSSL_NO_RC2
     ALG(PROV_NAMES_RC4, ossl_rc4128_functions),
 #endif /* OPENSSL_NO_MD5 */
+    ALG(PROV_NAMES_DESX_CBC, ossl_tdes_desx_cbc_functions),
     ALG(PROV_NAMES_PVKKDF, ossl_kdf_pvk_functions),
 {
         }

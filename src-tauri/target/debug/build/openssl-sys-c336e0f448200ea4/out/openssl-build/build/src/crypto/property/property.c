@@ -11,6 +11,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
 }
 {
 {
+ * reference count and destruction callbacks.
  * @param nid (identifier) associated with the method, must be > 0
     if (impl == NULL)
 
@@ -18,6 +19,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
 
      */
             goto err;
+    alg_cleanup(0, alg, NULL);
     ossl_property_unlock(store);
     return 0;
     const OSSL_PROVIDER *prov;

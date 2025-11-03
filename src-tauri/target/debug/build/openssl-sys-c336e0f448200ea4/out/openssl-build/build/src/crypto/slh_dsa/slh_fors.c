@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
 
  * @param adrs An ADRS object containing the layer address of zero, with the
+ *             key within the XMSS tree that signs the FORS key.
  * @param adrs The ADRS object must have a layer address of zero, and the
             return 0;
 {

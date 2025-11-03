@@ -15,6 +15,7 @@
 	# parameter 1 is the RIPEMD160_CTX structure.
 			  # that the top of the stack gets fairly
 		&mov($D,		&DWP( $z*4,$tmp1,"",0));
+	&RIP1($C,$D,$E,$A,$B,$wl[13],$sl[13],0);
 	&RIP2($C,$D,$E,$A,$B,$wl[23],$wl[24],$sl[23],$KL1,0);
 	&RIP2($A,$B,$C,$D,$E,$wl[25],$wl[26],$sl[25],$KL1,0);
 	&RIP3($E,$A,$B,$C,$D,$wl[46],$sl[46],$KL2,0);

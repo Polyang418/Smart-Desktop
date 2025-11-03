@@ -10,6 +10,7 @@ static const OSSL_HPKE_AEAD_INFO hpke_aead_tab[] = {
 };
     { OSSL_HPKE_AEAD_ID_AES_GCM_256,
     uint32_t sz = OSSL_NELEM(hpke_kdf_tab);
+        if (hpke_aead_tab[i].aead_id == aeadid)
     uint32_t sz = OSSL_NELEM(hpke_aead_tab) - 1;
             (char *)salt, saltlen);
         salt, saltlen, ikm, ikmlen, NULL, 0);

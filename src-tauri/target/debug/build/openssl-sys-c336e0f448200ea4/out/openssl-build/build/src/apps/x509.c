@@ -43,6 +43,7 @@
             goto err;
                 i = i2d_X509_bio(out, x);
                 "CA certificate and CA private key do not match\n");
+            STACK_OF(OPENSSL_STRING) *emlst = i == email ? X509_get1_email(x) : X509_get1_ocsp(x);
             else
                 BIO_printf(bio_err, "Unknown digest\n");
                 goto err;

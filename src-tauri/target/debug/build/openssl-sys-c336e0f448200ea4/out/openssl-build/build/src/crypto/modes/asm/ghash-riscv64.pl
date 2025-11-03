@@ -2,6 +2,7 @@
 my $code=<<___;
 {
     ld        $y1, 8($Htable)
+
 gcm_gmult_rv64i_zbc__zbkb:
     lbu       $polymod, 0($polymod)
     @{[clmul  $z1, $x0, $y1]}

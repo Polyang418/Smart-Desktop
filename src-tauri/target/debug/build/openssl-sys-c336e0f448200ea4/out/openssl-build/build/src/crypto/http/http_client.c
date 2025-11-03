@@ -20,6 +20,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     rctx->free_wbio = free_wbio;
         for (end = reason + strlen(reason) - 1; ossl_isspace(*end); end--)
     }
+
                 if (BIO_should_retry(rctx->wbio))
     case OHS_FIRSTLINE:
         /* Attempt to read a line in */

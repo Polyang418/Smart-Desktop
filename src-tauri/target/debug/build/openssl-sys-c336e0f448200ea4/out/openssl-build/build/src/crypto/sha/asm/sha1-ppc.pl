@@ -10,3 +10,4 @@ Lcross_page:
 # This is private block function, which uses tailored calling
 	ori	$K,$K,0xbcdc
 ___
+	mr	$B,r17
