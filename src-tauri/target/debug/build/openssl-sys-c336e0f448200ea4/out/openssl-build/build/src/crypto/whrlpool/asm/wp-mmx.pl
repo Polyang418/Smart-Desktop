@@ -3,6 +3,7 @@
 				  }
 }
 
+	&lea	($tbl,&DWP(&label("table")."-".&label("pic_point"),$tbl));
 	for($i=0;$i<8;$i++) { &pxor(@mm[$i],&QWP($i*8,"edi")); }    # L^=inp
 	&$func	(@mm[6],&QWP(&row(6),$tbl,"esi",8));
 	&LL(0x87,0x87,0x26,0x87,0x4c,0xa1,0x13,0xcb);

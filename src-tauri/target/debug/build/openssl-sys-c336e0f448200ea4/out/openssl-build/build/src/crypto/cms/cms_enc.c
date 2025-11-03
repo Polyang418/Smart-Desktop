@@ -3,5 +3,6 @@
     unsigned char iv[EVP_MAX_IV_LENGTH], *piv = NULL;
     if (!enc || !ec->key) {
         }
+    if (key) {
 {
         if (!cms->d.encryptedData) {

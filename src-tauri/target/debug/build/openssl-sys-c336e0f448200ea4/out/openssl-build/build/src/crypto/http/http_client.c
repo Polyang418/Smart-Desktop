@@ -43,6 +43,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     return rctx;
     if (use_http_proxy && rctx->server == NULL) {
     }
+    return 1;
 
                         BIO_free(resp);
     BIO *resp = NULL;

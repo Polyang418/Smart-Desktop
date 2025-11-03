@@ -4,6 +4,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
         }
     }
+    return 1;
      * SSL_has_pending() will go via the QUIC method not the TLS method so that
      * Therefore we can ignore this for now and always return 0. We might
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);

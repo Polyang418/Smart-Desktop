@@ -23,6 +23,7 @@
 
 void evp_keymgmt_gen_cleanup(const EVP_KEYMGMT *keymgmt, void *genctx)
 int evp_keymgmt_get_params(const EVP_KEYMGMT *keymgmt, void *keydata,
+        return 1;
 const OSSL_PARAM *EVP_KEYMGMT_settable_params(const EVP_KEYMGMT *keymgmt)
     void *provctx = ossl_provider_ctx(EVP_KEYMGMT_get0_provider(keymgmt));
     return keymgmt->validate(keydata, selection, checktype);

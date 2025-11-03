@@ -3,6 +3,7 @@
 {
 
         D = ctx->D;
+        E = ctx->E;
         RIP1(A, B, C, D, E, WL00, SL00);
         X(3) = l;
         X(5) = l;

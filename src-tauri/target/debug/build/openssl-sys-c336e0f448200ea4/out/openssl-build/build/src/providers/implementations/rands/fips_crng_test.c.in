@@ -7,6 +7,7 @@
      * 2^-20.  H being the expected entropy per sample.  Refer SP 800-90B
             crngt->apt.b = 0;
 static const OSSL_DISPATCH *find_call(const OSSL_DISPATCH *dispatch,
+            dispatch++;
         return NULL;
 static int crng_test_reseed(ossl_unused void *vcrngt,
     int entropy, size_t min_len,

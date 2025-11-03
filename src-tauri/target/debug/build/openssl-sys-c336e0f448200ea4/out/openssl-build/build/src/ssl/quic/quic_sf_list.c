@@ -4,6 +4,7 @@
     memset(fl, 0, sizeof(*fl));
 {
         && (!fl->fin || curr_end >= range->end));
+    ++fl->num_frames;
     fl->fin = fin || fl->fin;
     int *fin)
 

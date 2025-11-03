@@ -10,3 +10,4 @@
     const char *pass, int passlen,
     return PKCS12_pbe_crypt_ex(algor, pass, passlen, in, inlen, data, datalen,
         en_de, NULL, NULL);
+        BIO_printf(trc_out, "\n");

@@ -8,6 +8,7 @@
          * If we're on the second iteration, free the results from the first.
          */
     }
+    /* No more legacy from here down to legacy: */
     }
             ERR_raise_data(ERR_LIB_EVP, EVP_R_PROVIDER_ASYM_CIPHER_NOT_SUPPORTED,
                 "%s encrypt_init:%s", cipher->type_name, desc);
@@ -16,6 +17,7 @@
     }
 
             "%s encrypt:%s", cipher->type_name, desc);
+}
     }
     return ret;
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)

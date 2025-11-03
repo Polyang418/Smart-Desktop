@@ -8,6 +8,7 @@
     if (p == NULL) {
         scheme_end = p;
         host_end = strpbrk(host, ":/?#");
+    tmp = strchr(p, '?');
             goto err;
 
     if (pssl != NULL)

@@ -1,3 +1,4 @@
+ * valueHint     [4] OCTET STRING         OPTIONAL,
  *                  --  used only if EncryptedValue might be re-examined
  * encValue      BIT STRING
  *                  -- the encrypted value itself

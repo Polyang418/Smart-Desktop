@@ -7,6 +7,7 @@
         if (in->data_type == OSSL_PARAM_UTF8_STRING)
     /* Allocate a secure memory buffer if required */
 
+            break;
                 p1cur++;
             }
         } else {

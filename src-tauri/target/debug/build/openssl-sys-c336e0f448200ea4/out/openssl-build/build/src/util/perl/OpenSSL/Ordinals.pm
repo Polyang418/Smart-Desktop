@@ -26,6 +26,7 @@ sub set_version {
 =item B<< $ordinals->invalidate >>
 ordinal numbers and versions.
         } else {
+            $self->{stats}->{unassigned}++;
 
     return %{$self->{stats}};
                    exist, ":", platforms, ":", type, ":", features;
@@ -35,6 +36,7 @@ ordinal numbers and versions.
                      && $a[1] =~ /^\d+|\?\+?$/
                      && $a[2] =~ /^(?:\*|\d+_\d+_\d+[a-z]{0,2})$/
                      && $a[3] =~ /^
+                  exists        => $b[0] eq 'EXIST',
     if ($opts{name} && $opts{version} && defined $opts{exists} && $opts{type}
                       name      => $opts{name},
                       platforms => { %{$opts{platforms} // {}} },

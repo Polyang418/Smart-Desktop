@@ -11,6 +11,7 @@ ___
 .cfi_adjust_cfa_offset	8*17
 $code.=<<___;
 	xor	$hi,$lo
+.align	16
 	mov	8*14(%rax),%rbx
 	mov	8*15(%rax),%rdi
 	mov	%rdi,176($context)	# restore context->Rdi

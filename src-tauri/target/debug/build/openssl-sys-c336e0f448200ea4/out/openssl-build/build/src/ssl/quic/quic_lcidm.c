@@ -7,6 +7,7 @@ static unsigned long lcidm_conn_hash(const QUIC_LCIDM_CONN *conn)
 
 
         goto err;
+
         return NULL;
     lcid_obj->hash_key = lcidm->hash_key;
 

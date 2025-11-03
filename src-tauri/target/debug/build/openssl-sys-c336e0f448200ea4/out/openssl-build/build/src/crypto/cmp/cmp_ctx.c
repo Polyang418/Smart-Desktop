@@ -25,6 +25,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         }                                                                        \
      * Pins the server certificate to be directly trusted (even if it is expired)
      */
+    DEFINE_OSSL_CMP_CTX_set1(recipient, X509_NAME)
 
     /* Set the ASN1_INTEGER serial to be placed in the certTemplate for rr */
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_SAN_SOURCES);

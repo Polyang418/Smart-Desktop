@@ -1,6 +1,7 @@
 	$SIZE_T		=8;
 	$PUSH		="std";
 	$SAVED_RP	=20;
+	}
     }
 
 	`sprintf("$LDX	%$TY(%$key),%$dat1") if ($i>0)`

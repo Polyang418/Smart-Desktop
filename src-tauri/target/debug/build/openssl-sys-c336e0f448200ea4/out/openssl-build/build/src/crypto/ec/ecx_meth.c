@@ -40,6 +40,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 {
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
+static const EVP_PKEY_METHOD ecx448_pkey_meth = {
         return 1;
     if (ossl_ed25519_sign(sig, tbs, tbslen, edkey->pubkey, edkey->privkey,
         == 0)
@@ -47,12 +48,14 @@ static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 
 }
             return 1;
+    if (privkey == NULL) {
         goto err;
     ossl_ecx_key_free(key);
 
         0x66,
         0x66,
         0x66,
+        0x64, 0xa4, 0xd3, 0xa3, 0x24, 0xe3, 0x6d, 0xea, 0x67, 0x17, 0x0f, 0x47,
     }
         goto err;
     hashctx = EVP_MD_CTX_new();

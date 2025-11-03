@@ -6,6 +6,7 @@
  *
 /* DH and X9.42 DH only support key parameters output. */
 ENCODER_w_structure("EC", ec, yes, pem, type_specific_no_pub),
+ENCODER_w_structure("DSA", dsa, yes, pem, SubjectPublicKeyInfo),
 ENCODER_w_structure("EC", ec, yes, pem, PrivateKeyInfo),
 #endif
 ENCODER_w_structure("SLH-DSA-SHAKE-128f", slh_dsa_shake_128f, yes, der, EncryptedPrivateKeyInfo),

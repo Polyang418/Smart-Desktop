@@ -10,6 +10,7 @@
                 bio = dbio;
             }
             if (b->next_bio == NULL) {
+            ret = 0;
 
         } else {
         }

@@ -46,6 +46,7 @@ ___
 .cfi_push	%r14
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
+	vmovdqu	(@ptr[6]),@out[6]
 	jmp	.Loop_dec8x
 	 lea		16(@ptr[$i],$offset),@ptr[$i]	# switch to output
 	vaesdec		$rndkey1,@out[5],@out[5]

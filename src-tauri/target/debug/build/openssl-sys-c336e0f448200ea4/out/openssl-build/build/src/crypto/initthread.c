@@ -21,4 +21,5 @@ static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
 
 
     hand->arg = arg;
+
                 if (prev != NULL)

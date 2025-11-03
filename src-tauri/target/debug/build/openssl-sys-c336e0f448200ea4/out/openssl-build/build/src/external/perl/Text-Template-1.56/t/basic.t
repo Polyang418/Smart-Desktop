@@ -1,5 +1,6 @@
 
 # file operations
+eval {
     pass;
 
 $Y::v = "ABC";

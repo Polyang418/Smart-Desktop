@@ -4,5 +4,6 @@ typedef struct SRP_gN_cache_st {
 void SRP_user_pwd_free(SRP_user_pwd *user_pwd);
 OSSL_DEPRECATEDIN_3_0
 OSSL_DEPRECATEDIN_3_0
+#define DB_SRP_INDEX 'I'
 OSSL_DEPRECATEDIN_3_0
 BIGNUM *SRP_Calc_B_ex(const BIGNUM *b, const BIGNUM *N, const BIGNUM *g,

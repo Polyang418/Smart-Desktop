@@ -6,6 +6,7 @@ int RAND_egd(const char *path)
  */
 
         return -1;
+#endif
         switch (errno) {
         default:
     tempbuf[1] = bytes;

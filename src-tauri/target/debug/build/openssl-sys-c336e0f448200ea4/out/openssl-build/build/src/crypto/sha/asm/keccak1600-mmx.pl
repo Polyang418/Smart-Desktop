@@ -2,6 +2,7 @@
 # breed, and they as well can lurk executing compiler-generated code.
 # For reference gcc-5.x-generated KECCAK_2X code takes 89 cycles per
 ########################################################################
+# P4			40/+85%
 #
                 [ 18,  2, 61, 56, 14 ]);
 	 &psrlq	(@T[0],63);

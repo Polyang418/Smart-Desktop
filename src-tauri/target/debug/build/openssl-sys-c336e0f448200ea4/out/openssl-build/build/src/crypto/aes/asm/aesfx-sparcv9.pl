@@ -3,6 +3,7 @@
 .align	32
 	and		$inp, 7, $tmp		! is input aligned?
 	ldd		[$key + 32], %f6	! round[2]
+.globl	aes_fx_decrypt
 	mov		%o7, %g1
 	ldd		[$key + 24], %f12
 	ldd		[$key + 16], %f10

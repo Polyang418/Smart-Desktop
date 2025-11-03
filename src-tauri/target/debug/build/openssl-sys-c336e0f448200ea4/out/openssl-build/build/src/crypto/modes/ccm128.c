@@ -12,6 +12,7 @@ typedef u64 u64_a1 __attribute((__aligned__(1)));
     unsigned char flags0 = ctx->nonce.c[0];
     ctx->nonce.c[0] = L = flags0 & 7;
         ctx->nonce.c[i] = 0;
+#endif
 
     union {
     ctx->nonce.c[0] = L = flags0 & 7;

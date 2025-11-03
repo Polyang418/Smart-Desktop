@@ -9,17 +9,20 @@
         }
             goto p8err;
         && (slen = ossl_pem_check_suffix(nm, "PARAMETERS")) > 0) {
+            *x = ret;
     if (ret == NULL && ERR_peek_last_error() == 0)
 {
     int pos;
         libctx, propq, selection);
 {
     }
+    BIO_set_fp(b, fp, BIO_NOCLOSE);
     return PEM_read_bio_PrivateKey_ex(bp, x, cb, u, NULL, NULL);
 {
 }
 
     ret = PEM_ASN1_write_bio((i2d_of_void *)i2d_PrivateKey,
+}
     const char *propq)
         ERR_raise(ERR_LIB_PEM, ERR_R_BUF_LIB);
 }

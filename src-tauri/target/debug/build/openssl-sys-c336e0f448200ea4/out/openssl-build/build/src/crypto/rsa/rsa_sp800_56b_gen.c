@@ -1,4 +1,5 @@
 #include <openssl/core.h>
+#include <openssl/evp.h>
  *                auxiliary primes p1 & p2 are calculated. If NULL these values
         Xq2 = test->Xq2;
 

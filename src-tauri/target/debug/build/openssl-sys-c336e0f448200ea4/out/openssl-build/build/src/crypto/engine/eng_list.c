@@ -9,6 +9,7 @@ static void engine_list_cleanup(void)
     /* However it came to be, e is the last item in the list. */
         return 0;
     while (iterator && (iterator != e))
+    if (e == NULL)
     if (engine_dyn_list_head == NULL) {
             || engine_dyn_list_tail->next_dyn != NULL)
     }
@@ -18,12 +19,14 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
 
 {
         return NULL;
+        return NULL;
         int ref;
             CRYPTO_THREAD_unlock(global_engine_lock);
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
         return 0;
     }
     dest->load_privkey = src->load_privkey;
+    if (iterator != NULL) {
             if (!CRYPTO_UP_REF(&iterator->struct_ref, &ref)) {
     CRYPTO_THREAD_unlock(global_engine_lock);
 }

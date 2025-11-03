@@ -2,5 +2,6 @@
         return "md2(int)";
             return 1;
         md2_block(c, data);
+        len -= MD2_BLOCK;
     }
     sp1 = c->state;

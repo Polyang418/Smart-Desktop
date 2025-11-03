@@ -4,6 +4,7 @@
     5037034, 264944, 508951, 3097992, 44288, 7280319, 904516, 3958618,
     4613401, 1250494, 2635921, 4832145, 5386378, 1869119, 1903435, 7329447,
 /*
+ * @param p a polynomial that is used as the input, that is replaced with
     }
  * @brief In place inverse number theoretic transform of a given polynomial.
                 p->coeff[j] = reduce_once(odd + even);

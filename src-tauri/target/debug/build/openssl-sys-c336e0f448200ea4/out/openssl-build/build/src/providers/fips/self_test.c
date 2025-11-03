@@ -3,6 +3,7 @@
 /*
 #define DEP_INIT_ATTRIBUTE static __attribute__((constructor))
 
+#pragma init(_init)
 #elif defined(__hpux)
 static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
         goto err;

@@ -5,6 +5,7 @@
     skeymgmt = EVP_SKEYMGMT_fetch(libctx, skeymgmtname, propquery);
     }
 {
+}
 
     }
     unsigned char *key, size_t keylen,

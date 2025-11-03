@@ -9,6 +9,7 @@
 	vxor		$Xl,$Xl,$t0
 	vxor		$Xl,$Xl,$t1
 my ($H21l,$H21h,$loperm,$hiperm) = ($Hl,$Hh,$H2l,$H2h);
+	addi		r10,r10,32
 	lvx_u		$IN0,0,$inp		# load input
 	subic.		$len,$len,8
 	blt		Ltail_4x

@@ -19,6 +19,7 @@
 
 	csel $s0,$s0,$t0,cs
 	AARCH64_VALID_CALL_TARGET
+	// | U[7]| U[6]| U[5]| U[4]| U[3]| U[2]| U[1]| U[0]|
 	// t3=s4+s5+t2
 	add $a11,$a11,$a9  // a11 <- a9 + a11 + a13 + a15
 	// U[1]  t1	a10 + a12 + 2*a14

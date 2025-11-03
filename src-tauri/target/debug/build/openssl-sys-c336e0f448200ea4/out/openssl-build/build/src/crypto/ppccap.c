@@ -15,6 +15,7 @@ void OPENSSL_cpuid_setup(void)
         len = sizeof(val);
         if (hwcap & HWCAP_FPU) {
             OPENSSL_ppccap_P |= PPC_ALTIVEC;
+
     memset(&ill_act, 0, sizeof(ill_act));
 
              */

@@ -25,6 +25,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
             && (ui->meth->ui_write_string(ui,
             ok = -2;
 
+        || !CRYPTO_new_ex_data(CRYPTO_EX_INDEX_UI_METHOD, ui_method,
             &ui_method->ex_data)) {
         return 0;
 }

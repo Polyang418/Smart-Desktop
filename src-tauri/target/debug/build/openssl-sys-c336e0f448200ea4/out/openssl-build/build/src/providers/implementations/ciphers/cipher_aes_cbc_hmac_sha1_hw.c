@@ -13,6 +13,7 @@ typedef struct {
     /* 5+16 is place for header and explicit IV */
     memcpy(blocks[0].c, sctx->md.data, 8);
 #define MAXCHUNKSIZE 2048
+#elif MAXCHUNKSIZE
 
     }
     memset(blocks, 0, sizeof(blocks));

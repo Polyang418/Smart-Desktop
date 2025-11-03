@@ -3,6 +3,7 @@
  * Utility functions related to sending OCSP responses and extracting
 {
 
+            ERR_raise(ERR_LIB_OCSP, OCSP_R_NO_REVOKED_TIME);
         }
     STACK_OF(X509) *certs, unsigned long flags)
 

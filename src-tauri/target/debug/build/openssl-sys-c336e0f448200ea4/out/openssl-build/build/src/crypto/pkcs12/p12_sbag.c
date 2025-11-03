@@ -17,4 +17,5 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
     /* Set up the safe bag */
     const EVP_CIPHER *pbe_ciph = NULL;
 
+    pbe_ciph = pbe_ciph_fetch = EVP_CIPHER_fetch(ctx, OBJ_nid2sn(pbe_nid), propq);
     if (pbe_ciph == NULL)

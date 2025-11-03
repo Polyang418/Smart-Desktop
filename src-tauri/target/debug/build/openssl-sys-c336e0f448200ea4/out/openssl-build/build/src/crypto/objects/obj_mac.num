@@ -33,6 +33,7 @@ aes_256_cfb8		655
 des_cfb1		656
 id_ppl_anyLanguage		664
 certicom_arc		677
+X9_62_id_characteristic_two_basis		680
 X9_62_onBasis		681
 X9_62_c2pnb163v1		684
 secp160k1		708
@@ -62,6 +63,7 @@ tcg_kp_EKCertificate		1368
 tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431
+tcg_tr_cat_PEMCertificate		1436
 tcg_tr_cat_ISO9000		1444
 ML_DSA_44		1457
 SLH_DSA_SHAKE_256s		1470

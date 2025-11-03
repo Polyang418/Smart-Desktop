@@ -8,4 +8,5 @@ static void mlx_kem_freectx(void *vctx)
     int ret = 0;
     }
     sbuf = shsec + (1 - ml_kem_slot) * ML_KEM_SHARED_SECRET_BYTES;
+    ctx = EVP_PKEY_CTX_new_from_pkey(key->libctx, key->xkey, key->propq);
     { OSSL_FUNC_KEM_DECAPSULATE, (OSSL_FUNC)mlx_kem_decapsulate },

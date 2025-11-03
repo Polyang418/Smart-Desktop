@@ -6,6 +6,7 @@ static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,
             return 0;
 
     p = OSSL_PARAM_locate(params, OSSL_CIPHER_PARAM_IVLEN);
+    return 1;
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
     ossl_unused void *provctx)
         return NULL;

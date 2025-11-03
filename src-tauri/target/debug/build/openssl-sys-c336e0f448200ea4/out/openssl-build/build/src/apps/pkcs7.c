@@ -6,5 +6,6 @@ const OPTIONS pkcs7_options[] = {
         case OPT_QUIET:
 
 
+                if (!noout)
 
         }

@@ -17,12 +17,14 @@
         int rv;
 }
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:
+
     if (pss == NULL)
     /* Decode PSS parameters */
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))
     }
 
+    RSA_PSS_PARAMS_free(pss);
     if (ptrailerField != NULL && *ptrailerField != 1) {
 
 {
