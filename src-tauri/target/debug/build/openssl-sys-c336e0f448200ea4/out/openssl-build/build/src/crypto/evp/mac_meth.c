@@ -6,5 +6,6 @@
     }
 }
 {
+const OSSL_PARAM *EVP_MAC_gettable_ctx_params(const EVP_MAC *mac)
     void *alg;
         return NULL;

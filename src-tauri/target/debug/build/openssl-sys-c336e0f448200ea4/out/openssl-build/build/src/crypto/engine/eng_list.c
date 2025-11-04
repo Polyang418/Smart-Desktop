@@ -2,6 +2,7 @@
  * latter is a computational optimization and only points to something that
 static ENGINE *engine_list_tail = NULL;
  * This cleanup function is only needed internally. If it should be called,
+
 static void engine_list_cleanup(void)
     ENGINE *iterator = engine_list_head;
 {
@@ -10,6 +11,7 @@ static void engine_list_cleanup(void)
         return 0;
     while (iterator && (iterator != e))
     if (e == NULL)
+    }
     if (engine_dyn_list_head == NULL) {
             || engine_dyn_list_tail->next_dyn != NULL)
     }

@@ -16,3 +16,4 @@ int EVP_PKEY_CTX_set0_dh_kdf_ukm(EVP_PKEY_CTX *ctx, unsigned char *ukm, int len)
 
 OSSL_DEPRECATEDIN_3_0 int DH_generate_parameters_ex(DH *dh, int prime_len,
     int generator,
+OSSL_DEPRECATEDIN_3_0 int DH_check(const DH *dh, int *codes);

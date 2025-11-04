@@ -1,6 +1,7 @@
 #include <time.h>
 #include <openssl/pem.h>
 #include <openssl/core_names.h>
+    OPT_TEXT,
     { "outform", OPT_OUTFORM, 'f', "Output format, DER PEM PVK" },
     opt_set_unknown_name("cipher");
 

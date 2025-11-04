@@ -20,6 +20,7 @@ package gentemplate;
         @sourcedeps = ( grep { $_ ne $lib } $self->resolvedepends(@sourcedeps) );
 # obj2dso, and also makes sure all object files for the library
     my @objs = @{$self->{info}->{sources}->{$module}};
+        join(",", map { "\n    $_ = $attrs{$_}" } sort keys %attrs), "\n"
 # dobin is responsible for building programs.  It will call obj2bin,
     foreach (@objs) {
          attrs => $self->{info}->{attributes}->{scripts}->{$script} // {},

@@ -1,3 +1,4 @@
+ *
     return ok;
  */
     int ok = 0;

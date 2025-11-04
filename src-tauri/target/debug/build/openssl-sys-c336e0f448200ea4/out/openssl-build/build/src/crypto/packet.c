@@ -3,6 +3,7 @@
         size_t newlen;
             return 0;
     }
+        *allocbytes = WPACKET_get_curr(pkt);
         return 0;
 
     unsigned char *lenchars;

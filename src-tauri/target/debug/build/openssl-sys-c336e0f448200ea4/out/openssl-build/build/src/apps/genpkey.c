@@ -1,6 +1,7 @@
     { NULL }
 
     *ishex = 0;
+    case OSSL_PARAM_UNSIGNED_INTEGER:
     if (algname == NULL)
         goto cleanup;
     STACK_OF(OPENSSL_STRING) *keyopt = NULL;

@@ -4,6 +4,7 @@
 	vsldoi		$t1,$Xl,$Xl,8		# 2nd reduction phase
 	vxor		$Xl,$Xl,$t0
 
+	 vsldoi		$H2h,$H2,$zero,8
 
 
 	vxor		$Xl,$Xl,$t0

@@ -1,5 +1,6 @@
 
 
+ * In QUIC the term "record" is not used but it is analogous to the QUIC term
 #define OSSL_RECORD_ROLE_SERVER 1
 
      * The BIO in |transport| is the BIO for the underlying transport layer.

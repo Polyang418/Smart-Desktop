@@ -27,6 +27,7 @@ TYPE	("poly1305_blocks_vx","\@function");
 	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
 	vzero	($H2);
+	lhi	("%r0",1);
 ALIGN	(16);
 	vgmg	($mask26,6,31);
 	verimg	($I1,$I0,$mask26,6);		# >>26

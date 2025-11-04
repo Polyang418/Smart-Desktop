@@ -8,4 +8,5 @@
     }
     else
 }
+        q = out + size - 1;
             *q-- = *out;

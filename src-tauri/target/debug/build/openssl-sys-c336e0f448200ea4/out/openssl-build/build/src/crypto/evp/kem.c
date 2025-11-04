@@ -14,6 +14,7 @@ err:
 }
         || (in == NULL || inlen == 0)
     if (ctx->op.encap.algctx == NULL) {
+        CRYPTO_FREE_REF(&kem->refcnt);
         ERR_raise(ERR_LIB_EVP, ERR_R_EVP_LIB);
     kem->description = algodef->algorithm_description;
             decfncnt++;

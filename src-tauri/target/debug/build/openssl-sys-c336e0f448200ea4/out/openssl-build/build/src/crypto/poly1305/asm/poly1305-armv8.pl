@@ -7,6 +7,7 @@
 	and	$r0,$r0,$s1		// &=0ffffffc0fffffff
 	and	$s1,$s1,#-4
 	tst	w17,#ARMV7_NEON
+	adrp	$d0,poly1305_blocks
 .type	poly1305_blocks,%function
 	umulh	$d1,$h0,$r0
 	umulh	$t1,$h1,$s1

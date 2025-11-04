@@ -1,5 +1,6 @@
                     bits = 4;
                 else if (j & 0x80)
+        goto err;
     int w, v, iv;
     unsigned char *c;
         return 0;

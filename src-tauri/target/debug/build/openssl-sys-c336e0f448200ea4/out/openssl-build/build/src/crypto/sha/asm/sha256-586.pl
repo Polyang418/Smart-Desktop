@@ -5,6 +5,7 @@
 			# adjusted for probability of code being evicted,
 
 $Eoff=&DWP(20,"esp");
+$Foff=&DWP(24,"esp");
 
 	&lea	($K256,&DWP(&label("K256")."-".&label("pic_point"),$K256));
 	&mov	(&DWP(12,"esp"),"ebx");	# saved sp

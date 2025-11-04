@@ -9,6 +9,7 @@
         if ((scaled_num == 0) && (!opt_long(argv[0], &num) || num <= 0))
             if ((UINT64_MAX >> shift) < (size_t)num) {
             scaled_num = num << shift;
+            }
                     goto end;
     if (ret != 0)
     OPENSSL_free(buf);

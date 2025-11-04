@@ -22,6 +22,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
 
     if (i >= sk_UI_STRING_num(ui->strings)) {
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
+
     }
             && (ui->meth->ui_write_string(ui,
             ok = -2;

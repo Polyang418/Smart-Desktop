@@ -1,3 +1,4 @@
+    struct lmsxdr2key_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
     struct lmsxdr2key_ctx_st *ctx = vctx;
     ctx->selection = selection;
     if (selection == 0 || (selection & OSSL_KEYMGMT_SELECT_PUBLIC_KEY) != 0) {

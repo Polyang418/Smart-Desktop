@@ -22,4 +22,5 @@ int dtls_get_more_records(OSSL_RECORD_LAYER *rl);
 void tls_set_plain_alerts(OSSL_RECORD_LAYER *rl, int allow);
     size_t len, size_t maxfrag,
     size_t *preffrag);
+    WPACKET *thispkt,
 /* Macros/functions provided by the TLS_BUFFER component */

@@ -2,6 +2,7 @@
 {
         || (kctx = EVP_KDF_CTX_new(kdf)) == NULL)
 
+    const QUIC_CONN_ID *dst_conn_id,
 
             sha256,
 

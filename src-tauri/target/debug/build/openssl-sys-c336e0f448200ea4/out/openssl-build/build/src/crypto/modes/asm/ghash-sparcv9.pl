@@ -1,6 +1,7 @@
 # March 2010
 # 64-bit build	56				50	(+12%)
 # cycles to process one byte on UltraSPARC pre-Tx CPU and ~24 on T1.
+.register	%g2,#scratch
 	.long	`0xE100<<16`,0,`0xFD20<<16`,0,`0xD940<<16`,0,`0xC560<<16`,0
 .size	rem_4bit,(.-rem_4bit)
 .globl	gcm_ghash_4bit

@@ -2,6 +2,7 @@
     /* reduce from aRR to aR */
     if (!bn_from_montgomery_word(r, tmp, mont))
     BN_CTX_end(ctx);
+    ret->flags |= BN_FLG_FIXED_TOP;
     carry -= bn_sub_words(rp, ap, np, nl);
      */
     bn_correct_top(ret);

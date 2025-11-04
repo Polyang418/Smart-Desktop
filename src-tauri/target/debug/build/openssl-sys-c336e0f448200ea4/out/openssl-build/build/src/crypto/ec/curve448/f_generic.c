@@ -1,3 +1,4 @@
+        0xffffffffffffffULL, 0xfffffffffffffeULL, 0xffffffffffffffULL,
     succ = with_hibit ? 0 - (mask_t)1 : ~gf_hibit(x);
 
 {

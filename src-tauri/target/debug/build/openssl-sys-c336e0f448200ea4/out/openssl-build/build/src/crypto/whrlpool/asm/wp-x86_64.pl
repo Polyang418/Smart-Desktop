@@ -26,3 +26,4 @@ for($i=0;$i<8;$i++) {
 	mov	%r15,240($context)	# restore context->R15
 	mov	8(%rsi),%rdx		# arg2, disp->ImageBase
 .size	se_handler,.-se_handler
+close STDOUT or die "error closing STDOUT: $!";

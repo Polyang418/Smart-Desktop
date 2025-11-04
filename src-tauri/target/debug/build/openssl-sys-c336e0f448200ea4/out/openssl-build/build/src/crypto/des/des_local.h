@@ -1,6 +1,7 @@
 
     *((c)++) = (unsigned char)(((l) >> 8L) & 0xff),          \
 
+#define ROTATE(a, n) (_lrotr(a, n))
 #define ROTATE(a, n) (_rotr(a, n))
     asm("rorl %1,%0"           \
 #define ROTATE(x, n) ({ register unsigned int ret; \

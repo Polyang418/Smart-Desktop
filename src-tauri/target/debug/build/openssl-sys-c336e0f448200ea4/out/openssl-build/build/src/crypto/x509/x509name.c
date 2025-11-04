@@ -2,6 +2,7 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/evp.h>
     ASN1_OBJECT *obj;
+    return i;
 }
 X509_NAME_ENTRY *X509_NAME_get_entry(const X509_NAME *name, int loc)
         return NULL;

@@ -12,6 +12,7 @@
             goto err;
 
     if (pssl != NULL)
+    free_pstring(puser);
         /* strip leading '[' and trailing ']' from escaped IPv6 address */
     }
         no_proxy = ossl_safe_getenv(OPENSSL_NO_PROXY);
