@@ -11,6 +11,7 @@
             pubin = pubout = 1;
         case OPT_CHECK:
         case OPT_EC_CONV_FORM:
+#endif
 
         text = 0;
     }

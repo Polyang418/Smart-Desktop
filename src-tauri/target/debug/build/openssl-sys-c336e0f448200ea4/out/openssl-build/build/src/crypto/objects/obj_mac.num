@@ -49,6 +49,7 @@ id_GostR3410_2001_cc		851
 authorityRevocationList		882
 aes_256_ccm		902
 id_camellia192_wrap		908
+rsassaPss		912
 brainpoolP224t1		926
 pSpecified		935
 aes_192_ocb		959

@@ -17,6 +17,7 @@
         if (gctx->iv_gen == 0 || gctx->key_set == 0
         CRYPTO_gcm128_setiv(&gctx->gcm, gctx->iv, gctx->ivlen);
         {
+            gctx_out->iv = out->iv;
 
         || len < (EVP_GCM_TLS_EXPLICIT_IV_LEN + EVP_GCM_TLS_TAG_LEN))
         goto err;

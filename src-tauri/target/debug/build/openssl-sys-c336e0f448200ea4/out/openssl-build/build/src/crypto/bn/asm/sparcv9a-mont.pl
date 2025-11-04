@@ -1,5 +1,6 @@
 
 # USIII&IV.
+$fname="bn_mul_mont_fpu";
 
 $code=<<___;
 #include "crypto/sparc_arch.h"

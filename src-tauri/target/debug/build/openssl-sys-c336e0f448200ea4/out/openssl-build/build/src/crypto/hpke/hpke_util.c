@@ -14,6 +14,7 @@ static const OSSL_HPKE_AEAD_INFO hpke_aead_tab[] = {
     uint32_t sz = OSSL_NELEM(hpke_aead_tab) - 1;
             (char *)salt, saltlen);
         salt, saltlen, ikm, ikmlen, NULL, 0);
+int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
         NULL, 0, prk, prklen, info, infolen);
         || !WPACKET_get_total_written(&pkt, &labeled_ikmlen)
     return ret;

@@ -16,6 +16,7 @@ $code.=<<___;
 
 	moveq	pc,lr			@ be binary compatible with V4, yet
 my ($r,$t0,$t1,$t2,$t3)=map("q$_",(0..3,8..12));
+	vmull.p8	$t2, $t2#lo, $b		@ J = A3*B
 	veor		$t0#lo, $t0#lo, $t0#hi
 .LOPENSSL_armcap:
 .align	5

@@ -30,6 +30,7 @@ int OPENSSL_isservice(void);
  * contents of |a| and |b|. Unlike memcmp, it cannot be used to put elements
 
 #define OPENSSL_INIT_ENGINE_DYNAMIC 0x00000400L
+#define OPENSSL_INIT_ENGINE_OPENSSL 0x00000800L
 
 OSSL_LIB_CTX *OSSL_LIB_CTX_new_child(const OSSL_CORE_HANDLE *handle,
 #endif

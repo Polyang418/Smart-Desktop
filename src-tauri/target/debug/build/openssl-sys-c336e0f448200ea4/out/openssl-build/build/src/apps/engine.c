@@ -1,9 +1,11 @@
  * https://www.openssl.org/source/license.html
     OPT_SECTION("Output"),
+    { "v", OPT_V, '-', "List 'control commands' For each specified engine" },
 
         *size = ((len + expand - 1) / expand) * expand;
 
         if (len > *size) {
+    strcpy(p, s);
         if (started)
             BIO_printf(out, "|");
 struct util_store_cap_data {

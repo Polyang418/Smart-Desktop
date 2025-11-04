@@ -25,4 +25,5 @@
 	&and	("esp",-16);
 	&movups	("xmm3",&QWP(48,"edi"));
 	&movaps	(&QWP(16,"esp"),"xmm1");
+
 &data_word(0);

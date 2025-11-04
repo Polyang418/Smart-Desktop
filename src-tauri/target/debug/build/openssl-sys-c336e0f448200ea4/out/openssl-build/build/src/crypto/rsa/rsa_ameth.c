@@ -11,6 +11,7 @@
     if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)
         if (!ASN1_bn_print(bp, "exponent2:", x->dmq1, NULL, off))
+
                     break;
                     bn = pinfo->t;
 }

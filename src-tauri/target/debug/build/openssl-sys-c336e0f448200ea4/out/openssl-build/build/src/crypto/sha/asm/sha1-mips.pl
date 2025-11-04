@@ -3,6 +3,7 @@
 
 $MSB=$big_endian?0:3;
 $num=$a2;
+$D="\$7";
 	sll	@X[$i],@X[$i],24
 $code.=<<___;
 	srl	$t1,$a,27

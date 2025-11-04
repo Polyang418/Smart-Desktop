@@ -7,6 +7,7 @@
 	orr	r3,r2,r3,lsl#24
 	orr	r2,r1,r2,lsl#16
 	rev	r2,r2
+	ldr	$r3,[sp,#28]		@ reload $r3
 	umlal	r0,r1,$h2,$r0
 	umlal	r2,r3,$h2,$r1
 	umlal	r2,r3,$h0,$r3

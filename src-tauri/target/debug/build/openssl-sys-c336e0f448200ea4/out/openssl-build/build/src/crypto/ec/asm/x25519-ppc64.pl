@@ -8,6 +8,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	#  |  |  |  |a2*a1|  |  |  |
 	 mulld	$t2,$a2,$a2		# a[2]*a[2]
 	adde	$acc4,$acc4,$t3
+	andc	$acc4,$bi,$acc4
 .align	5
 	lis	$bi,`65536>>16`
 	subfe	$t1,$t1,$t1		# carry -> ~mask

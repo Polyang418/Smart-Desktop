@@ -6,6 +6,7 @@
     return ret;
  */
 #define BN_DIV3W
+ * has to be met is that |d0|'s most significant bit has to be set. Or in
 #endif
 #define bn_div_words(n0, n1, d0)        \
             "divl   %4"                 \

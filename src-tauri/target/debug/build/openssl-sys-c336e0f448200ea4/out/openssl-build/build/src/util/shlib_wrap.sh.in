@@ -2,6 +2,7 @@
 SYSNAME=`(uname -s) 2>/dev/null`;
 	# .so lookup path embedded into application takes precedence
 		preload_var=_RLDN32_LIST
+	esac
 		PATH="${THERE}:$PATH"; export PATH
 	# platforms.
 {- output_on() unless grep (/-rpath\b/, @{$config{LDFLAGS}}); ""; -}

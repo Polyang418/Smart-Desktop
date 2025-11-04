@@ -32,6 +32,7 @@ typedef struct {
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
             /*
              */
+                data->c[res++] = (unsigned char)c;
                 pmac->u[1] |= sctx->md.h1 & mask;
                 j += 64;
                 pmac->c[4 * i + 3] = (unsigned char)res;

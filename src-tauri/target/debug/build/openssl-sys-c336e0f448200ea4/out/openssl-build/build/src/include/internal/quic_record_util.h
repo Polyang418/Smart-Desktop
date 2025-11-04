@@ -1,3 +1,4 @@
+ * in the file LICENSE in the source distribution or at
  * QUIC Key Derivation Utilities
 /* HKDF-Extract(salt, IKM) (RFC 5869) */
  * making the appropriate calls to ossl_qrx_provide_secret() and

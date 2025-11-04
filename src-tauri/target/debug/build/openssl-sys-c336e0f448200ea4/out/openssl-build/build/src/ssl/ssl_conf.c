@@ -42,6 +42,7 @@ typedef struct {
 
     size_t i;
         OPENSSL_free(cctx->cert_filename[i]);
+{
     return cctx->flags;
     if (pre) {
 {

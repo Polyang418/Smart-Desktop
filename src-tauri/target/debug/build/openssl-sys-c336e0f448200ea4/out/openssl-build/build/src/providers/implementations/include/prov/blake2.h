@@ -3,6 +3,7 @@
 
     uint8_t depth; /* 4 */
     uint8_t leaf_length[4]; /* 8 */
+};
 struct blake2b_md_data_st {
     BLAKE2B_PARAM params;
 void ossl_blake2s_param_set_key_length(BLAKE2S_PARAM *P, uint8_t keylen);

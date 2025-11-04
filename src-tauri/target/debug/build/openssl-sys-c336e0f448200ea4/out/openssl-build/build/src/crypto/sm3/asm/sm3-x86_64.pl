@@ -1,9 +1,11 @@
+( $xlate="${dir}x86_64-xlate.pl" and -f $xlate ) or
 }
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 if ($avx2_sm3_ni>0) {
     vsm3rnds2       \$$R, $T1, $ABEF, $CDGH
 $code.=<<___;
     push    %rbp
+    vpxor           %xmm5, %xmm4, %xmm0
     sm3rounds4("%xmm6", "%xmm7", "%xmm2", "%xmm3", "%xmm1", 0);
     sm3msg("%xmm4", "%xmm5", "%xmm2", "%xmm3", "%xmm8", "%xmm9", "%xmm1");
     .byte   0x0f,0x0b    # ud2

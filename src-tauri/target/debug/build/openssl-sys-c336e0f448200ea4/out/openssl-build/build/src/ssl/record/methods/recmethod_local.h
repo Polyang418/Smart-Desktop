@@ -20,6 +20,7 @@
 int dtls_get_more_records(OSSL_RECORD_LAYER *rl);
     uint8_t rectype,
 void tls_set_plain_alerts(OSSL_RECORD_LAYER *rl, int allow);
+size_t tls_get_max_records_multiblock(OSSL_RECORD_LAYER *rl, uint8_t type,
     size_t len, size_t maxfrag,
     size_t *preffrag);
     WPACKET *thispkt,

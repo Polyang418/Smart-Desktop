@@ -20,4 +20,5 @@ static OSSL_FUNC_mac_final_fn hmac_final;
 {
     struct hmac_set_ctx_params_st p;
             p.engine, ctx))
+
     struct hmac_data_st *macctx = hmac_new(provctx);

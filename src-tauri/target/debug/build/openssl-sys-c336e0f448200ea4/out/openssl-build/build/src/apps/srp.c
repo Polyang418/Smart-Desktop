@@ -31,6 +31,7 @@ static int get_index(CA_DB *db, char *id, char type)
                     if (!(gNid = srp_create_user(user, &(row[DB_srpverifier]),
                     row[DB_srpgN] = OPENSSL_strdup(gNid);
                     if (row[DB_srpid] == NULL
+        }
         if (verbose)
     if (errors != 0)
 

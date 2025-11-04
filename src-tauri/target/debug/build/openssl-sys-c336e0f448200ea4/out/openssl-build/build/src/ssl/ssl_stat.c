@@ -12,6 +12,7 @@
         return "TLSv1.3 pending early data end";
         return "unknown state";
 {
+        return "TRSH";
         return "TWCKE";
     case TLS_ST_CW_CHANGE:
 {

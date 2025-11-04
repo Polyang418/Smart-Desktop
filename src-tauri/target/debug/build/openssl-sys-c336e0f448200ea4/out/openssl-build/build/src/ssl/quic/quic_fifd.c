@@ -15,3 +15,4 @@
 {
     pkt->ackm_pkt.on_discarded = on_discarded;
         pkt->retx_head = cfq_item->pkt_next;
+     * retransmit when loss is detected.

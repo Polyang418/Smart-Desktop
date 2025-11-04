@@ -10,6 +10,7 @@
             conf = app_load_config_modules(opt_arg());
         case OPT_PROV_CASES:
         if (!init_gen_str(&ctx, algname, e, do_param, libctx, app_get0_propq()))
+        if (pkey_ctrl_string(ctx, p) <= 0) {
             ERR_print_errors(bio_err);
         assert(private);
     }

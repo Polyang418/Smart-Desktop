@@ -8,4 +8,5 @@
 #else
 #define ossl_ssize_t ssize_t
 #define __owur
+#define ossl_inline inline
  * http://msdn.microsoft.com/en-us/library/z8y1yy88.aspx

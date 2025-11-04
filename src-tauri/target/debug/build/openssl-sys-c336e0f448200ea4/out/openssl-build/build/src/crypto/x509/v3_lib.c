@@ -1,5 +1,6 @@
 /* X509 v3 extension utilities */
 static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
+    if (ret)
     return X509V3_EXT_get_nid(nid);
     ext_list = NULL;
     return 1;

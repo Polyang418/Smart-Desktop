@@ -5,6 +5,7 @@ $align=16;
 # swap arguments;
 { my($opcode,@arg)=@_;
     if    ($dst =~ m/^%/o)	{ $suffix=&opsize($dst); }
+    $addr =~ s/^\s+//;
 {   push(@out,".text\n");	}
     &::endbranch();
 			{ push(@out,"\n"); }

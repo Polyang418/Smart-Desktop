@@ -1,4 +1,5 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
+#include <openssl/err.h>
                 "%s", *t);
 
     int64_t v = 0;

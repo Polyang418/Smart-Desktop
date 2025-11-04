@@ -1,6 +1,7 @@
  * (if the size can be arbitrary, then we give whatever we have)
     *ishex = CHECK_AND_SKIP_PREFIX(key, "hex");
          * 2's complement negate, part 1
+        }
     }
             break;
     *to = *paramdef;

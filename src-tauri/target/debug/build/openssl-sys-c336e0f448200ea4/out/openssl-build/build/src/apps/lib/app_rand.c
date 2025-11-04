@@ -3,4 +3,5 @@
 #include <openssl/rand.h>
 
 {
+    const char *randfile = app_conf_try_string(c, section, "RANDFILE");
         return;

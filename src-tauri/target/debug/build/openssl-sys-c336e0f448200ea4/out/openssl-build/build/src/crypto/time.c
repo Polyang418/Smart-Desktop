@@ -2,4 +2,5 @@
 {
 #endif
     r.t = ((uint64_t)now.ul) * (OSSL_TIME_SECOND / 10000000);
+    if (gettimeofday(&t, NULL) < 0) {
 }

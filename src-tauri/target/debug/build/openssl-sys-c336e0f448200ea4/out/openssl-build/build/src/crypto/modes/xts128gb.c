@@ -5,3 +5,4 @@
         union {
 
 
+            u8 carry, res;

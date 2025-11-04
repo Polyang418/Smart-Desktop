@@ -6,3 +6,4 @@
 
     OSSL_CALLBACK *export_cb,
 
+    { OSSL_FUNC_DECODER_EXPORT_OBJECT,

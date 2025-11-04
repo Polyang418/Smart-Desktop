@@ -1,6 +1,7 @@
 #include <openssl/md4.h> /* uses MD4_DIGEST_LENGTH */
  * The EMSA-PKCS1-v1_5 encoding method includes an ASN.1 value of type
 
+#ifndef FIPS_MODULE
 #endif
 static const unsigned char digestinfo_ripemd160_der[] = {
     ASN1_SEQUENCE, 0x0d + SHA_DIGEST_LENGTH,

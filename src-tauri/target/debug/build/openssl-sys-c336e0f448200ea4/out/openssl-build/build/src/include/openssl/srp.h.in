@@ -1,4 +1,5 @@
  * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
 {-
 typedef struct SRP_gN_cache_st {
 void SRP_user_pwd_free(SRP_user_pwd *user_pwd);

@@ -7,6 +7,7 @@
         BIO_free_all(bio);
         BIO_free_all(bio);
     bit_set(qlog->enabled, event_type, enabled);
+                        ossl_json_key(&qlog->json, "process_id");
                     p = qlog->info.override_impl_name;
                 } else {
         ossl_json_object_end(&qlog->json);

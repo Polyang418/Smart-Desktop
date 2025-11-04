@@ -1,3 +1,4 @@
+#include "s_apps.h"
     OPT_TLS1,
     OPT_TLS1_1,
 #ifndef OPENSSL_NO_TLS1_3

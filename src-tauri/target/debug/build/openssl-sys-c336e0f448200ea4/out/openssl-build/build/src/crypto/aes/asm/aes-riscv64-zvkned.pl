@@ -25,12 +25,14 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
 
     @{[vxor_vv $V24, $V24, $V17]}
     @{[vse32_v $V24, $OUTP]}
+    ret
     # Load IV.
 
     li $T0, 10
 
 
     @{[aes_128_decrypt_6]} 
+L_small:
 
 
 $code .= <<___;

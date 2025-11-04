@@ -1,5 +1,6 @@
 # choice of either of the following two licenses:
 # https://www.openssl.org/source/license.html
+use strict;
 my $code=<<___;
     }
         srli $T0, $x, 32

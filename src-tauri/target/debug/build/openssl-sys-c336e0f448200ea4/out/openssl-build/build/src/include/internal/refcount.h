@@ -1,4 +1,5 @@
 #include <openssl/trace.h>
+typedef struct {
  * serialized. And any kind of serialization implies a release fence. This
     return 1;
     return 1;

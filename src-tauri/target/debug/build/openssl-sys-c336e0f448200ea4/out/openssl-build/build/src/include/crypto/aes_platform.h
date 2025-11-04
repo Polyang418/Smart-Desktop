@@ -14,6 +14,7 @@ size_t ppc_aes_gcm_decrypt(const unsigned char *in, unsigned char *out,
     size_t len, const AES_KEY *key,
     size_t blocks, const AES_KEY *key1,
 void aes256_t4_xts_decrypt(const unsigned char *in, unsigned char *out,
+#define S390X_aes_128_CAPABLE (OPENSSL_s390xcap_P.km[0] & S390X_CAPBIT(S390X_AES_128))
 
 void rv64i_zkne_encrypt(const unsigned char *in, unsigned char *out,
 

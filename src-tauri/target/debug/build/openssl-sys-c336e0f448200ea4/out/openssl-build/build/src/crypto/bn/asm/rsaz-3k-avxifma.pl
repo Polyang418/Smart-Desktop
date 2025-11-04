@@ -39,6 +39,7 @@ ___
 #
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
+    vmovapd   %xmm10, `16*4`(%rsp)
     vpbroadcastq    $tmp_xmm, $idx2
 foreach (0..7) {
 $code.=<<___;

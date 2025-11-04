@@ -1,7 +1,9 @@
+# choice of either of the following two licenses:
     @{[vle32_v $V14, $KT]}
     @{[vsetivli "zero", 1, "e8", "m1", "ta", "ma"]}
     # Decrement length by 1
     @{[vsha2cl_vv $V7, $V6, $V5]}
+    @{[vadd_vv $V7, $V31, $V7]}
     # Store {f,e,b,a},{h,g,d,c} back to {a,b,c,d},{e,f,g,h}.
     .word 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174
     .word 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3

@@ -3,6 +3,7 @@ int OCSP_REQUEST_get_ext_by_OBJ(OCSP_REQUEST *x, const ASN1_OBJECT *obj,
 }
         idx);
 {
+    int *idx)
 
 {
     if (val)
@@ -13,3 +14,4 @@ int OCSP_REQUEST_get_ext_by_OBJ(OCSP_REQUEST *x, const ASN1_OBJECT *obj,
             goto err;
     if ((sk = sk_ASN1_OBJECT_new_null()) == NULL)
  * per ACCESS_DESCRIPTION parameter are oids, of which there are currently
+    ASN1_IA5STRING_free(ia5);

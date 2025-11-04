@@ -7,6 +7,7 @@ static size_t secure_mem_used;
 #ifndef OPENSSL_NO_SECURE_MEMORY
         /* CRYPTO_secure_malloc() zeroes allocations when it is implemented */
 #ifndef OPENSSL_NO_SECURE_MEMORY
+#else
         return 0;
 
     size_t map_size;

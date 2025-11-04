@@ -17,8 +17,10 @@ $output and open STDOUT,">$output";
 	 rllg	@C[3],@C[3],$rhotates[3][2]
 	 rllg	@D[2],@D[2],$rhotates[0][2]
 $code.=<<___;
+}
 KeccakF1600:
 	lghi	@T[0],-1
+
 	lghi	@D[0],-1		# no 'not' instruction :-(
 	lghi	@D[1],-1
 	cl${g}r	$len,$bsz

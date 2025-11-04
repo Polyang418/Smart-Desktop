@@ -11,3 +11,4 @@ static ossl_inline void pqueue_force_bottom(OSSL_PQUEUE *pq, size_t n)
     size_t elem;
 void *ossl_pqueue_remove(OSSL_PQUEUE *pq, size_t elem)
     pq->heap = OPENSSL_malloc_array(min_nodes, sizeof(*pq->heap));
+void ossl_pqueue_pop_free(OSSL_PQUEUE *pq, void (*freefunc)(void *))

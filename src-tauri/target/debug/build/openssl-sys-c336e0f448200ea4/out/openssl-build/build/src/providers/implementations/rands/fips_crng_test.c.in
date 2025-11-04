@@ -2,6 +2,7 @@
 #define ENTROPY_H 6 /* default to six bits per byte of entropy */
     } apt;
  * Implementation of SP 800-90B section 4.4.1: Repetition Count Test
+     *
     };
      * Critical values for this test are drawn from a binomial
      * 2^-20.  H being the expected entropy per sample.  Refer SP 800-90B

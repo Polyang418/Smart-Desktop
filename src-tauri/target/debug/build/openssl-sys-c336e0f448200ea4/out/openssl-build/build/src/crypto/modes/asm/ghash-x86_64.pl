@@ -9,6 +9,7 @@
 	bswap	$Zhi
 .cfi_def_cfa	%rsi,8
   my $len="%r15";
+
 	    &mov	($tmp,$hi[1])			if ($i>0 && $i<17);
 	  }
 
@@ -19,8 +20,10 @@
 	&xor	($Zlo,$tmp);
 
 	mov	-32(%rsi),%r13
+($T1,$T2,$T3)=("%xmm3","%xmm4","%xmm5");
 	psrlq		\$1,$Xi			#
   my $HK="%xmm6";
+.cfi_startproc
 .LSEH_begin_gcm_init_clmul:
 	movdqu		($Xip),$Hkey
 $code.=<<___;

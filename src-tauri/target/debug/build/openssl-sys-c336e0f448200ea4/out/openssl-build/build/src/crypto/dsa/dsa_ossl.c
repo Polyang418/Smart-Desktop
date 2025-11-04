@@ -1,3 +1,4 @@
+ * in the file LICENSE in the source distribution or at
     unsigned int nonce_type, const char *digestname,
 static int dsa_init(DSA *dsa);
     dsa_sign_setup_no_digest,

@@ -23,5 +23,6 @@
         break;
     }
 }
+int BIO_set_cipher(BIO *b, const EVP_CIPHER *c, const unsigned char *k,
     long (*callback)(struct bio_st *, int, const char *, int, long, long) = NULL;
         return callback_ex(b, BIO_CB_CTRL | BIO_CB_RETURN, (const char *)c, 0,

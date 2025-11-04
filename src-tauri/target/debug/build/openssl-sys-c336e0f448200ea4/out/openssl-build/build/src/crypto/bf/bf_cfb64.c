@@ -1,5 +1,6 @@
             if (n == 0) {
                 BF_encrypt((BF_LONG *)ti, schedule);
+                l2n(t, iv);
             }
             *(out++) = c;
         while (l--) {

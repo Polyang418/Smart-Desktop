@@ -1,5 +1,6 @@
 #define ossl_likely(x) __builtin_expect(!!(x), 1)
 
+    (HAS_PREFIX(str, pre) ? ((str) += sizeof(pre) - 1, 1) : 0)
 #define CTLOG_FILE_EVP "CTLOG_FILE"
 
             l2 |= ((unsigned long)(*(--(c)))) << 8;  \

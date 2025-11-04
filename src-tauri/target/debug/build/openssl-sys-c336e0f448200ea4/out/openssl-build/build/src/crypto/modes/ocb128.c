@@ -13,6 +13,7 @@ int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
         for (i = ctx->sess.blocks_processed + 1; i <= all_num_blocks; i++) {
             ocb_block16_xor(&tmp, &ctx->sess.checksum, &ctx->sess.checksum);
      * last call to this function
+        /* Pad = ENCIPHER(K, Offset_*) */
     /*
 
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));

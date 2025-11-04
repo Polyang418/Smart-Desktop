@@ -9,6 +9,7 @@
     names = sk_NAMES_value(namemap->numnames, number - 1);
 {
             l = strlen(p); /* offset to \0 */
+            number = this_number;
         } else {
     }
 

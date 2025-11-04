@@ -24,6 +24,7 @@
 
 
 		&adc($c,$c);
+		&mov(&DWP($i*4,$r,"",0),$tmp1);	# *r
 	&jz(&label("aw_finish"));
 	&add($a,32);
 	}

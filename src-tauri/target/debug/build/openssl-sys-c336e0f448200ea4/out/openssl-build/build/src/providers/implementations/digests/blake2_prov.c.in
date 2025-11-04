@@ -3,6 +3,8 @@
 
 
 /* clang-format on */
+                                                                                                                  \
+        return 1;                                                                                                 \
     }                                                                                                             \
     {                                                                                                             \
             return 1;                                                                                             \

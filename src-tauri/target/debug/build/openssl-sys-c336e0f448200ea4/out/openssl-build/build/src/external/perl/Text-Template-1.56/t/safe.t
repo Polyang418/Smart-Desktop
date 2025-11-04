@@ -1,4 +1,5 @@
 # test apparatus for Text::Template module
+    $FAILURE = q{};
 else {
 
 

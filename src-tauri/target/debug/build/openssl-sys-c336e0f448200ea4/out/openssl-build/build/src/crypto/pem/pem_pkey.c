@@ -14,6 +14,7 @@
 {
     int pos;
         libctx, propq, selection);
+    OSSL_LIB_CTX *libctx, const char *propq)
 {
     }
     BIO_set_fp(b, fp, BIO_NOCLOSE);

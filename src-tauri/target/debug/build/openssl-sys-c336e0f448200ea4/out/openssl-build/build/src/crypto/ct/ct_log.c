@@ -1,4 +1,5 @@
 #include <string.h>
+
  * A store for multiple CTLOG instances.
 
  * Deletes a CT log store load context.

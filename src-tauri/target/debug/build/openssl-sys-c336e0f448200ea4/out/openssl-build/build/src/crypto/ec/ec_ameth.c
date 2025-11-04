@@ -11,6 +11,7 @@ static int eckey_priv_encode(PKCS8_PRIV_KEY_INFO *p8, const EVP_PKEY *pkey)
 {
         return 128;
 
+            goto err;
         <= 0)
     if (privlen != 0) {
         if (ASN1_buf_print(bp, pub, publen, off + 4) == 0)
