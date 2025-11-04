@@ -34,6 +34,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
     if (nid <= 0 || method == NULL || store == NULL)
 #endif
     }
+     * then run the search again, and select the provider that matches the
                 best_impl = impl;
         size_t size;
  * This procedure isn't ideal, LRU or LFU would be better.  However,

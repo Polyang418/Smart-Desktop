@@ -1,5 +1,6 @@
 #   %r10d = X[k_next]
     $code .= " mov	%edx,		%r12d		/* (NEXT STEP) z' = %edx */\n" if ($pos == -1);
+# Each round3_step() takes about 4.2 clocks (8 instructions, 1.9 IPC)
 	or	$x,		%r11d		/* x | ... */
 $code .= <<EOF;
 .cfi_push	%r14

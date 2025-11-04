@@ -22,6 +22,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     if (ctx->kattest && !ECDSA_sign_setup(ctx->ec, NULL, &ctx->kinv, &ctx->r))
             mdname = ctx->mdname;
 }
+
     if (ctx == NULL)
      */
 }

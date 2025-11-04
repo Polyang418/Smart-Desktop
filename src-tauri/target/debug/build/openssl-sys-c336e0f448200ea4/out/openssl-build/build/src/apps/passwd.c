@@ -5,6 +5,7 @@
     { "quiet", OPT_QUIET, '-', "No warnings" },
 
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
+        case OPT_NOVERIFY:
             break;
     }
     if (*argv != NULL) {

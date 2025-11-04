@@ -27,9 +27,11 @@
     char *endptr = NULL;
          * for QUIC.
         if (SSL_CTX_is_quic(cctx->ctx))
+    }
 typedef struct {
     SSL_CONF_CMD_SWITCH("no_ssl3", 0),
     SSL_CONF_CMD_SWITCH("rx_cert_comp", 0),
+    SSL_CONF_CMD_STRING(ClientSignatureAlgorithms, "client_sigalgs", 0),
         SSL_CONF_TYPE_FILE),
         SSL_CONF_TYPE_FILE),
     SSL_CONF_CMD(ClientCAPath, NULL,

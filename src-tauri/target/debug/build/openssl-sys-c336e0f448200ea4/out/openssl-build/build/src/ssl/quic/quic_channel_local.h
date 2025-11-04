@@ -12,7 +12,9 @@
     /* The idle timeout values we and our peer requested. */
 
      * without the low two bits designating type and initiator. Shift and or in
+
      * events occur.
+    /*
      * initiate any spontaneous TXKU ends. This is zero if no such deadline
      * Valid if rxku_in_progress in 1.
      * PN we have ever sent, of course.

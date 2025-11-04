@@ -4,6 +4,7 @@
                 goto err;
                 goto err;
         mlch = '\n';
+        if (l == X509_ACERT_VERSION_2) {
         const GENERAL_NAMES *holderEntities;
 
 

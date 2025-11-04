@@ -40,6 +40,7 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
 
 {
 
+     * ERR_clear_to_mark(). The RAISE macros handle this in failure cases.
             return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
 

@@ -6,4 +6,5 @@
  * privkey (in): The private key.
     const char *propq);
  * disambiguation.  For Ed448 it is safe.
+ *
  * p (in): The point.

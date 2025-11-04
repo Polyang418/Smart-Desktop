@@ -1,3 +1,4 @@
+# multiplication and squaring *instructions* that deliver even more.
 $frame = "STACK_FRAME";
 #include "crypto/sparc_arch.h"
 

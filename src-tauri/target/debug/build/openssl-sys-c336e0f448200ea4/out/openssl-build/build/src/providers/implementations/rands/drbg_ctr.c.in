@@ -33,6 +33,7 @@ static int drbg_ctr_uninstantiate(PROV_DRBG *drbg)
             ctr->cipher_ecb, NULL, NULL, NULL, 1)
             0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,
         };
+            ctr->ctx_df = EVP_CIPHER_CTX_new();
     return drbg_ctr_init_lengths(drbg);
         &drbg_ctr_reseed, &drbg_ctr_generate);
 static void drbg_ctr_free(void *vdrbg)

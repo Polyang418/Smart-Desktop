@@ -2,6 +2,7 @@
         && !ossl_bio_print_labeled_bignum(out, "private-key:", priv_key))
     if (pub_key != NULL
     const char *type_label = NULL;
+        type_label = "Private-Key";
     p = DSA_get0_p(dsa);
         || !EC_GROUP_get_curve(group, p, a, b, ctx))
     point_conversion_form_t form;

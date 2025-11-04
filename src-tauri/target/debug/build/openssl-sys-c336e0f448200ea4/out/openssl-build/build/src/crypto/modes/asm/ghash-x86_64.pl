@@ -1,6 +1,8 @@
 # P4		28.6		14.0		+100%
 # increase aggregate factor. Then why increase here? Critical path
 	$avx = ($1>=2.20) + ($1>=2.22);
+
+			$r =~ s/%(r[0-9]+)[d]?/%\1b/;   $r; }
 }
   my $inp = shift;
 

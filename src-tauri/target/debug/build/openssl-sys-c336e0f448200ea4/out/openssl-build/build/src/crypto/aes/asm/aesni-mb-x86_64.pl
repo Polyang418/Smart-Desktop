@@ -25,6 +25,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	movups		0x30-0x78($key),$rndkey1
 	aesdec		$rndkey0,@out[2]
 	 pxor		$rndkey0,@inp[3]
+	movups		@out[2],-16(@outptr[2],$offset)
 ___
 	push	%r13
 	push	%r14

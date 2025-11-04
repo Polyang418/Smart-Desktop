@@ -7,6 +7,7 @@ static void async_release_job(ASYNC_JOB *job)
 void async_start_func(void)
 
         /* Check for size > 0 to avoid malloc(0) */
+            ERR_raise(ERR_LIB_ASYNC, ASYNC_R_FAILED_TO_SWAP_CONTEXT);
         }
     async_pool *pool;
         }

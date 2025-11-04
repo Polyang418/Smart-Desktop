@@ -6,6 +6,7 @@ struct x509_attributes_st {
     int init; /* have we been started */
     void *method_data; /* method data */
     X509_STORE *store_ctx; /* who owns us */
+ * validation.  Once we have a certificate chain, the 'verify' function is
     /* Callbacks for various operations */
     /* called to verify a certificate */
     /* Check revocation status of chain */

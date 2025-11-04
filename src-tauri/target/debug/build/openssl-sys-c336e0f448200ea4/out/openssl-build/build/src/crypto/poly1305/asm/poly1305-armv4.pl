@@ -21,6 +21,7 @@ poly1305_emit:
 	strb	$h0,[$mac,#3]
 
 	@
+	@ can be 27. However! In cases when their width exceeds 26 bits
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
 	vshr.u64	$T0,$D3,#26
 	vmovn.i64	$D3#lo,$D3
@@ -43,6 +44,7 @@ poly1305_emit:
 	vmlal.u32	$D2,$H1#lo,${R1}[0]
 # ifdef	__ARMEB__
 	vmovn.i64	$D3#lo,$D3
+	  vsri.u32	$H2,$H1,#20
 	  vbic.i32	$H1,#0xfc000000
 
 

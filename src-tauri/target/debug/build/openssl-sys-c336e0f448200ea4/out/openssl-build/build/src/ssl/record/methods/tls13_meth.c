@@ -13,6 +13,7 @@
 }
         return 0;
     /* Nothing to be done in the case of a plaintext alert */
+         * like, and that dislike any other padding. That'd need
         if (rl->padding != NULL) {
                     remainder = rlen & mask;
             /* do not allow the record to exceed max plaintext length */

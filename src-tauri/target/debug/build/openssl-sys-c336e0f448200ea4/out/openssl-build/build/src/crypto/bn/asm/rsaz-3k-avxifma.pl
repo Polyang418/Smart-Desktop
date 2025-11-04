@@ -2,6 +2,7 @@
        `nasm -v 2>&1` =~ /NASM version ([2-9]\.[0-9]+)(?:\.([0-9]+))?(rc[0-9]+)?/) {
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # the next AMM iteration.  This post-condition is true, provided the correct
+my ($res,$a,$b,$m,$k0) = @_6_args_universal_ABI;
 my $Bi_xmm   = "%xmm1";
 
     movq    $_data_offset($a), %rdx
@@ -43,6 +44,7 @@ ___
     vpbroadcastq    $tmp_xmm, $idx2
 foreach (0..7) {
 $code.=<<___;
+___
     vmovdqu  `${_}*32`($red_tbl), $tmp     # load data from red_tbl
 foreach (8..15) {
     $code.="vmovdqu   $t[$_], `${_}*32`($out) \n";

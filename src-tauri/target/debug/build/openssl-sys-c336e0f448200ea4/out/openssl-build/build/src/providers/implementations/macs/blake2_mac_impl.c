@@ -1,3 +1,4 @@
+#include "prov/providercommon.h"
 static OSSL_FUNC_mac_gettable_ctx_params_fn blake2_gettable_ctx_params;
 static OSSL_FUNC_mac_update_fn blake2_mac_update;
     struct blake2_mac_data_st *src = vsrc;

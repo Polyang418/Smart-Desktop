@@ -13,3 +13,4 @@
 #define SR59 9
 #define WR64 12
 #define SR71 6
+#define SR72 8

@@ -43,6 +43,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
  *  \param  propq Any property query string
  *  library context and property query string.
  *  \param  key  EC_KEY object
+OSSL_DEPRECATEDIN_3_0 int EC_KEY_set_group(EC_KEY *key, const EC_GROUP *group);
  *  \return a BIGNUM with the private key (possibly NULL).
  *  \return 1 on success and 0 if an error occurred.
  */

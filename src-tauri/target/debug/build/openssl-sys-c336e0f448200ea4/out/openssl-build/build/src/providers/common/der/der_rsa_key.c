@@ -1,6 +1,7 @@
 
  *     { OID id-sha384     PARAMETERS NULL }|
 
+ * NOTE: Some of the arrays aren't used other than inside sizeof(), which
  *    {OAEP-PSSDigestAlgorithms}
  */
         DER_OID_V_id_mgf1,                              \

@@ -9,6 +9,7 @@
 #define BN_DEC_FMT2 "%019llu"
 #define BN_MASK2h (0xffff0000L)
 #ifdef BN_DEBUG
+#ifdef BN_RAND_DEBUG
         if (_bnum1->top < _bnum1->dmax) {                                                   \
 #define bn_check_top(a)                                                                                                                   \
         const BIGNUM *_bnum2 = (bn);                                   \

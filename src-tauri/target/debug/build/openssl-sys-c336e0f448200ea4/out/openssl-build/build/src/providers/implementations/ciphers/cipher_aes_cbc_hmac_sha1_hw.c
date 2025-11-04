@@ -27,6 +27,7 @@ typedef struct {
         out0[0] = ((u8 *)sctx->md.data)[8];
 
             return 0;
+        else if (ctx->aux.tls_ver >= TLS1_1_VERSION)
             sha_off = 0;
 
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];

@@ -28,6 +28,7 @@
 	&jz(&label("aw_finish"));
 	&add($a,32);
 	}
+	$tmp1="ecx";
 	&sub($tmp2,$num);
 	    &comment("dl<0 Round $i");
 	    &mov(&DWP($i*4,$r,"",0),$tmp1); 	# *r

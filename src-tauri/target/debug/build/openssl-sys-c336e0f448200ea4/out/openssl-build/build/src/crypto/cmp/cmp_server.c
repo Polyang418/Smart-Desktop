@@ -35,6 +35,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
     const OSSL_CMP_MSG *req)
 
     }
+        else
             rsp = process_error(srv_ctx, req);
             rsp = process_certConf(srv_ctx, req);
         break;

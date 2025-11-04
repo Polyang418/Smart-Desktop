@@ -6,6 +6,7 @@
 #ifndef OPENSSL_NO_ENGINE
     prog = opt_init(argc, argv, pkeyparam_options);
         opthelp:
+            text = 1;
             check = 1;
             break;
 

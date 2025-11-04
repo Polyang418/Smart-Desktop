@@ -2,3 +2,4 @@ $	! OpenSSL shutdown script
 $	status = %x10000001	! Generic success
 $	sv   := {- platform->shlib_version_as_filename(); -}
 $	    DEAS OSSL$ENGINES'pz'
+$	    DEAS OSSL$LIBCRYPTO_SHR'pz'

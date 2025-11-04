@@ -11,3 +11,4 @@
             len -= AES_BLOCK_SIZE;
              * hexdump(stdout, "out ^ iv", out, AES_BLOCK_SIZE);
              * hexdump(stdout,"enc", out, AES_BLOCK_SIZE);
+            iv2 = out;

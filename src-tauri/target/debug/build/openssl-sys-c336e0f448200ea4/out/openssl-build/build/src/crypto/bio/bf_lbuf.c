@@ -10,6 +10,7 @@ static int linebuffer_read(BIO *h, char *buf, int size);
                     return ((num > 0) ? num : i);
             inl -= i;
     /*
+
     long ret = 1;
         break;
     case BIO_CTRL_FLUSH:

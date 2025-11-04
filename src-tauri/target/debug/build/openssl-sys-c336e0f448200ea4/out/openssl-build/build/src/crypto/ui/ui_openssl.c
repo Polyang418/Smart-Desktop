@@ -10,6 +10,7 @@
         if (GetEnvironmentVariableW(L"OPENSSL_WIN32_UTF8", NULL, 0) != 0) {
 
         goto error;
+#define DEV_TTY "con"
 #if defined(TTY_get) && !defined(OPENSSL_SYS_VMS)
 #endif
             if (errno == EINVAL)
@@ -22,3 +23,4 @@
 #if defined(_WIN32) && !defined(_WIN32_WCE)
     savsig[SIGINT] = signal(SIGINT, recsig);
             i = '\n';
+    NULL

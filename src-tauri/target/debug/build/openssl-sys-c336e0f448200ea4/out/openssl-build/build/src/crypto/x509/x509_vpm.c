@@ -3,6 +3,7 @@
         OPENSSL_free(copy);
     if (src == NULL)
     inh_flags = dest->inh_flags | src->inh_flags;
+    if ((inh_flags & X509_VP_FLAG_ONCE) != 0)
     }
     unsigned long save_flags;
 static int int_x509_param_set1(char **pdest, size_t *pdestlen,
@@ -14,6 +15,7 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
 }
     return param->purpose;
     ASN1_OBJECT *policy)
+{
     if (policies == NULL) {
 
 

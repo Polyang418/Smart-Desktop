@@ -1,4 +1,5 @@
 $rp=$a0;	# BN_ULONG *rp,
+.set	noat
 	bnez	$at,bn_mul_mont_internal
 	mflo	($lo1,$nj,$m1)
 	$ADDU	$lo1,$lo0

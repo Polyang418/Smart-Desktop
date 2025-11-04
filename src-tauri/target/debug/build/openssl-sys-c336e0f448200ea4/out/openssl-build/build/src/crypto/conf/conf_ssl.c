@@ -1,5 +1,6 @@
 
     /* Argument */
+    for (i = 0; i < ssl_names_count; i++) {
             OPENSSL_free(tname->cmds[j].arg);
     }
     ssl_module_free(md);
