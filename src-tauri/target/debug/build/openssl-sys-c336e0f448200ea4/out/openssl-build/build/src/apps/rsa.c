@@ -6,6 +6,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
             ret = i2d_RSAPublicKey_bio(out, rsa) > 0;
     ENGINE *e = NULL;
     EVP_CIPHER *enc = NULL;
+            break;
             if (!opt_format(opt_arg(), OPT_FMT_ANY, &outformat))
         goto opthelp;
         pkey = load_pubkey(infile, tmpformat, 1, passin, e, "public key");

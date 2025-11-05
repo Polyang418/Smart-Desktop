@@ -2,6 +2,7 @@
     OPT_COMMON,
     OPT_ENGINE,
 #endif
+    { "quiet", OPT_QUIET, '-', "Terse output" },
     OPT_PARAMETERS(),
             break;
             break;

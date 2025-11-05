@@ -38,6 +38,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
                 best_impl = impl;
         size_t size;
  * This procedure isn't ideal, LRU or LFU would be better.  However,
+    IMPL_CACHE_FLUSH *state = (IMPL_CACHE_FLUSH *)v;
 }
         p->method.free = method_destruct;
 err:

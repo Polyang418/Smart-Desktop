@@ -5,6 +5,7 @@ void OPENSSL_cpuid_setup(void)
 /* First determine if getauxval() is available (OSSL_IMPLEMENT_GETAUXVAL) */
 
 #include <sys/auxv.h>
+#define OSSL_HWCAP AT_HWCAP
 #define OSSL_HWCAP_CE_SHA1 (1 << 5)
 #define OSSL_HWCAP2_RNG (1 << 16)
 unsigned int _armv8_cpuid_probe(void);

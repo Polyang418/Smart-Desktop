@@ -17,6 +17,7 @@ static int crng_test_reseed(ossl_unused void *vcrngt,
             return 0;
 {
                           ['OSSL_RAND_PARAM_STRENGTH',                'str',    'uint'],
+
 {
     { OSSL_FUNC_RAND_NEWCTX, (void (*)(void))crng_test_new },
     { OSSL_FUNC_RAND_UNINSTANTIATE,

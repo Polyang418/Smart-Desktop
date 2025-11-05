@@ -8,6 +8,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
     return 1;
      * SSL_has_pending() will go via the QUIC method not the TLS method so that
      * Therefore we can ignore this for now and always return 0. We might
+static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
             }
     return quic_write_records(rl, &rl->template, 1);
@@ -44,6 +45,7 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
             return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
 
+#endif
 
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
         *error_msg = qtls->error_msg;

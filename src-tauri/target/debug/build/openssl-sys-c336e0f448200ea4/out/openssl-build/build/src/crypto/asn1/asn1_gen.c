@@ -1,4 +1,5 @@
 #define ASN1_GEN_FLAG 0x10000
+#define ASN1_GEN_FLAG_SETWRAP (ASN1_GEN_FLAG | 7)
 #define ASN1_GEN_SEQ_MAX_DEPTH 50
     ASN1_TYPE *ret = generate_v3(str, cnf, 0, &err);
 }

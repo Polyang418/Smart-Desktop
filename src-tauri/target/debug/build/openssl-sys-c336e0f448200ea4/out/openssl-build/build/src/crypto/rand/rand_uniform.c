@@ -1,3 +1,4 @@
+ * Copyright 2023 The OpenSSL Project Authors. All Rights Reserved.
 
     if (RAND_bytes_ex(ctx, (unsigned char *)&rand, sizeof(rand), 0) <= 0) {
         f2 = prod >> 32;

@@ -41,6 +41,7 @@ if ($do4xaggr) {
 	# Xi+4 =[(H*Ii+3) + (H^2*Ii+2) + (H^3*Ii+1) + H^4*(Ii+Xi)] mod P
 	#
 	 movdqu		0x20($inp),$Xl
+	 pshufb		$T3,$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
 	 pxor		$Xm,$Xmn
@@ -59,6 +60,7 @@ ___
 .cfi_endproc
 .align	32
 $code.=<<___;
+	sub		\$0x80,$len
 	 vpunpckhqdq	$Ii,$Ii,$T2
 	 vpshufb	$bswap,$Ii,$Ii
 	 vpshufb	$bswap,$Ij,$Ij

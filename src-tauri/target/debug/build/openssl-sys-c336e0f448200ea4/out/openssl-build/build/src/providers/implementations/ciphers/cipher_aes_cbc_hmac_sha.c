@@ -5,6 +5,7 @@ static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,
      *   mb_param->inp
             return 0;
 
+        ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
     p = OSSL_PARAM_locate(params, OSSL_CIPHER_PARAM_IVLEN);
     return 1;
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),

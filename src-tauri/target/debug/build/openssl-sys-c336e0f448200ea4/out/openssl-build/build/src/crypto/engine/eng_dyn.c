@@ -10,6 +10,7 @@
     int ret = 0;
         == NULL) {
         }
+            dynamic_ex_data_idx = new_idx;
      * for anything.
     initialised = ((ctx->dynamic_dso == NULL) ? 0 : 1);
     case DYNAMIC_CMD_NO_VCHECK:

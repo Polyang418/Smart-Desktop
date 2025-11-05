@@ -15,6 +15,7 @@
             BIO_dump(trc_out, (char *)hash, (int)hashlen);
         OSSL_TRACE_END(TLS);
             /* SSLfatal() already called */
+            return 0;
     return 1;
      * concatenation of values does not create a prohibited label.
     memcpy(val + currentvalpos, (unsigned char *)label, llen);

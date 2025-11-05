@@ -64,6 +64,7 @@ ___
 $code.=<<___;
 .cfi_restore	%r12
 .size	aesni_multi_cbc_decrypt_avx,.-aesni_multi_cbc_decrypt_avx
+	push	%rbp
 
 	mov	16(%rax),%rax		# pull saved stack pointer
 	mov	-40(%rax),%r14

@@ -1,6 +1,7 @@
     STACK_OF(CMS_CertificateChoices) **pcerts;
     ossl_cms_RecipientInfos_set_cmsctx(ci);
             cch = sk_CMS_CertificateChoices_value(*pcerts, i);
+    if (cms != NULL) {
 {
     if (!cont) {
     switch (OBJ_obj2nid(cms->contentType)) {
@@ -17,6 +18,7 @@
         return 0;
     ASN1_OBJECT_free(*petype);
     return 1;
+
     OBJ_obj2txt(alg, sizeof(alg), digestoid, 0);
     mdbio = BIO_new(BIO_f_md());
     }

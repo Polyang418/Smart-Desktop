@@ -11,6 +11,7 @@
 err:
 
         return 0;
+            goto err;
                 keylen, key, md)) {
             goto err;
         if (pbmac1_kdf_nid != NID_undef) {

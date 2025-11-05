@@ -7,6 +7,7 @@ static OSSL_FUNC_mac_final_fn hmac_final;
         dst->key = OPENSSL_malloc(src->keylen > 0 ? src->keylen : 1);
     }
 
+    return EVP_MD_block_size(md);
                     libctx, "HMAC", "keysize",
     size_t keylen, const OSSL_PARAM params[])
 

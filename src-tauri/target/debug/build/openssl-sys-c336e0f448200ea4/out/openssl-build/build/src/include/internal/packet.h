@@ -33,6 +33,7 @@
     *pkt = tmp;
  */
 
+    PACKET tmp = *pkt;
 
     unsigned long length;
 
@@ -49,6 +50,7 @@
     WPACKET_start_sub_packet_len__((pkt), 2)
 
 int WPACKET_allocate_bytes(WPACKET *pkt, size_t len,
+#define WPACKET_sub_allocate_bytes_u8(pkt, len, bytes) \
     WPACKET_sub_allocate_bytes__((pkt), (len), (bytes), 2)
 #define WPACKET_sub_allocate_bytes_u32(pkt, len, bytes) \
  * functions are called (unless the write to the allocated bytes is abandoned).

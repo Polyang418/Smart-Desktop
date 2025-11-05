@@ -19,6 +19,7 @@
 # which allowed to break dependency between reductions and remove one
 	and	$C0,$Xlo,$Xlo
 	or	%l0,$V,$V		! (0xE0·i)&0xff=0xA040608020C0E000
+	ldx	[$Htable+16],$V		! (0xE0·i)&0xff=0xA040608020C0E000
 
 	brnz,pt	$len,.Loop
 	stx	$C3,[$Xip+0]

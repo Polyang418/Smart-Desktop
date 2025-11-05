@@ -1,5 +1,6 @@
 # in the file LICENSE in the source distribution or at
 # improvement relative to previous version of this module is:
+#	but this specific code performs poorly on Core2. And vice
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
   # brings down Opteron by 25%, Atom and Sandy Bridge by 15%, yet
   $RC4_loop_mmx = sub {		# SSE actually...
@@ -8,6 +9,7 @@
 	&mov	(&DWP(0,$dat,$xx,4),$ty);
 
 	&jz	(&label("loop1"));
+	&set_label("loop_mmx",16);
 		&$RC4_loop_mmx(0);
 
 		for ($i=0;$i<4;$i++) { RC4_loop($i); }

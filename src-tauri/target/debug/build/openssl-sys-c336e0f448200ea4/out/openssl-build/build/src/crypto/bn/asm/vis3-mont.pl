@@ -1,3 +1,4 @@
+# project. The module is, however, dual licensed under OpenSSL and
 # multiplication and squaring *instructions* that deliver even more.
 $frame = "STACK_FRAME";
 #include "crypto/sparc_arch.h"

@@ -15,6 +15,7 @@
         type b,                                                      \
     static ossl_inline ossl_unused type safe_mod_##type_name(type a, \
         return 1 + ~a;                                               \
+ *          a b / c = (a / c) b + (a mod c) b / c, where a > b
         type c,                                                         \
         return safe_add_##type_name(y, x / c, err);                     \
                 return (a + b - 1) / b;                                                          \

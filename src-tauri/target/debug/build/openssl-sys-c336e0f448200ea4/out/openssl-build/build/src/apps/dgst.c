@@ -5,6 +5,7 @@
 struct doall_dgst_digests {
 #ifndef OPENSSL_NO_ENGINE
     ENGINE *e = NULL, *impl = NULL;
+    STACK_OF(OPENSSL_STRING) *sigopts = NULL, *macopts = NULL;
             goto end;
         case OPT_LIST:
             BIO_printf(bio_out, "\n");

@@ -29,6 +29,7 @@ sub set_version {
         if ($baseversion ne '*') {
 =item B<< $ordinals->invalidate >>
 ordinal numbers and versions.
+=item B<< $ordinals->validate >>
         } else {
             $self->{stats}->{unassigned}++;
 

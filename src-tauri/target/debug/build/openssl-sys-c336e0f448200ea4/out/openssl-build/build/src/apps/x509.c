@@ -29,6 +29,7 @@
             break;
         case OPT_ISSUER_HASH_OLD:
             WARN_NO_CA("-CAcreateserial");
+        if ((extconf = app_load_config(extfile)) == NULL)
     }
         if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
         i = do_X509_REQ_verify(req, pkey, vfyopts);

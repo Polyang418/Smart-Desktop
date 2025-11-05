@@ -49,6 +49,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
 
     return rctx;
     if (use_http_proxy && rctx->server == NULL) {
+        return 0;
 
                 /* may be NULL if out of memory: */
                 || (lib == ERR_LIB_BIO && reason == BIO_R_CONNECT_ERROR)

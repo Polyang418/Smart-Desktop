@@ -20,7 +20,9 @@ poly1305_emit:
 	rev	$h3,$h3
 	strb	$h0,[$mac,#3]
 
+	vmlal.u32	$D0,$R2,${S3}[1]
 	@
+	@ >>+ denotes Hnext += Hn>>26, Hn &= 0x3ffffff. This means that
 	@ can be 27. However! In cases when their width exceeds 26 bits
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
 	vshr.u64	$T0,$D3,#26
@@ -52,4 +54,5 @@ poly1305_emit:
 	@ store hash value
 	stmdb	sp!,{r4-r11}
 	adds	$g0,$h0,#5		@ compare to modulus
+	adcs	$g2,$h2,#0
 	str	$h2,[$mac,#8]

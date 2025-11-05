@@ -5,3 +5,4 @@
 {
     unsigned char pkey_dig[EVP_MAX_MD_SIZE];
         return NULL;
+    X509_PUBKEY_get0_param(NULL, &pk, &pklen, NULL, pubkey);

@@ -3,6 +3,7 @@
 # Copyright (c) 2023, Jerry Shih <jerry.shih@sifive.com>
 # All rights reserved.
 # are met:
+use strict;
 use lib "$Bin/../../perlasm";
 use riscv;
 #                                             const unsigned char ivec[16]);

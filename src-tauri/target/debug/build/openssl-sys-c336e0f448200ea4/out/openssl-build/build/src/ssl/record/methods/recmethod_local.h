@@ -1,5 +1,6 @@
     /* How many bytes available */
     /* rw */
+    /* only used with decompression - malloc()ed */
         int clearold, size_t *readbytes);
 
      * initialise 1 more WPACKET than there are templates. |*wpinited|

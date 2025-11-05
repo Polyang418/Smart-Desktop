@@ -10,6 +10,7 @@
 #endif /* FIPS_MODULE */
     }
 
+             * there is a correct name_id and meth_id, since those have
                     "Algorithm %s cannot be found", name);
          * If we never were in the constructor, the algorithm to be fetched
             name == NULL ? "<null>" : name, name_id,

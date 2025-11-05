@@ -1,3 +1,4 @@
+
 typedef struct {
 #define POLY1305_BLOCK_SIZE 16
 }

@@ -4,3 +4,4 @@
         if (ctx->ctr != NULL) {
     hw_gcm_cipher_update,
 {
+#endif

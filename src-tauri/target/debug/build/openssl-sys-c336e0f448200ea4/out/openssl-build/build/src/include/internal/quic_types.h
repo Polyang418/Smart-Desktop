@@ -1,4 +1,5 @@
 #ifndef OPENSSL_NO_QUIC
+
     }
 /* QUIC connection ID representation. */
 {

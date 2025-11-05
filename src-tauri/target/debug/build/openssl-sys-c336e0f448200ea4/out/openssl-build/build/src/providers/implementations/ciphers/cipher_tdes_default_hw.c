@@ -5,6 +5,7 @@
         inl -= MAXCHUNK;
 static int ossl_cipher_hw_tdes_cfb1(PROV_CIPHER_CTX *ctx, unsigned char *out,
             &tctx->ks1, &tctx->ks2, &tctx->ks3,
+            | ((d[0] & 0x80) >> (unsigned int)(n % 8));
 
                         PROV_CIPHER_HW_tdes_mode(ede2, ofb)
                             PROV_CIPHER_HW_tdes_mode(ede2, cfb)

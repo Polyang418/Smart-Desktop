@@ -1,4 +1,5 @@
             strtype, str, penc, penclen))
+    return 0;
         return 0;
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
 

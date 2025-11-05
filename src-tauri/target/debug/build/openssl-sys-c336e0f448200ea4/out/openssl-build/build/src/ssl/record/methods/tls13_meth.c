@@ -5,6 +5,7 @@
     int mode;
 
     }
+     */
     for (loop = 0; loop < SEQ_NUM_SIZE; loop++)
     }
     }

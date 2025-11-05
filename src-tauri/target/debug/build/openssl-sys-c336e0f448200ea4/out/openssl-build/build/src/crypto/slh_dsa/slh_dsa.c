@@ -1,3 +1,4 @@
+#include <openssl/err.h>
  * @param msg The message to sign. This may be encoded beforehand.
  * @param opt_rand An optional random value to use of size |n|. It can be NULL.
     size_t sig_len_expected = params->sig_len;

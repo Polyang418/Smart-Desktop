@@ -4,6 +4,7 @@
  */
     const OSSL_PARAM *p;
 err:
+static EVP_PKEY *try_key_ref(struct extracted_param_data_st *data,
                  * |import_data.keydata| is as much an indicator.
 
         break;

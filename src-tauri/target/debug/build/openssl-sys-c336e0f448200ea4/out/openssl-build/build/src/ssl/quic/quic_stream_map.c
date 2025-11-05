@@ -20,6 +20,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
         ossl_quic_stream_map_notify_totally_acked(qsm, s);
     else if (s->shutdown_flush
         return 1;
+{
          * Remember final size in case  SSL_get_stream_write_state()
 
         return 1;

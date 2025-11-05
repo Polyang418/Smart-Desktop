@@ -7,3 +7,4 @@ static OSSL_FUNC_keymgmt_match_fn lms_match;
 
         return 1; /* nothing to validate */
     { OSSL_FUNC_KEYMGMT_MATCH, (void (*)(void))lms_match },
+    { OSSL_FUNC_KEYMGMT_VALIDATE, (void (*)(void))lms_validate },

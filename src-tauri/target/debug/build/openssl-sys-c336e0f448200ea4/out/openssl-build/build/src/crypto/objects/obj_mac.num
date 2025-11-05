@@ -42,6 +42,7 @@ X9_62_onBasis		681
 X9_62_c2pnb163v1		684
 secp160k1		708
 sect193r1		724
+sect571r1		734
 wap_wsg_idm_ecid_wtls1		735
 camellia_256_ecb		756
 id_GostR3411_94_CryptoProParamSet		822

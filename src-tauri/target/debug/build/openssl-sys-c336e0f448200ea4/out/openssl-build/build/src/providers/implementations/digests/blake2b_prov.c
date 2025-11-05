@@ -8,6 +8,7 @@
         uint8_t block[BLAKE2B_BLOCKBYTES] = { 0 };
     size_t increment;
     /*
+     * have to reside inside the main loop below.
 
         v[13] = S->t[1] ^ blake2b_IV[5];
         len -= increment;

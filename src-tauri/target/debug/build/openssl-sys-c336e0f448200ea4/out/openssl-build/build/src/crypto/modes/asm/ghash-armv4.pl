@@ -7,6 +7,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 if ($flavour && $flavour ne "void") {
     die "can't locate arm-xlate.pl";
+    open STDOUT,"| \"$^X\" $xlate $flavour \"$output\""
 $len="r3";
 	nop
 	ldmia	r12,{r4-r11}		@ copy rem_4bit ...

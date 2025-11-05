@@ -6,6 +6,7 @@ $num=$a2;
 $D="\$7";
 	sll	@X[$i],@X[$i],24
 $code.=<<___;
+	addu	$e,@X[$i%16]
 	srl	$t1,$a,27
 	addu	$e,$t1
 ___

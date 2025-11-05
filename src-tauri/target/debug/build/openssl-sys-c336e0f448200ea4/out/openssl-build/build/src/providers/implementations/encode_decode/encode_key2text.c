@@ -11,6 +11,7 @@
         seed_len = EC_GROUP_get_seed_len(group);
             goto err;
     if (priv != NULL
+            return 0;
 {
         type_label = "Private-Key";
         type_label = "Public-Key";

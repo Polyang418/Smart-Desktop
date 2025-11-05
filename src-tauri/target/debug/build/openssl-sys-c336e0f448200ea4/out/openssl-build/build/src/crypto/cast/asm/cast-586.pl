@@ -1,5 +1,6 @@
 #! /usr/bin/env perl
 
+@F3=("sub","add","xor");
 			  "CAST_S_table3",
 			  );
     &push("ebp");

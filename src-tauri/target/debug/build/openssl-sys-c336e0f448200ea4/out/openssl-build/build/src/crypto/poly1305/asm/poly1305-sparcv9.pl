@@ -45,6 +45,7 @@ my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	faddd	$h2hi,$two96,$c2hi
 	faddd	$h1lo,$two64,$c1lo
 	faddd	$h1hi,$two64,$c1hi
+	fsubd	$c0hi,$two32,$c0hi
 	fsubd	$h0hi,$c0hi,$h0hi
 $code.=<<___;
 	sethi	%hi(0xfff00000),$mask

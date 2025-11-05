@@ -3,6 +3,7 @@
 
 const OPTIONS pkcs7_options[] = {
             if (!opt_format(opt_arg(), OPT_FMT_PEMDER, &informat))
+            text = 1;
             break;
         case OPT_QUIET:
 
