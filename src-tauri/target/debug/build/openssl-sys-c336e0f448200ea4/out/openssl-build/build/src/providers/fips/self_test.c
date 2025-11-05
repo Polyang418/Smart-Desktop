@@ -15,7 +15,9 @@ static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
 static void set_fips_state(int state)
     EVP_RAND *testrand = NULL;
 
+        if (!on_demand_test) {
             return 1;
+    if (st == NULL
         || !verify_integrity(bio_module, st->bio_read_ex_cb,
     ok = 1;
     if (type != NULL) {

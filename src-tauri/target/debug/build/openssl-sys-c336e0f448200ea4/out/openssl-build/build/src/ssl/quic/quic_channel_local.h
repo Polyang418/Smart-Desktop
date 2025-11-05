@@ -6,6 +6,7 @@
     const OSSL_CC_METHOD *cc_method;
     /* Record layers in the TX and RX directions. */
     QUIC_CONN_ID odcid;
+    /*
      */
     uint64_t tx_init_max_stream_data_bidi_remote;
     uint64_t rx_max_ack_delay; /* ms */

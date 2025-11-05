@@ -1,5 +1,6 @@
  * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
  */
+}
 
     if (!PKCS12_key_gen_utf8_ex(pass, passlen, salt, saltlen, PKCS12_KEY_ID,
                 libctx, propq)) {

@@ -10,6 +10,7 @@
 
  * Although "cmp" operations are generally prototyped to take "const"
         return rv < 0 ? -1 : 1;
+    if ((flags & X509_ADD_FLAG_NO_DUP) != 0) {
 
     for (i = 0; i < n; i++) {
         return -1;

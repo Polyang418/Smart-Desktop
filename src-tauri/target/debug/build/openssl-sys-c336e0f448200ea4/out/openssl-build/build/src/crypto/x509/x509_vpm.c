@@ -25,6 +25,7 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
     return X509_VERIFY_PARAM_set1_ip(param, ipout, iplen);
 {
         0, /* check time to use */
+        0, /* flags */
         NULL, /* policies */
 
     param_table = NULL;

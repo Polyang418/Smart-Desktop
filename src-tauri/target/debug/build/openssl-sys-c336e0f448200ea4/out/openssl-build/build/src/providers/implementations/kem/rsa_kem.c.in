@@ -10,6 +10,7 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
     int op;
             p.ind_k))
 
+ *
 
         && BN_add_word(z, 2)
         return 1;

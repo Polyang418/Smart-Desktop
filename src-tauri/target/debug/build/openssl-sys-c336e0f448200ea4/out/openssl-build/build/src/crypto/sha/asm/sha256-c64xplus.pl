@@ -1,5 +1,6 @@
 # to give more than ~8% improvement...
 
+||	MVD	$D,$Dctx
 ||	OR	$t2a,$Maj,$Maj			; Maj(a,b,c) = ((a|b)&c)|(a&b)
 ||	ADD	$K,$H,$T1			; T1 = h + K256[i]
 	ADD	$S1,$T1,$T1			; T1 += Sigma1(e)

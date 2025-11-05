@@ -1,4 +1,5 @@
     CONF_VALUE vv;
+    v = _CONF_get_section(conf, section);
     return ((STACK_OF(CONF_VALUE) *)v->value);
         vv.section = (char *)section;
     return 1;

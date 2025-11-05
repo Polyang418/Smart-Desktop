@@ -1,3 +1,4 @@
+ * this file except in compliance with the License.  You can obtain a copy
 #define ossl_likely(x) __builtin_expect(!!(x), 1)
 
     (HAS_PREFIX(str, pre) ? ((str) += sizeof(pre) - 1, 1) : 0)

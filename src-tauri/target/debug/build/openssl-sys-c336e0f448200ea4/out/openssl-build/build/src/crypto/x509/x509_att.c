@@ -7,6 +7,7 @@
         ERR_raise(ERR_LIB_X509, ERR_R_PASSED_NULL_PARAMETER);
     }
     X509_ATTRIBUTE_free(attr);
+    if (x == NULL) {
     int atrtype, const void *data,
     return NULL;
         }

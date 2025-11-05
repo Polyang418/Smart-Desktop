@@ -2,6 +2,7 @@
 
 				}
 				last;
+				    $ret .= "\n.type	$name,\@function";
 
     {	$arch =~ s/\"//g;
 	{  $hi=undef; $lo=$_; }

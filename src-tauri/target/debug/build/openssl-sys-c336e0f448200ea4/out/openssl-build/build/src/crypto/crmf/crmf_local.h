@@ -12,6 +12,7 @@ typedef struct ossl_crmf_pkmacvalue_st {
 } OSSL_CRMF_POPOPRIVKEY;
  * PBMParameter ::= SEQUENCE {
     ASN1_INTEGER *iterationCount;
+ * POPOSigningKeyInput ::= SEQUENCE {
 typedef struct ossl_crmf_poposigningkeyinput_authinfo_st {
  *  controls         Controls OPTIONAL -- Attributes affecting issuance
 DECLARE_ASN1_DUP_FUNCTION(OSSL_CRMF_CERTREQUEST)

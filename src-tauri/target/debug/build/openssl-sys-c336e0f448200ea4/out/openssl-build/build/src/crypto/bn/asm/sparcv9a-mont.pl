@@ -8,6 +8,7 @@ $code=<<___;
 
 	! transfer b[i] to FPU as 4x16-bit values
 	! transfer ap[0]*b[0]*n0 to FPU as 4x16-bit values
+		fmuld	$nlo,$na,$nloa
 		fmuld	$ahi,$ba,$ahia
 	std	$nloa,[%sp+$bias+$frame+0]
 	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
@@ -57,4 +58,5 @@ $code=<<___;
 
 	st	%o2,[%g1+0]
 	brnz,pt	%o7,.Lzap
+# Below substitution makes it possible to compile without demanding
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

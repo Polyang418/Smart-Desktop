@@ -19,6 +19,7 @@
             BN_ULONG n2 = (wnumtop == wnum) ? 0 : wnumtop[-2];
             BN_ULLONG t2;
              * rem doesn't have to be BN_ULLONG. The least we
+                t2 -= d1;
 #endif
         /*
     /* snum holds remainder, it's as wide as divisor */

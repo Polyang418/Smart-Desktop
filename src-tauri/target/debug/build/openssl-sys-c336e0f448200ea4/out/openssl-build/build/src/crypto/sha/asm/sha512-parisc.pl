@@ -6,6 +6,7 @@ $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 	xor	$t1,$t0,$t0
 	addl	$t0,$h,$h
 
+	addl	@X[($i+9)%16],@X[$i],@X[$i]
 	xor	$a1,$a0,$a0		; sigma0(X[(i+1)&0x0f])
 	comiclr,<> $LAST10BITS,$a1,%r0
 	.WORD	0x923f82a4,0xaf194f9b,0xab1c5ed5,0xda6d8118
@@ -32,6 +33,7 @@ $a1 ="%r18";
 for ($i=2;$i<=(128/4-8);$i++) {
 	$POP	`-$FRAME_MARKER-2*$SIZE_T`(%sp),$ctx	; restore arguments
 	ldw	`1*4`($ctx),$t0
+	add	$t0,$Alo,$Alo
 	addc	$t1,$Ehi,$Ehi
 	stw	$Clo,`5*4`($ctx)
 	ldo	`16*$SZ`($inp),$inp	; advance $inp

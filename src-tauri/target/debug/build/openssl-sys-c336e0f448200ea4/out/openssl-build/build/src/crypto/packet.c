@@ -19,6 +19,7 @@
             return 0;
         if (packlen > 0x7f) {
      * Internal API, so should not fail - but we do negative testing of this
+     */
     int ret;
     ret = wpacket_intern_close(pkt, pkt->subs, 1);
 

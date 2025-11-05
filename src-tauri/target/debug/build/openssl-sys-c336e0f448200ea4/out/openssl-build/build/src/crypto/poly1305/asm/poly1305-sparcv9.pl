@@ -22,6 +22,7 @@ my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	stb	$h3,[$mac+12]
 
 	ldd	[%o7+8*2],$two64
+	std	$two64,[$ctx+8*6]
 	fsubd	$h3lo,$two96,$h3lo		! r3
 	fsubd	$s3hi,$two64,$s3hi
 	std	$h2lo,[$ctx+8*8] 		! r2lo

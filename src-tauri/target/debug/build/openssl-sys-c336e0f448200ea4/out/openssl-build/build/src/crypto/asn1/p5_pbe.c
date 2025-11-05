@@ -1,3 +1,4 @@
+#include "internal/cryptlib.h"
 #include "crypto/evp.h"
     pbe = PBEPARAM_new();
         goto err;

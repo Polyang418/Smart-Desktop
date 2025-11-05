@@ -1,3 +1,4 @@
+SOURCE[../../libcrypto]= $SM4ASM sm4.c
 
 ENDIF
 INCLUDE[vpsm4-armv8.o]=..

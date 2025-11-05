@@ -63,6 +63,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 
  *  \param  ps   pointer to BIGNUM pointer for s (may be NULL)
  *  \param  kinv     BIGNUM with a pre-computed inverse k (optional)
+ *  \return 1 on success and 0 otherwise
  *  \param  dgst     pointer to the hash value to sign
 OSSL_DEPRECATEDIN_3_0 int ECDSA_sign_ex(int type, const unsigned char *dgst,
 /** Verifies that the given signature is valid ECDSA signature

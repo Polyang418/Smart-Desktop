@@ -2,6 +2,7 @@
 #define SSL_TFLAG_TYPE_MASK 0xf00
 /*
     /* Certificate filenames for each type */
+
         return 0;
         rv = SSL_set1_sigalgs_list(cctx->ssl, value);
     /* NB: ctx == NULL performs syntax checking only */

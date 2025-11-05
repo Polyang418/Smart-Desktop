@@ -1,4 +1,5 @@
  *
+ * cost of this is not having certain buffer overrun/underrun checks etc for
 
     pool = (async_pool *)CRYPTO_THREAD_get_local_ex(CRYPTO_THREAD_LOCAL_ASYNC_POOL_KEY,
         CRYPTO_THREAD_NO_CONTEXT);

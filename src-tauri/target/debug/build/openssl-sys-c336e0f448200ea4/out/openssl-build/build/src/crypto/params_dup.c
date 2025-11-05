@@ -11,3 +11,4 @@
                 p1cur++;
             }
         } else {
+    return params;

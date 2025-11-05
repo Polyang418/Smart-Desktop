@@ -8,6 +8,7 @@ sub ::pinsrd
 {
 
     $stack=0;
+{   &pop("edi");
     }
 
 EOF

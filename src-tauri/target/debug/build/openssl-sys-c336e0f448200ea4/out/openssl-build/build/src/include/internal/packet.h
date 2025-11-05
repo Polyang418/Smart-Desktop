@@ -24,6 +24,7 @@
         return 0;
     *len = pkt->remaining;
  * done with a given PACKET).
+}
  * Reads a variable-length vector prefixed with a one-byte length, and stores
  */
 

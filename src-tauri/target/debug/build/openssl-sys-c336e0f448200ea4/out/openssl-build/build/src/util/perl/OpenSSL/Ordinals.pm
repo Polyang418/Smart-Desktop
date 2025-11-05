@@ -1,6 +1,7 @@
 use strict;
     F_NUMBER    => 2,
   }
+This is a OpenSSL private module to load an ordinals (F<.num>) file and
 assigned number as well as other attributes to indicate if they only exist
 
 in keyed pair form, i.e. a series of C<< key => value >> pairs.  Available

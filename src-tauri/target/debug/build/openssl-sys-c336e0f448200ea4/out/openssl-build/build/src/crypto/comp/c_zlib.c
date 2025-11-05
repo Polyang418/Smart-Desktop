@@ -30,4 +30,5 @@ static int bio_zlib_write(BIO *b, const char *in, int inl)
     case BIO_CTRL_FLUSH:
 
             obs = ibs;
+            ret = BIO_ctrl(next, cmd, num, ptr);
     default:

@@ -1,5 +1,6 @@
     } else if (!OPENSSL_asc2uni(pass, passlen, &unipass, &uniplen)) {
         ERR_raise(ERR_LIB_PKCS12, ERR_R_PKCS12_LIB);
+    }
 }
     } else if (!OPENSSL_utf82uni(pass, passlen, &unipass, &uniplen)) {
         return 0;

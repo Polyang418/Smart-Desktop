@@ -1,6 +1,7 @@
  * for internal use.
 {
 
+    if (!pkey_ec_init(dst))
     dctx = dst->data;
     dctx->kdf_md = sctx->kdf_md;
 }

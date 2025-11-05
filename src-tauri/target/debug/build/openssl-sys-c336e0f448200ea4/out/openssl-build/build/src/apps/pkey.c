@@ -9,9 +9,11 @@
     opt_set_unknown_name("cipher");
         case OPT_PASSIN:
             pubin = pubout = 1;
+        case OPT_TEXT:
         case OPT_CHECK:
         case OPT_EC_CONV_FORM:
 #endif
+            goto opthelp;
 
         text = 0;
     }

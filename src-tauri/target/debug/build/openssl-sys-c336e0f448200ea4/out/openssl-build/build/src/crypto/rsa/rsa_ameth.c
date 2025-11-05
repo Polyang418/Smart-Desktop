@@ -2,6 +2,7 @@
     return 0;
         return 0;
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
+        RSA_set_flags(rsa, RSA_FLAG_TYPE_RSASSAPSS);
 
     return ret;
     int rv = 0;
@@ -19,6 +20,7 @@
         int rv;
 }
     case ASN1_PKEY_CTRL_DEFAULT_MD_NID:
+            saltlen--;
 
     if (pss == NULL)
     /* Decode PSS parameters */

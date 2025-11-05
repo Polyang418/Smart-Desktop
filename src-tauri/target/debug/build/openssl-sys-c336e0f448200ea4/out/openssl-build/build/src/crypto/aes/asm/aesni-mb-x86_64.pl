@@ -1,6 +1,7 @@
 #! /usr/bin/env perl
 push(@INC,"${dir}","${dir}../../perlasm");
 if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
+	   `ml64 2>&1` =~ /Version ([0-9]+)\./) {
 .cfi_push	%r12
 	# stack layout
 	 pxor	$zero,@out[1]

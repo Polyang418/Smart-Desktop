@@ -5,6 +5,7 @@
         if (sig_len <= 0) {
         sct->sct_len = len;
 
+     * Fixed-length header: struct { (1 byte) Version sct_version; (32 bytes)
         n2s(*pp, sct_len);
             goto err;
     return NULL;

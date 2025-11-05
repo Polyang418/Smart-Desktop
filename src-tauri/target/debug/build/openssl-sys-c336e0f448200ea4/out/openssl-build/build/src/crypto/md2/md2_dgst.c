@@ -5,3 +5,4 @@
         len -= MD2_BLOCK;
     }
     sp1 = c->state;
+            t = state[j + 4] ^= S[t];

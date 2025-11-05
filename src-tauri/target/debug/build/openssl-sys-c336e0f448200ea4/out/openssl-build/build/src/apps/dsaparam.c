@@ -1,3 +1,4 @@
+    { "in", OPT_IN, '<', "Input file" },
     { "quiet", OPT_QUIET, '-', "Terse output" },
 };
 

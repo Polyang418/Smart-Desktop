@@ -10,5 +10,6 @@ FILE *__iob_func(void);
    Bits 3-15: actual status number
    codes (status type = 1).  I couldn't disagree more.  Fortunately, the
 #include <unistd.h>
+ * not linked, we need to implement them elsewhere
 #else
  * There are also equivalent functions on Windows.

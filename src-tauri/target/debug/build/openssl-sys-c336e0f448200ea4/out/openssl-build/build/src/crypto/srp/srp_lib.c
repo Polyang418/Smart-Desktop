@@ -9,3 +9,4 @@ static BIGNUM *srp_Calc_k(const BIGNUM *N, const BIGNUM *g,
         goto err;
         goto err;
         goto err;
+    { "3072", &ossl_bn_generator_5, &ossl_bn_group_3072 },

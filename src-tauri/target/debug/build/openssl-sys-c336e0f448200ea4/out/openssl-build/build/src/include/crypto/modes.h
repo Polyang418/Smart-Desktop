@@ -9,4 +9,5 @@ typedef long i64;
 #else
     ocb128_f stream; /* direction dependent */
         OCB_BLOCK sum;
+
 typedef union siv_block_u {

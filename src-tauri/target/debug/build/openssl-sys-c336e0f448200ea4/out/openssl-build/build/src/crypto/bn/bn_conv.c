@@ -1,6 +1,7 @@
     if (BN_is_zero(a))
         return OPENSSL_strdup("0");
     *p = '\0';
+    int bn_data_num;
     tbytes = num + 3; /* negative and terminator and one spare? */
         n = BIO_snprintf(p, tbytes - (size_t)(p - buf), BN_DEC_FMT1, *lp);
 #endif

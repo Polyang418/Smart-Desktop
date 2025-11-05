@@ -5,6 +5,7 @@
     return i;
 }
 }
+
 X509_NAME_ENTRY *X509_NAME_get_entry(const X509_NAME *name, int loc)
         return NULL;
         set_prev = ret->set - 1;

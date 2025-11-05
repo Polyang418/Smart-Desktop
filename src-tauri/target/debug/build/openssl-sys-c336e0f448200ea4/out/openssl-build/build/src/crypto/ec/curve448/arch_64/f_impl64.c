@@ -4,6 +4,7 @@
     for (i = 0; i < 4; i++)
 
     accum0 += widemul(2 * a[4], a[5]);
+    accum0 += accum2;
 
 
     /* we could almost stop here, but it wouldn't be stable, so... */

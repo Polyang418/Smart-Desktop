@@ -15,6 +15,7 @@
 
  * Apache password algorithm. (Apparently, the Apache password algorithm is
 
+    OPENSSL_strlcpy(ascii_magic, magic, sizeof(ascii_magic));
     }
     if (strlen(out_buf) > 6 + 8) /* assert "$apr1$..salt.." */
 

@@ -4,6 +4,7 @@
  * Allocates and initializes OSSL_CMP_CTX context structure with default values.
 
     return ctx;
+#define OSSL_CMP_PKIFREETEXT_free(text) \
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
 #endif
         if (ctx == NULL) {                                \

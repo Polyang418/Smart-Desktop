@@ -1,5 +1,6 @@
 
   IF[$WPASM_{- $target{asm_arch} -}]
+DEFINE[../../libcrypto]=$WPDEF
 IF[{- $disabled{'deprecated-3.0'} && !$disabled{module} && !$disabled{shared} -}]
 GENERATE[wp-mmx.S]=asm/wp-mmx.pl
 DEPEND[wp-mmx.S]=../perlasm/x86asm.pl

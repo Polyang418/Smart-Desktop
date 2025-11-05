@@ -66,6 +66,7 @@ $code.=<<___;
 	 vpshufb	$bswap,$Ij,$Ij
 	jmp		.Loop8x_avx
 	 vpclmulqdq	\$0x00,$HK,  $T2,$Xmi
+	 vpxor		$Ii,$T2,$T2
 	 vpclmulqdq	\$0x10,$HK,  $T1,$Zmi
 
 	vmovdqu		0x20-0x40($Htbl),$HK

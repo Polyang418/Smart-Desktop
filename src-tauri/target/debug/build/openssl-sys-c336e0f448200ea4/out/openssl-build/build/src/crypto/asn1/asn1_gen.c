@@ -23,6 +23,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
             break;
             ERR_raise_data(ERR_LIB_ASN1, ASN1_R_INVALID_MODIFIER,
     int derlen;
+
     int exp_constructed, int exp_pad, int imp_ok)
 
 static int asn1_str2tag(const char *tagstr, int len)

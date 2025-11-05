@@ -9,6 +9,7 @@ static int s390x_fc_from_md(const EVP_MD *md)
             return 0;
                 return 0;
                 return 0;
+        }
 
     if (!ossl_assert(len <= ctx->plat.s390x.size))
         break;

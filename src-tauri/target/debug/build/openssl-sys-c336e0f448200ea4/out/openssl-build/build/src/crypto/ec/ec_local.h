@@ -5,6 +5,7 @@
         size_t len, BN_CTX *);
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */
+    size_t seed_len;
      * poly[k+1]=-1. All elliptic curve irreducibles have at most 5 non-zero
     g->pre_comp_type = PCT_##type, g->pre_comp.type = pre
     EC_POINT *pub_key;

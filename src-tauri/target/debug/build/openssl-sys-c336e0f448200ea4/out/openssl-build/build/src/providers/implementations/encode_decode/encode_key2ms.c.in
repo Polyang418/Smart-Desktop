@@ -1,3 +1,4 @@
+ */
 #include "internal/passphrase.h"
 
     BIO *out = ossl_bio_new_from_core_bio(ctx->provctx, cout);

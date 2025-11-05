@@ -7,6 +7,7 @@ const OPTIONS pkcs7_options[] = {
             break;
         case OPT_QUIET:
 
+                    X509_print(out, x);
 
                 if (!noout)
 

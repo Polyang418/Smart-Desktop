@@ -25,6 +25,7 @@ struct doall_dgst_digests {
 
                             sigkey, sigbuf, siglen, sig_name,
                             argv[i]))
+    EVP_MD_CTX_free(signctx);
     } else {
  */
 static void print_out(BIO *out, unsigned char *buf, size_t len,
@@ -33,5 +34,6 @@ static void print_out(BIO *out, unsigned char *buf, size_t len,
             BIO_printf(out, "%s(%s)= ", md_name, file);
     if (i > 0)
     EVP_PKEY *key, unsigned char *sigin, int siglen,
+            allocated_buf = app_malloc(len, "Signature buffer");
         BIO_get_md_ctx(bp, &ctx);
 

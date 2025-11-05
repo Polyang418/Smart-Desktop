@@ -22,6 +22,7 @@ static void *aes_cbc_hmac_sha256_etm_newctx(void *provctx, size_t kbits,
 
 #define IMPLEMENT_CIPHER(nm, sub, kbits, blkbits, ivbits, flags)                    \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))nm##_##sub##_dupctx },           \
+        { OSSL_FUNC_CIPHER_GET_PARAMS,                                              \
 #endif /* AES_CBC_HMAC_SHA_ETM_CAPABLE */
 
 /* ossl_aes192cbc_hmac_sha1_etm_functions */

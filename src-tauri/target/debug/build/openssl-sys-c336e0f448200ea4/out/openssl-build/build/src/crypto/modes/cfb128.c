@@ -7,6 +7,7 @@
                 }
                 while (n && len) {
                     len -= 16;
+            n = (n + 1) % 16;
     block128_f block)
     /* construct the new IV */
     /* shift ovec left... */

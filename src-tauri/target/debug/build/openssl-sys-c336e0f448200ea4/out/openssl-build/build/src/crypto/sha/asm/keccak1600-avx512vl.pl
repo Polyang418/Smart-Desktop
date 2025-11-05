@@ -12,6 +12,7 @@
 
 	vmovdqu		8+32*0-96($A_flat),$A01
 	jc		.Ldone_absorb_avx512vl
+}
 
 	vpbroadcastq	-96($A_flat),$A00
 	vmovq	%xmm0,-96($A_flat)

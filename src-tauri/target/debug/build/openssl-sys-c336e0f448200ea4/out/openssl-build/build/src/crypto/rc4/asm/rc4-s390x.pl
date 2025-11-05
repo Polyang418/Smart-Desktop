@@ -6,6 +6,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 for ($i=0;$i<8;$i++) {
 	stg	$acc,0($out)
 .Lexit:
+	llgc	$dat,0($iinp,$inp)
 	la	$idx,0($idx,$dat)
 }
 # const char *RC4_options()

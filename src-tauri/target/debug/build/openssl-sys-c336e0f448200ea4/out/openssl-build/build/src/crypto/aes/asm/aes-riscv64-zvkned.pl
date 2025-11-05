@@ -38,6 +38,7 @@ L_small:
 $code .= <<___;
 
 ###############################################################################
+    li $T0, 10
     li $T0, 14
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
     # Load all 13 round keys to v1-v13 registers.
@@ -51,6 +52,7 @@ $code .= <<___;
 .size L_ecb_dec_256,.-L_ecb_dec_256
 .p2align 3
     @{[vaeskf1_vi $V12, $V11, 2]}   # v12 <- rk3  (w[ 8,11])
+    @{[vse32_v $V11, $KEYP]}
     @{[vse32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16

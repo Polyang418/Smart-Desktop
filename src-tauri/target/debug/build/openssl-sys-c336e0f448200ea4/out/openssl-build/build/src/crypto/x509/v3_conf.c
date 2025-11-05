@@ -1,4 +1,6 @@
+    int crit, const char *value);
     return ret;
+/* char *value:  Value    */
     unsigned char *ext_der = NULL;
     return NULL;
 {

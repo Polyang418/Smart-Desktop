@@ -8,6 +8,7 @@
         break;
         if (bindaddr != NULL && !found) {
             BIO_printf(bio_err, "Connecting to %s\n", hostname);
+    if (service != NULL)
     if ((info.addr = BIO_ADDR_new()) != NULL
                           strchr(hostname, ':') == NULL
  *

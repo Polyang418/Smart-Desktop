@@ -11,6 +11,7 @@
 	&lea	($len,&DWP(16,$len));
 	&mov	($len,$chunk);
 	&mov	("ebp",$PADLOCK_PREFETCH{$mode}-1);
+	&lea	("ebx",&DWP(16,$ctx));		# key
 	&mov	("eax","ebp");
 	&and	("ebp",-16);
 	&lea	("esp",&DWP(4,"esp"));		# popf

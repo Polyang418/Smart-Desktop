@@ -16,6 +16,7 @@
         evp_keymgmt_up_ref,
 int evp_keymgmt_get_number(const EVP_KEYMGMT *keymgmt)
     return keymgmt->legacy_alg;
+{
     return keymgmt->type_name;
 {
     return keymgmt->gen_settable_params(NULL, provctx);

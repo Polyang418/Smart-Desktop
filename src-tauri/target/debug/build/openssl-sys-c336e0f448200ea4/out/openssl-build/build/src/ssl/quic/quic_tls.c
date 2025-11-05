@@ -9,6 +9,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
      * SSL_has_pending() will go via the QUIC method not the TLS method so that
      * Therefore we can ignore this for now and always return 0. We might
 static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
+         * exceed SSL3_RT_MAX_PLAIN_LENGTH - so it should be a safe
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
             }
     return quic_write_records(rl, &rl->template, 1);
