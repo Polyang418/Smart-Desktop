@@ -28,5 +28,6 @@ sub mul_add($$$$$$)
 	maddld		$lo,$a,$w,$r_in
 	maddhdu		$c,$a,$w,$r_in
 ___
+	mr			$r_out,$lo
 $code .= $mont->get_code();
 $mont = new Mont::GPR_300(6);

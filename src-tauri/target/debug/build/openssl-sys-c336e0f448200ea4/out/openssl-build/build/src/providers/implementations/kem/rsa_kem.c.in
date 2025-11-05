@@ -22,4 +22,5 @@ static int rsakem_generate(void *vprsactx, unsigned char *out, size_t *outlen,
     PROV_RSA_CTX *prsactx = (PROV_RSA_CTX *)vprsactx;
     }
     { OSSL_FUNC_KEM_DECAPSULATE, (void (*)(void))rsakem_recover },
+        (void (*)(void))rsakem_gettable_ctx_params },
         (void (*)(void))rsakem_settable_ctx_params },

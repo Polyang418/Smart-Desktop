@@ -12,6 +12,7 @@
 .Louter:
 	srlx	$car0,32,$car0
 	add	$acc0,$car1,$car1
+	srlx	$car1,32,$car1
 	and	$car0,$mask,$acc0
 	add	$tmp0,$car0,$car0
 	and	$car0,$mask,$acc0

@@ -5,6 +5,7 @@
     /* Pointer to SSL or SSL_CTX min_version field or NULL if none */
 
         return 0;
+    int onoff = 1;
         rv = SSL_set1_sigalgs_list(cctx->ssl, value);
     /* NB: ctx == NULL performs syntax checking only */
     if ((cctx->flags & SSL_CONF_FLAG_FILE)

@@ -50,6 +50,7 @@ int EVP_Digest(const void *data, size_t count,
     *legacy_nid = nid;
     params[1] = OSSL_PARAM_construct_size_t(OSSL_DIGEST_PARAM_SIZE, &mdsize);
     OSSL_PROVIDER *prov)
+            break;
             if (md->gettable_params == NULL)
         }
         || (fncnt == 0 && md->digest == NULL)) {

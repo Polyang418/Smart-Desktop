@@ -17,6 +17,7 @@
         return "TWCKE";
     case TLS_ST_CW_CHANGE:
         return "TWSKE";
+    case TLS_ST_CW_END_OF_EARLY_DATA:
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:

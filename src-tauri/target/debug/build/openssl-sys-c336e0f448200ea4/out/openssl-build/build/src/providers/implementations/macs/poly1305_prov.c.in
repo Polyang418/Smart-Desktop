@@ -3,6 +3,7 @@ static size_t poly1305_size(void)
     Poly1305_Init(&ctx->poly1305, key);
         return 0;
         return 1;
+    if (!ossl_prov_is_running())
 static const OSSL_PARAM *poly1305_gettable_params(void *provctx)
 {
 

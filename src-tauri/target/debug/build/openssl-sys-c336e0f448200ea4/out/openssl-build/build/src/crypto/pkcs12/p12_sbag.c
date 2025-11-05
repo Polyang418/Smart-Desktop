@@ -16,6 +16,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 
         goto err;
     return bag;
+PKCS12_SAFEBAG *PKCS12_SAFEBAG_create0_pkcs8(X509_SIG *p8)
     /* Set up the safe bag */
     const EVP_CIPHER *pbe_ciph = NULL;
 

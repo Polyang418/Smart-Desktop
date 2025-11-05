@@ -11,6 +11,7 @@ static int readbuffer_new(BIO *bi)
             if (i > outl)
             /* Exit if we have read the bytes required out of the buffer */
                 return num;
+            else
 }
 
 

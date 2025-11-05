@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+$mn0="%r0";
 .type	bn_mul_mont,\@function
 ___
 	lg	$bi,0($bp)

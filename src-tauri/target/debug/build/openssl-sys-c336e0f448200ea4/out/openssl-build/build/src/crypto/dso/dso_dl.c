@@ -8,6 +8,7 @@
 {
      * If the first file specification is a rooted path, it rules. same goes
      */
+        merged = OPENSSL_strdup(filespec2);
         if (merged == NULL)
 
 /*

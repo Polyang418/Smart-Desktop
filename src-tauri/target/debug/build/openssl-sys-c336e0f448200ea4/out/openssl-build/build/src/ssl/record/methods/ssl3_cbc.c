@@ -5,6 +5,7 @@
     size_t mac_secret_length, char is_sslv3)
            len, max_mac_bytes, num_blocks,
     /* hmac_pad is the masked HMAC key. */
+    EVP_MD_CTX *md_ctx = NULL;
     char length_is_big_endian = 1;
         length_is_big_endian = 0;
         md_final_raw = tls1_sha1_final_raw;

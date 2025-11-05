@@ -42,6 +42,7 @@ $code=<<___;
 	and	%o1,$mask,%o1
 	or	%o2,%o0,%o0
 	ba	.Linner
+		fmuld	$alo,$bc,$aloc
 	ldx	[%sp+$bias+$frame+0],%o0
 	ldx	[%sp+$bias+$frame+8],%o1
 		faddd	$ahia,$nhia,$nhia

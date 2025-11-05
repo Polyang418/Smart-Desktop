@@ -6,6 +6,7 @@ typedef u64 u64_a1 __attribute((__aligned__(1)));
 #endif
         return;
         ctx->cmac.c[8] ^= (u8)(alen >> 8);
+static void ctr64_inc(unsigned char *counter)
         ++c;
 }
     unsigned int i, L;

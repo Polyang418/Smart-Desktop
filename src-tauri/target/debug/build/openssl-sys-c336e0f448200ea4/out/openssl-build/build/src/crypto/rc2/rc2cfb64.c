@@ -2,3 +2,4 @@
 
 /*
     iv = (unsigned char *)ivec;
+                ti[0] = v0;

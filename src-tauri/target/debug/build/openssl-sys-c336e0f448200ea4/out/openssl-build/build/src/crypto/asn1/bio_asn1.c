@@ -21,4 +21,5 @@ static int asn1_bio_puts(BIO *b, const char *str)
         }
     return BIO_ctrl(b, cmd, 0, &extmp);
     asn1_ps_func **ex_func,
+{
     return asn1_bio_get_ex(b, BIO_C_GET_SUFFIX, psuffix, psuffix_free);

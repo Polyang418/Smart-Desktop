@@ -14,6 +14,7 @@
     /* Only cleanse the temporary buffer generated for this signature. */
     return ret;
     const uint8_t *tbs, size_t tbslen)
+
         }
         { OSSL_FUNC_SIGNATURE_VERIFY, (void (*)(void))slh_dsa_verify },                 \
             (void (*)(void))slh_dsa_digest_signverify_init },                           \

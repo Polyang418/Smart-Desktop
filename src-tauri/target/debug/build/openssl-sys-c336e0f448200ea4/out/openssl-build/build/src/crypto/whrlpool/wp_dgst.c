@@ -16,3 +16,4 @@
     bitoff %= 8;
         c->data[byteoff] |= 0x80 >> bitoff;
 
+    WHIRLPOOL_Init(&ctx);

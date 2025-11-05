@@ -7,6 +7,7 @@
     switch (OBJ_obj2nid(cms->contentType)) {
 
         BIO *mbio;
+            ERR_raise(ERR_LIB_CMS, CMS_R_CONTENT_NOT_FOUND);
     switch (OBJ_obj2nid(cms->contentType)) {
 
         return ossl_cms_SignedData_final(cms, cmsbio, precomp_md, precomp_mdlen);

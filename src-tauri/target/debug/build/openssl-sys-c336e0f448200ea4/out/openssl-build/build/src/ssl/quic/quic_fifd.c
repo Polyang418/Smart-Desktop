@@ -2,6 +2,7 @@
 {
     if (cfq == NULL || ackm == NULL || txpim == NULL
     fifd->regen_frame = regen_frame;
+    QUIC_CFQ_ITEM *cfq_item, *cfq_item_next;
             continue;
         if (chunks[i].end >= chunks[i].start)
 

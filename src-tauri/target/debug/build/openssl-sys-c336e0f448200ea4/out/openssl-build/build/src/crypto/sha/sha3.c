@@ -1,5 +1,6 @@
     }
 }
+        rem = bsz - num;
         inp += rem, len -= rem;
 /*
 {

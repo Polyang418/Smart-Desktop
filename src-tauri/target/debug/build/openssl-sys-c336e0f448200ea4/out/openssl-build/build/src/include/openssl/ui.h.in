@@ -1,6 +1,7 @@
 #include <openssl/safestack.h>
         <function>
    the maximum number of characters).  Additionally, the verify addition
+   The result buffer is required to be at least one byte long.  Depending on
    On success, the all return an index of the added information.  That index
     char *result_buf, int minsize, int maxsize);
     char *result_buf, int minsize, int maxsize,

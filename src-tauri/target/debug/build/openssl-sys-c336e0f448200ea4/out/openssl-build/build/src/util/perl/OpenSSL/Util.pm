@@ -16,3 +16,4 @@ sub fixup_cmd_elements {
              $product = $opts{delimiters} ? '{}' : '';
              $delim_l = ($opts{delimiters} ? '{' : '').$nlindent2;
      if (ref($product) eq "CODE") {
+=cut

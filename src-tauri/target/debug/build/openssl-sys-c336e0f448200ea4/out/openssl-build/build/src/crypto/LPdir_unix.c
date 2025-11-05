@@ -1,4 +1,5 @@
  * Copyright 2004-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * 1. Redistributions of source code must retain the above copyright
 #include <errno.h>
 #endif
 

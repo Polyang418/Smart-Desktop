@@ -4,9 +4,11 @@
 
 
          */
+     * ossl_provider_find ups the ref count, so we free it again here. We can
 
     if (ctx == NULL)
     gbl = ossl_lib_ctx_get_data(ctx, OSSL_LIB_CTX_CHILD_PROVIDER_INDEX);
+            break;
             break;
             gbl->c_prov_up_ref
             /* Just ignore anything we don't understand */

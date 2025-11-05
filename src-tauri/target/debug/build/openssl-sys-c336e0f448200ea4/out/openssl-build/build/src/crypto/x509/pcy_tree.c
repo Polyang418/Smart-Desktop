@@ -13,10 +13,12 @@ static void expected_print(BIO *channel,
  *
 {
      * node.
+        ossl_policy_data_free(data);
     X509_POLICY_NODE *node, X509_POLICY_TREE *tree)
         }
         return 0;
 }
+ */
         for (i = sk_X509_POLICY_NODE_num(nodes) - 1; i >= 0; i--) {
             node = sk_X509_POLICY_NODE_value(nodes, i);
             /* If we zapped anyPolicy at top then tree is empty */

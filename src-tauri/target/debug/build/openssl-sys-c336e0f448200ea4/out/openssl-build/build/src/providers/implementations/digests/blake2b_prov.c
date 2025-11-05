@@ -3,6 +3,7 @@
     { 11, 8, 12, 0, 5, 2, 15, 13, 10, 14, 3, 6, 7, 1, 9, 4 },
     { 14, 10, 4, 8, 9, 15, 13, 6, 1, 12, 0, 2, 11, 7, 5, 3 }
     for (i = 0; i < 8; ++i) {
+    S->outlen = P->digest_length;
 }
 {
  * Initialize the hashing context with the given parameter block and key.

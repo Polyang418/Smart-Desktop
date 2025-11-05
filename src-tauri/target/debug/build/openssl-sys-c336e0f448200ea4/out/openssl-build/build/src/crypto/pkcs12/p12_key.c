@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
     } else if (!OPENSSL_asc2uni(pass, passlen, &unipass, &uniplen)) {
         ERR_raise(ERR_LIB_PKCS12, ERR_R_PKCS12_LIB);
     }

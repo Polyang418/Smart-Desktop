@@ -13,6 +13,7 @@
     zlib_oneshot_compress_block,
     if (zlib_dso != NULL) {
 #ifdef ZLIB_SHARED
+
     int ocount; /* Amount of data in output buffer */
 
 #define ZLIB_DEFAULT_BUFSIZE 1024

@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
     int certReqId; /* of ir/cr/kur, OSSL_CMP_CERTREQID_NONE for p10cr */
     OSSL_CMP_SRV_clean_transaction_cb_t clean_transaction;
+void OSSL_CMP_SRV_CTX_free(OSSL_CMP_SRV_CTX *srv_ctx)
 
     ctx->polling = 0;
 {

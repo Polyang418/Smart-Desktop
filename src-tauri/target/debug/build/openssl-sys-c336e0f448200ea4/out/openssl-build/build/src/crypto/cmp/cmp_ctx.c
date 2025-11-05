@@ -1,5 +1,6 @@
 #include "cmp_local.h"
         if (ctx == NULL) {                                   \
+    DEFINE_OSSL_set0_NAME(OSSL_CMP_CTX, trusted, trusted, X509_STORE)
      * the CMP server and potentially others (TLS server, newly enrolled cert).
  * Allocates and initializes OSSL_CMP_CTX context structure with default values.
 

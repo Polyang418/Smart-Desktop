@@ -8,6 +8,7 @@
 /** Returns GFp methods using montgomery multiplication.
 OSSL_DEPRECATEDIN_3_0 const EC_METHOD *EC_GFp_nist_method(void);
 #endif
+/********************************************************************/
 EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 /** Returns the montgomery data for order(Generator)
@@ -58,6 +59,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
 /********************************************************************/
     long len);
  */
+ *  \param  fp   file descriptor to which the information is printed
 
  *  it is actually specified in ANSI X9.63.
 

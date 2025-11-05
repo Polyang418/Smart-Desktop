@@ -8,6 +8,7 @@ rv64i_zvksed_sm4_set_encrypt_key:
     @{[vse32_v $vk3, $keys]} # rk[12:15]
 .size rv64i_zvksed_sm4_set_encrypt_key,.-rv64i_zvksed_sm4_set_encrypt_key
     # Load the FK.
+    addi $keys, $keys, 16
 #                               const SM4_KEY *key);
     # Order of elements was adjusted in set_decrypt_key()
     @{[vle32_v $vk2, $keys]} # rk[11:8]

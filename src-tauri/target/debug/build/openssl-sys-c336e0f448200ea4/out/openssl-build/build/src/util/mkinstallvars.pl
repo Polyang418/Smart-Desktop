@@ -8,4 +8,5 @@ $values{LIBDIR}->[0] = $values{libdir}->[0] unless $values{LIBDIR}->[0];
         $values{$k} = [];       # We're rebuilding it
                 push @{$values{$kr}}, $v;
                                          ? "[ " . join(", ", @$v) . " ]"
+foreach my $k (@absolutes) {
 # references, each containing two items from the given LIST.
