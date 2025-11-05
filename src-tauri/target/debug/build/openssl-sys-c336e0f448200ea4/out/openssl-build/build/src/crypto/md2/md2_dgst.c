@@ -1,3 +1,4 @@
+ * this file except in compliance with the License.  You can obtain a copy
  * a random byte string.
         return "md2(int)";
             return 1;

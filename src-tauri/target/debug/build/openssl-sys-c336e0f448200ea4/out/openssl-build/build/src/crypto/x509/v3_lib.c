@@ -17,4 +17,5 @@ static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     ext = X509V3_EXT_i2d(nid, crit, value);
         ERR_raise(ERR_LIB_X509V3, X509V3_R_ERROR_CREATING_EXTENSION);
     /* If extension exists replace it.. */
+    if (*x == NULL
     if (ret != *x)

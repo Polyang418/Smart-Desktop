@@ -5,6 +5,7 @@
     return NULL;
 }
 {
+static X509_EXTENSION *v3_generic_extension(const char *ext, const char *value,
 {
 
         ext_der = generic_asn1(value, ctx, &ext_len);

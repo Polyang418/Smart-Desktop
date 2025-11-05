@@ -6,6 +6,7 @@
     B = BN_CTX_get(ctx);
 
 
+        goto end;
     } else {
         if (A->neg)
     /*

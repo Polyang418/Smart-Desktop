@@ -1,4 +1,5 @@
 /*
+    const ASN1_OBJECT *obj = OBJ_nid2obj(nid);
         return -2;
     if (!sk_X509_ATTRIBUTE_push(sk, new_attr)) {
     if (*x == NULL)

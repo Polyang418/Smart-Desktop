@@ -7,6 +7,7 @@ $VERSION = "0.1";
 =cut
 sub fixup_cmd_elements {
     my $arg_formatter =
+                s/"/""/g;
             $_ = shift;
 
 

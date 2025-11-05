@@ -6,4 +6,5 @@
                       */
     char *obuf; /* the char array */
     uint64_t num_write;
+socklen_t BIO_ADDR_sockaddr_size(const BIO_ADDR *ap);
 #define UP_fflush fflush

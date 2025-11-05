@@ -4,6 +4,7 @@
 # unaligned input is not available).
 # Special thanks to polarhome.com for providing HP-UX account.
 
+$FRAME=14*$SIZE_T+$FRAME_MARKER;# 14 saved regs + frame marker
     "%r9", "%r10","%r11","%r12","%r13","%r14","%r15","%r16",$t0);
 	addl	$t0,$e,$e
 	shd	$a,$a,27,$t1

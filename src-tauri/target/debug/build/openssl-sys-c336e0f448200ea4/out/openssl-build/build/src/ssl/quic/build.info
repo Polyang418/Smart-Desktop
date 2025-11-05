@@ -1,1 +1,2 @@
+    SOURCE[$LIBSSL]=quic_cfq.c quic_txpim.c quic_fifd.c quic_txp.c
     SOURCE[$LIBSSL]=quic_srtm.c quic_srt_gen.c

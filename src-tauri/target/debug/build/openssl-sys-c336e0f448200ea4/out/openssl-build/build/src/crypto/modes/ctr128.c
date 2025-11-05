@@ -9,3 +9,4 @@
     unsigned int n;
             if (len) {
         --n;
+    unsigned char ivec[16],

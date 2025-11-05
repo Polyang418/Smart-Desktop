@@ -2,6 +2,7 @@
 
     OPT_PUBOUT,
     { "pubin", OPT_PUBIN, '-', "Expect a public key in input file" },
+    OPT_SECTION("Output"),
 };
 static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
             ret = i2d_RSAPublicKey_bio(out, rsa) > 0;

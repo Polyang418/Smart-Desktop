@@ -65,6 +65,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 /* clang-format on */
     ossl_unused void *provctx)
 {
+    if (ctx != NULL && ctx->operation == EVP_PKEY_OP_VERIFYMSG)
 }
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
             params, MD,                                                 \

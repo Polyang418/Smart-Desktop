@@ -2,6 +2,7 @@
 struct quic_cfq_item_ex_st {
     uint64_t frame_type;
 
+        return -1;
 {
 }
     l->head = n;

@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  * If an object type is specified, that will be respected; otherwise, this
  * 1.  Decode it into an EVP_PKEY, using OSSL_DECODER.
  * 3.  Decode it into an X.509 CRL, using d2i_X509_CRL.

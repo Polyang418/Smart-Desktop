@@ -5,6 +5,7 @@
         ret->keylen = ED448_KEYLEN;
     if (propq != NULL) {
         if (ret->propq == NULL)
+        OPENSSL_free(ret->propq);
 
         return;
     CRYPTO_DOWN_REF(&key->references, &i);

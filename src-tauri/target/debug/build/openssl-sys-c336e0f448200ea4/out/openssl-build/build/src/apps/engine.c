@@ -3,6 +3,7 @@
     { "v", OPT_V, '-', "List 'control commands' For each specified engine" },
 
         *size = ((len + expand - 1) / expand) * expand;
+        p = *buf = app_malloc(*size, "engine buffer");
 
         if (len > *size) {
     strcpy(p, s);

@@ -16,6 +16,7 @@
         }
                 goto err;
 
+            goto err;
         const X509_ALGOR *sig_alg;
         if (X509_signature_print(bp, sig_alg, sig) <= 0)
 err:

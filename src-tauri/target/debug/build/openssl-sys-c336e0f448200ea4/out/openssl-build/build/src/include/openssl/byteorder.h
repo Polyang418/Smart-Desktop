@@ -2,6 +2,7 @@
 #define OSSL_BE32TOH(x) _byteswap_ulong(x)
 #define OSSL_HTOBE16(x) htobe16(x)
 #define OSSL_HTOBE32(x) htobe32(x)
+#define OSSL_HTOBE64(x) htobe64(x)
 #define OSSL_BE16TOH(x) be16toh(x)
 #if defined(__OpenBSD__)
 #define OSSL_HTOBE32(x) htobe32(x)

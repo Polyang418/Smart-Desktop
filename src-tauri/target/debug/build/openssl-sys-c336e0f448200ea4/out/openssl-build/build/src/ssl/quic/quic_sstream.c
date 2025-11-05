@@ -4,6 +4,7 @@
         /* No new bytes to send, but we might have a FIN */
      * We can only send a contiguous range of logical bytes in a single
                 &src, &src_len))
+            break;
     hdr->len = total_len;
     size_t num_iov = OSSL_NELEM(iov);
 

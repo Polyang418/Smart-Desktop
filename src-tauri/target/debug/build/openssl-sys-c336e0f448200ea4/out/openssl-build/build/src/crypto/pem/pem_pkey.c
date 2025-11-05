@@ -3,6 +3,7 @@
 
 
             ERR_clear_last_mark();
+        pkey = NULL;
 {
                 bp, cb, u)) {
 

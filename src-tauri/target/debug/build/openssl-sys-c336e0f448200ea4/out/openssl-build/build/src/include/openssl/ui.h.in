@@ -1,3 +1,4 @@
+ * {- join("\n * ", @autowarntext) -}
 #include <openssl/safestack.h>
         <function>
    the maximum number of characters).  Additionally, the verify addition

@@ -7,6 +7,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
         && !OSSL_PARAM_set_octet_string(p, ctx->base.oiv, ctx->base.ivlen)
     return 1;
+    OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
     OSSL_PARAM_END
 }
 static void *aes_cbc_hmac_sha256_etm_newctx(void *provctx, size_t kbits,
@@ -23,6 +24,7 @@ static void *aes_cbc_hmac_sha256_etm_newctx(void *provctx, size_t kbits,
 #define IMPLEMENT_CIPHER(nm, sub, kbits, blkbits, ivbits, flags)                    \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))nm##_##sub##_dupctx },           \
         { OSSL_FUNC_CIPHER_GET_PARAMS,                                              \
+            (void (*)(void))nm##_##kbits##_##sub##_get_params },                    \
 #endif /* AES_CBC_HMAC_SHA_ETM_CAPABLE */
 
 /* ossl_aes192cbc_hmac_sha1_etm_functions */

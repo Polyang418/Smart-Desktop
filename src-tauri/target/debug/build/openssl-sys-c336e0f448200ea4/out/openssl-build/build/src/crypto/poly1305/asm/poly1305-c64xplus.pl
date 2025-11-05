@@ -2,6 +2,7 @@
 # processed byte. Comparison to compiler-generated code is problematic,
 	.if	.ASSEMBLER_VERSION<7000000
 	.asg	poly1305_emit,_poly1305_emit
+	STDW	B17:B16,*${CTXA}[5]	; save s3:s1
 	.align	32
 _poly1305_blocks:
 
