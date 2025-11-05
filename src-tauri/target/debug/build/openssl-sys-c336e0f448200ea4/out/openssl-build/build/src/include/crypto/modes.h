@@ -7,6 +7,7 @@ typedef long i64;
 #endif
 
 #else
+    block128_f decrypt;
     ocb128_f stream; /* direction dependent */
         OCB_BLOCK sum;
 

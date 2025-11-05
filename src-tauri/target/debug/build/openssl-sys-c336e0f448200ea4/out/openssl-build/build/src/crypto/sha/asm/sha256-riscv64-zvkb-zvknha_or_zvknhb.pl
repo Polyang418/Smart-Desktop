@@ -1,6 +1,8 @@
 # choice of either of the following two licenses:
 
     @{[vle32_v $V14, $KT]}
+
+    @{[vluxei8_v $V7, $H2, $V26]}
     @{[vsetivli "zero", 1, "e8", "m1", "ta", "ma"]}
     # Decrement length by 1
     @{[vsha2cl_vv $V7, $V6, $V5]}

@@ -9,3 +9,4 @@ IF[{- !$disabled{asm} -}]
 IF[{- !$disabled{module} && !$disabled{shared} -}]
 GENERATE[aesfx-sparcv9.S]=asm/aesfx-sparcv9.pl
 GENERATE[aes-ppc.s]=asm/aes-ppc.pl
+GENERATE[aes-parisc.s]=asm/aes-parisc.pl

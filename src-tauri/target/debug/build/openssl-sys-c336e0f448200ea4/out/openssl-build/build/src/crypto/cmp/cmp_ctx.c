@@ -8,6 +8,7 @@
 #define OSSL_CMP_PKIFREETEXT_free(text) \
         && ossl_cmp_ctx_set1_validatedSrvCert(ctx, NULL)
 #endif
+    X509_NAME_free(ctx->recipient);
         if (ctx == NULL) {                                \
 #define DEFINE_OSSL_get(PREFIX, FIELD, TYPE, ERR_RET)    \
         if (ctx == NULL) {                               \

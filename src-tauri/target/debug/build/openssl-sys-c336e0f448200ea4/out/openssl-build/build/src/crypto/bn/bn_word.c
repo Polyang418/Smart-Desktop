@@ -2,5 +2,6 @@
 #include "bn_local.h"
 
 #endif
+
     w &= BN_MASK2;
         a->d[i] = w;

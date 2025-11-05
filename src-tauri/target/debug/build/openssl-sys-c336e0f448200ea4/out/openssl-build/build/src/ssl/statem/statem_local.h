@@ -14,6 +14,7 @@ int tls_parse_ctos_server_name(SSL_CONNECTION *s, PACKET *pkt,
     size_t chainidx);
 #endif
 EXT_RETURN tls_construct_stoc_key_share(SSL_CONNECTION *s, WPACKET *pkt,
+    X509 *x, size_t chainidx);
 EXT_RETURN tls_construct_stoc_cryptopro_bug(SSL_CONNECTION *s, WPACKET *pkt,
     unsigned int context,
 #ifndef OPENSSL_NO_SRP

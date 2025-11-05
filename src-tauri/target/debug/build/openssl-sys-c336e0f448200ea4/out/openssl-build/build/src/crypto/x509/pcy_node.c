@@ -1,3 +1,4 @@
+ * in the file LICENSE in the source distribution or at
 #include <openssl/x509v3.h>
     const X509_POLICY_NODE *const *b)
     idx = sk_X509_POLICY_NODE_find(nodes, &l);

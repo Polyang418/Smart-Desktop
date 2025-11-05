@@ -2,6 +2,7 @@
     int index;
         m = p_str + 320 * 2; /* should not cross page */
     rsaz_1024_gather5_avx2(result, table_s, 2);
+    rsaz_1024_scatter5_avx2(table_s, result, 6);
     rsaz_1024_scatter5_avx2(table_s, result, 5);
     rsaz_1024_sqr_avx2(result, result, m, k0, 1);
     rsaz_1024_mul_avx2(result, result, a_inv, m, k0);

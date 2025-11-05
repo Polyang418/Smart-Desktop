@@ -14,6 +14,7 @@ $code.=<<___;
 	xor	$hi,$lo
 	mov	8*13(%rsp),%rbp
 .align	16
+	mov	248($context),%rbx	# pull context->Rip
 	mov	8*14(%rax),%rbx
 	mov	8*15(%rax),%rdi
 	mov	%rdi,176($context)	# restore context->Rdi

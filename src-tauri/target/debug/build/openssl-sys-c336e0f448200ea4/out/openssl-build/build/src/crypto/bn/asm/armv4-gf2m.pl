@@ -10,6 +10,7 @@
 	tst	$a,#1<<30
 	mov	pc,lr
 $code.=<<___;
+.align	5
 # if !defined(_WIN32)
 # endif
 	bl	mul_1x1_ialu		@ a1·b1

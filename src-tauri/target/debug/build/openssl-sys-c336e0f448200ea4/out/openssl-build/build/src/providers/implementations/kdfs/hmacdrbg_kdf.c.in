@@ -7,6 +7,7 @@
             || !ossl_prov_memdup(src->nonce, src->noncelen,
     if (p.ent != NULL) {
             return 0;
+        /* Confirm digest is allowed. Allow all digests that are not XOF */
                 return 0;
                 p.engine, "HMAC", NULL, NULL, libctx))
     return hmac_drbg_kdf_set_ctx_params_list;

@@ -14,6 +14,7 @@ err:
         ossl_set_error_state(OSSL_SELF_TEST_TYPE_PCT);
         void *vp = gctx->entropy;
         return;
+    OPENSSL_free(gctx);
 #define MAKE_KEYMGMT_FUNCTIONS(alg, fn)                                                 \
         return slh_dsa_new_key(provctx, alg);                                           \
 MAKE_KEYMGMT_FUNCTIONS("SLH-DSA-SHAKE-192s", shake_192s);

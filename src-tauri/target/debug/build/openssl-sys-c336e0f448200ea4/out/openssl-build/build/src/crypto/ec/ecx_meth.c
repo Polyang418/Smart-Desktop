@@ -38,6 +38,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 }
 
     ecx_security_bits,
+    ecx_security_bits,
 
 
     ed448_import_from,
@@ -53,6 +54,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
 
 }
             return 1;
+    pkey_ecx_keygen,
     if (privkey == NULL) {
         goto err;
     ossl_ecx_key_free(key);

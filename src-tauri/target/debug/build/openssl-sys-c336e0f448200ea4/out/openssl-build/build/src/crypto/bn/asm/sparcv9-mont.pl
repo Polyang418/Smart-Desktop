@@ -40,4 +40,5 @@
 	ld	[$tp+8],$tpj			! tp[j]
 	and	$car0,$mask,$acc0
 	bl	%icc,.Lsqr_last
+	and	$acc0,$mask,$acc0
 	st	$car1,[$tp]

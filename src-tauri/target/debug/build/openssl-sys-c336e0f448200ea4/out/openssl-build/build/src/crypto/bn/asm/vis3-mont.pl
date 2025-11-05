@@ -22,3 +22,4 @@ $rp="%o0";	# BN_ULONG *rp,
 !.Linner
 	addxc	%g0,	$hi1,	$hi1
 	addxccc	$hi1,	$hi0,	$hi1
+

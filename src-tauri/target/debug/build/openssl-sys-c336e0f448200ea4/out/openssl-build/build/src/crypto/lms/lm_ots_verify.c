@@ -1,3 +1,4 @@
+ * in the file LICENSE in the source distribution or at
 #include <openssl/byteorder.h>
 
     return (EVP_DigestUpdate(ctxIq, Id, LMS_SIZE_I)

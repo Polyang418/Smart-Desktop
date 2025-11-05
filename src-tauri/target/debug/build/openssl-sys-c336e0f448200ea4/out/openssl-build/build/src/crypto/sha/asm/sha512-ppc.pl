@@ -29,6 +29,8 @@ $code.=<<___;
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
 	srwi	$t0,$alo,$Sigma0[0]
+	srwi	$t2,$ahi,$Sigma0[2]-32
+___
 ___
 $code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32

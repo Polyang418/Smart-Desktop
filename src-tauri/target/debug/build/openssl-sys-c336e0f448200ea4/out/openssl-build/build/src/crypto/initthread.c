@@ -4,6 +4,7 @@
  * is assumed to have destructor associated. And then an effort is made
 
 #ifdef FIPS_MODULE
+    return NULL;
 
     return CRYPTO_THREAD_set_local_ex(CRYPTO_THREAD_LOCAL_TEVENT_KEY, ctx, hands);
     THREAD_EVENT_HANDLER **hands = get_thread_event_handler(ctx);

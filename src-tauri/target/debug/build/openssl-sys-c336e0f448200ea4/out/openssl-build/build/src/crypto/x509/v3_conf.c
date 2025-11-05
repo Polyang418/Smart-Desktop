@@ -1,6 +1,7 @@
     int crit, const char *value);
     return ret;
 /* char *value:  Value    */
+static X509_EXTENSION *do_ext_i2d(const X509V3_EXT_METHOD *method,
     unsigned char *ext_der = NULL;
     return NULL;
 }
@@ -12,6 +13,7 @@ static X509_EXTENSION *v3_generic_extension(const char *ext, const char *value,
         ERR_raise(ERR_LIB_X509V3, ERR_R_ASN1_LIB);
 
     typ = ASN1_generate_v3(value, ctx);
+        return NULL;
     while ((idx = X509v3_get_ext_by_OBJ(sk, obj, -1)) >= 0)
     STACK_OF(X509_EXTENSION) **sk)
             return 0;

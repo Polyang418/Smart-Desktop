@@ -2,6 +2,8 @@
 #include "internal/cryptlib.h"
 
     /* Size of buffer */
+        return 0;
+}
 {
 
 static int asn1_bio_write(BIO *b, const char *in, int inl)

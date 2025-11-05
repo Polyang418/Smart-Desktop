@@ -20,6 +20,7 @@ void aes256_t4_xts_decrypt(const unsigned char *in, unsigned char *out,
 void rv64i_zkne_encrypt(const unsigned char *in, unsigned char *out,
 
 
+#elif defined(OPENSSL_CPUID_OBJ) && defined(__riscv) && __riscv_xlen == 32
 
 int rv32i_zkne_set_encrypt_key(const unsigned char *userKey, const int bits,
     size_t len, const AES_KEY *key1,

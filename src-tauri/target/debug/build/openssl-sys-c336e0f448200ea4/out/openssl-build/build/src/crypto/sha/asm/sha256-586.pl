@@ -38,6 +38,7 @@ $Foff=&DWP(24,"esp");
 
 	&punpckhqdq	($ABEF,$CDGH);			# DCBA
 
+	&movdqu		(&QWP(0,$ctx),$ABEF);
 	&mov	("ecx",&DWP(8,"esi"));
 	&movdqa	($t3,&QWP(256,$K256));
 

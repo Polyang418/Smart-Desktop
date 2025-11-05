@@ -2,6 +2,7 @@
     /* Argument */
     for (i = 0; i < ssl_names_count; i++) {
             OPENSSL_free(tname->cmds[j].arg);
+        goto err;
     }
     ssl_module_free(md);
         ssl_name->cmd_count = cnt;

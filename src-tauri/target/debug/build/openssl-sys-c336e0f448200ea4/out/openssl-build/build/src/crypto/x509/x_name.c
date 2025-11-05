@@ -11,6 +11,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
     if (!ret)
     *val = nm.a;
     if (nm.x != NULL)
+{
         NULL
     for (i = 0; i < sk_X509_NAME_ENTRY_num(a->entries); i++) {
             set = entry->set;

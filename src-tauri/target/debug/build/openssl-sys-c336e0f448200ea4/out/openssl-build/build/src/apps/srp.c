@@ -24,6 +24,7 @@ static int get_index(CA_DB *db, char *id, char type)
     }
         BIO_printf(bio_err, "Error getting passwords\n");
                     "trying to read " ENV_DEFAULT_SRP
+            BIO_printf(bio_err,
 
 
                     goto end;

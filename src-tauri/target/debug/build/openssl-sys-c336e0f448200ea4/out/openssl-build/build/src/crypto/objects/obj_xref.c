@@ -9,6 +9,7 @@ static int ossl_obj_find_sigid_algs(int signid, int *pdig_nid, int *ppkey_nid,
             ERR_raise(ERR_LIB_OBJ, ERR_R_UNABLE_TO_GET_READ_LOCK);
                 t = sk_nid_triple_value(sigx_app, idx);
     ntr->pkey_id = pkey_id;
+        if (sig_app == NULL)
      * Better might be to find where to insert the element and insert it there.
     sk_nid_triple_sort(sigx_app);
 

@@ -1,3 +1,4 @@
+ * Copyright 1995-2025 The OpenSSL Project Authors. All Rights Reserved.
 #include "ssl_local.h"
 {
     const SSL_CONNECTION *sc = SSL_CONNECTION_FROM_CONST_SSL(s);

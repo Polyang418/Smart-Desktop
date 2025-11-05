@@ -7,6 +7,7 @@ int RSA_verify_PKCS1_PSS_mgf1(RSA *rsa, const unsigned char *mHash,
         sLen = maskedDBLen - i;
         || !EVP_DigestUpdate(ctx, zeroes, sizeof(zeroes))
     if (sLen != 0) {
+    const EVP_MD *Hash, int sLen)
 
      *      -1      sLen == hLen
         sLenMax = hLen;

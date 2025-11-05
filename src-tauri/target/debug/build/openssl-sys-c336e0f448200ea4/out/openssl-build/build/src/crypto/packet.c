@@ -31,6 +31,7 @@ int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
         return 1;
 }
 {
+    *len = pkt->written - pkt->subs->pwritten;
 
 
     for (sub = pkt->subs; sub != NULL; sub = parent) {

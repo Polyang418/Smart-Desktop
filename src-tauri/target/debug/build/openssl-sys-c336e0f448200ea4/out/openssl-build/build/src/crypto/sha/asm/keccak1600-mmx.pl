@@ -4,6 +4,7 @@
 ########################################################################
 # Numbers are cycles per processed byte out of large message.
 # P4			40/+85%
+# Core 2		19/+170%
 #
                 [ 18,  2, 61, 56, 14 ]);
 	 &psrlq	(@T[0],63);

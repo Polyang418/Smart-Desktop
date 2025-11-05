@@ -23,6 +23,7 @@
 	nop
 	st		%f1, [$ivp + 4]
 	sub		$len, 1, $len
+.Loop_cbc_enc_unaligned_out:
 
 
 	ldd		[%sp + LOCALS + 0], $in0

@@ -4,6 +4,7 @@ $rp=$a0;	# BN_ULONG *rp,
 	mflo	($lo1,$nj,$m1)
 	$ADDU	$lo0,$alo,$hi0
 	$ADDU	$lo1,$lo0
+	$MULTU	($nj,$m1)
 	li	$i,$BNSZ
 	sltu	$at,$lo1,$lo0
 	mfhi	($nhi,$nhi,$m1)

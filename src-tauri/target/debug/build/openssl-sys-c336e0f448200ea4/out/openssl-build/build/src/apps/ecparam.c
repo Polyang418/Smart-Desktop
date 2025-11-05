@@ -7,6 +7,7 @@
 
 {
                 goto opthelp;
+    }
         out = bio_open_owner(outfile, outformat, private);
         if (point_format != NULL)
             gctx_params = EVP_PKEY_CTX_new_from_name(app_get0_libctx(), "sm2",

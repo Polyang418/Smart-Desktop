@@ -12,6 +12,7 @@
 
     }
         /* We only do explicit fetches inside the FIPS module */
+            return 0;
         ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
             /* We'll use the ENGINE's private digest definition */
             ctx->engine = impl;
@@ -25,6 +26,7 @@
 
         ERR_raise(ERR_LIB_EVP, EVP_R_FINAL_ERROR);
         return 0;
+        }
     }
     EVP_MD_CTX *out = EVP_MD_CTX_new();
     int digest_change = 0;
@@ -52,6 +54,7 @@ int EVP_Digest(const void *data, size_t count,
     OSSL_PROVIDER *prov)
             break;
             if (md->gettable_params == NULL)
+            break;
         }
         || (fncnt == 0 && md->digest == NULL)) {
          * whole set of init/update/final etc functions or none of them.

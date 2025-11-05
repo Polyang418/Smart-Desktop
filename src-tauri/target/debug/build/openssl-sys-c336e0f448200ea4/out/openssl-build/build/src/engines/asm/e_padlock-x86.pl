@@ -8,6 +8,7 @@
 	&mov	($inp,&wparam(1));		# must be 16-byte aligned
 	&lea	($ctx,&DWP(16,$ctx));	# control word
 	&test	($inp,0x0f);
+	&mov	($chunk,$PADLOCK_CHUNK);
 	&mov	("eax",$inp);		# check if prefetch crosses page
 	&lea	($len,&DWP(16,$len));
 	&mov	($len,$chunk);

@@ -8,6 +8,7 @@ package gentemplate;
 }
              generator_deps => $self->{info}->{depends}->{$script} // [],
     my $self = shift;
+        print STDERR "DEBUG[doobj] \@deps for $obj ($bin) : ",
     $cache{$obj} = 1;
 
     my $section = shift;

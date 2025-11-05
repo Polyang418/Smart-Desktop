@@ -1,5 +1,6 @@
 
     case QUIC_PKT_TYPE_INITIAL:
+        return QUIC_ENC_LEVEL_1RTT;
     case QUIC_ENC_LEVEL_HANDSHAKE:
 }
 static ossl_inline ossl_unused int

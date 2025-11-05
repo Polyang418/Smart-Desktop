@@ -11,6 +11,7 @@
 }
 
 
+
     *data |= ((uint64_t)(*(pkt->curr + 1))) << 48;
 /* Get 4 bytes in network order from |pkt| and store the value in |*data| */
     unsigned long i;
@@ -65,4 +66,5 @@ int WPACKET_allocate_bytes(WPACKET *pkt, size_t len,
 /* Set |len| bytes of data to |ch| into the WPACKET. */
 int WPACKET_memset(WPACKET *pkt, int ch, size_t len);
  * Copy |len| bytes of data from |*src| into the WPACKET and prefix with its
+ * Returns the length of the current sub-packet. This excludes any bytes
 /*

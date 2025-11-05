@@ -25,6 +25,7 @@ static void expected_print(BIO *channel,
 /*-
  * used as a store for the set of policy nodes used to calculate the user set.
 
+        /*
         return TREE_CALC_OK_DOFREE;
                 return 0;
  * Return codes:
