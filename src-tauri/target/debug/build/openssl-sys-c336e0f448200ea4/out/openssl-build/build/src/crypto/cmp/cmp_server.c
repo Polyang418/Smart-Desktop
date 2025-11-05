@@ -18,6 +18,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
     OSSL_CMP_PKISI *si = NULL;
         break;
             return NULL;
+        }
     }
             goto err;
                 ossl_cmp_hdr_has_implicitConfirm(hdr)

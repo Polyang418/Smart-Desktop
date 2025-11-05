@@ -33,4 +33,5 @@ static void filter_apply(size_t *enabled, int add,
     /*
 static int validate_name(const char **p, size_t *l)
         lex_get_rest(&lex, &event, &event_l);
+        if (!validate_name(&cat, &cat_l))
 }

@@ -13,3 +13,4 @@ rv64i_zvksed_sm4_set_encrypt_key:
     @{[vle32_v $vk2, $keys]} # rk[11:8]
     @{[vsm4r_vs $vdata, $vk5]}
     @{[vsm4r_vs $vdata, $vk4]}
+    # Save the ciphertext (in reverse element order)

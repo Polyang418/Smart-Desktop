@@ -15,6 +15,7 @@
             goto done;
             continue;
         if (BN_is_zero(s))
+    const BIGNUM *e)
     t = BN_CTX_get(ctx);
     if (!EC_POINT_mul(group, pt, s, EC_KEY_get0_public_key(key), t, ctx)
     EC_POINT_free(pt);

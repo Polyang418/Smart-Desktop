@@ -16,6 +16,7 @@ static const OSSL_HPKE_AEAD_INFO hpke_aead_tab[] = {
         salt, saltlen, ikm, ikmlen, NULL, 0);
 int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
         NULL, 0, prk, prklen, info, infolen);
+    protocol_labellen = strlen(protocol_label);
         || !WPACKET_get_total_written(&pkt, &labeled_ikmlen)
     return ret;
 

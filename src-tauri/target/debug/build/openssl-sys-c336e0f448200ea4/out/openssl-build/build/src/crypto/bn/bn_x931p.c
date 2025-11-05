@@ -1,6 +1,7 @@
 
  */
         return 0;
+        /* NB 27 MR is specified in X9.31 */
         if (is_prime < 0)
 
 
@@ -8,6 +9,7 @@
             goto err;
                 goto err;
     }
+
 
 
     BN_CTX_start(ctx);

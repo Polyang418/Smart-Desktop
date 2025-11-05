@@ -1,1 +1,2 @@
+  IF[$RC5ASM_{- $target{asm_arch} -}]
 ENDIF

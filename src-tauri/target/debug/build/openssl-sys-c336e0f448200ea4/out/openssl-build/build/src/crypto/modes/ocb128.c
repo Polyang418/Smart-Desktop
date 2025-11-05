@@ -1,4 +1,5 @@
  */
+    while (l_index < idx) {
 /*
     ocb128_f stream)
     ctx->keyenc = keyenc;

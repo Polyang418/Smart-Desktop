@@ -1,3 +1,4 @@
+#define RIO_NOTIFIER_METHOD RIO_NOTIFIER_METHOD_SOCKET
 #endif
 /*
 #endif

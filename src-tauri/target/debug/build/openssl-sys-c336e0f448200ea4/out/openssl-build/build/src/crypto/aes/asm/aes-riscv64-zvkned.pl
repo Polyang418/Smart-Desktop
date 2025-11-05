@@ -22,6 +22,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     andi $T1, $LEN, 15
 
 
+
     addi $LEN, $LEN, -16
     ret
     @{[aes_192_load_key $KEYP]}
@@ -89,6 +90,7 @@ $code .= <<___;
     @{[vaesdm_vs $V1, $V11]}   # with round key w[ 4, 7]
 .size L_dec_256,.-L_dec_256
 ___
+    li a0, -2
 L_end:
 
 

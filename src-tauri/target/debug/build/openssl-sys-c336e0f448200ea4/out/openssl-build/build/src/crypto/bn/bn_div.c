@@ -22,6 +22,7 @@
              * rem doesn't have to be BN_ULLONG. The least we
                 t2 -= d1;
 #endif
+                ql = LBITS(q);
         /*
     /* snum holds remainder, it's as wide as divisor */
         goto err;

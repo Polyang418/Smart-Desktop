@@ -12,5 +12,6 @@ my $lvalues = 0;
     $out .= "},\n";
  * in the file LICENSE in the source distribution or at
 {
+{
     $B = $obj_der{$obj{$nid{$b}}};
     $v =~ s/,/ /g;

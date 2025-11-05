@@ -20,5 +20,7 @@ void rv64i_zkne_encrypt(const unsigned char *in, unsigned char *out,
 
 
 
+int rv32i_zkne_set_encrypt_key(const unsigned char *userKey, const int bits,
     size_t len, const AES_KEY *key1,
 #endif /* HWAES_CAPABLE */
+#endif /* OSSL_AES_PLATFORM_H */

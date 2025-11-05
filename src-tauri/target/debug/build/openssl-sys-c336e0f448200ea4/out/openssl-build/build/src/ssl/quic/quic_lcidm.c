@@ -6,6 +6,7 @@ out:
 static unsigned long lcidm_conn_hash(const QUIC_LCIDM_CONN *conn)
 
 
+
      * Calling OPENSSL_lh_delete during a doall call is unsafe with our
 
         goto err;

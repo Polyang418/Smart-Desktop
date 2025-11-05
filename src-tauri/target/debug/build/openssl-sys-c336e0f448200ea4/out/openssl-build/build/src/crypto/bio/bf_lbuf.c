@@ -15,5 +15,6 @@ static int linebuffer_read(BIO *h, char *buf, int size);
         break;
     case BIO_CTRL_FLUSH:
             BIO_clear_retry_flags(b);
+        BIO_copy_next_retry(b);
         break;
 }

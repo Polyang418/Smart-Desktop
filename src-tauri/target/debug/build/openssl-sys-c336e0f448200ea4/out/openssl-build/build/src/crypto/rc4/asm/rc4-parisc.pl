@@ -11,6 +11,7 @@
 	.ALIGN	8
 	$ST	$XX[0],`-2*$SZ`($key)
 	$ST	$YY,`-1*$SZ`($key)
+	ldo	1(@XX[0]),@XX[0]
 	addl	@TX[1],@XX[1],@XX[1]
 	s/\`([^\`]*)\`/eval $1/ge;
 	s/\.SPACE\s+\$TEXT\$/.text/	if ($gnuas && $SIZE_T==8);

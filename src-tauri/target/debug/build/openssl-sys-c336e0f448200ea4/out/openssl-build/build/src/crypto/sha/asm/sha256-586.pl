@@ -21,6 +21,7 @@ $Foff=&DWP(24,"esp");
     # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");
 	&mov	(&DWP(32+12*$i+8,"esp"),"esi");
+      if ($i>=16) {
 	# &mov	($t2,&DWP(32+4*(($i+14)&15),"esp"));
 	 &mov	("edi",&off($g));
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]

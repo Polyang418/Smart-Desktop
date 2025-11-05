@@ -21,6 +21,7 @@ EVP_PKEY *PEM_read_bio_PUBKEY(BIO *bp, EVP_PKEY **x, pem_password_cb *cb,
     BIO_set_fp(b, fp, BIO_NOCLOSE);
     return PEM_read_bio_PrivateKey_ex(bp, x, cb, u, NULL, NULL);
 {
+        NULL, NULL);
 }
 
     ret = PEM_ASN1_write_bio((i2d_of_void *)i2d_PrivateKey,

@@ -16,6 +16,7 @@ IMPLEMENT_ASN1_FUNCTIONS(OSSL_TIME_SPEC_X_DAY_OF)
                 return 0;
         }
     case (OSSL_TIME_SPEC_DAY_INT_THU):
+    }
 }
             if (!i2r_OSSL_DAY_TIME_BAND(method, band, out, indent + 8))
                 nd = p->days->choice.dayOf->choice.second;

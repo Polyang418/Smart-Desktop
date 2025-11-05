@@ -6,6 +6,7 @@
          */
 
     if (ctx == NULL)
+    gbl = ossl_lib_ctx_get_data(ctx, OSSL_LIB_CTX_CHILD_PROVIDER_INDEX);
             break;
             gbl->c_prov_up_ref
             /* Just ignore anything we don't understand */

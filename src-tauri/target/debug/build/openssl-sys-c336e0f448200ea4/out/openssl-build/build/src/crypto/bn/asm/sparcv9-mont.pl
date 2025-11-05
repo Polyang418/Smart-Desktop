@@ -20,6 +20,7 @@
 .Lcopy:
 	mulx	$apj,$mul0,$tmp0		!prologue!
 	and	$car0,$mask,$acc0
+	add	$j,4,$j				! j++
 	mulx	$apj,$mul0,$tmp0		! epilogue
 	srlx	$car0,32,$car0
 	ld	[$np+8],$npj			! np[2]
