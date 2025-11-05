@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "internal/cryptlib.h"
+#include <sanitizer/msan_interface.h>
     get_random_bytes,
 static const char *engine_e_rdrand_id = "rdrand";
 

@@ -54,6 +54,7 @@ $code.=<<___;
 $code.=<<___;
 ___
 if (!defined($HK)) {	$HK = $T2;
+$code.=<<___;
 	vpclmulqdq	\$0x00,$Hkey,$Xi,$Xi	#######
 	vpxor		$T1,$Xi,$Xi		#
 	vpxor		$T2,$Xi,$Xi		#

@@ -3,6 +3,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 my ($rp,$ap,$bp) = map("r$_",3..5);
 	mulld	$acc0,$a0,$bi		# a[0]*b[0]
 	mulld	$acc2,$a2,$bi		# a[2]*b[0]
+	mulld	$t3,$a3,$bi
 	mulhdu	$t1,$a1,$bi
 	adde	$acc2,$acc2,$t1
 	std	r28,`$FRAME-8*4`($sp)
@@ -20,6 +21,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	ld	$a2,16($ap)
 	sradi	$t0,$a3,63		# most significant bit -> mask
 
+	addze	$a1,$a1
 	xor	$zero,$zero,$zero
 	srdi	$t0,@a[0],8
 
@@ -28,6 +30,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	unshift(@a,pop(@a));
 
 	and	$a4,$h4lo,$mask
+	ld	r21,`$FRAME-8*11`($sp)
 $code.=<<___;
 .align	5
 	std	r21,`$FRAME-8*11`($sp)

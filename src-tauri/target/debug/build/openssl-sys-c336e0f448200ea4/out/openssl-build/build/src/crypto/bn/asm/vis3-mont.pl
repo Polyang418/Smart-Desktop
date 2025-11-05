@@ -6,6 +6,8 @@ $frame = "STACK_FRAME";
 	(map("%g$_",(1..5)),map("%o$_",(0..5,7)));
 $rp="%o0";	# BN_ULONG *rp,
 	add	%sp,	$bias,	%g4	! real top of stack
+($rp,$ap,$bp,$np,$n0p,$num)=map("%i$_",(0..5));
+	stx	$aj,	[$anp]		! converted ap[0]
 	addxc	%g0,	$hi1,	$hi1
 	mulx	$nj,	$m1,	$nlo	! np[1]*m1
 	add	$ap,	8,	$ap
@@ -19,3 +21,4 @@ $rp="%o0";	# BN_ULONG *rp,
 	addxc	%g0,	$hi1,	$hi1
 !.Linner
 	addxc	%g0,	$hi1,	$hi1
+	addxccc	$hi1,	$hi0,	$hi1

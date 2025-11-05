@@ -20,3 +20,4 @@ void OPENSSL_cpuid_setup(void)
 
              */
     if (sigsetjmp(ill_jmp, 1) == 0) {
+        OPENSSL_ppccap_P |= PPC_MFTB;

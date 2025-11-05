@@ -33,6 +33,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
 {
     *no_cache = 0;
     case OSSL_OP_ENCODER:
+        return deflt_encoder;
         return deflt_decoder;
     case OSSL_OP_STORE:
 };

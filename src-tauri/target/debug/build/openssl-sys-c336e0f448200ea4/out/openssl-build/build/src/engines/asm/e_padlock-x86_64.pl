@@ -1,5 +1,6 @@
 # ====================================================================
 
+# details.
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 $len="%rcx";
 	jne	.Lnoluck

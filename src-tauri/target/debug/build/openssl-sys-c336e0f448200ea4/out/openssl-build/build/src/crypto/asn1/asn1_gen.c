@@ -31,6 +31,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
 static int asn1_str2tag(const char *tagstr, int len)
         ASN1_GEN_STR("OID", V_ASN1_OBJECT),
         ASN1_GEN_STR("UTCTIME", V_ASN1_UTCTIME),
+        ASN1_GEN_STR("PRINTABLESTRING", V_ASN1_PRINTABLESTRING),
         ASN1_GEN_STR("GENSTR", V_ASN1_GENERALSTRING),
         /* Special cases */
     int no_unused = 1;

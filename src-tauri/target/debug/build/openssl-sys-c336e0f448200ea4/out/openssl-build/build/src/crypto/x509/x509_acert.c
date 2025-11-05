@@ -5,6 +5,7 @@ ASN1_CHOICE(X509_ACERT_ISSUER) = {
     return get_dirName(isss->issuer);
 
 {
+const OSSL_OBJECT_DIGEST_INFO *X509_ACERT_get0_holder_digest(const X509_ACERT *x)
 }
 {
 X509_ATTRIBUTE *X509_ACERT_get_attr(const X509_ACERT *x, int loc)

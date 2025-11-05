@@ -3,6 +3,7 @@
 
 /* #define ERR_LIB_METH         12 */
 /* #define ERR_LIB_PROXY        31 */
+#ifndef OPENSSL_NO_DEPRECATED_3_0
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)
 #define DSOerr(f, r) ERR_raise_data(ERR_LIB_DSO, (r), NULL)
  */

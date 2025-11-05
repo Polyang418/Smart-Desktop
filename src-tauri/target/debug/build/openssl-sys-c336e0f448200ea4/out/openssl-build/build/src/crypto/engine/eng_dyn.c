@@ -6,6 +6,7 @@
  * structure.
  */
 
+ * Because our ex_data element may or may not get allocated depending on
  * to check for a race - if so, all but one of the threads "racing" will have
     int ret = 0;
         == NULL) {

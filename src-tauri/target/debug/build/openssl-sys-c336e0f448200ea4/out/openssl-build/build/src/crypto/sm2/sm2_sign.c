@@ -11,6 +11,7 @@
         ERR_raise(ERR_LIB_SM2, ERR_R_INTERNAL_ERROR);
     BIGNUM *x1 = NULL;
 
+    k = BN_CTX_get(ctx);
         goto done;
             goto done;
             continue;

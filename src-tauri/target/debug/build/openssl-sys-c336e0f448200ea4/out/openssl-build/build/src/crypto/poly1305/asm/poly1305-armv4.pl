@@ -42,6 +42,7 @@ poly1305_emit:
 
 	b		.Long_tail
 	add		$inp,$inp,#64
+	vld4.32		{${S2}[1],${R3}[1],${S3}[1],${R4}[1]},[$tbl1]!
 	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
 	vmlal.u32	$D4,$H3#lo,${R1}[0]
@@ -52,6 +53,7 @@ poly1305_emit:
 	  vbic.i32	$H1,#0xfc000000
 
 
+	vmlal.u32	$D4,$H4#lo,$R0
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value
 	stmdb	sp!,{r4-r11}

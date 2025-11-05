@@ -1,4 +1,5 @@
  * Copyright 2008-2022 The OpenSSL Project Authors. All Rights Reserved.
+int CMS_stream(unsigned char ***boundary, CMS_ContentInfo *cms)
 {
     ASN1_OCTET_STRING **pos;
     return 0;

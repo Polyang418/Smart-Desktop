@@ -1,5 +1,6 @@
  * https://www.openssl.org/source/license.html
  */
+#include <assert.h>
 
 }
 /* @brief zeroize a vectors polynomial coefficients */

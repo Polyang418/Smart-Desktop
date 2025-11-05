@@ -18,6 +18,7 @@ static int get_index(CA_DB *db, char *id, char type)
     { "user", 0, 0, "Username(s) to process (optional)" },
             BIO_printf(bio_err, "%s: Use -help for summary.\n", prog);
         case OPT_SRPVFILE:
+            if (!opt_provider(o))
     argc = opt_num_rest();
         goto opthelp;
     }

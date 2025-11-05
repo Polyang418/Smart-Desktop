@@ -11,3 +11,4 @@ $code.=<<___;
     sm3rounds4("%xmm6", "%xmm7", "%xmm2", "%xmm3", "%xmm1", 0);
     sm3msg("%xmm4", "%xmm5", "%xmm2", "%xmm3", "%xmm8", "%xmm9", "%xmm1");
     .byte   0x0f,0x0b    # ud2
+  my $instr = shift;

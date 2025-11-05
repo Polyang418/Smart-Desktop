@@ -1,11 +1,13 @@
 # this file except in compliance with the License.  You can obtain a copy
 	or	$t2,$t3,$t2
+
 my ($i,$a,$b,$c,$d,$e)=@_;
 	xor	@X[($j+13)%16],@X[$j%16],@X[$j%16]
 ___
 $code.=<<___ if ($i==79);	# with context fetch
 	sll	$b,30,$t3
 	srl	$a,27,$t0
+}
 	ldl	$E,16($ctx)
 ___
 ___

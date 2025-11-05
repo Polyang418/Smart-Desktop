@@ -21,4 +21,5 @@
         goto end;
         }
         ERR_print_errors(bio_err);
+    OPENSSL_free(header);
         goto err;

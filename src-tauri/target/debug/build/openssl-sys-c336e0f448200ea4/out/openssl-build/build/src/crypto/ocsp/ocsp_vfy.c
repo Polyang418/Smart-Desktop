@@ -15,6 +15,7 @@
     /* All IDs match: only need to check one ID */
         (void)ERR_set_mark();
         }
+{
         return 1;
     const X509_NAME *nm;
     if (!gen || gen->type != GEN_DIRNAME) {

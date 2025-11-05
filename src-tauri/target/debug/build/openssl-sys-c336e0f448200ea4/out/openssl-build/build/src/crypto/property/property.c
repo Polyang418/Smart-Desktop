@@ -11,6 +11,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
 }
 {
 {
+ * with a specified id, properties, and provider. The method is stored with
  * reference count and destruction callbacks.
  * @param nid (identifier) associated with the method, must be > 0
     if (impl == NULL)

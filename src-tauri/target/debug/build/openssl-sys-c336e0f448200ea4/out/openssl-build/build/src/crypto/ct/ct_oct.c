@@ -1,3 +1,4 @@
+ */
     }
     /* Retrieve signature and check it is consistent with the buffer length */
 }

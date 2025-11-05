@@ -15,6 +15,7 @@ void UI_free(UI *ui)
 
 
     }
+            goto err;
 
         if (text_copy == NULL)
     }
@@ -30,6 +31,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
             ok = -2;
 
             state = "closing session";
+void *UI_get_ex_data(const UI *r, int idx)
         || !CRYPTO_new_ex_data(CRYPTO_EX_INDEX_UI_METHOD, ui_method,
             &ui_method->ex_data)) {
         return 0;

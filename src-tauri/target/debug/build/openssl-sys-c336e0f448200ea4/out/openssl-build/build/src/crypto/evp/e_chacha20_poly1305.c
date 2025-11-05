@@ -2,6 +2,7 @@
  */
 
         blocks *= CHACHA_BLK_SIZE;
+
         ChaCha20_ctr32(key->buf, key->buf, CHACHA_BLK_SIZE,
             out[n] = inp[n] ^ key->buf[n];
 typedef struct {

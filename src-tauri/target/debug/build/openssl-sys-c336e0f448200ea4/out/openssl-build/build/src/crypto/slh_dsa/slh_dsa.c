@@ -11,6 +11,7 @@
         return 0;
     if (!hashf->H_MSG(hctx, r, pk_seed, pk_root, msg, msg_len,
     if (!PACKET_buf_init(m_digest_rpkt, m_digest, sizeof(m_digest))
+    return ossl_slh_fors_pk_from_sig(hctx, sig_rpkt, md, pk_seed, adrs,
  * @brief Encode a message
         return NULL;
         m = msg_encode(msg, msg_len, ctx, ctx_len, encode, m_tmp, sizeof(m_tmp),

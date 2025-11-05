@@ -26,9 +26,11 @@
 	sub	$len,$len,#16
 
 
+	ldp	$h0,$h1,[$ctx]		// load hash value base 2^64
 	ldr	$h2,[$ctx,#16]
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
+
 
 	csel	$in2,$zeros,$in2,lo
 	ubfx	x7,x9,#26,#26
@@ -49,6 +51,7 @@
 	xtn	$H0,$ACC0
 	b.hi	.Loop_neon
 
+	umlal2	$ACC4,$IN23_3,${R1}
 	umlal2	$ACC2,$IN23_4,${S3}
 	umlal	$ACC0,$IN01_2,${S3}
 	umlal	$ACC0,$IN01_1,${S4}

@@ -1,1 +1,2 @@
+    PROV_BLOWFISH_CTX *ctx = (PROV_BLOWFISH_CTX *)vctx;
     PROV_BLOWFISH_CTX *ret;

@@ -6,6 +6,7 @@
     const char *version, int stream_size);
 }
 
+
     if (olen > ULONG_MAX)
         return -1;
     LN_zlib_compression,

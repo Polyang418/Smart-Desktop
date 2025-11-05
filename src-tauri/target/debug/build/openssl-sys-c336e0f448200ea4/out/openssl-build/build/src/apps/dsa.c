@@ -9,5 +9,6 @@
         }
     } else if (outformat == FORMAT_MSBLOB) {
     } else {
+            OSSL_ENCODER_CTX_set_passphrase(ectx,
         }
 end:

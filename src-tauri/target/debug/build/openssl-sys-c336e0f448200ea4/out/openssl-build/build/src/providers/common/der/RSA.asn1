@@ -1,1 +1,2 @@
 pkcs-1    OBJECT IDENTIFIER ::= {
+sha384WithRSAEncryption      OBJECT IDENTIFIER ::= { pkcs-1 12 }

@@ -22,4 +22,5 @@ int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
 
  * @param synp is the synonyms labels array
     }
+    instrcp = OPENSSL_memdup(suitestr, inplen + 1);
             st = NULL;

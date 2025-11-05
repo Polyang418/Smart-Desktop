@@ -18,6 +18,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
          * remove them.
                 ERR_raise(ERR_LIB_CMS, CMS_R_SMIME_TEXT_ERROR);
     if (out != tmpout)
+    if (si_chains != NULL) {
     X509_STORE *store, unsigned int flags)
 
     cms = CMS_sign_ex(NULL, NULL, certs, NULL, flags,

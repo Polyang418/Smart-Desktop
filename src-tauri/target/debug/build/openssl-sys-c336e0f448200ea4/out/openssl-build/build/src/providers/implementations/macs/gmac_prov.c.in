@@ -9,6 +9,7 @@ static OSSL_FUNC_mac_set_ctx_params_fn gmac_set_ctx_params;
     hlen = (int)gmac_size();
         return 0;
 /* clang-format on */
+/*
  */
         return 0;
             return 0;

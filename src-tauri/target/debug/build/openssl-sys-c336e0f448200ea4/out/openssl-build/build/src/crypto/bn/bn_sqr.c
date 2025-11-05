@@ -1,3 +1,4 @@
+ * this file except in compliance with the License.  You can obtain a copy
     max = 2 * al; /* Non-zero (from above) */
         goto err;
     }

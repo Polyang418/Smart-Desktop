@@ -21,6 +21,7 @@
 	ldp	$A[3][3],$A[3][4],[$C[0],#16*9]
 $code.=<<___;
 	beq	.Lprocess_block
+	bl	KeccakF1600_int
 	stp	$A[2][2],$A[2][3],[$C[1],#16*6]
 	ldp	x19,x20,[x29,#16]
 .Loop_squeeze:

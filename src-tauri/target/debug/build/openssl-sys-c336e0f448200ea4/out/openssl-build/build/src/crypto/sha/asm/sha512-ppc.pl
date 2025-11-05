@@ -4,6 +4,7 @@
 # with X vector in register bank.
 if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
+} else { die "nonsense $flavour"; }
 if ($output =~ /512/) {
 	$func="sha256_block_ppc";
 $toc="r2";

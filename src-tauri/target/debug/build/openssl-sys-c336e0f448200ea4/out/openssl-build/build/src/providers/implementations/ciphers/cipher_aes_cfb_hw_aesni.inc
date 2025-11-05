@@ -1,3 +1,4 @@
+ *
  */
         return 0;
     dat->num = (int)num;

@@ -2,6 +2,7 @@
 #include "prov/endecoder_local.h"
 msblob2key_newctx(void *provctx, const struct keytype_desc_st *desc)
         goto next;
+    if (BIO_read(in, buf, length) != (int)length) {
             goto next;
     }
 next:

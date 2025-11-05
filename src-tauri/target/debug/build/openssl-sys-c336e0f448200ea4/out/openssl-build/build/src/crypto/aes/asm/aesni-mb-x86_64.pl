@@ -14,6 +14,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	 movdqu		(@inptr[1],$offset),@inp[1]
 	 pxor		@inp[0],@out[0]
 	dec	$num
+	jnz	.Loop_enc4x
 	#pxor	@inp[2],@out[2]
 .cfi_restore	%rbp
 .cfi_def_cfa_register	%rsp

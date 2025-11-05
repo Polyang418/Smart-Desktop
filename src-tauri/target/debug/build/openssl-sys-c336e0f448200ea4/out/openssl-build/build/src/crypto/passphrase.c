@@ -3,6 +3,7 @@
     data->_.expl_passphrase.passphrase_copy = passphrase_len != 0 ? OPENSSL_memdup(passphrase, passphrase_len)
 {
 
+        return 0;
     return 1;
 }
     data->flag_cache_passphrase = 0;

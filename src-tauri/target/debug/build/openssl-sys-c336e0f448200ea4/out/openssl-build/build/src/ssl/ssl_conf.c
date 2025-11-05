@@ -2,6 +2,7 @@
 #define SSL_TFLAG_TYPE_MASK 0xf00
 /*
     /* Certificate filenames for each type */
+    /* Pointer to SSL or SSL_CTX min_version field or NULL if none */
 
         return 0;
         rv = SSL_set1_sigalgs_list(cctx->ssl, value);

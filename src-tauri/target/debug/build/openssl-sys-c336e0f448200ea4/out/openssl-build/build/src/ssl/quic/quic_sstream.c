@@ -16,6 +16,7 @@
     if (!qss->have_final_size)
     struct ring_buf old_ring_buf = qss->ring_buf;
     /*
+        r.start = old_ring_buf.head_offset;
     /*
      */
             qss->cleanse);

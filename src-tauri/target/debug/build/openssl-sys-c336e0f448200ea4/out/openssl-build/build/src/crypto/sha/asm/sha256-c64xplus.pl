@@ -1,5 +1,7 @@
 # to give more than ~8% improvement...
 
+_sha256_block_data_order:
+||	ADDAW	$Xia,9,$Xia
 ||	MVD	$D,$Dctx
 ||	OR	$t2a,$Maj,$Maj			; Maj(a,b,c) = ((a|b)&c)|(a&b)
 ||	ADD	$K,$H,$T1			; T1 = h + K256[i]

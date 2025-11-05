@@ -1,3 +1,4 @@
+#include "internal/e_os.h" /* For isatty() */
     OPT_NAMEOPT,
     OPT_OCSP_URI,
     OPT_MODULUS,

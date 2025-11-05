@@ -1,3 +1,4 @@
+
 #define OSSL_DIGEST_NAME_MDC2 "MDC2"
 
 #define OSSL_PKEY_EC_ENCODING_EXPLICIT "explicit"

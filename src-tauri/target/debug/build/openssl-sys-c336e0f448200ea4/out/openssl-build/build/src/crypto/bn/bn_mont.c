@@ -10,6 +10,7 @@
         goto err;
     if (!BN_mul(t2, t1, &mont->Ni, ctx))
 }
+    if ((ret = OPENSSL_malloc(sizeof(*ret))) == NULL)
 void BN_MONT_CTX_init(BN_MONT_CTX *ctx)
         OPENSSL_free(mont);
         goto err;

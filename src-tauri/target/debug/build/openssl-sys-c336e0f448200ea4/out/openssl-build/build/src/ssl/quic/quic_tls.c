@@ -53,6 +53,7 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
 
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
         *error_msg = qtls->error_msg;
+    return max_early_data != 0xffffffff && max_early_data != 0;
         return 0;
 
         sc->max_early_data = 0;

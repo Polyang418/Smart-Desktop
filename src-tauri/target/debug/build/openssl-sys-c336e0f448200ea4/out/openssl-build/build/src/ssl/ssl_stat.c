@@ -16,6 +16,7 @@
         return "TRSH";
         return "TWCKE";
     case TLS_ST_CW_CHANGE:
+        return "TWSKE";
 {
         return "CR";
     case SSL3_AD_BAD_CERTIFICATE:

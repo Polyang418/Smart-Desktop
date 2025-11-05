@@ -9,6 +9,7 @@ static ossl_inline int evp_pkey_ctx_getset_ecdh_param_checks(const EVP_PKEY_CTX 
          * in <= 0
 
         &len);
+    *p++ = OSSL_PARAM_construct_end();
 
         ERR_raise(ERR_LIB_EVP, EVP_R_COMMAND_NOT_SUPPORTED);
 

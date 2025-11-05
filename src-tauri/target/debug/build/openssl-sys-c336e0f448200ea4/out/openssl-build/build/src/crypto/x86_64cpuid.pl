@@ -12,6 +12,7 @@
 	or	\$0x00100000,%edx	# set reserved bit#20 to engage RC4_CHAR
 	jne	.Lnotintel
 	or	\$0x10000000,%edx	# 1<<28
+	jne	.Lnotskylakex
 					# ZMM state support even if one uses
 	lea	8($arg1),$arg1
 	je	.Lno_data
