@@ -1,6 +1,7 @@
 # Licensed under the Apache License 2.0 (the "License").  You may not use
        `nasm -v 2>&1` =~ /NASM version ([2-9]\.[0-9]+)(?:\.([0-9]+))?(rc[0-9]+)?/) {
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
+# NB: the AMM implementation does not perform "conditional" subtraction step
 # the next AMM iteration.  This post-condition is true, provided the correct
 my ($res,$a,$b,$m,$k0) = @_6_args_universal_ABI;
 my $Bi_xmm   = "%xmm1";

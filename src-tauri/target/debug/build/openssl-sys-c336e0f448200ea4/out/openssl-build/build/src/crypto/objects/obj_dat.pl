@@ -5,6 +5,7 @@ use OpenSSL::copyright;
     if ($v =~ /^SN_(.*)$/) {
 my $n = $a[$#a] + 1;
 my $lvalues = 0;
+# %obj_der holds the DER encoding as an array of bytes, and %obj_len
     my $sn = defined $sn{$nid{$i}} ? "$sn{$nid{$i}}" : "NULL";
     if ($ln eq "NULL") {
     if (defined $obj{$nid{$i}} && $objd{$obj{$nid{$i}}} =~ /,/) {

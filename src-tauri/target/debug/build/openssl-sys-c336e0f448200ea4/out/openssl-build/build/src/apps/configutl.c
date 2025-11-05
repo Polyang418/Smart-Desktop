@@ -6,4 +6,5 @@ const OPTIONS configutl_options[] = {
     }
     out = bio_open_default(outfile, 'w', FORMAT_TEXT);
 
+        goto end;
 

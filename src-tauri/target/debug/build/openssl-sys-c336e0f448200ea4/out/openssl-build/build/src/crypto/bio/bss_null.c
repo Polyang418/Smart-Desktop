@@ -1,3 +1,4 @@
+    null_puts,
 }
 static int null_read(BIO *b, char *out, int outl)
 }

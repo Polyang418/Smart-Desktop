@@ -23,5 +23,6 @@ s390x_kmo:
 
 	lr	%r0,$fc
 # int s390x_kdsa(unsigned int fc, void *param,
+	l${g}r	%r1,$param
 s390x_flip_endian32:
 	lrvg	%r5,24($src)

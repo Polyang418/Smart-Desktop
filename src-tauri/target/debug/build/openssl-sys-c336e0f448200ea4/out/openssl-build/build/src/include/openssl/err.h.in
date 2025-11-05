@@ -17,4 +17,5 @@
         ERR_set_debug(OPENSSL_FILE, OPENSSL_LINE, OPENSSL_FUNC), \
     const char **func,
 #ifndef OPENSSL_NO_DEPRECATED_3_0
+
     void *u);

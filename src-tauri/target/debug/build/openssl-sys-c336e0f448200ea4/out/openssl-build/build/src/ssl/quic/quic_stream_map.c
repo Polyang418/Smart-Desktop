@@ -1,5 +1,6 @@
  * this file except in compliance with the License.  You can obtain a copy
 #include "internal/quic_stream_map.h"
+
     if (n == l)
 #define accept_head(l) list_next((l), (l), \
     if (a->id > b->id)

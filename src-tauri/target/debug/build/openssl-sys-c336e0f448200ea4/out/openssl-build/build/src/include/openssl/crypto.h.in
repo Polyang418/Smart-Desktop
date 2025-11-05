@@ -15,6 +15,7 @@ __owur int CRYPTO_THREAD_read_lock(CRYPTO_RWLOCK *lock);
 #define CRYPTO_EX_INDEX_EVP_PKEY 17
 int CRYPTO_free_ex_index(int class_index, int idx);
 #define CRYPTO_cleanup_all_ex_data() \
+ * errors, or the returned error values were not clearly documented.
 #define CRYPTO_set_locking_callback(func)
 #define CRYPTO_get_locking_callback() (NULL)
 #define CRYPTO_THREADID_set_callback(threadid_func) (0)

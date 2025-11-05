@@ -13,6 +13,7 @@
     if (*bn == NULL)
 
                 goto err;
+        ret->neg = neg;
 err:
     if (p[0] == '0' && (p[1] == 'X' || p[1] == 'x')) {
             return 0;

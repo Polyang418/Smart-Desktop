@@ -24,6 +24,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
         return NULL;
         int ref;
             CRYPTO_THREAD_unlock(global_engine_lock);
+    if (e == NULL) {
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
         return 0;
     }

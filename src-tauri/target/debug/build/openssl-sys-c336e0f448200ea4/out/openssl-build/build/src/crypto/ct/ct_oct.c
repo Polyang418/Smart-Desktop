@@ -2,6 +2,7 @@
     /* Retrieve signature and check it is consistent with the buffer length */
 }
     if (sct->version == SCT_VERSION_V1) {
+        p += CT_V1_HASHLEN;
         if (sig_len <= 0) {
         sct->sct_len = len;
 

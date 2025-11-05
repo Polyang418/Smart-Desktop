@@ -3,6 +3,7 @@
     const SSL_CONNECTION *sc = SSL_CONNECTION_FROM_CONST_SSL(s);
         return "SSLv3/TLS write next proto";
     case TLS_ST_SR_NEXT_PROTO:
+        return "SSLv3/TLS write client hello";
     case TLS_ST_CW_CHANGE:
         return "SSLv3/TLS write server hello";
     case TLS_ST_SW_COMP_CERT:

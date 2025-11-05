@@ -63,6 +63,7 @@ ___
 	#mov	24(%rsp),$num
 	movaps	-0xb8(%rax),%xmm8
 $code.=<<___;
+	mov	-48(%rax),%r15
 .cfi_restore	%r12
 .size	aesni_multi_cbc_decrypt_avx,.-aesni_multi_cbc_decrypt_avx
 	push	%rbp

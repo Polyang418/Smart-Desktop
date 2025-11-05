@@ -48,6 +48,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
     backup_secret = ctx->secretValue;
+    case OSSL_CMP_PKIBODY_P10CR:
         if (ctx->transactionID != NULL) {
     default:
         }

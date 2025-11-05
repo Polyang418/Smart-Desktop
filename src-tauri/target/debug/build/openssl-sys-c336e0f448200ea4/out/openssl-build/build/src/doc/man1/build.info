@@ -1,1 +1,2 @@
 DEPEND[openssl-enc.pod]=../perlvars.pm
+DEPEND[openssl-passwd.pod]=../perlvars.pm

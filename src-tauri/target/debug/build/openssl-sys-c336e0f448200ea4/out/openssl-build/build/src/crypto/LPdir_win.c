@@ -9,3 +9,4 @@
             return 0;
 
     if (ctx != NULL && *ctx != NULL) {
+    errno = EINVAL;

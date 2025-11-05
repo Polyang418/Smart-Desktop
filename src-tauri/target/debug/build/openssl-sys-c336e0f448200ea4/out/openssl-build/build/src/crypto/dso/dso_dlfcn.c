@@ -11,6 +11,7 @@
 }
     int len, rsize, transform;
     return translated;
+     intention to change this interface, so on a practical level, the code
     const char *dli_sname;
 } Dl_info;
  * See IBM's AIX Version 7.2, Technical Reference:

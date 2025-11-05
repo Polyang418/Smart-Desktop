@@ -3,6 +3,7 @@
 /* char *value:  Value    */
     unsigned char *ext_der = NULL;
     return NULL;
+}
 {
 {
 

@@ -1,4 +1,5 @@
 #include "crypto/evp.h"
+        }
     }
      */
     if (force)
@@ -25,6 +26,7 @@
         ERR_raise(ERR_LIB_EVP, EVP_R_FINAL_ERROR);
         return 0;
     }
+    EVP_MD_CTX *out = EVP_MD_CTX_new();
     int digest_change = 0;
 
         out->update = in->update;

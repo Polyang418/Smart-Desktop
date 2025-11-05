@@ -17,4 +17,5 @@
     if (as->ticket_appdata != NULL) {
         ret->ticket_appdata_len = as->ticket_appdata->length;
 
+    *pp = p;
         SSL_SESSION_free(ret);

@@ -32,6 +32,7 @@
     my $vs2 = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7));
     return ".word ".($template | ($vs2 << 20) | ($uimm << 15) | ($vd << 7));
+sub vsll_vi {
     my $vs2 = read_vreg shift;
     # vzext.vf2 vd, vs2, vm
     my $vs2 = read_vreg shift;
@@ -41,5 +42,6 @@
     my $vs2 = read_vreg shift;
     my $vd = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($vd << 7));
+}
     # vaesef.vs vd, vs2
 

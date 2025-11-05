@@ -15,6 +15,7 @@
     int pos;
         libctx, propq, selection);
     OSSL_LIB_CTX *libctx, const char *propq)
+EVP_PKEY *PEM_read_bio_PUBKEY(BIO *bp, EVP_PKEY **x, pem_password_cb *cb,
 {
     }
     BIO_set_fp(b, fp, BIO_NOCLOSE);

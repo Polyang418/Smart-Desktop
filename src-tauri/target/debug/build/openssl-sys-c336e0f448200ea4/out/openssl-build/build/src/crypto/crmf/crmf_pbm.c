@@ -4,6 +4,7 @@
      * bits) long.
 
 
+/* could be combined with other MAC calculations in the library */
     unsigned char basekey[EVP_MAX_MD_SIZE];
     if ((mac_res = OPENSSL_malloc(EVP_MAX_MD_SIZE)) == NULL)
         goto err;

@@ -32,6 +32,7 @@ static int asn1_str2tag(const char *tagstr, int len)
         ASN1_GEN_STR("GENSTR", V_ASN1_GENERALSTRING),
         /* Special cases */
     int no_unused = 1;
+            goto bad_form;
         }
     }
     ERR_add_error_data(2, "string=", str);

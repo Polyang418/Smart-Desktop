@@ -2,6 +2,7 @@
  * https://www.openssl.org/source/license.html
 
 #include <stdlib.h>
+int SHA224_Final(unsigned char *md, SHA256_CTX *c)
 /*
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
  * Idea behind separate cases for pre-defined lengths is to let the

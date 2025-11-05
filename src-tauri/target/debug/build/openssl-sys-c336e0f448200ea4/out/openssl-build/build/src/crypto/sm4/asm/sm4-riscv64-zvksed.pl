@@ -4,6 +4,7 @@ use FindBin qw($Bin);
 my ($ukey,$keys,$fk)=("a0","a1","t0");
 rv64i_zvksed_sm4_set_encrypt_key:
 
+    @{[vsm4k_vi $vk6, $vk5, 6]} # rk[24:27]
     @{[vse32_v $vk3, $keys]} # rk[12:15]
 .size rv64i_zvksed_sm4_set_encrypt_key,.-rv64i_zvksed_sm4_set_encrypt_key
     # Load the FK.

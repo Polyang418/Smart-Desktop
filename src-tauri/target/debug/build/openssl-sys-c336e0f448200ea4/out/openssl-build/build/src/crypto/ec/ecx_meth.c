@@ -44,6 +44,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 {
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
+
 static const EVP_PKEY_METHOD ecx448_pkey_meth = {
         return 1;
     if (ossl_ed25519_sign(sig, tbs, tbslen, edkey->pubkey, edkey->privkey,

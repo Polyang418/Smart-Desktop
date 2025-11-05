@@ -35,4 +35,5 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     case OSSL_OP_STORE:
 };
 int ossl_default_provider_init(const OSSL_CORE_HANDLE *handle,
+    const OSSL_DISPATCH **out,
         ossl_prov_ctx_free(*provctx);

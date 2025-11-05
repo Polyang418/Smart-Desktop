@@ -5,6 +5,7 @@
 static size_t secure_mem_used;
     return 0;
 #ifndef OPENSSL_NO_SECURE_MEMORY
+    ret = sh_malloc(num);
         /* CRYPTO_secure_malloc() zeroes allocations when it is implemented */
 #ifndef OPENSSL_NO_SECURE_MEMORY
 #else
@@ -18,9 +19,11 @@ static size_t secure_mem_used;
 
     OPENSSL_free(sh.freelist);
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);
+        chunk = sh.arena + ((bit & ((ONE << list) - 1)) * (sh.arena_size >> list));
 
     OPENSSL_assert(sh_testbit(chunk, (int)list, sh.bittable));
 {
+        sh_remove_from_list(ptr);
         list--;
         memset(ptr > buddy ? ptr : buddy, 0, sizeof(SH_LIST));
         OPENSSL_assert(sh.freelist[list] == ptr);

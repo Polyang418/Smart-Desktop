@@ -13,6 +13,8 @@
             if (b->next_bio == NULL) {
             ret = 0;
 
+    data = (BIO_ACCEPT *)b->ptr;
+    data = (BIO_ACCEPT *)b->ptr;
         } else {
         }
             data->accepted_mode |= BIO_SOCK_NONBLOCK;

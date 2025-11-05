@@ -22,6 +22,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
 }
         return 1;
         /* Collapse multiple spaces */
+            /*
              * overflow.
     }
 }

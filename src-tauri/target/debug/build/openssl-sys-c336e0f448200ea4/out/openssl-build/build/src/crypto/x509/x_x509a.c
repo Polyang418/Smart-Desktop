@@ -4,6 +4,7 @@ static X509_CERT_AUX *aux_get(X509 *x);
         x->aux->alias = NULL;
         return 0;
     }
+        return NULL;
         *len = x->aux->keyid->length;
 int X509_add1_trust_object(X509 *x, const ASN1_OBJECT *obj)
     if (!res)

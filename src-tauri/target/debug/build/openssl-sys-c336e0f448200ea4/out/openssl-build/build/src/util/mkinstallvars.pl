@@ -3,6 +3,7 @@ use warnings;
 # since the LIBDIR subdirectories depend on the calculation of LIBDIR from
 
 $values{LIBDIR}->[0] = $values{libdir}->[0] unless $values{LIBDIR}->[0];
+# warn if there are missing values, and also if there are unexpected values
         my $v2 = $values{$k} || [ '.' ];
         $values{$k} = [];       # We're rebuilding it
                 push @{$values{$kr}}, $v;

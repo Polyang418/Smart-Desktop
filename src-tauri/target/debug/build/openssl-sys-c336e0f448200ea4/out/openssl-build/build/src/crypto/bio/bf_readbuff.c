@@ -14,6 +14,7 @@ static int readbuffer_new(BIO *bi)
 }
 
 
+            ret = BIO_ctrl(b->next_bio, cmd, num, ptr);
 static int readbuffer_gets(BIO *b, char *buf, int size)
         return 0;
         if (found_newline || size == 0) {

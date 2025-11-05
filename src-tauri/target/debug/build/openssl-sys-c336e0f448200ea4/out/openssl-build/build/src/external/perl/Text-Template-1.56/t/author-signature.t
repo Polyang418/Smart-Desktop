@@ -1,2 +1,3 @@
+    exit
   }
 done_testing;

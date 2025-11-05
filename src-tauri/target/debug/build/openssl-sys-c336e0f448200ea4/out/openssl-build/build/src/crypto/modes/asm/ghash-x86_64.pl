@@ -3,6 +3,7 @@
 	$avx = ($1>=2.20) + ($1>=2.22);
 
 			$r =~ s/%(r[0-9]+)[d]?/%\1b/;   $r; }
+    $arg = "\$$arg" if ($arg*1 eq $arg);
 }
   my $inp = shift;
 

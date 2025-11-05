@@ -1,5 +1,6 @@
 $0 =~ m/(.*[\/\\])[^\/\\]+$/; my $dir=$1; my $xlate;
 
+
 for($i=0;$i<8;$i++) {
 	lea	(%rdx,%rdx),%rdi
 	lea	(%rdx,%rdx),%rdi
@@ -24,6 +25,7 @@ for($i=0;$i<8;$i++) {
 	&LL(0x98,0x98,0x5a,0x98,0xb4,0xc2,0x2d,0x2c);
 	mov	%rbx,144($context)	# restore context->Rbx
 	mov	%r15,240($context)	# restore context->R15
+	mov	$disp,%rsi
 	mov	8(%rsi),%rdx		# arg2, disp->ImageBase
 .size	se_handler,.-se_handler
 close STDOUT or die "error closing STDOUT: $!";

@@ -19,6 +19,7 @@ void UI_free(UI *ui)
         if (text_copy == NULL)
     }
         char prompt1[] = "Enter ";
+void *UI_add_user_data(UI *ui, void *user_data)
 int UI_dup_user_data(UI *ui, void *user_data)
 
     if (i >= sk_UI_STRING_num(ui->strings)) {

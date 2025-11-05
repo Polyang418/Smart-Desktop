@@ -16,6 +16,7 @@
 #endif
 
     t0 = (x1 + x3 - KC0) & 0xffffffff;
+    KEYUPDATE_TEMP(t0, t1, &ks->data[2]);
 }
             E_SEED(t0, t1, x3, x4, x1, x2, i + 2);
     E_SEED(t0, t1, x3, x4, x1, x2, 28);

@@ -9,6 +9,7 @@
 
     }
      * Add (the rest of) the path and the HTTP version,
+    return 1;
     if (BIO_puts(rctx->mem, name) <= 0)
     if (timeout >= 0)
     if (content_type == NULL) {

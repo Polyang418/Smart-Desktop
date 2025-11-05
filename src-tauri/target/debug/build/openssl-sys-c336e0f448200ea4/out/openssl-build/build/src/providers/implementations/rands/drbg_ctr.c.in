@@ -19,6 +19,7 @@ __owur static int ctr_BCC_blocks(PROV_DRBG_CTR *ctr, const unsigned char *in)
 }
     if (!ossl_prov_is_running()
     if (drbg->lock != NULL)
+
     if (outlen == 0) {
         return 1;
     }

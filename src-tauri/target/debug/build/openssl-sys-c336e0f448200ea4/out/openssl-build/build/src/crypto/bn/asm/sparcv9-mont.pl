@@ -26,11 +26,13 @@
 	srlx	$car0,1,$car0
 .Lsqr_2nd:
 	add	$acc0,$acc0,$acc0
+	add	$acc0,$car0,$car0
 	add	$acc1,$car1,$car1
 	add	$car0,$car0,$car0
 	ld	[$np],$car1			! np[0]
 	ld	[$np+4],$npj			! np[1]
 
+	add	$tmp0,$sbit,$sbit
 
 .Lsqr_inner2:
 	ld	[$tp+8],$tpj			! tp[j]

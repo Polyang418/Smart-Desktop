@@ -4,6 +4,7 @@
 $MSB=$big_endian?0:3;
 $num=$a2;
 $D="\$7";
+$K="\$31";	# ra
 	sll	@X[$i],@X[$i],24
 $code.=<<___;
 	addu	$e,@X[$i%16]

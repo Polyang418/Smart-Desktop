@@ -14,3 +14,4 @@
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
 	&data_word(0x80008081,0x80000000);
+	&data_word(0x00008009,0x80000000);

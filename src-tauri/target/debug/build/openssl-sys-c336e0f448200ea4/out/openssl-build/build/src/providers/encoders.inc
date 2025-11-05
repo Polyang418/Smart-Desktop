@@ -1,4 +1,5 @@
 #endif
+      (ossl_##_sym##_to_text_encoder_functions) }
       (ossl_##_sym##_to_##_output##_encoder_functions) }
 #endif
 # ifndef OPENSSL_NO_ECX

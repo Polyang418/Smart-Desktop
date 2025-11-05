@@ -20,6 +20,7 @@ id_cmc_popLinkWitness		345
 id_cmc_confirmCertAcceptance		346
 id_aca_role		358
 X500algorithms		378
+aes_128_ofb128		420
 userId		458
 aRecord		478
 dSAQuality		495
@@ -36,6 +37,7 @@ setAttr_TokICCsig		634
 aes_256_cfb8		655
 des_cfb1		656
 id_ppl_anyLanguage		664
+sha384		673
 certicom_arc		677
 X9_62_id_characteristic_two_basis		680
 X9_62_onBasis		681
@@ -44,6 +46,7 @@ secp160k1		708
 sect193r1		724
 sect571r1		734
 wap_wsg_idm_ecid_wtls1		735
+ipsec4		750
 camellia_256_ecb		756
 id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825

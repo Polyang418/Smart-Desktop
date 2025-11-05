@@ -39,6 +39,7 @@ for ($i=2;$i<=(128/4-8);$i++) {
 	ldo	`16*$SZ`($inp),$inp	; advance $inp
 	$POP	`-$FRAME+15*$SIZE_T`(%sp),%r18
 	bv	(%r2)
+	.EXIT
 # Explicitly encode PA-RISC 2.0 instructions used in this module, so
 	sprintf "\t.WORD\t0x%08x\t; %s",$opcode,$orig;
 	$opcode |= (($2&0x20)<<6)|(($2&0x1f)<<5);		# encode pos

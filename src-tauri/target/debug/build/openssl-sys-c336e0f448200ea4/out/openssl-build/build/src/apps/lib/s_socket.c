@@ -4,6 +4,7 @@
  * that u_int isn't defined, but only if _POSIX_C_SOURCE is defined, which is
             family, type, protocol, &bindaddr);
          * asked for. */
+        if (bi != NULL) {
 
         break;
         if (bindaddr != NULL && !found) {

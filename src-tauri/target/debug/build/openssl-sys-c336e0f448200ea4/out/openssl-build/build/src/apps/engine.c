@@ -6,6 +6,7 @@
 
         if (len > *size) {
     strcpy(p, s);
+        started = 1;
         if (started)
             BIO_printf(out, "|");
 struct util_store_cap_data {

@@ -2,6 +2,7 @@
     rl->nonce = OPENSSL_malloc(ivlen);
             EVP_MAC_free(mac);
         || EVP_CipherInit_ex(ciph_ctx, NULL, NULL, key, NULL, enc) <= 0) {
+        return OSSL_RECORD_RETURN_FATAL;
     int mode;
 
     }

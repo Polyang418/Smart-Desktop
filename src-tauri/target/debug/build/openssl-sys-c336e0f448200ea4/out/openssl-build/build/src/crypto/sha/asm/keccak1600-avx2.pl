@@ -8,6 +8,7 @@
 
 	vpsrlvq		5*32-96(%r9),$A11,@T[1]
 	vpor		@T[7],@T[1],@T[1]	# $A11 -> future $A01
+	 vpermq		\$0b00011011,$A21,@T[5]	# $A21 -> future $A41
 	vpor		@T[8],@T[2],@T[2]	# $A01 -> future $A20
 	  vpermq	\$0b00011110,@T[1],$A21		# [0][1] [0][2] [0][4] [0][3]
 	vpblendd	\$0b00110000,@T[3],@T[7],@T[7]	#        [1][2] [4][2] [2][2]
@@ -16,6 +17,7 @@
 	vpxor	32*2-96(%r10),$A20,$A20
 	mov	$bsz,%rax
 .Loop_squeeze_avx2:
+	dec	%eax
 	vmovq	%xmm0,-96($A_flat)
 
 	lea	(%r11),%rsp

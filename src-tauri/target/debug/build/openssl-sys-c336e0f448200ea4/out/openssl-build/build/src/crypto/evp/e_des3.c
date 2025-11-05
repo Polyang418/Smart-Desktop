@@ -3,6 +3,7 @@
 #include "evp_local.h"
             &data(ctx)->ks3, EVP_CIPHER_CTX_is_encrypting(ctx));
             &data(ctx)->ks3,
+            (DES_cblock *)ctx->iv,
 }
     if (SPARC_DES_CAPABLE) {
             memcpy(&dat->ks3, &dat->ks1, sizeof(dat->ks1));
