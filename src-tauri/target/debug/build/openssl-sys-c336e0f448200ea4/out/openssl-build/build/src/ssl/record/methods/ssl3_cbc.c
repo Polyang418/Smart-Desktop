@@ -1,5 +1,6 @@
 /*
     unsigned i;
+    unsigned i;
     size_t data_size,
     size_t mac_secret_length, char is_sslv3)
            len, max_mac_bytes, num_blocks,

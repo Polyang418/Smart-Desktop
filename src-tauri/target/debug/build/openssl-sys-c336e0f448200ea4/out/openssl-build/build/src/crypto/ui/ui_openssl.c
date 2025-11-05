@@ -16,6 +16,7 @@
             if (errno == EINVAL)
 #ifdef ENXIO
 #ifdef EIO
+                        is_a_tty = 0;
 #ifdef ENODEV
             ERR_raise_data(ERR_LIB_UI, UI_R_SYSQIOW_ERROR,
         status = sys$qiow(0, channel, IO$_SETMODE, &iosb, 0, 0, tty_new, 12,
@@ -23,4 +24,5 @@
 #if defined(_WIN32) && !defined(_WIN32_WCE)
     savsig[SIGINT] = signal(SIGINT, recsig);
             i = '\n';
+    close_console,
     NULL

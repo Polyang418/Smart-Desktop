@@ -26,6 +26,7 @@
     mul_add_c(a[0], b[6], c1, c2, c3);
     c1 = 0;
     c3 = 0;
+    mul_add_c(a[6], b[7], c2, c3, c1);
     c1 = 0;
     mul_add_c(a[2], b[0], c3, c1, c2);
     c3 = 0;

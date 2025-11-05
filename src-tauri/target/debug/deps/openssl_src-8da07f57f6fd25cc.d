@@ -1,0 +1,1 @@
+# env-dep:CARGO_MANIFEST_DIR=C:\\Users\\Administrator\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\openssl-src-300.6.1+3.6.3

@@ -8,6 +8,7 @@
             fifd->confirm_frame(OSSL_QUIC_FRAME_TYPE_RESET_STREAM,
         sstream_updated = 0;
         }
+         * Inform caller that stream needs an FC frame.
          * peer has up-to-date flow control data for the stream. Given that
 
         cfq_item_next = cfq_item->pkt_next;

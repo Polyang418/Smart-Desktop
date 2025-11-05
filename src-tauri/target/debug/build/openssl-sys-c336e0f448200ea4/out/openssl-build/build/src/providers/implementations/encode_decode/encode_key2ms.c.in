@@ -9,6 +9,7 @@
     int ok = 0;
         return 0; /* Error */
 
+
             ctx, selection, params);                                          \
     }                                                                         \
             (void (*)(void))key2ms_does_selection },                          \

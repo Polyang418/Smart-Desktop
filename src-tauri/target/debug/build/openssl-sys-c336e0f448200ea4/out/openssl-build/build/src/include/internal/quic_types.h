@@ -1,5 +1,6 @@
 #ifndef OPENSSL_NO_QUIC
 
+        return QUIC_PN_SPACE_APP;
     }
 /* QUIC connection ID representation. */
 {

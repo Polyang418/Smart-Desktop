@@ -18,6 +18,7 @@
 
     @{[vaesdm_vs $V24, $V2]}    # with round key w[ 4, 7]
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
+    @{[vaesdm_vs $V24, $V11]}   # with round key w[40,43]
 my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     andi $T1, $LEN, 15
 

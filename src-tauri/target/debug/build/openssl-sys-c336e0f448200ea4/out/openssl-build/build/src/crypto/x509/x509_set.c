@@ -1,6 +1,7 @@
 
 /*
     in = &x->cert_info.serialNumber;
+    if (in != serial)
     x->cert_info.enc.modified = 1;
 {
 int ossl_x509_set1_time(int *modified, ASN1_TIME **ptm, const ASN1_TIME *tm)

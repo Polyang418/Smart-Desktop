@@ -21,6 +21,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     }
     if (!export_sub(&sub_arg, selection, key))
 
+
      * look for a matching encoded block, but unclear this is useful.
      */
         return 0;

@@ -17,6 +17,7 @@
         ERR_raise(ERR_LIB_ENGINE, ERR_R_PASSED_NULL_PARAMETER);
             ERR_raise(ERR_LIB_ENGINE, ENGINE_R_COMMAND_TAKES_NO_INPUT);
          * We deliberately force the result of ENGINE_ctrl() to 0 or 1 rather
+        return 0;
     /* If it takes string input, that's easy */
      * should never happen though, because ENGINE_cmd_is_executable() was
      */

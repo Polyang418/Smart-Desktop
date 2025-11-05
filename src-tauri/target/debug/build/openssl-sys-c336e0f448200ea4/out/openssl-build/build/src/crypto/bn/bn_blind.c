@@ -1,4 +1,5 @@
     BN_BLINDING_set_current_thread(ret);
+    }
     ret->counter = -1;
 
     if (++b->counter == BN_BLINDING_COUNTER && b->e != NULL && !(b->flags & BN_BLINDING_NO_RECREATE)) {

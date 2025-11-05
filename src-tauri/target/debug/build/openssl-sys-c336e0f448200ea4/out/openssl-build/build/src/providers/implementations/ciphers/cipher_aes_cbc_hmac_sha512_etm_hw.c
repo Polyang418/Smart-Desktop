@@ -1,3 +1,4 @@
+#endif
 int ossl_cipher_capable_aes_cbc_hmac_sha512_etm(void)
 
         if (len < res)

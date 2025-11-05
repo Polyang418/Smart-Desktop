@@ -9,6 +9,7 @@
 	ldd		[$key + 24], %f12
 	ldd		[$key + 16], %f10
 	faesdecx	%f4, %f8, %f2
+
 	std		%f2, [$out + 8]
 .type	aes_fx_decrypt,#function
 	mov		-1, $inc
@@ -22,6 +23,7 @@
 	nop
 	st		%f1, [$ivp + 4]
 	sub		$len, 1, $len
+
 
 	ldd		[%sp + LOCALS + 0], $in0
 	add		$key, 32, $end

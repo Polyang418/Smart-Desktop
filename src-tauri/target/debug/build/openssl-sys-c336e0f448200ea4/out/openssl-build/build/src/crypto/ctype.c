@@ -1,3 +1,4 @@
+ * are converted to ASCII before being used as an index in to this table.
     /* 0B \v  */ CTYPE_MASK_cntrl | CTYPE_MASK_space,
     /* 1B esc */ CTYPE_MASK_cntrl,
         | CTYPE_MASK_xdigit | CTYPE_MASK_base64 | CTYPE_MASK_asn1print,

@@ -9,6 +9,7 @@ int EVP_PKEY_CTX_set0_dh_kdf_ukm(EVP_PKEY_CTX *ctx, unsigned char *ukm, int len)
 #define DH_FLAG_NO_EXP_CONSTTIME 0x00
 #endif
 /*
+#define DH_FLAG_FIPS_METHOD 0x0400
  * usage is compliant.
 #define DH_UNABLE_TO_CHECK_GENERATOR 0x04
 #define DH_CHECK_PUBKEY_INVALID 0x04

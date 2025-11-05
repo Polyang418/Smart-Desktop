@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+ * Redistribution and use in source and binary forms, with or without
  * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <stdlib.h>
 #include <stsdef.h>

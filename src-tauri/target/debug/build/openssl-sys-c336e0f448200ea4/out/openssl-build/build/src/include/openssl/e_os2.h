@@ -1,4 +1,5 @@
 #else
+#undef OPENSSL_SYS_UNIX
 #endif
 #endif
 /* ------------------------------- OpenVMS -------------------------------- */

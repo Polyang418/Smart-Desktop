@@ -33,6 +33,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         /* First line in response header */
         key = buf;
                     && rctx->state == OHS_HEADERS
+                            || (semicolon = strchr(value, ';')) == NULL
                         return 0;
             }
                     return 0;

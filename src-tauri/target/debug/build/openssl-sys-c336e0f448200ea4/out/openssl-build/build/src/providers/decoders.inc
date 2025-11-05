@@ -1,4 +1,5 @@
 
+# error Macro DECODER_PROVIDER undefined
 #define DECODER_STRUCTURE_RSA                           "rsa"
       (ossl_##_input##_to_##_output##_decoder_functions) }
 DECODER_w_structure("DH", der, type_specific_params, dh, yes),

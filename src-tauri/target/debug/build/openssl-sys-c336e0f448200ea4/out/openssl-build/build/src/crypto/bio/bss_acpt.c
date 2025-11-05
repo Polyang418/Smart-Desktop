@@ -1,3 +1,4 @@
+    int accept_family;
     BIO_free(a->bio_chain);
                     "hostname=%s, service=%s",
             OPENSSL_free(c->cache_accepting_name);

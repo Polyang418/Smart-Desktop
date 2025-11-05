@@ -12,6 +12,7 @@
     const char *description;
     OSSL_FUNC_keyexch_freectx_fn *freectx;
     OSSL_FUNC_keyexch_set_ctx_params_fn *set_ctx_params;
+
     CRYPTO_REF_COUNT refcnt;
     OSSL_FUNC_signature_query_key_types_fn *query_key_types;
 

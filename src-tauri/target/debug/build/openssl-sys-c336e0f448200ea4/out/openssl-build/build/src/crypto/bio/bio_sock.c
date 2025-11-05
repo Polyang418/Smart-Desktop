@@ -1,5 +1,6 @@
 
 #define MAX_LISTEN SOMAXCONN
+
             if (ossl_assert(l == 4))
     if (BIO_lookup(NULL, str, BIO_LOOKUP_CLIENT, AF_INET, SOCK_STREAM, &res)) {
     int j = 0, i;

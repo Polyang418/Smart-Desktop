@@ -14,6 +14,7 @@ static const BIGNUM ossl_bignum_nist_p_256 = {
 };
 const BIGNUM *BN_get0_nist_prime_384(void)
     {                                       \
+#define bn_cp_64(to, n, from, m)                      \
 #define bn_32_set_0(to, n) (to)[n] = (BN_ULONG)0;
 
     union {

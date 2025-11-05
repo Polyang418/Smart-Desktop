@@ -26,6 +26,7 @@
     return SSL_add_store_cert_subjects_to_stack(cctx->canames, value);
 {
         if (BIO_read_filename(in, value) <= 0)
+    }
     char *endptr = NULL;
          * for QUIC.
         if (SSL_CTX_is_quic(cctx->ctx))

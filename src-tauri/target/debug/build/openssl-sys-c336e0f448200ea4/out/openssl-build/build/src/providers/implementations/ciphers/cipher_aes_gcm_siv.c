@@ -6,6 +6,7 @@
         memcpy(ctx->key_gen_key, key, ctx->key_len);
             ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_IV_LENGTH);
         }
+{
     if (outsize < inl) {
 
     if (p != NULL && !OSSL_PARAM_set_size_t(p, sizeof(ctx->tag))) {

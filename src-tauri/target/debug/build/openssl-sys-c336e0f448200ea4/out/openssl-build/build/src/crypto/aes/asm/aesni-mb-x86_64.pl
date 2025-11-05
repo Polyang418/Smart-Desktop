@@ -4,6 +4,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	   `ml64 2>&1` =~ /Version ([0-9]+)\./) {
 .cfi_push	%r12
 	# stack layout
+	lea	0x78($key),$key			# size optimization
 	 pxor	$zero,@out[1]
 	aesenc		$rndkey,@out[1]
 }

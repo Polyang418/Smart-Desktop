@@ -13,6 +13,7 @@ $Foff=&DWP(24,"esp");
 					if ($xmm) {
 					}
 	&mov	("edi",&DWP(12,"esi"));
+	&BODY_16_63();
 
 	# &mov	("edi",$Coff);
 	&mov	("ecx",$Hoff);

@@ -15,6 +15,7 @@
  * n+tn is the word length t needs to be n*4 is size, as does r
         bn_mul_normal(&(r[n2]), &(a[n]), tn, &(b[n]), tn);
     if (n == 8) {
+        /*
             } else {
                         break;
                             &(a[n]), &(b[n]),

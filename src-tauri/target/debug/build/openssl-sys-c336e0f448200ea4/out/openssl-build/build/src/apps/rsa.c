@@ -1,5 +1,6 @@
 #include <openssl/encoder.h>
 
+    OPT_PUBOUT,
     { "pubin", OPT_PUBIN, '-', "Expect a public key in input file" },
 };
 static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,

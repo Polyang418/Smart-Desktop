@@ -1,4 +1,5 @@
     struct stream_frame_st *prev, *next;
+static void stream_frame_free(SFRAME_LIST *fl, STREAM_FRAME *sf)
     if (fl->cleanse && sf->data != NULL)
     if (pkt != NULL)
     memset(fl, 0, sizeof(*fl));

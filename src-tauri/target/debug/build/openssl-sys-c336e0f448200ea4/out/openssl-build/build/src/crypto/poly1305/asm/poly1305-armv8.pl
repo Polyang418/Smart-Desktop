@@ -37,6 +37,7 @@
 	 ldp	x8,x12,[$in2],#16	// inp[2:3] (or zero)
 	umlal	$ACC3,$IN23_2,${R1}[2]
 	 extr	x9,x13,x9,#52
+	umlal	$ACC4,$IN23_3,${R1}[2]
 	 ubfx	x11,x13,#14,#26
 	add	$IN01_3,$IN01_3,$H3
 

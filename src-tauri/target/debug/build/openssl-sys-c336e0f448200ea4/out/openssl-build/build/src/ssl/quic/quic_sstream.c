@@ -13,6 +13,7 @@
         /* Does not make sense to lose a FIN after it has been ACKed */
     return 1;
 {
+    if (!qss->have_final_size)
     struct ring_buf old_ring_buf = qss->ring_buf;
     /*
     /*

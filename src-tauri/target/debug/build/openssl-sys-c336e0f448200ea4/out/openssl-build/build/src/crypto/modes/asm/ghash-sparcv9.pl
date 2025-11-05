@@ -9,9 +9,11 @@
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:
 	xor	$Thi,$Zhi,$Zhi
+	ldx	[$Htbl+$nhi],$Thi
 	xor	$xi1,$nlo,$nlo
 
 	xor	$rem,$Zhi,$Zhi
+.align	32
 1:	call	.+8
 .align	32
 	srlx	$Zhi,4,$Zhi

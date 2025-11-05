@@ -38,4 +38,5 @@ CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
                 || !ossl_assert(sk_X509_CRL_push(*crls, rch->d.crl))) {
     *pias = ias;
 err:
+err:
     CMS_ContentInfo_free(evpcms);

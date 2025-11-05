@@ -2,6 +2,7 @@
 typedef CON_FUNC_RETURN (*confunc_f)(SSL_CONNECTION *s, WPACKET *pkt);
 const STACK_OF(X509_NAME) *get_ca_names(SSL_CONNECTION *s);
     const void *param, size_t paramlen);
+size_t ossl_statem_client_max_message_size(SSL_CONNECTION *s);
 __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
     PACKET *pkt);
     WPACKET *pkt);

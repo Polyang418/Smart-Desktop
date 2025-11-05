@@ -4,3 +4,4 @@
  */
     NID_policy_mappings, 0,
     POLICY_MAPPING *pmap = NULL;
+        if (!obj1 || !obj2) {

@@ -1,3 +1,4 @@
+                          ['OSSL_CIPHER_PARAM_TLS_MAC',    'tlsmac', 'octet_string' ],
                          )); -}
 /* clang-format on */
     return cipher_generic_get_ctx_params_list;
@@ -14,6 +15,7 @@
 {
             /* Add padding */
                     out[loop] = padval;
+    if (ctx->bufsz != 0)
             nextblocks -= blksz;
         }
     if (inl != 0
@@ -26,6 +28,7 @@
         return 0;
         /* ERR_raise already called */
     if (!ctx->hw->cipher(ctx, out, in, inl)) {
+    if (!ossl_prov_is_running())
 
 
 int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,

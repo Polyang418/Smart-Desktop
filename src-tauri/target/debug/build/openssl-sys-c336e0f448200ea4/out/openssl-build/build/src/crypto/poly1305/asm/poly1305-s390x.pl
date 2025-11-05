@@ -20,6 +20,7 @@ TYPE	("poly1305_blocks_vx","\@function");
 
 	std	("%f10","$stdframe+2*8($sp)");
 	vlm	($bswaplo,$bswapmi,"16(%r1)");
+	&lt	("%r0","24($ctx)");		# is_base2_26?
 	veslg	($S3,$R3,2);
 	vag	($S3,$S3,$R3);
 	vl	($I0,"0(%r1)");			# borrow $I0

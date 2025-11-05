@@ -12,12 +12,14 @@
     if (!tls1_generate_key_block(s, p, num)) {
     size_t finished_size = TLS1_FINISH_MAC_LENGTH;
     if (!ssl3_digest_cached_records(s, 0)) {
+            s->session->master_key, s->session->master_key_length,
     return finished_size;
             BIO_dump(trc_out, (char *)hash, (int)hashlen);
         OSSL_TRACE_END(TLS);
             /* SSLfatal() already called */
             return 0;
     return 1;
+    size_t vallen = 0, currentvalpos;
      * concatenation of values does not create a prohibited label.
     memcpy(val + currentvalpos, (unsigned char *)label, llen);
         currentvalpos++;

@@ -6,3 +6,4 @@
 {
             opt_help(info_options);
         case OPT_MODULESDIR:
+            type = OPENSSL_INFO_DSO_EXTENSION;

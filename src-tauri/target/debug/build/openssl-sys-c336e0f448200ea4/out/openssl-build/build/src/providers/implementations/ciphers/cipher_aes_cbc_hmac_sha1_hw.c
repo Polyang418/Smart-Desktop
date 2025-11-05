@@ -32,6 +32,7 @@ typedef struct {
 
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
             int ret = 1;
+
             /*
              */
                 data->c[res++] = (unsigned char)c;

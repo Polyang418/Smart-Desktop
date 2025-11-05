@@ -11,6 +11,7 @@
 
 
 	&mov	("esi",&wparam(0));		# A[][]
+	&sub	("esp",240+8);
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len
 	&mov	("edi","eax");

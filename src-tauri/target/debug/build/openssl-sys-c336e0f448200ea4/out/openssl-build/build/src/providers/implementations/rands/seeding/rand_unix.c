@@ -16,6 +16,7 @@
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
 #if defined(__linux) && defined(DEVRANDOM_WAIT) \
+    if (!seeded) {
             /*
                 close(fd);
         }

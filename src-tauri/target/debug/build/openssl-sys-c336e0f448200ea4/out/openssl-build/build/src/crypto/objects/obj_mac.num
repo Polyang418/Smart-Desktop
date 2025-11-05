@@ -34,6 +34,7 @@ setct_CapRevReqTBEX		584
 setext_genCrypt		601
 setAttr_Token_EMV		626
 setAttr_TokICCsig		634
+ms_smartcard_login		648
 aes_256_cfb8		655
 des_cfb1		656
 id_ppl_anyLanguage		664
@@ -48,6 +49,7 @@ sect571r1		734
 wap_wsg_idm_ecid_wtls1		735
 ipsec4		750
 camellia_256_ecb		756
+hmac_sha1		781
 id_GostR3411_94_CryptoProParamSet		822
 id_Gost28147_89_CryptoPro_B_ParamSet		825
 id_GostR3410_2001_cc		851

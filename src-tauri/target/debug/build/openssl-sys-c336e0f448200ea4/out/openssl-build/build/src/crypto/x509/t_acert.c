@@ -7,6 +7,7 @@
         if (l == X509_ACERT_VERSION_2) {
         const GENERAL_NAMES *holderEntities;
 
+                if (BIO_write(bp, "\n", 1) <= 0)
 
 
             if (BIO_printf(bp, "%12sSerial: ", "") <= 0)

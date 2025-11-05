@@ -18,6 +18,7 @@
     BN_set_flags(gcd, BN_FLG_CONSTTIME);
 
         /* copy e */
+        goto err;
     BN_free(rsa->iqmp);
         goto err;
     ret = 1;

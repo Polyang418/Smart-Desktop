@@ -5,6 +5,7 @@
 /* clang-format on */
                                                                                                                   \
         return 1;                                                                                                 \
+    static OSSL_FUNC_digest_final_fn blake##variantsize##_internal_final;                                         \
     }                                                                                                             \
     {                                                                                                             \
             return 1;                                                                                             \

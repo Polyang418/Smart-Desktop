@@ -6,6 +6,7 @@
 	or	%eax,%r9d		# 0 indicates Intel CPU
 	jb	.Lintel
 	jnc	.Lgeneric
+	mov	\$-1,%r10d
 
 	jne	.LnotP4
 	or	\$0x00100000,%edx	# set reserved bit#20 to engage RC4_CHAR

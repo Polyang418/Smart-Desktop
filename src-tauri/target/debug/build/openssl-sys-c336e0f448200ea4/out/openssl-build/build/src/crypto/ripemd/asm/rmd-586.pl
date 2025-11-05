@@ -11,6 +11,7 @@
 	&rotl($c,	10);
 		}
 	 &sub($tmp2,	&Np($d)) if $o == 1;
+	 # XXX
 	 &mov($tmp2,	-1) if $o <= 0;
 	# parameter 1 is the RIPEMD160_CTX structure.
 			  # that the top of the stack gets fairly

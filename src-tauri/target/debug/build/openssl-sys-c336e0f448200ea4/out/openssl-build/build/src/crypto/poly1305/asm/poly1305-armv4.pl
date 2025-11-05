@@ -4,6 +4,7 @@
 	ldrb	r8,[$inp,#13]
 .Lno_key:
 	moveq	pc,lr			@ be binary compatible with V4, yet
+___
 	orr	r3,r2,r3,lsl#24
 	orr	r3,r2,r3,lsl#24
 	orr	r2,r1,r2,lsl#16

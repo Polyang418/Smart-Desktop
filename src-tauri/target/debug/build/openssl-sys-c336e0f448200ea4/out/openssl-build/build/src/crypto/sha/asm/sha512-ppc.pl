@@ -1,5 +1,6 @@
 # Copyright 2006-2025 The OpenSSL Project Authors. All Rights Reserved.
 # project. The module is, however, dual licensed under OpenSSL and
+
 # with X vector in register bank.
 if ($flavour =~ /64/) {
 } elsif ($flavour =~ /32/) {
@@ -26,6 +27,7 @@ $code.=<<___;
 	srwi	$s1,$ehi,$Sigma1[0]
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
+	srwi	$t0,$alo,$Sigma0[0]
 ___
 $code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32

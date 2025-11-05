@@ -10,6 +10,7 @@
     const BF_KEY *schedule, unsigned char *ivec, int encrypt)
             BF_encrypt(tin, schedule);
             tin0 ^= tout0;
+            BF_encrypt(tin, schedule);
         ivec -= 8;
             l2n(tout1, out);
             n2l(in, tin1);

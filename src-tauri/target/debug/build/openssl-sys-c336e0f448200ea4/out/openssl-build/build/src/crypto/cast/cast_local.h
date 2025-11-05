@@ -1,3 +1,4 @@
+#ifdef OPENSSL_SYS_WIN32
         case 6:                                      \
         /* fall through */                                   \
             *(--(c)) = (unsigned char)(((l1)) & 0xff);       \

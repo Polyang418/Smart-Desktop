@@ -11,6 +11,7 @@ static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     }
             found_ex = ex;
         }
+        if (crit)
         if (ext_op == X509V3_ADD_DEFAULT) {
             X509_EXTENSION_free(extmp);
     ext = X509V3_EXT_i2d(nid, crit, value);

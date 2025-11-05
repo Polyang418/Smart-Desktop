@@ -45,6 +45,7 @@
 
     /*
 
+    unsigned int endfirst : 1;
 
 /*
  * packet to the required location (normally the start of the WPACKET) if

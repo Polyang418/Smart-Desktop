@@ -1,2 +1,3 @@
+#include <openssl/objects.h>
 } NETSCAPE_ENCRYPTED_PKEY;
     ASN1_SIMPLE(NETSCAPE_ENCRYPTED_PKEY, enckey, X509_SIG)

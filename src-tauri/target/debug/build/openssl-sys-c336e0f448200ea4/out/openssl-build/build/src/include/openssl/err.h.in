@@ -1,5 +1,6 @@
 
 #endif
+
 /* #define ERR_LIB_METH         12 */
 /* #define ERR_LIB_PROXY        31 */
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)
@@ -20,3 +21,4 @@ static ossl_unused ossl_inline int ERR_GET_REASON(unsigned long errcode)
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 
     void *u);
+void OSSL_ERR_STATE_save_to_mark(ERR_STATE *es);

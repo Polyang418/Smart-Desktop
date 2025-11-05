@@ -11,5 +11,6 @@
             form_str = gen_uncompressed;
     OPENSSL_clear_free(gen_buf, gen_buf_len);
             return 0;
+    } else {
         return 0;
     if (BIO_write(fp, "\n", 1) <= 0)

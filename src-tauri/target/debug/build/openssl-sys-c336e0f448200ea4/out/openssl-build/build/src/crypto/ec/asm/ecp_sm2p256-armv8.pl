@@ -33,6 +33,7 @@
 
 	extr $t1,$s2,$t1,#32
 
+	adcs $s4,$s4,$s2
 	subs $s1,$s1,$t3
 
 	add $t0,$t0,:lo12:.Lpoly
@@ -48,6 +49,7 @@
 	//          s5 s5 s5 s5
 	umulh $s3,$s6,$s4
 	adcs $t2,$t2,$t1
+	umulh $s5,$s5,$s5
 	mul $t7,$s7,$s7
 	mov $s0,$t5
 	stp $s2,$s3,[x0,#16]

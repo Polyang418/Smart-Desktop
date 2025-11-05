@@ -4,6 +4,7 @@
 #define WL26 9
 #define WL33 10
 #define WL35 4
+#define WL71 10
 #define WL76 11
 #define WL79 13
 #define SR01 9

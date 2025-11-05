@@ -14,6 +14,7 @@ struct doall_dgst_digests {
 
     if (!app_passwd(passinarg, NULL, &passin, NULL)) {
             goto end;
+    }
 
             for (i = 0; i < sk_OPENSSL_STRING_num(macopts); i++) {
             strlen(hmac_key));

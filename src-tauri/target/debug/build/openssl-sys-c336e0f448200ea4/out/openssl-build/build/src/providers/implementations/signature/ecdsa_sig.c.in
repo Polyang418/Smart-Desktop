@@ -14,6 +14,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     OSSL_FUNC_signature_set_ctx_params_fn *set_ctx_params,
         if (!EC_KEY_up_ref(ec))
 
+    if (!set_ctx_params(ctx, params))
     if (!ossl_fips_ind_ec_key_check(OSSL_FIPS_IND_GET(ctx),
             (operation & (EVP_PKEY_OP_SIGN | EVP_PKEY_OP_SIGNMSG)) != 0))
 #endif

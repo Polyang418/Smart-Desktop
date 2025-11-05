@@ -4,6 +4,7 @@ static OSSL_FUNC_mac_set_ctx_params_fn gmac_set_ctx_params;
 }
 {
     size_t datalen)
+    struct gmac_data_st *macctx = vmacctx;
     if (!ossl_prov_is_running())
     hlen = (int)gmac_size();
         return 0;

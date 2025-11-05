@@ -13,6 +13,7 @@
             "divl   %4"                 \
 /*
             : "a"(n1), "d"(n0), "r"(d0) \
+ *       if so required, which shouldn't be a privacy problem, because
     bn_check_top(num);
      * inner loop iterations is invariant of dividend value, and that one
 

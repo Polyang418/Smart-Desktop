@@ -28,6 +28,7 @@ static const COMP_METHOD *quic_get_compression(OSSL_RECORD_LAYER *rl)
      */
     rl->dummybio = bio;
 
+{
     QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, ERR_R_SHOULD_NOT_HAVE_BEEN_CALLED);
 static const OSSL_RECORD_METHOD quic_tls_record_method = {
     quic_free,
@@ -40,6 +41,7 @@ static const OSSL_RECORD_METHOD quic_tls_record_method = {
     if (qtls->args.ossl_quic) {
 int ossl_quic_tls_configure(QUIC_TLS *qtls)
     /*
+                | SSL_EXT_TLS1_3_ENCRYPTED_EXTENSIONS,
 
 {
 
@@ -51,5 +53,6 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
 
 int ossl_quic_tls_set_transport_params(QUIC_TLS *qtls,
         *error_msg = qtls->error_msg;
+        return 0;
 
         sc->max_early_data = 0;

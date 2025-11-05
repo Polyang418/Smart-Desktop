@@ -15,6 +15,7 @@
             BIO_printf(bio_err, "verify OK\n");
             goto end;
         } else {
+        corrupt_signature(sig);
                 ASN1_INTEGER *crlnum;
             if (lastupdate == i) {
                 unsigned int n;
