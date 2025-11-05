@@ -6,6 +6,7 @@
         *is_duplicated = ret >= 0 && X509_get_ext_by_NID(cert, nid, ret) >= 0;
 
  * Modifies a certificate by deleting extensions and copying the issuer and
+    certidx = ct_x509_get_ext(cert, NID_authority_key_identifier,
         &cert_akid_ext_is_dup);
     if (poison_ext_is_dup)
 

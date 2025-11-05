@@ -1,3 +1,4 @@
+#include <string.h>
 #include <openssl/byteorder.h>
 /*-
  * ML-DSA-44:

@@ -1,4 +1,5 @@
 
+||	ADD	0,KEY,$KPA
 ||	MVKL	(AES_Te-__encrypt),$TEA
 ||	MV	B8,$s[2]
 ||	LDW	*${TEB}[$Te2[3]],$Te2[3]	; Te2[s3>>16],	t1

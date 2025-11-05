@@ -6,6 +6,7 @@
  *
      * Bitfields per packet. processed indicates the packet has been processed
      * has already been removed. Used by QRX only; not used by the demuxer.
+     * Address of peer we received the datagram from, and the local interface
      * Used by the DEMUX to track if a URXE has been handed out. Used primarily
     return ossl_quic_urxe_data(e) + e->data_len;
  * future (this need not be before the callback returns).

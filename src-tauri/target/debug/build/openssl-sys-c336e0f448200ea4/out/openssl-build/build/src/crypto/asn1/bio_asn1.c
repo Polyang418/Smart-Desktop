@@ -15,6 +15,7 @@ static int asn1_bio_write(BIO *b, const char *in, int inl)
         else {
 static int asn1_bio_setup_ex(BIO *b, BIO_ASN1_BUF_CTX *ctx,
     BIO *next = BIO_next(b);
+static int asn1_bio_puts(BIO *b, const char *str)
     BIO_ASN1_EX_FUNCS *ex_func;
     next = BIO_next(b);
     return BIO_ctrl(b, cmd, 0, &extmp);

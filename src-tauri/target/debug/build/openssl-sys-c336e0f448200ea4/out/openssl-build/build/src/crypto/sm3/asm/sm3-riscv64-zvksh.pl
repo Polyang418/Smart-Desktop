@@ -4,6 +4,7 @@
     @{[vsm3c_vi $V0, $V4, 2]}
 
     @{[vsm3c_vi $V0, $V4, 17]}
+    @{[vslidedown_vi $V4, $V4, 2]} # v4 := {X, X, w43, w42, w41, w40, w39, w38}
     @{[vsm3c_vi $V0, $V4, 19]}
 
 

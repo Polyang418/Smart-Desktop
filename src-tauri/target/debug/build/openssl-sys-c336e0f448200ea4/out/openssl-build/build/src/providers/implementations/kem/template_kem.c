@@ -1,3 +1,4 @@
+#include <openssl/core_names.h>
 
 {
 } PROV_TEMPLATE_CTX;

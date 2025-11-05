@@ -1,5 +1,6 @@
 #include <openssl/ssl.h>
 
+        EVP_PKEY_free(pkey);
     return ret;
     RSA *rsa = NULL;
 

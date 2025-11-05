@@ -13,3 +13,4 @@
 #if defined(OSSL_TFO_CLIENT_FLAG)
         int enabled = 0;
         if (!(enabled & OSSL_TFO_SERVER_FLAG)) {
+        }

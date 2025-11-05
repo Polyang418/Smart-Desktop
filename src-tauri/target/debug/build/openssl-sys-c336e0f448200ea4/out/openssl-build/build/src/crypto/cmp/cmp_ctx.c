@@ -48,6 +48,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
     /* Set callback function for sending CMP request and receiving response */
     /* Set the HTTP path to be used on the server (e.g "pkix/") */
      * Returns bit string as integer on success, -1 on error
+        break;
     case OSSL_CMP_OPT_POPO_METHOD:
             ERR_raise(ERR_LIB_CMP, CMP_R_VALUE_TOO_LARGE);
         }

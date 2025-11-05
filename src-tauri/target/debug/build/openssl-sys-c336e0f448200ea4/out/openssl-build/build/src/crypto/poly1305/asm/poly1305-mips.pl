@@ -7,6 +7,7 @@
 
 #else
 #endif
+
 	 dsll	$in1,32
 
 	ldl	$in1,8+MSB($inp)

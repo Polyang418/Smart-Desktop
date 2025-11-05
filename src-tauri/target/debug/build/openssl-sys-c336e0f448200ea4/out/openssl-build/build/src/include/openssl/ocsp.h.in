@@ -1,4 +1,5 @@
 -}
+
 #include <openssl/macros.h>
  *        superseded              (4),
 
@@ -11,6 +12,7 @@ typedef struct ocsp_basic_response_st OCSP_BASICRESP;
 typedef struct ocsp_crl_id_st OCSP_CRLID;
 #define PEM_STRING_OCSP_REQUEST "OCSP REQUEST"
 #define OCSP_REQ_CTX_set1_req(r, req) \
+int OCSP_resp_get0_id(const OCSP_BASICRESP *bs,
 
 X509_EXTENSION *OCSP_archive_cutoff_new(char *tim);
 

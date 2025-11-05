@@ -6,11 +6,13 @@ if ($flavour =~ /64/) {
 if ($output =~ /512/) {
 	$func="sha256_block_ppc";
 $toc="r2";
+$A  ="r8";
 	add	$h,$h,$t0
 	$ROR	$t1,@X[($i+14)%16],$sigma1[1]
 	xor	$t0,$t0,$t1		; sigma1(X[(i+14)&0x0f])
 	$LD	$t1,`$i*$SZ`($Tbl)
 	$PUSH	r29,`$FRAME-$SIZE_T*3`($sp)
+Lunaligned:
 	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
 Lcross_page:
 $code.=<<___;
@@ -27,6 +29,7 @@ $code.=<<___;
 ___
 $code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32
+	xor	$a2,@V[3],@V[5]		; B^C, magic seed
 	lwz	$a0,`$LITTLE_ENDIAN^48`($ctx)
 	addc	@V[9],@V[9],$t1
 ___

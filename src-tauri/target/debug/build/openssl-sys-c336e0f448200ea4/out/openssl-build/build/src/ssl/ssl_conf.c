@@ -16,6 +16,7 @@
  * @cctx: config structure to save settings in
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
+            c = sc->cert;
     }
 {
     CERT *cert;
@@ -37,9 +38,11 @@ typedef struct {
         SSL_CONF_TYPE_FILE),
     SSL_CONF_CMD(ClientCAPath, NULL,
         if (ssl_conf_cmd_allowed(cctx, t)) {
+            if (cctx->flags & SSL_CONF_FLAG_FILE) {
         }
     const ssl_conf_cmd_tbl *runcmd;
             return ctrl_switch_option(cctx, runcmd);
+    /* Unknown switch: indicate no arguments processed */
 
         const ssl_conf_cmd_tbl *runcmd;
 

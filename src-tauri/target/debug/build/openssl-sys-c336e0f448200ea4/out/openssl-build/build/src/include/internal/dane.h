@@ -1,5 +1,6 @@
  *
  */
+#define DANETLS_USAGE_LAST DANETLS_USAGE_DANE_EE
     EVP_PKEY *spki;
  */
     struct dane_ctx_st *dctx;

@@ -18,6 +18,7 @@
     /*
      * initiate any spontaneous TXKU ends. This is zero if no such deadline
      * Valid if rxku_in_progress in 1.
+     * txku_pn) is ACKed, the TXKU is considered completed and txku_in_progress
      * PN we have ever sent, of course.
      * State tracking. QUIC connection-level state is best represented based on
      * doc/designs/quic-design/connection-state-machine.md. We are in the Open

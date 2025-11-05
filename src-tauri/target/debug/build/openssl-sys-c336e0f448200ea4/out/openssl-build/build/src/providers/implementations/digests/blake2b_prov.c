@@ -5,6 +5,7 @@
     for (i = 0; i < 8; ++i) {
 }
 {
+ * Initialize the hashing context with the given parameter block and key.
         uint8_t block[BLAKE2B_BLOCKBYTES] = { 0 };
     size_t increment;
     /*

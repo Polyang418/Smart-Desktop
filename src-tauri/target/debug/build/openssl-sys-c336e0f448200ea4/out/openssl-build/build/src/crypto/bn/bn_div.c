@@ -4,6 +4,7 @@
         if (!BN_lshift1(dv, dv))
     BN_CTX_end(ctx);
     return ret;
+ * This is #if-ed away, because it's a reference for assembly implementations,
  */
 #define BN_DIV3W
  * has to be met is that |d0|'s most significant bit has to be set. Or in

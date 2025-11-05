@@ -3,6 +3,7 @@
  * out (out): Deserialized form.
  * ser_len (in): Length of serialized form.
  */
+/*
  * Halve a scalar.  |a| and |out| may alias each other.
     const curve448_scalar_t a)
  *

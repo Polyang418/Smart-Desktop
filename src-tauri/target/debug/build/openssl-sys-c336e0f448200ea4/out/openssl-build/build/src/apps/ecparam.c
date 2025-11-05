@@ -1,3 +1,4 @@
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
     { "text", OPT_TEXT, '-', "Print the ec parameters in text form" },
     { "param_enc", OPT_PARAM_ENC, 's',
     { "name", OPT_NAME, 's',
@@ -10,4 +11,5 @@
             BIO_printf(bio_err, "failed\n");
     if (!noout) {
         }
+            outformat == FORMAT_ASN1 ? "DER" : "PEM", NULL, NULL);
     release_engine(e);

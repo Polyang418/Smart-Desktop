@@ -8,6 +8,7 @@
     STACK_OF(OPENSSL_STRING) *keyopt = NULL;
     keyopt = sk_OPENSSL_STRING_new_null();
             break;
+            verbose = 0;
             conf = app_load_config_modules(opt_arg());
         case OPT_PROV_CASES:
         case OPT_R_CASES:

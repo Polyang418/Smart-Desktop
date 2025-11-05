@@ -13,4 +13,5 @@
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.
         }
              * The final bytes of one of the blocks contains the length.
+                b = constant_time_select_8(is_block_b,
             }

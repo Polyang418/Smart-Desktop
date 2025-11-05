@@ -28,6 +28,7 @@ static int lex_skip_char(struct lexer *lex)
         return 0;
 
     const char **str, size_t *str_l)
+    return 1;
 static void filter_apply(size_t *enabled, int add,
     /*
 static int validate_name(const char **p, size_t *l)

@@ -14,6 +14,7 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
     {
             ctr[12] = (unsigned char)(actx->len.text >> 32);
     } else {
+            return chacha20_poly1305_tls_cipher(ctx, out, in, len);
         actx->key.counter[0] = 1;
         || plen != len) { /* or tls mode */
 

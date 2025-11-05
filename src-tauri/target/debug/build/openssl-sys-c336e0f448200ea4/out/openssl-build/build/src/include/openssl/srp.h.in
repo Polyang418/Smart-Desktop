@@ -9,3 +9,5 @@ char *SRP_create_verifier(const char *user, const char *pass, char **salt,
 #define DB_SRP_INDEX 'I'
 OSSL_DEPRECATEDIN_3_0
 BIGNUM *SRP_Calc_B_ex(const BIGNUM *b, const BIGNUM *N, const BIGNUM *g,
+BIGNUM *SRP_Calc_x(const BIGNUM *s, const char *user, const char *pass);
+}

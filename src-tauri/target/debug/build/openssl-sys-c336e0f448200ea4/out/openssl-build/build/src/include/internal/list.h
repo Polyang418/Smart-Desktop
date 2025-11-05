@@ -10,4 +10,5 @@
                     ->ossl_list_##name.next                                                   \
         if (elem->ossl_list_##name.prev != NULL)                                              \
             list->omega = elem;                                                               \
+        elem->ossl_list_##name.prev = e->ossl_list_##name.prev;                               \
         elem->ossl_list_##name.next = e->ossl_list_##name.next;                               \

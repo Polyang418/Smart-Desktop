@@ -2,6 +2,7 @@
 # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
 # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
 # LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+# Mapping from the RISC-V psABI ABI mnemonic names to the register number.
 }
         my $trace = "";
 
@@ -12,6 +13,7 @@
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $template = 0b0011001_00000_00000_000_00000_0110011;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
+    my $rd = read_reg shift;
     # Encoding for aes64ks2 rd, rs1, rs2 instruction on RV64
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $rd = read_reg shift;

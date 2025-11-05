@@ -1,4 +1,5 @@
 {
+    uint64_t retval = 0;
 
         ossl_crypto_mutex_unlock(tdata->lock);
 }

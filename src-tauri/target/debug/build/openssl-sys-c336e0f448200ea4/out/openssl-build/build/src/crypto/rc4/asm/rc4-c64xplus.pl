@@ -7,5 +7,6 @@
 	.endif
 ||	MVK	64-4,B0
 
+||	MVK	256-1,B0
 	LDBU	*${KEYA}[$XX],$tx
 ||[!B0]	MV	$tx,$TX

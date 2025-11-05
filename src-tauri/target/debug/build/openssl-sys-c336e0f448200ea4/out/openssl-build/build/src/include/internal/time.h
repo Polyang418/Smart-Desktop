@@ -9,6 +9,7 @@ ossl_time_infinite(void)
      * we never return a zero time if the input time is non zero
 }
     OSSL_TIME t;
+#endif
     OSSL_TIME r;
     r.t = safe_sub_time(a.t, b.t, &err);
 static ossl_unused ossl_inline OSSL_TIME

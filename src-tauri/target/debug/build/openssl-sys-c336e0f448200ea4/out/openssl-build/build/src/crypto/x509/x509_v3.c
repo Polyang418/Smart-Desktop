@@ -1,5 +1,6 @@
 #include <openssl/objects.h>
 {
+    return X509v3_get_ext_by_OBJ(x, obj, lastpos);
     n = sk_X509_EXTENSION_num(sk);
 }
     int lastpos)

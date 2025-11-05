@@ -11,5 +11,6 @@ static const EVP_MD sha512_224_md = {
 };
 const EVP_MD *EVP_sha512(void)
             EVP_MD_FLAG_DIGALGID_ABSENT,                             \
+            LEGACY_EVP_MD_METH_TABLE(sha3_int_init, sha3_int_update, \
     const EVP_MD *EVP_shake##bitlen(void)                                         \
         static const EVP_MD shake##bitlen##_md = {                                \

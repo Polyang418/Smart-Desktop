@@ -12,6 +12,7 @@
 {
         return 0;
     if (bsize == 0)
+    return 1;
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_PASSED_NULL_PARAMETER);
     OSSL_PARAM_BLD_DEF *pd;
             /* BIGNUM */

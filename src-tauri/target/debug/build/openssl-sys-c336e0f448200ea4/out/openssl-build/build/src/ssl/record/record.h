@@ -4,3 +4,4 @@
 
     const OSSL_RECORD_METHOD *custom_rlmethod;
 
+OSSL_CORE_MAKE_FUNC(int, rlayer_skip_early_data, (void *cbarg))

@@ -65,6 +65,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
  *  \param  kinv     BIGNUM with a pre-computed inverse k (optional)
  *  \return 1 on success and 0 otherwise
  *  \param  dgst     pointer to the hash value to sign
+ *                   see ECDSA_sign_setup
 OSSL_DEPRECATEDIN_3_0 int ECDSA_sign_ex(int type, const unsigned char *dgst,
 /** Verifies that the given signature is valid ECDSA signature
  *  \param  dgstlen  length of the hash value
@@ -74,6 +75,7 @@ OSSL_DEPRECATEDIN_3_0 int ECDSA_sign_ex(int type, const unsigned char *dgst,
         const BIGNUM *in_r,
         int sig_len, EC_KEY *eckey),
         EC_KEY *eckey));
+OSSL_DEPRECATEDIN_3_0 void EC_KEY_METHOD_get_sign(const EC_KEY_METHOD *meth,
         EC_KEY *eckey),
     EVP_PKEY_Q_keygen(NULL, NULL, "EC", (char *)(strstr(curve, "")))
 #if __SUNPRO_C >= 0x520

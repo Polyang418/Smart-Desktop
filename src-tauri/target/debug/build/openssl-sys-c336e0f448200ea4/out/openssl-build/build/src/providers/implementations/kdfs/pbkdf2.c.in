@@ -1,6 +1,7 @@
 /*
 use OpenSSL::paramnames qw(produce_param_decoder);
 
+    ctx->provctx = provctx;
     memset(ctx, 0, sizeof(*ctx));
         OPENSSL_free(ctx);
     ctx->lower_bound_checks = 0;

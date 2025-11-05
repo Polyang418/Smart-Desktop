@@ -2,6 +2,8 @@
     OPT_OCSP_URI,
     OPT_MODULUS,
     { "x509toreq", OPT_X509TOREQ, '-',
+    { "email", OPT_EMAIL, '-', "Print email address(es)" },
+    { "ocspid", OPT_OCSPID, '-',
     { "set_issuer", OPT_ISSU, 's', "Set or override certificate issuer" },
     { "extfile", OPT_EXTFILE, '<', "Config file with X509V3 extensions to add" },
         "Use the given CA certificate, conflicts with -key" },

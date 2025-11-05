@@ -1,6 +1,7 @@
 #include <openssl/obj_mac.h>
     *p = OSSL_PARAM_construct_end();
     else
+}
     unsigned char *key, *iv;
     p = s->s3.tmp.key_block;
 

@@ -26,5 +26,6 @@ char *evp_get_global_properties_str(OSSL_LIB_CTX *libctx, int loadconfig)
         return OPENSSL_strdup("");
 {
 }
+    dealloc_tmp_evp_method_store(methdata.tmp_store);
 {
     if (prov == NULL)

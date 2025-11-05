@@ -2,6 +2,7 @@
   $SHA1ASM_riscv64=sha_riscv.c sha256-riscv64.S sha256-riscv64-zbb.S sha256-riscv64-zvkb-zvknha_or_zvknhb.S sha512-riscv64-zbb.S sha512-riscv64-zvkb-zvknhb.S
 
   $KECCAK1600ASM_x86=
+# the static libcrypto.a has, and doesn't need it added again.
 GENERATE[keccak1600-x86_64.s]=asm/keccak1600-x86_64.pl
 GENERATE[sha512p8-ppc.s]=asm/sha512p8-ppc.pl
 GENERATE[sha1-armv4-large.S]=asm/sha1-armv4-large.pl

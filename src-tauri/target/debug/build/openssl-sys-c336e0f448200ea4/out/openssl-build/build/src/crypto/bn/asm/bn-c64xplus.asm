@@ -9,6 +9,7 @@
 
 	SPKERNEL 0,1		; leave slot for "return borrow flag"
 ;;====================================================================
+||[!A1]	OR	1,A4,A4
 	.endasmfunc
 ;; was rather to learn to master nested SPLOOPs...
 	MV	ARG1,ARG2

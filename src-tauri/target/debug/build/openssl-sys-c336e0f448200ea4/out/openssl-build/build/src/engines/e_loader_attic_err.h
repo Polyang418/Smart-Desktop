@@ -1,1 +1,2 @@
 
+#ifndef OSSL_E_LOADER_ATTIC_ERR_H

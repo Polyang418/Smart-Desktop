@@ -1,5 +1,6 @@
 {- use OpenSSL::Util; -}
 # in the file LICENSE in the source distribution or at
+my $crlhash = "-hash";
 my $verbose = 0;
     if ( $flag eq '-old') {
     $pwd=`pwd`;

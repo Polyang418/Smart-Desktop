@@ -27,6 +27,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
         PROV_DESCS_ED25519 },
 #endif
     { NULL, NULL, NULL }
+#define DECODER_PROVIDER "default"
 {
     *no_cache = 0;
     case OSSL_OP_ENCODER:

@@ -5,6 +5,7 @@
             &data(ctx)->ks3,
 }
     if (SPARC_DES_CAPABLE) {
+            memcpy(&dat->ks3, &dat->ks1, sizeof(dat->ks1));
             return 1;
         }
     /* Decrypt final block which will be IV */

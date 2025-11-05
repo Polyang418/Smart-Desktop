@@ -24,3 +24,4 @@
     if (text)
     if (noout) {
         ret = 0;
+        ERR_print_errors(bio_err);

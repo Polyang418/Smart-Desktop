@@ -11,6 +11,7 @@ int i2d_TS_TST_INFO_bio(BIO *bio, const TS_TST_INFO *a);
 DECLARE_ASN1_DUP_FUNCTION(TS_ACCURACY)
 
 
+X509_EXTENSION *TS_REQ_get_ext(TS_REQ *a, int loc);
 long TS_TST_INFO_get_version(const TS_TST_INFO *a);
 
  * Only the signer certificates is included by default.

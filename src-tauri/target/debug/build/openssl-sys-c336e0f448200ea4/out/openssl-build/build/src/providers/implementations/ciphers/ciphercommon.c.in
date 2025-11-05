@@ -13,6 +13,7 @@
     const unsigned char *iv, size_t ivlen,
 {
             /* Add padding */
+                    out[loop] = padval;
             nextblocks -= blksz;
         }
     if (inl != 0

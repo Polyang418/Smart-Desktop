@@ -1,3 +1,4 @@
+#include "internal/numbers.h"
     pkt->remaining -= len;
  * Returns a pointer to the PACKET's current position.
  * is being used.
@@ -45,6 +46,7 @@
     /*
 
 /*
+ * packet to the required location (normally the start of the WPACKET) if
 /*
  * lengths
  */

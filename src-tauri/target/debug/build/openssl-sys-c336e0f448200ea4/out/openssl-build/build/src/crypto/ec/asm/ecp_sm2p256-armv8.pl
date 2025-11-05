@@ -37,6 +37,7 @@
 
 	add $t0,$t0,:lo12:.Lpoly
 
+	csel $s1,$s1,$s5,cs
 	umulh $t1,$s3,$s4
 	adcs $t6,$t6,$t1
 	mul $t0,$s2,$s5

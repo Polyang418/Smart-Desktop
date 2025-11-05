@@ -1,4 +1,5 @@
 #ifdef HWAES_CAPABLE
+        GCM_HW_SET_KEY_CTR_FN(ks, HWAES_set_encrypt_key, HWAES_encrypt,
     {
 #endif /* AES_CTR_ASM */
         if (ctx->ctr != NULL) {

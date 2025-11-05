@@ -12,6 +12,7 @@ struct doall_dgst_digests {
                 sigopts = sk_OPENSSL_STRING_new_null();
             break;
 
+    if (!app_passwd(passinarg, NULL, &passin, NULL)) {
             goto end;
 
             for (i = 0; i < sk_OPENSSL_STRING_num(macopts); i++) {

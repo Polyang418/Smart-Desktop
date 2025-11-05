@@ -5,6 +5,7 @@
  * @param adrs The ADRS object must have a layer address of zero, and the
             return 0;
 {
+    uint32_t tree_id, layer, s, tree_offset;
                 node_id + tree_id_times_two_power_a, out, sizeof(out))
     /* Compute the roots of k Merkle trees */
                 set_tree_index(adrs, node_id);

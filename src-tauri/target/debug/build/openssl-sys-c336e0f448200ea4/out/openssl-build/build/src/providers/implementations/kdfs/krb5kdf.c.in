@@ -1,5 +1,6 @@
  *
  * use.  We access the DES_set_odd_parity(3) function here.
+#include <openssl/des.h>
 static void *krb5kdf_new(void *provctx)
     ossl_prov_cipher_reset(&ctx->cipher);
     *dst_len = 0;

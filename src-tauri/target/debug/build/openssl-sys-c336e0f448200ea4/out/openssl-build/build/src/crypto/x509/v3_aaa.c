@@ -7,3 +7,4 @@
         if (BIO_printf(out, "%*sAllowed Attribute Type or Values:\n", indent, "") <= 0)
     return 1;
     0,
+    NULL

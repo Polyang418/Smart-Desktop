@@ -5,6 +5,7 @@ sub ::movz	{ &movzx(@_);	}
 		"esp"=>4, "ebp"=>5, "esi"=>6, "edi"=>7	);
 sub ::pinsrd
 
+	push @opcode,0xc0|($2&7)|(($1&7)<<3);		# ModR/M
 {
 
     $stack=0;

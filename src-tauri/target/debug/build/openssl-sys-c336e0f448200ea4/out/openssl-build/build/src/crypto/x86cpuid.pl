@@ -12,6 +12,7 @@
 	&jmp	(&label("spin"));
 	&jz	(&label("aligned"));
 my $out = "edi";
+
 	&lea	($out,&DWP(4,$out));	# ++$out
 	&mov	("eax",&wparam(1));
 	&mov	($cnt,&wparam(1));

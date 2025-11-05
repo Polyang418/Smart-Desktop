@@ -9,6 +9,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
         return NULL;
     return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,
 
+    r = 1;
     if (chain != NULL)
 
                 goto err;
@@ -32,6 +33,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
 
         debug = ec->debug;
         ri_type = CMS_RecipientInfo_type(ri);
+                    return r;
         return 1;
 }
 

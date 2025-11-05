@@ -56,6 +56,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     }
     return 1;
 
+        rctx = OSSL_HTTP_open(host, port, proxy, no_proxy,
                 current_url = redirection_url;
                         BIO_free(resp);
     BIO *resp = NULL;
@@ -69,4 +70,5 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
         OPENSSL_clear_free(proxyauth, len);
         /* RFC 7231 4.3.6: any 2xx status code is valid */
     }
+    } while (read_len > 2);
 #undef BUF_SIZE

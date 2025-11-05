@@ -2,12 +2,14 @@
 #else
 typedef size_t (*freeDStream_ft)(ZSTD_DStream *);
 static CStreamInSize_ft p_CStreamInSize = NULL;
+#define ZSTD_endStream p_endStream
 #endif
     if (state->decompressor == NULL)
 }
 
     inbuf.src = in;
     inbuf.size = ilen;
+        return -1;
 {
 }
 static COMP_METHOD zstd_oneshot_method = {

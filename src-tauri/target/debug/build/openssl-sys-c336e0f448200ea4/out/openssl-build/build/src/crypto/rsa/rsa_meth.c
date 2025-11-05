@@ -1,3 +1,4 @@
+        meth->name = OPENSSL_strdup(name);
 
 
     int (*priv_enc)(int flen, const unsigned char *from,

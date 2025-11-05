@@ -10,10 +10,13 @@
     @{[vle32_v $V6, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vaesdm_vs $V24, $V4]}   # with round key w[12,15]
+    return $code;
     @{[vaesdm_vs $V28, $V6]}   # with round key w[20,23]
     @{[vaesdm_vs $V24, $V3]}   # with round key w[ 8,11]
+    @{[vaesdf_vs $V27, $V1]}   # with round key w[ 0, 3]
 }
 
+    @{[vaesdm_vs $V24, $V2]}    # with round key w[ 4, 7]
     @{[vaesz_vs $V24, $V1]}     # with round key w[ 0, 3]
 my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     andi $T1, $LEN, 15

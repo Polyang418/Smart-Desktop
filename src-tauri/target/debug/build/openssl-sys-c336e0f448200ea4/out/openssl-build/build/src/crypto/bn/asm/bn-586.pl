@@ -17,6 +17,7 @@
 		&mov($a,&wparam(1));
 
 		&movq(&QWP(0,$r),"mm0");	# r[i] = a[i]*a[i]
+	&comment("");
 
 	&set_label("sw_finish",0);
 		 &dec($num) if ($i != 7-1);

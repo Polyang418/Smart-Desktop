@@ -60,6 +60,7 @@ ___
 .cfi_endproc
 .align	32
 $code.=<<___;
+	vzeroupper
 	sub		\$0x80,$len
 	 vpunpckhqdq	$Ii,$Ii,$T2
 	 vpshufb	$bswap,$Ii,$Ii
@@ -82,6 +83,7 @@ $code.=<<___;
 	.long	0,`0x9180<<16`,0,`0x8DA0<<16`,0,`0xA9C0<<16`,0,`0xB5E0<<16`
 	.value	0x48C0,0x4902,0x4B44,0x4A86,0x4FC8,0x4E0A,0x4C4C,0x4D8E
 $frame="%rdx";
+
 	pop	%rbp
 	pop	%rbx
 .align	8

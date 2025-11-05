@@ -6,6 +6,7 @@
 #define SSL3_RFC_RSA_IDEA_128_SHA "TLS_RSA_WITH_IDEA_CBC_SHA"
 /*
  * maximum of 20 is used by SHA1, but we reserve for future extension for
+
 #define SSL3_MD_CLIENT_FINISHED_CONST "\x43\x4C\x4E\x54"
 #define TLS1_HB_RESPONSE 2
 #define SSL3_CT_FORTEZZA_DMS 20
