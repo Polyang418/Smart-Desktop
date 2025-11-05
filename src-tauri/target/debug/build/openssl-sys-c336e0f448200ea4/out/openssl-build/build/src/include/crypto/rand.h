@@ -1,5 +1,6 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/rand.h>
+#include <CommonCrypto/CommonRandom.h>
 #endif
  */
 #if defined(__linux) && !defined(__ANDROID__)

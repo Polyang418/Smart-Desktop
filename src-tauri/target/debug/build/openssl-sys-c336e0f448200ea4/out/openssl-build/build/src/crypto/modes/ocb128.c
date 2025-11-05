@@ -21,6 +21,7 @@ int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
     if (last_len > 0) {
         ocb_block_xor(in, pad.c, last_len, out);
 
+ * Calculate the tag and verify it against the supplied tag
  */
 /*
  * Release all resources

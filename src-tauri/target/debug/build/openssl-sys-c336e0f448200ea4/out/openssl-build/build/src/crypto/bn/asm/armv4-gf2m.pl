@@ -14,6 +14,7 @@ $code.=<<___;
 # endif
 	bl	mul_1x1_ialu		@ a1·b1
 	str	$lo,[$ret,#8]
+$code.=<<___;
 
 	moveq	pc,lr			@ be binary compatible with V4, yet
 my ($r,$t0,$t1,$t2,$t3)=map("q$_",(0..3,8..12));

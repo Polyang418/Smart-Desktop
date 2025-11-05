@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 #include "internal/nelem.h"
             return 0;
+    struct evp_keymgmt_util_try_import_data_st import_data;
     /* Export to where? */
         if (op != NULL && op->keymgmt != NULL) {
      * which does the import for us.  If successful, we're done.
@@ -11,6 +12,7 @@
     }
         }
     int selection, const OSSL_PARAM params[])
+            return -1; /* Not the same type */
         if (keymgmt2 != NULL
             void *tmp_keydata = NULL;
             if (ok) {

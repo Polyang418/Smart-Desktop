@@ -9,6 +9,7 @@
         started = 1;
         if (started)
             BIO_printf(out, "|");
+        res = 1; /* assume success */
 struct util_store_cap_data {
     struct util_store_cap_data *ctx = arg;
     STACK_OF(OPENSSL_STRING) *post_cmds = sk_OPENSSL_STRING_new_null();

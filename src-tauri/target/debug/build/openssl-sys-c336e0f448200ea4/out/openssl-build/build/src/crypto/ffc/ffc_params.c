@@ -6,6 +6,7 @@
 
 {
 
+    dst->seedlen = src->seedlen;
         && BN_cmp(a->g, b->g) == 0
         return 0;
     if (ffc->j != NULL

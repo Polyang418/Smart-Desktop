@@ -55,4 +55,5 @@ $code.=<<___;
 	or	$d2,$h2,$h2
 
 
+    $ref = "$mnemonic\t$rs1,$rs2,$rd";
 		"fmaddd"	=> 0x2,

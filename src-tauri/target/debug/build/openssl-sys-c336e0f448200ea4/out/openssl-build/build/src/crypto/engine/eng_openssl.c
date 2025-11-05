@@ -1,5 +1,6 @@
  * use, but still ok for internal use.
 
+#ifdef TEST_ENG_OPENSSL_PKEY
 
     if (!ENGINE_set_id(e, engine_openssl_id)
         || !ENGINE_set_DSA(e, DSA_get_default_method())

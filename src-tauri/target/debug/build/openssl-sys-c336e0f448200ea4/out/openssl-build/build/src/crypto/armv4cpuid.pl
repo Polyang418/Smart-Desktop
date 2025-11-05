@@ -1,3 +1,4 @@
+# $flavour is the first argument if it doesn't look like a file
 	bne	.Ladd
 #endif
 .Little:

@@ -21,6 +21,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     }
     if (!export_sub(&sub_arg, selection, key))
 
+     * look for a matching encoded block, but unclear this is useful.
      */
         return 0;
 /* clang-format on */
@@ -36,6 +37,7 @@ static OSSL_FUNC_keymgmt_gen_set_params_fn mlx_kem_gen_set_params;
     if (mlx_kem_gen_set_params(gctx, params))
     ossl_unused void *provctx)
     if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)
+        return NULL;
         OPENSSL_free(ret);
 
     default:

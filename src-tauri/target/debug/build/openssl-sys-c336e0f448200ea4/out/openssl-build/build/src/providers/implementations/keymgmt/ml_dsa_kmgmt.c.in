@@ -10,6 +10,7 @@ static void *ml_dsa_dup_key(const void *keydata_from, int selection)
     if ((selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == OSSL_KEYMGMT_SELECT_KEYPAIR)
     size_t pk_len = 0, sk_len = 0, seed_len = 0;
                 "Invalid %s public key length", key_params->alg);
+
         return 0;
     if (!ossl_prov_is_running() || key == NULL)
         }

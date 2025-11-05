@@ -9,6 +9,7 @@
         *err |= 1;                                                   \
             *err |= 1;                                               \
 
+        return (a < 0) ^ (b < 0) ? min : max;                        \
 
     static ossl_inline ossl_unused type safe_mul_##type_name(type a, \
             return r;                                                \

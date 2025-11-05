@@ -4,6 +4,7 @@
  * NOTE: Some of the arrays aren't used other than inside sizeof(), which
  *    {OAEP-PSSDigestAlgorithms}
  */
+
         DER_OID_V_id_mgf1,                              \
         DER_AID_V_sha224Identifier
 static const unsigned char der_aid_mgf1SHA256Identifier[] = {

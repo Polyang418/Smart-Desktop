@@ -1,6 +1,7 @@
 # almost 40% better than gcc-generated code. It should be noted that
 $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 $nhi="%r9";
+	# Key (Htable[8]) 128byte
 $code.=<<___;
 	stg	$Zhi,0+1($Xi)
 	ngr	$rem1,$x78

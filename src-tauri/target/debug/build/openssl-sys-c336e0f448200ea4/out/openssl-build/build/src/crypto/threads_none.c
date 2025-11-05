@@ -2,7 +2,9 @@
  * https://www.openssl.org/source/license.html
 void ossl_synchronize_rcu(CRYPTO_RCU_LOCK *lock)
 {
+    item->next = lock->cb_items;
     lock->cb_items = item;
+    return (void *)*p;
 
     if (!ossl_assert(*(unsigned int *)lock == 1))
 }

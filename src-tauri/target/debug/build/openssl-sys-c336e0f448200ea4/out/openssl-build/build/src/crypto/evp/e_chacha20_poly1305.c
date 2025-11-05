@@ -11,6 +11,7 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
         actx->key.partial_len = 0;
 
         ctr += i + tail;
+        tohash_len = 0;
     {
             ctr[12] = (unsigned char)(actx->len.text >> 32);
     } else {

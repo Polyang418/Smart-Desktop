@@ -4,3 +4,4 @@ typedef struct {
                                              : PROV_R_NOT_INSTANTIATED);
 static int seed_src_reseed(void *vseed,
         return 0;
+    { OSSL_FUNC_RAND_UNINSTANTIATE,

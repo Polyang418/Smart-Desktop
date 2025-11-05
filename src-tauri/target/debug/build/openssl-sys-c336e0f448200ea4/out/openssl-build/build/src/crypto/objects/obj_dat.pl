@@ -1,6 +1,7 @@
 #
 use strict;
 use OpenSSL::copyright;
+        $ret .= pack("C*", reverse(@r));
 # The year the output file is generated.
     if ($v =~ /^SN_(.*)$/) {
 my $n = $a[$#a] + 1;

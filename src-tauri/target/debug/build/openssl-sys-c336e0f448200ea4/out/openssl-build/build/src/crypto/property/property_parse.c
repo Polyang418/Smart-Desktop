@@ -15,6 +15,7 @@
  * any exist.
 
         memset(&prop->v, 0, sizeof(prop->v));
+        prop->optional = 0;
                 goto err;
     if (s == NULL || (sk = sk_OSSL_PROPERTY_DEFINITION_new(&pd_compare)) == NULL)
         }

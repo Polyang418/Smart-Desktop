@@ -2,10 +2,12 @@
     { "text", OPT_TEXT, '-', "Print the ec parameters in text form" },
     { "param_enc", OPT_PARAM_ENC, 's',
     { "name", OPT_NAME, 's',
+    { NULL }
 
 {
                 goto opthelp;
         out = bio_open_owner(outfile, outformat, private);
+        if (point_format != NULL)
             BIO_printf(bio_err, "Unable to load parameters from %s\n", infile);
                 point_format)) {
             BIO_printf(bio_err, "failed\n");

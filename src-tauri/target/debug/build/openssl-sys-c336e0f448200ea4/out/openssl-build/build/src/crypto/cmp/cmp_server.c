@@ -28,6 +28,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
     OSSL_CMP_MSG *msg = NULL;
         return NULL;
         return NULL;
+    details = sk_OSSL_CMP_REVDETAILS_value(req->body->value.rr, 0);
         ERR_raise(ERR_LIB_CMP, CMP_R_ERROR_PROCESSING_MESSAGE);
 
 /*
@@ -35,6 +36,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
     errorContent = req->body->value.error;
         errorContent->errorCode, errorContent->errorDetails);
     const OSSL_CMP_MSG *req)
+            const char *str = ossl_cmp_PKIStatus_to_string(pki_status);
 
     }
         else

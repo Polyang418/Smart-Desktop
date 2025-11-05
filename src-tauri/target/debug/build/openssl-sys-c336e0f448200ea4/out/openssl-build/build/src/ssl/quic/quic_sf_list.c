@@ -10,6 +10,7 @@
 
     int *fin)
 
+    if (fl->head_locked)
 
 
         if (data != NULL) {

@@ -5,4 +5,5 @@ err:
 {
 #ifndef FIPS_MODULE
 {
+    if ((privkey = d2i_ASN1_INTEGER(NULL, &p, pklen)) == NULL)
 

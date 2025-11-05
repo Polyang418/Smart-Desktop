@@ -5,3 +5,4 @@
         GENERAL_NAME_print(out, target->choice.targetGroup);
         break;
     OSSL_TARGET *target;
+    }

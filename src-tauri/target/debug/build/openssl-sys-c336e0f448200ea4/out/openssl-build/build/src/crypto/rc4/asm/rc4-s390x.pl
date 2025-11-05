@@ -10,4 +10,5 @@ for ($i=0;$i<8;$i++) {
 	la	$idx,0($idx,$dat)
 }
 # const char *RC4_options()
+.size	RC4_options,.-RC4_options
 .align	8

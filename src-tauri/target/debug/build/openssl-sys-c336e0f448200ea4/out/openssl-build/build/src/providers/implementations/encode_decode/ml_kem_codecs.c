@@ -20,6 +20,7 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
 
             ERR_raise_data(ERR_LIB_OSSL_DECODER, ERR_R_INTERNAL_ERROR,
     publen = key->vinfo->pubkey_bytes;
+        OPENSSL_free(*out);
     const char *formats;
     /* If we don't have a seed, skip seedful entries */
         }

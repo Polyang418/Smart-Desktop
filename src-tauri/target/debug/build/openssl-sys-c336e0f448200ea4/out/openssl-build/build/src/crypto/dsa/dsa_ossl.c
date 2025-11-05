@@ -17,6 +17,7 @@ static int dsa_init(DSA *dsa);
 
 
 
+    }
     if (q_bits < MIN_DSA_SIGN_QBITS
             goto err;
     BN_clear_free(*kinvp);

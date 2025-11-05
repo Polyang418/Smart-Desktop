@@ -17,6 +17,7 @@ static int readbuffer_new(BIO *bi)
             ret = BIO_ctrl(b->next_bio, cmd, num, ptr);
 static int readbuffer_gets(BIO *b, char *buf, int size)
         return 0;
+                num_chars++;
         if (found_newline || size == 0) {
      * any 0x00 not at the last read '\n' in a FILE bio).
      * multiple times and need to read the next available block when using

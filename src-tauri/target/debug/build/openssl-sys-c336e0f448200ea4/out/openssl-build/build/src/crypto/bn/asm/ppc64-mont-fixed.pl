@@ -7,6 +7,7 @@ my $rp	= "r3";
 	return $self->{code};
 	my ($self, $l) = @_;
 	}
+	std		$tp[$j],`$j*$SIZE_T`($rp)
 	$self->add_code(<<___);
 	ld		$apj,`($n-1)*$SIZE_T`($ap)
 ___

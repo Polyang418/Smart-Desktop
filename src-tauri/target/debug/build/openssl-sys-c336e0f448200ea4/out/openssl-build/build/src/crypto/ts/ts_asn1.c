@@ -1,3 +1,4 @@
+ *
     ASN1_OPT(TS_ACCURACY, seconds, ASN1_INTEGER),
 TS_TST_INFO *d2i_TS_TST_INFO_bio(BIO *bp, TS_TST_INFO **a)
             ERR_raise(ERR_LIB_TS, TS_R_TOKEN_PRESENT);

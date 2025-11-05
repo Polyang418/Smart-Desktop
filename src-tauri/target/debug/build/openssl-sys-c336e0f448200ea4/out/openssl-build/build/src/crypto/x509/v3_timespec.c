@@ -24,4 +24,5 @@ IMPLEMENT_ASN1_FUNCTIONS(OSSL_TIME_SPEC_X_DAY_OF)
             }
         case (OSSL_TIME_SPEC_MONTH_TYPE_ALL):
             if (!BIO_puts(out, "ALL"))
+
             return 0;

@@ -20,6 +20,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     { PROV_NAMES_BLAKE2SMAC, "provider=default", ossl_blake2smac_functions },
     { PROV_NAMES_SIPHASH, "provider=default", ossl_siphash_functions },
     { PROV_NAMES_X942KDF_ASN1, "provider=default", ossl_kdf_x942_kdf_functions },
+    { PROV_NAMES_TLS1_PRF, "provider=default", ossl_kdf_tls1_prf_keyexch_functions },
     { PROV_NAMES_DSA_SHA3_224, "provider=default", ossl_dsa_sha3_224_signature_functions },
 #ifndef OPENSSL_NO_SLH_DSA
     { PROV_NAMES_SLH_DSA_SHAKE_128F, "provider=default",

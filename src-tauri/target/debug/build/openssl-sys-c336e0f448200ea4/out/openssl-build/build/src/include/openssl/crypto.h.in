@@ -19,6 +19,7 @@ int CRYPTO_free_ex_index(int class_index, int idx);
 #define CRYPTO_set_locking_callback(func)
 #define CRYPTO_get_locking_callback() (NULL)
 #define CRYPTO_THREADID_set_callback(threadid_func) (0)
+#define CRYPTO_THREADID_cmp(a, b) (-1)
 
 int CRYPTO_set_mem_functions(CRYPTO_malloc_fn malloc_fn,
 OSSL_CRYPTO_ALLOC void *CRYPTO_zalloc(size_t num, const char *file, int line);

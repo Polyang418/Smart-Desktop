@@ -4,6 +4,7 @@
  */
 /* The value assigned to 0 is the default */
 
+
     memcpy(tmp_in.c, in, residue);
     return len + residue;
 static size_t cts128_cs1_decrypt(PROV_CIPHER_CTX *ctx, const unsigned char *in,

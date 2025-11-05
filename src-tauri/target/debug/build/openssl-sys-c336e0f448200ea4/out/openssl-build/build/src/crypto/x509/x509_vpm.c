@@ -22,6 +22,7 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
 
 
 }
+static unsigned char *int_X509_VERIFY_PARAM_get0_ip(X509_VERIFY_PARAM *param, size_t *plen)
     return X509_VERIFY_PARAM_set1_ip(param, ipout, iplen);
 {
         0, /* check time to use */

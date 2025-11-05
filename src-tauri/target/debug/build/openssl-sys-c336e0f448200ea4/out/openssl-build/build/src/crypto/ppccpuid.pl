@@ -1,3 +1,4 @@
+$flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
     $SIGNX="extsw";
 	fmr	f0,f0
 Ladd:	lwarx	r5,0,r3

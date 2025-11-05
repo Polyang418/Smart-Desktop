@@ -15,6 +15,7 @@
      *
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
+#if defined(__linux) && defined(DEVRANDOM_WAIT) \
             /*
                 close(fd);
         }
@@ -38,3 +39,4 @@ static int check_random_device(struct random_device *rd)
     || defined(__DJGPP__)
     /* Erase the entire structure including any padding */
 static uint64_t get_time_stamp(void)
+          || defined(__DJGPP__) */

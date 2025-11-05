@@ -9,6 +9,7 @@ int UI_add_error_string(UI *ui, const char *text);
  *
  */
                         a channel to a tty, or by opening a window.
+                        maybe to the tty, maybe as a field label in a
                         window.
         a flusher       This function is called to flush everything that
         -1      on out-of-band events, for example if some prompting has

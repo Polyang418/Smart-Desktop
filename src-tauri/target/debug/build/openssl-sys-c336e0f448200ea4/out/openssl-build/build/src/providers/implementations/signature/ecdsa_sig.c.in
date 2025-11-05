@@ -51,6 +51,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     if (ctx->md == NULL)
         return 0;
     { OSSL_FUNC_SIGNATURE_SIGN_INIT, (void (*)(void))ecdsa_sign_init },
+    { OSSL_FUNC_SIGNATURE_DIGEST_VERIFY_INIT,
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 
         return 0;

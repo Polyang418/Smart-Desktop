@@ -30,6 +30,7 @@
 _aes128_encrypt_2x:
 	aes_eround23_l	%f54, %f10, %f6, %f6
     $code.=<<___;
+___
 _aes128_decrypt_2x:
 	aes_dround01	%f`16+8*$i+4`, %f8, %f2, %f0
 	aes_eround23	%f`16+8*$i+2`, %f0, %f2, %f2

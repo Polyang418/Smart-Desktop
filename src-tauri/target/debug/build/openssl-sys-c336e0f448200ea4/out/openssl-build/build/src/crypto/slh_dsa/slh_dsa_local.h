@@ -1,3 +1,4 @@
+ * Copyright 2024-2025 The OpenSSL Project Authors. All Rights Reserved.
 
     const SLH_DSA_KEY *key; /* This key is not owned by this object */
     EVP_MD_CTX *md_ctx; /* Either SHAKE OR SHA-256 */

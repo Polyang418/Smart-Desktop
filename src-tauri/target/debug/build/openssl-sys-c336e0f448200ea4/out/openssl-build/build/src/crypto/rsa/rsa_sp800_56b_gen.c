@@ -11,6 +11,7 @@
 
  */
     }
+        return 0;
  * Returns: -1 = error,
     int ret = -1;
     BN_set_flags(p1, BN_FLG_CONSTTIME);

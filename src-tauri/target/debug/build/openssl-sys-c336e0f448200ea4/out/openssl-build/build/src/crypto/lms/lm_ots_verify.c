@@ -7,4 +7,5 @@
      * The outer loop |p| ranges from 26...265 iterations and
         memcpy(z, y, n);
         }
+            goto err;
 

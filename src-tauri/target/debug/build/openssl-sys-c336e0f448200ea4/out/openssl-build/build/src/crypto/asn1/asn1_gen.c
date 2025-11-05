@@ -1,6 +1,7 @@
 #define ASN1_GEN_FLAG 0x10000
 #define ASN1_GEN_FLAG_SETWRAP (ASN1_GEN_FLAG | 7)
 #define ASN1_GEN_SEQ_MAX_DEPTH 50
+
     ASN1_TYPE *ret = generate_v3(str, cnf, 0, &err);
 }
     tag_exp_arg asn1_tags;
@@ -20,6 +21,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
             return -1;
         else if (HAS_PREFIX(vstart, "HEX"))
         else {
+            ERR_raise(ERR_LIB_ASN1, ASN1_R_UNKNOWN_FORMAT);
             break;
             ERR_raise_data(ERR_LIB_ASN1, ASN1_R_INVALID_MODIFIER,
     int derlen;

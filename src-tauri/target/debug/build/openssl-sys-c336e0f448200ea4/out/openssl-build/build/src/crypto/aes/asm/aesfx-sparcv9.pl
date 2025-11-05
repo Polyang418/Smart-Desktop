@@ -35,6 +35,7 @@
 	faesdeclx	%f4, %f8, %f2
 my $one = "%f14";
 .align	32
+	add		%o7, .Linp_align - .Lpic, %o7
 	add		$rounds, $key, $end
 .Loop_ctr32:
 	ldd		[$end + 16], %f10	! round[last-1]

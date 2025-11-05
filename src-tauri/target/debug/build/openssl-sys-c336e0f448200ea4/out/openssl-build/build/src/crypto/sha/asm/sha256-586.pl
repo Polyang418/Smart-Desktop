@@ -50,6 +50,7 @@ $Foff=&DWP(24,"esp");
 	&mov	("ecx",&DWP(12,"esp"));
 	&add	("edi",&DWP(28,"esi"));
 	&movdqa	($t3,&QWP(64,$K256));
+						if ($avx) {
 	&vmovdqu	(@X[2],&QWP(32,"edi"));
 	 '&vpaddd	(@X[0],@X[0],$t3);',	# X[0..3] += X[9..16]
 	'&vpslldq	($t3,$t3,8);',

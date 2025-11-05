@@ -7,6 +7,7 @@ sub pop_vrs($$)
 	vmsumudm	$out[4],$in1[4],$in2[0],$out[4]
 
 	vsld		$in2[$i],$in2[$i],$t1
+	vmsumudm	$out[3],$t3,$t4,$out[3]
 	xxpermdi	$t3,$in1[5],$in1[6],0b00
 	vmsumudm	$out[2],$t1,$t2,$out[2]
 
