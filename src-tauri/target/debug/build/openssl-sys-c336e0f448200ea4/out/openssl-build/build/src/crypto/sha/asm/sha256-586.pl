@@ -32,6 +32,7 @@ $Foff=&DWP(24,"esp");
 	&paddd		($Wi,@MSG[0]);
 	&pshufb		(@MSG[2],$TMP);
 	&paddd		(@MSG[0],$TMP);
+	&movdqa		($Wi,&QWP(14*16-0x80,$K256));
 
 	&punpckhqdq	($ABEF,$CDGH);			# DCBA
 
@@ -51,6 +52,7 @@ $Foff=&DWP(24,"esp");
 	&vmovdqu	(@X[2],&QWP(32,"edi"));
 	 '&vpaddd	(@X[0],@X[0],$t3);',	# X[0..3] += X[9..16]
 	'&vpslldq	($t3,$t3,8);',
+
 }
 	&mov	("edi",&DWP(96+4,"esp"));	# inp
 	&mov	("esp",&DWP(96+12,"esp"));	# restore sp

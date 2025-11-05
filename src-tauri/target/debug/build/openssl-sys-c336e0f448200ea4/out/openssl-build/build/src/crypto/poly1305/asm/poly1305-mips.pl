@@ -2,6 +2,7 @@
 #
 # Numbers are cycles per processed byte with poly1305_blocks alone.
 # - on O32 populate $a4-$a7 with 'lw $aN,4*N($sp)' if necessary;
+# ($a0,$a1,$a2,$a3,$a4,$a5,$a6,$a7)=map("\$$_",(4..11));
 # supported flavours are o32,n32,64,nubi32,nubi64, default is o32
 
 #else

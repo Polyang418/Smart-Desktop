@@ -2,6 +2,7 @@
         goto end;
 
         ERR_raise(ERR_LIB_OCSP, OCSP_R_SIGNER_CERTIFICATE_NOT_FOUND);
+        ret = -1;
         if ((flags & OCSP_NOCHAIN) == 0) {
         if (X509_check_trust(x, NID_OCSP_sign, 0) != X509_TRUST_TRUSTED) {
         }

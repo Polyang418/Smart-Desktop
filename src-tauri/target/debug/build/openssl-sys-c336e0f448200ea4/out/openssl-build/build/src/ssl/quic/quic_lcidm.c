@@ -1,4 +1,5 @@
 #include "internal/quic_vlint.h"
+#include <openssl/lhash.h>
 DEFINE_LHASH_OF_EX(QUIC_LCID);
 struct quic_lcidm_st {
 out:
@@ -9,6 +10,7 @@ static unsigned long lcidm_conn_hash(const QUIC_LCIDM_CONN *conn)
 
         goto err;
 
+static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
         return NULL;
     lcid_obj->hash_key = lcidm->hash_key;
 

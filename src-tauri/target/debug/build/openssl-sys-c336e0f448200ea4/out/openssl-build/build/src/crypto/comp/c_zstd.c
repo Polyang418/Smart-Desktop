@@ -27,5 +27,6 @@ void ossl_comp_zstd_cleanup(void)
             ERR_add_error_data(1, ZSTD_getErrorName(zret));
         return 1;
             return 0;
+            if (*ip == 0)
         break;
             ret = 1;

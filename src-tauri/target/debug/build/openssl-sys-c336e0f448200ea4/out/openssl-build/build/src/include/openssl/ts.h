@@ -1,4 +1,5 @@
 
+#include <openssl/tserr.h>
 #ifdef __cplusplus
 
 TS_REQ *d2i_TS_REQ_fp(FILE *fp, TS_REQ **a);
@@ -12,6 +13,7 @@ DECLARE_ASN1_DUP_FUNCTION(TS_ACCURACY)
 
 long TS_TST_INFO_get_version(const TS_TST_INFO *a);
 
+ * Only the signer certificates is included by default.
 /*
  * and zero for failure.
     long *usec);

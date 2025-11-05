@@ -4,6 +4,7 @@
 static int aes_xts_einit(void *vctx, const unsigned char *key, size_t keylen,
 {
 static void aes_xts_freectx(void *vctx)
+
 }
 static int aes_xts_cipher(void *vctx, unsigned char *out, size_t *outl,
     size_t outsize, const unsigned char *in, size_t inl)

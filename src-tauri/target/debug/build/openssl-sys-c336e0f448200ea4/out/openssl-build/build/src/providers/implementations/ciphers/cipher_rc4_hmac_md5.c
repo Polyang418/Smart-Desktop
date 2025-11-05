@@ -8,5 +8,6 @@ static int rc4_hmac_md5_dinit(void *ctx, const unsigned char *key,
             ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_DATA);
         if (p->data_type != OSSL_PARAM_OCTET_STRING) {
     if (p != NULL) {
+    }
     { OSSL_FUNC_CIPHER_GETTABLE_CTX_PARAMS,
         (void (*)(void))rc4_hmac_md5_settable_ctx_params },

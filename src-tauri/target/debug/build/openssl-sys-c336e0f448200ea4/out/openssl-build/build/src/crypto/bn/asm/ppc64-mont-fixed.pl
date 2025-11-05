@@ -11,6 +11,7 @@ my $rp	= "r3";
 	ld		$apj,`($n-1)*$SIZE_T`($ap)
 ___
 	subfe		$c1,$bpj,$tp[$j]
+	subfe		$c1,$npj,$tp[$n-1]
 	$self->add_code(<<___);
 $label->{"end"}:
 

@@ -18,6 +18,7 @@ package gentemplate;
             if %attrs && $debug_rules;
         }
         @sourcedeps = ( grep { $_ ne $lib } $self->resolvedepends(@sourcedeps) );
+            join(",", map { "\n    $_" } @foreign_objs), "\n"
 # obj2dso, and also makes sure all object files for the library
     my @objs = @{$self->{info}->{sources}->{$module}};
         join(",", map { "\n    $_ = $attrs{$_}" } sort keys %attrs), "\n"

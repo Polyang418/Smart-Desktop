@@ -6,6 +6,7 @@
      * 10
      */
     /*
+     * 70
      */
      * f0
 /* The ascii-to-ebcdic table: */

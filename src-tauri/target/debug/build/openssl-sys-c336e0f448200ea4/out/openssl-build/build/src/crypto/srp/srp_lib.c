@@ -8,3 +8,4 @@ static BIGNUM *srp_Calc_k(const BIGNUM *N, const BIGNUM *g,
     if (a == NULL || N == NULL || g == NULL || (bn_ctx = BN_CTX_new()) == NULL)
         goto err;
         goto err;
+        goto err;

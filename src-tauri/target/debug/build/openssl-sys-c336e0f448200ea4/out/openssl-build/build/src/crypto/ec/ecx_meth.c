@@ -9,6 +9,7 @@
         return ED448_BITS;
 
         }
+        ECX_KEY *ecx = ossl_ecx_key_op(NULL, arg2, arg1, pkey->ameth->pkey_id,
             KEY_OP_PUBLIC, NULL, NULL);
     }
                 return KEYLEN(pkey);
@@ -26,6 +27,7 @@ static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
     if (ecx == NULL) {
         return 0;
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
+    int ret;
     if (ecx != NULL) {
 
     "X448",

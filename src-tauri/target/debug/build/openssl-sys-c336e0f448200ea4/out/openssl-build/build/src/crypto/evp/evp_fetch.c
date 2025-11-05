@@ -17,6 +17,7 @@
     void *(*new_method)(int name_id,
  * the given provider.
 
+            return 0;
         ossl_property_free(pl);
     if (propq == NULL)
 char *evp_get_global_properties_str(OSSL_LIB_CTX *libctx, int loadconfig)

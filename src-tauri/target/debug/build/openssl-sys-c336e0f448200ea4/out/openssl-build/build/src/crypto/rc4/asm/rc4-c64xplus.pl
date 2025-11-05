@@ -4,6 +4,7 @@
   [B0]	MVK	1,$ONE
 	STB	$XX,*${KEYA}[-2]	; key->x
 	.else
+	.endif
 ||	MVK	64-4,B0
 
 	LDBU	*${KEYA}[$XX],$tx

@@ -55,4 +55,5 @@ int WPACKET_allocate_bytes(WPACKET *pkt, size_t len,
  * Write the value stored in |val| into the WPACKET. The value will consume
 /* Set |len| bytes of data to |ch| into the WPACKET. */
 int WPACKET_memset(WPACKET *pkt, int ch, size_t len);
+ * Copy |len| bytes of data from |*src| into the WPACKET and prefix with its
 /*

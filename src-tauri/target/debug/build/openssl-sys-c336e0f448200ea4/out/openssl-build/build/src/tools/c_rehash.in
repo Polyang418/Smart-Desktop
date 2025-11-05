@@ -4,6 +4,7 @@ my $verbose = 0;
     if ( $flag eq '-old') {
     $pwd=`pwd`;
     chdir $pwd;
+
     }
         if (!open($fh, "-|", @_)) {
 

@@ -15,6 +15,7 @@ void UI_free(UI *ui)
 
 
     }
+
         if (text_copy == NULL)
     }
         char prompt1[] = "Enter ";

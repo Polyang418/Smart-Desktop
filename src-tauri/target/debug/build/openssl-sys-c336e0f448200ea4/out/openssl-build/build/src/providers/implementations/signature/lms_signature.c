@@ -5,4 +5,5 @@
     if (pub == NULL)
     /* Decode the LMS signature data into a LMS_SIG object */
 
+    ret = ossl_lms_sig_verify(sig, pub, ctx->md, msg, msglen);
     ossl_lms_sig_free(sig);

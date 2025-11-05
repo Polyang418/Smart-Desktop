@@ -51,4 +51,5 @@ poly1305_emit:
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value
 	stmdb	sp!,{r4-r11}
+	adds	$g0,$h0,#5		@ compare to modulus
 	str	$h2,[$mac,#8]

@@ -1,4 +1,5 @@
     if (!ossl_assert(si != NULL && si->status != NULL))
+        return -1;
 {
         return NULL;
 

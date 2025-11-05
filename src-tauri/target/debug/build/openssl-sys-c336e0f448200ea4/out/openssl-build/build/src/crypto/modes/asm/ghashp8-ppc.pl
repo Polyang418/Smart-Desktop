@@ -1,4 +1,5 @@
 # CRYPTOGAMS licenses depending on where you obtain it. For further
+( $xlate="${dir}../../perlasm/ppc-xlate.pl" and -f $xlate) or
 .machine	"any"
 	vpmsumd		$Xm,$IN,$H		# H.hi·H.lo+H.lo·H.hi
 	vsldoi		$t1,$Xl,$Xl,8		# 2nd reduction phase

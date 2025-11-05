@@ -13,4 +13,5 @@ round4_step( 0,'%ecx','%edx','%eax','%ebx', '5','0xab9423a7','15');
 	mov	16(%rax),%rsi
 	mov	40(%rsi),%r10		# disp->ContextRecord
 	call	*__imp_RtlVirtualUnwind(%rip)
+	mov	\$1,%eax		# ExceptionContinueSearch
 	pop	%r13

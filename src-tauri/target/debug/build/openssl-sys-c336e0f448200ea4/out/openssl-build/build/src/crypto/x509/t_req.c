@@ -1,5 +1,6 @@
 int X509_REQ_print_fp(FILE *fp, X509_REQ *x)
             if (BIO_printf(bp, "%8sVersion: %ld (0x%lx)\n", "", l + 1, (unsigned long)l) <= 0)
+            goto err;
 
                 ASN1_OBJECT *aobj;
                         goto err;

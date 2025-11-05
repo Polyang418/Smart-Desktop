@@ -5,6 +5,7 @@
     bn_check_top(a);
     B = BN_CTX_get(ctx);
 
+
     } else {
         if (A->neg)
     /*

@@ -3,6 +3,7 @@
 
 /*-
     if (namemap != NULL) {
+    /* Have TSAN support */
     int number = 0;
         namemap = ossl_namemap_stored(NULL);
     val = ossl_ht_get(namemap->namenum_ht, TO_HT_KEY(&key));
@@ -15,4 +16,5 @@
 
     htconf.ctx = libctx;
 
+    if ((namemap->numnames = sk_NAMES_new_null()) == NULL)
     sk_NAMES_pop_free(namemap->numnames, names_free);

@@ -3,6 +3,7 @@
 }
 /* j is the 'cofactor' that is optionally output for ASN1. */
             return 1;
+
 {
 
         && BN_cmp(a->g, b->g) == 0

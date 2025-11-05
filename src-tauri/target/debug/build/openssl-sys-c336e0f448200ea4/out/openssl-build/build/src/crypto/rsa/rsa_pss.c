@@ -3,6 +3,7 @@ int RSA_verify_PKCS1_PSS_mgf1(RSA *rsa, const unsigned char *mHash,
     MSBits = (BN_num_bits(rsa->n) - 1) & 0x7;
     if (MSBits == 0) {
         goto err;
+        ;
         sLen = maskedDBLen - i;
         || !EVP_DigestUpdate(ctx, zeroes, sizeof(zeroes))
     if (sLen != 0) {

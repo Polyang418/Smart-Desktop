@@ -10,4 +10,6 @@ my $lvalues = 0;
     if (defined $obj{$nid{$i}} && $objd{$obj{$nid{$i}}} =~ /,/) {
     $out .= "},\n";
  * in the file LICENSE in the source distribution or at
+{
+    $B = $obj_der{$obj{$nid{$b}}};
     $v =~ s/,/ /g;

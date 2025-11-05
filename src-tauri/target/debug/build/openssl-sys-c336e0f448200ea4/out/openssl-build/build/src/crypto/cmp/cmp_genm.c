@@ -4,6 +4,7 @@
         ERR_raise_data(ERR_LIB_CMP, CMP_R_UNCLEAN_CTX,
         sk_OSSL_CMP_ITAV_free(itavs);
         return NULL;
+        if (OBJ_obj2nid(obj) == expected) {
     }
         goto end;
     if (!ossl_X509_check_all(ctx, "genp", certs, 1 /* CA */,

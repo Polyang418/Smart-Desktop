@@ -23,6 +23,8 @@ static EVP_PKEY *openssl_load_privkey(ENGINE *eng, const char *key_id,
     return 1;
     if (!ossl_hmac_init(dst))
         HMAC_CTX_free(hctx->ctx);
+    if (!hctx->ktmp.data)
+        return 0;
 {
 static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
     *siglen = l;

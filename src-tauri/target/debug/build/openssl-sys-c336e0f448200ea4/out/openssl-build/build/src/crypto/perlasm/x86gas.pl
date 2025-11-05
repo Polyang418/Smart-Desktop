@@ -8,6 +8,7 @@ $align=16;
     $addr =~ s/^\s+//;
 {   push(@out,".text\n");	}
     &::endbranch();
+		push(@out,"\n");	# so we just skip ELF comments...
 			{ push(@out,"\n"); }
 	{   &::lea($dst,&::DWP("_GLOBAL_OFFSET_TABLE_+[.-$reflabel]",
 .long	$f

@@ -3,6 +3,7 @@ int ossl_ec_GFp_simple_set_compressed_coordinates(const EC_GROUP *group,
     int ret = 0;
     if (y == NULL)
         /* field_{sqr,mul} work on standard representation */
+            goto err;
         }
     ERR_set_mark();
 

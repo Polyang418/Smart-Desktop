@@ -1,4 +1,5 @@
 
+#define SL08 11
 #define SL23 15
 #define WL26 9
 #define WL33 10
@@ -6,6 +7,7 @@
 #define WL76 11
 #define WL79 13
 #define SR01 9
+#define WR27 12
 #define WR40 11
 #define SR41 13
 #define SR55 14

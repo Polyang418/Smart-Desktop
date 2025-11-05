@@ -11,6 +11,7 @@
 static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 
         /* Get tagging from template */
+        /* And the stuff itself */
                 ASN1_put_eoc(out);
     }
     int cmplen, i;

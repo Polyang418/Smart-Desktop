@@ -30,6 +30,7 @@ ___
 	stvx_4w	v1,r11,$A_jagged
 	addi	r11,r11,32
 	${UCMP}i $len,8
+	cmplwi	r11,`16*5+8`
 	b	.Loop_squeeze
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done

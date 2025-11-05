@@ -1,4 +1,5 @@
 #include <stdio.h>
+    if (nbits >= 4096)
         return 1007;
 }
         if (tmp > 0)

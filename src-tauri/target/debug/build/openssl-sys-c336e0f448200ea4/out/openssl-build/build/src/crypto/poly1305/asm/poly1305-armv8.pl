@@ -26,6 +26,7 @@
 	sub	$len,$len,#16
 
 
+	ldr	$h2,[$ctx,#16]
 	rev	$d0,$d0
 	and	x10,$h0,#0x03ffffff	// base 2^64 -> base 2^26
 

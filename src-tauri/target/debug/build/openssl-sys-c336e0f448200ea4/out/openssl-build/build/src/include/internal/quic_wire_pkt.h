@@ -6,6 +6,7 @@ static ossl_inline ossl_unused int
  * first_byte:
  *   Pointer to the start of the PN field. The caller is responsible
  *   1i0hr          Fixed Bit (always 1)
+ *    i0hr          Version (note: always 0 for Version Negotiation packets)
  * For each field below, the conditions under which the field is valid are
     /*
     /*

@@ -15,6 +15,7 @@
     int ocount; /* Amount of data in output buffer */
 
 #define ZLIB_DEFAULT_BUFSIZE 1024
+    bio_zlib_new,
     if (RUN_ONCE(&zlib_once, ossl_comp_zlib_init))
 static int bio_zlib_free(BIO *bi)
         zin->avail_in = 0;

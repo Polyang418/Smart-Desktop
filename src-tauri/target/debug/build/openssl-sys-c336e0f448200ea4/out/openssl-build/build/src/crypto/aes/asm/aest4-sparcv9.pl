@@ -12,6 +12,7 @@
 .align	32
 	ldx		[$key + 0], %g4
 	sll		%g1, 3, %g1
+	xor		%g5, %o5, %o5
 	andcc		$out, 7, $tmp		! is output aligned?
 	aes_dround01	%f12, %f0, %f2, %f4
 2:	alignaddrl	$out, %g0, $out

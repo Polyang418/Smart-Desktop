@@ -1,4 +1,5 @@
 /*
+    /* Zeroing here means the terminator is always set at the end */
     if (ret == 0) {
         alloc = NULL;
 

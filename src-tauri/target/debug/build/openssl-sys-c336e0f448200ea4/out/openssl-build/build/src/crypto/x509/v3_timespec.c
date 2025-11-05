@@ -1,3 +1,4 @@
+#include <openssl/asn1t.h>
 
     ASN1_EXP_OPT(OSSL_DAY_TIME, second, ASN1_INTEGER, 2),
     ASN1_SIMPLE(OSSL_NAMED_DAY, choice.bitNamedDays, ASN1_BIT_STRING),

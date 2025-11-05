@@ -4,6 +4,7 @@
             num += i;
             out += i;
     /* we are going to be doing some buffering */
+    /* add to buffer and return */
             i = BIO_write(b->next_bio, &(ctx->obuf[ctx->obuf_off]),
     }
                 return ((num > 0) ? num : i);

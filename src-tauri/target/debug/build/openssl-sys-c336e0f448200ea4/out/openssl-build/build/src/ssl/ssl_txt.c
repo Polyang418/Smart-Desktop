@@ -1,3 +1,4 @@
+#include <openssl/buffer.h>
         return 0;
     BIO_free(b);
         goto err;
