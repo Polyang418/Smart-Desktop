@@ -29,4 +29,5 @@
             ret = 0;
         break;
 static int acpt_puts(BIO *bp, const char *str)
+    int ret;
     if (BIO_set_accept_name(ret, str) > 0)

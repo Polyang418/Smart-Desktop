@@ -13,3 +13,4 @@ int RAND_egd(const char *path)
         default:
     tempbuf[1] = bytes;
         goto err;
+#endif

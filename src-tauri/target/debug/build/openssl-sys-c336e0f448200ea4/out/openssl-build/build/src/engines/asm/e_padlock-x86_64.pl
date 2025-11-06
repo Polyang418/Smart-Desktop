@@ -11,11 +11,13 @@ $len="%rcx";
 	mov	%r8,%rbx
 	movups	(%rdi),%xmm0		# copy-in context
 	sub	\$128+8,%rsp
+	.byte	0xf3,0x0f,0xa6,0xd0	# rep xsha256
 	test	\$15,$ctx
 	cmova	$len,$chunk		# ctr32 artefact
 	mov	-4($ctx),%eax		# pull 32-bit counter
 	add	$chunk,$out
 	cmove	$out,%rax
+	mov	%rsp,$inp
 .align	16
 	cmp	%rbp,%rsp
 .L${mode}_aligned_skip:

@@ -11,6 +11,7 @@ $align=16;
     &::endbranch();
 		push(@out,"\n");	# so we just skip ELF comments...
 			{ push(@out,"\n"); }
+	my $tmp=".comm\t${nmdecor}OPENSSL_ia32cap_P,40";
 	{   &::lea($dst,&::DWP("_GLOBAL_OFFSET_TABLE_+[.-$reflabel]",
 .long	$f
 ___

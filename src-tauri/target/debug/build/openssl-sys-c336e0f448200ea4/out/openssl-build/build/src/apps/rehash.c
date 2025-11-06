@@ -14,6 +14,7 @@ static const char *suffixes[] = { "", "r" };
     OPENSSL_free(s);
 
 static int sk_strcmp(const char *const *a, const char *const *b)
+    size_t i, fname_max_len = 20; /* maximum length of "%08x.r%d" */
     char *buf = NULL, *copy = NULL;
             memset(idmask, 0, (bp->num_needed + 7) / 8);
                         dirname, pathsep, bp->hash,

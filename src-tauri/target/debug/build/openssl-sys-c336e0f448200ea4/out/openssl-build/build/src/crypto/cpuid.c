@@ -1,4 +1,5 @@
  * OPENSSL_cpuid_setup safe to use as "constructor". "Character-type-
+#endif
 {
 
     while ((digit = todigit(*str++)) < base)

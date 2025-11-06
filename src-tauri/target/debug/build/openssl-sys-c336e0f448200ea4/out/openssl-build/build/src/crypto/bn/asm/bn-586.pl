@@ -15,6 +15,7 @@
 		&mul($w);			# *a * w
 	&function_end($name);
 	$a="edx";
+
 		&mov($a,&wparam(1));
 
 		&movq(&QWP(0,$r),"mm0");	# r[i] = a[i]*a[i]
@@ -31,6 +32,7 @@
 	&add($a,32);
 	}
 	$tmp1="ecx";
+	&je(&label("pw_end"));
 	&sub($tmp2,$num);
 	    &comment("dl<0 Round $i");
 	    &mov(&DWP($i*4,$r,"",0),$tmp1); 	# *r

@@ -20,6 +20,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     ALG(PROV_NAMES_ARIA_128_CTR, ossl_aria128ctr_functions),
 #endif /* OPENSSL_NO_DES */
     { PROV_NAMES_BLAKE2SMAC, "provider=default", ossl_blake2smac_functions },
+#endif
     { PROV_NAMES_SIPHASH, "provider=default", ossl_siphash_functions },
     { PROV_NAMES_X942KDF_ASN1, "provider=default", ossl_kdf_x942_kdf_functions },
     { PROV_NAMES_TLS1_PRF, "provider=default", ossl_kdf_tls1_prf_keyexch_functions },

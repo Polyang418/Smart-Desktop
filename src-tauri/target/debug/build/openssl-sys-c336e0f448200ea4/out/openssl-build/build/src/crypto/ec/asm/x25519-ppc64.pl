@@ -12,6 +12,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	 mulld	$t2,$a2,$a2		# a[2]*a[2]
 	adde	$acc4,$acc4,$t3
 	andc	$acc4,$bi,$acc4
+.globl	x25519_fe64_mul121666
 .align	5
 	lis	$bi,`65536>>16`
 	mulhdu	$ap,$ap,$bi

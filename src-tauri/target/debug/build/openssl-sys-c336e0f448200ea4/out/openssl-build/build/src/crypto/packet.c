@@ -16,6 +16,7 @@
         /* We can't handle this case. Return an error */
             pkt->written -= sub->lenbytes;
         sub->lenbytes = 0;
+                if (!put_quic_value(&buf[sub->packet_len], packlen, sub->lenbytes))
             if (!put_value(&buf[sub->packet_len], packlen, sub->lenbytes))
 #endif
             return 0;

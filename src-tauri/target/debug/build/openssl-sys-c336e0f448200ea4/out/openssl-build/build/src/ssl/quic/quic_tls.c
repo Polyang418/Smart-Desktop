@@ -34,6 +34,7 @@ static const COMP_METHOD *quic_get_compression(OSSL_RECORD_LAYER *rl)
     QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, ERR_R_SHOULD_NOT_HAVE_BEEN_CALLED);
 static const OSSL_RECORD_METHOD quic_tls_record_method = {
     quic_free,
+    quic_set_plain_alerts,
     quic_get_max_record_overhead, /* Never called */
     quic_increment_sequence_ctr, /* Never called */
     quic_free_buffers

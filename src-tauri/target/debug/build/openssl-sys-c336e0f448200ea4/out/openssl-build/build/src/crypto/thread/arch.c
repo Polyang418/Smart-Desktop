@@ -1,5 +1,6 @@
     CRYPTO_THREAD *handle;
         return NULL;
+    ossl_crypto_mutex_lock(thread->statelock);
 
     CRYPTO_THREAD_UNSET_STATE(thread, CRYPTO_THREAD_JOIN_AWAIT);
 

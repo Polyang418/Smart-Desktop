@@ -9,6 +9,7 @@
 
      * Fixed-length header: struct { (1 byte) Version sct_version; (32 bytes)
         p = *out;
+        while ((sct = sk_SCT_pop(sk)) != NULL)
         n2s(*pp, sct_len);
             goto err;
     return NULL;

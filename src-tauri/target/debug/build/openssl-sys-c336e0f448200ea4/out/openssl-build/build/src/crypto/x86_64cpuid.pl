@@ -23,6 +23,7 @@
 .type	OPENSSL_instrument_bus2,\@abi-omnipotent
 OPENSSL_instrument_bus2:
 	.byte	0xf0		# lock
+	mov	%eax,%edx
 	lea	($out,%rdx,4),$out	# conditional ++$out
 	ret
 

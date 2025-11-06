@@ -1,6 +1,7 @@
 #define X509V3_conf_add_error_name_value(val) \
     ERR_add_error_data(4, "name=", (val)->name, ", value=", (val)->value)
 /*
+    /* Peer identity details */
     char *peername; /* Matching hostname in peer certificate */
 struct x509_attributes_st {
     int init; /* have we been started */

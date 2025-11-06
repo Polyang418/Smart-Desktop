@@ -1,4 +1,5 @@
 static OSSL_FUNC_kdf_freectx_fn kdf_pbkdf1_free;
+    unsigned char *salt;
 err:
     OPENSSL_clear_free(*buffer, *buflen);
     }

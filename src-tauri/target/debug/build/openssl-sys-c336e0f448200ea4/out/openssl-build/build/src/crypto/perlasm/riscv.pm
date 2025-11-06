@@ -3,6 +3,7 @@
 # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
 # LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
 # Mapping from the RISC-V psABI ABI mnemonic names to the register number.
+sub read_sew {
 }
         my $trace = "";
 

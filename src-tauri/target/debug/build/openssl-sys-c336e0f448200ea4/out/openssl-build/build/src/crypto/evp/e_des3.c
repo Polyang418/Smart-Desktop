@@ -1,6 +1,7 @@
 #ifndef OPENSSL_NO_DES
 #include "crypto/evp.h"
 #include "evp_local.h"
+static int des_ede_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
             &data(ctx)->ks3, EVP_CIPHER_CTX_is_encrypting(ctx));
             &data(ctx)->ks3,
             (DES_cblock *)ctx->iv,

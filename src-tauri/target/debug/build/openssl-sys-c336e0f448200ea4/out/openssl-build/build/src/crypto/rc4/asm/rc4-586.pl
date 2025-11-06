@@ -1,4 +1,5 @@
 # in the file LICENSE in the source distribution or at
+# Optimize for Core2 and Westmere [and incidentally Opteron]. Current
 # improvement relative to previous version of this module is:
 #	but this specific code performs poorly on Core2. And vice
 &asm_init($ARGV[0],$x86only = $ARGV[$#ARGV] eq "386");
