@@ -9,6 +9,7 @@
         goto err;
         } else {
         indent += 2;
+            goto err;
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
     if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)

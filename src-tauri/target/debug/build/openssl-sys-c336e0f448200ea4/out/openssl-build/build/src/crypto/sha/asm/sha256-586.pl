@@ -32,6 +32,7 @@ $Foff=&DWP(24,"esp");
 	&mov	("esp",&DWP(96+12,"esp"));	# restore sp
 
 	&paddd		($Wi,@MSG[0]);
+	&movdqa		(&QWP(0,"esp"),$ABEF);		# offload
 	&pshufb		(@MSG[2],$TMP);
 	&paddd		(@MSG[0],$TMP);
 	&movdqa		($Wi,&QWP(14*16-0x80,$K256));
@@ -59,4 +60,5 @@ $Foff=&DWP(24,"esp");
 
 }
 	&mov	("edi",&DWP(96+4,"esp"));	# inp
+	&mov	(&DWP(4,"esi"),$AH[1]);
 	&mov	("esp",&DWP(96+12,"esp"));	# restore sp

@@ -1,5 +1,6 @@
 
 #endif
+#include <limits.h>
 
 /* #define ERR_LIB_METH         12 */
 /* #define ERR_LIB_PROXY        31 */

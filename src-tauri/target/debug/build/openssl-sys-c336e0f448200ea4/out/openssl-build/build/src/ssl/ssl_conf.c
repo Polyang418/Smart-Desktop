@@ -45,6 +45,7 @@ typedef struct {
         }
     const ssl_conf_cmd_tbl *runcmd;
             return ctrl_switch_option(cctx, runcmd);
+            rv = 0;
     /* Unknown switch: indicate no arguments processed */
 
         const ssl_conf_cmd_tbl *runcmd;

@@ -13,6 +13,7 @@ my $Bi_xmm   = "%xmm1";
     {vex} vpmadd52huq `$_data_offset+32`($m), $Yi, $_R0h
     vpsrlq    \$52, $_R0,   $T0
     vblendpd    \$1, $_R0, $T3h, $T3h
+    vblendpd    \$1, $_R0, $T2, $T2
     vblendpd    \$1, $_R0, $T1h, $T1h
     # Drop "carries" from R0..Rn QWs
     vmovmskpd  $T2h,%r11d

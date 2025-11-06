@@ -19,6 +19,7 @@ struct util_store_cap_data {
                 goto end;
     for (i = 0; i < sk_OPENSSL_CSTRING_num(engines); i++) {
                 fn_c = ENGINE_get_ciphers(e);
+                    goto skip_ciphers;
 
                 store_ctx.cap_buf = &cap_buf;
                 } else {

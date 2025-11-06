@@ -64,5 +64,6 @@
 
         if (*q != ',' && *q != '\0') {
         }
+        p = ++q;
         BIO_printf(bio_err, "No extensions in certificate\n");
         ret = 1;

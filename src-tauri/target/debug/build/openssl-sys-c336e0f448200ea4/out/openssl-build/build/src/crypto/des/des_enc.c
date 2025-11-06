@@ -7,4 +7,5 @@
     r = data[1];
     register DES_LONG tin0, tin1;
             t1 = tin1;
+            xor1 = t1;
         iv = &(*ivec)[0];

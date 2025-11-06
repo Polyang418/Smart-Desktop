@@ -19,6 +19,7 @@
 
     OSSL_FUNC_kem_dupctx_fn *dupctx;
     OSSL_FUNC_kem_auth_encapsulate_init_fn *auth_encapsulate_init;
+    int en_de);
     /*
 int evp_do_ciph_ctx_setparams(const EVP_CIPHER *ciph, void *provctx,
 int evp_do_md_getparams(const EVP_MD *md, OSSL_PARAM params[]);

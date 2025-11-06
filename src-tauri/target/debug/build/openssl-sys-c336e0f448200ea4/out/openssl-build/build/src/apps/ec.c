@@ -1,5 +1,6 @@
     OPT_COMMON,
     OPT_PROV_ENUM
+            break;
             outfile = opt_arg();
         case OPT_ENGINE:
             break;

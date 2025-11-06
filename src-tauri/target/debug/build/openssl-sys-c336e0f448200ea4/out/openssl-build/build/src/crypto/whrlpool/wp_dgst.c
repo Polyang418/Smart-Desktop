@@ -2,8 +2,10 @@
  * ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHORS OR CONTRIBUTORS BE
  * BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
  *
+ * input. This is done for performance.
 #include "internal/deprecated.h"
      */
+reconsider:
                 if (bits >= bitrem) {
                     bitoff = 0;
                     memcpy(c->data + byteoff, inp, bits / 8);

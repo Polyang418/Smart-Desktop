@@ -1,5 +1,6 @@
 #include "crypto/cryptlib.h"
 #else
+
 typedef size_t (*freeDStream_ft)(ZSTD_DStream *);
 static CStreamInSize_ft p_CStreamInSize = NULL;
 #define ZSTD_endStream p_endStream

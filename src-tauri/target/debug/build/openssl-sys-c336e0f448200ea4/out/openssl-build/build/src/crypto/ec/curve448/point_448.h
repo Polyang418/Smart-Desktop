@@ -1,5 +1,6 @@
 
 /* Precomputed table based on a point.  Can be trivial implementation. */
+ * Read a scalar from wire format or from bytes.
  * out (out): Deserialized form.
  * ser_len (in): Length of serialized form.
  */

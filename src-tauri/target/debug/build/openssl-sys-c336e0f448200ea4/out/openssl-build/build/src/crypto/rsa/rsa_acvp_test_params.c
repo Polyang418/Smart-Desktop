@@ -7,5 +7,6 @@
 {
     }
     if ((p = OSSL_PARAM_locate_const(params, OSSL_PKEY_PARAM_RSA_TEST_XP1)) != NULL
+            && !OSSL_PARAM_set_BN(p, t->q1))
     if (t != NULL) {
         OPENSSL_free(t);

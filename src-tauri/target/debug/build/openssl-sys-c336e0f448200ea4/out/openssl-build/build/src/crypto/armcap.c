@@ -1,3 +1,4 @@
+ *
     OPENSSL_armcap_P |= ARMV7_NEON;
 
 void OPENSSL_cpuid_setup(void)

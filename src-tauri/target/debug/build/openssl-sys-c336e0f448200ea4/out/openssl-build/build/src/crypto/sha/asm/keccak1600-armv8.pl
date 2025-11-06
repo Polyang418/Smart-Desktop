@@ -27,6 +27,7 @@ $code.=<<___;
 	ldp	x19,x20,[x29,#16]
 .Loop_squeeze:
 	subs	$len,$len,#1
+	subs	$len,$len,#1
 }								}}}
 my @A = map([ "v".$_.".16b", "v".($_+1).".16b", "v".($_+2).".16b",
 	eor3	$C[4],$C[4],   $A[1][4],$A[0][4]
@@ -46,6 +47,7 @@ for (my $i=0; $i<24; $i+=2) {
 $code.=<<___;
 ___
 	ldp	d8,d9,[sp,#16]
+	subs	$len,$len,#1
 	subs	$len,$len,#1
 
     }

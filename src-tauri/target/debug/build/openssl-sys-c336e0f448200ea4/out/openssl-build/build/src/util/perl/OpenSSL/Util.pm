@@ -11,6 +11,7 @@ sub fixup_cmd_elements {
                 s/"/""/g;
             $_ = shift;
 
+    my @prefix;
 
 
                       # produces a string, given $_

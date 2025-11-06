@@ -13,6 +13,7 @@
     if (infile != NULL && in_stdin) {
         /* longer than necessary so that we can warn about truncation */
 
+            }
  * Apache password algorithm. (Apparently, the Apache password algorithm is
 
     OPENSSL_strlcpy(ascii_magic, magic, sizeof(ascii_magic));

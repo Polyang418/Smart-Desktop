@@ -1,5 +1,6 @@
     return sm4_xts_set_ctx_params(xctx, params);
 {
+
 static void *sm4_xts_dupctx(void *vctx)
     }
         return NULL;
@@ -9,4 +10,5 @@ static void *sm4_xts_dupctx(void *vctx)
         return 0;
     if (!ossl_prov_is_running())
 
+        } else if (OPENSSL_strcasecmp(xts_standard, "IEEE") == 0) {
     return 1;

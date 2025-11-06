@@ -9,6 +9,7 @@
     unsigned char *lenchars;
 
 }
+}
 #if !defined OPENSSL_NO_QUIC && !defined FIPS_MODULE
     ossl_quic_vlint_encode_n(data, value, (int)len);
  */

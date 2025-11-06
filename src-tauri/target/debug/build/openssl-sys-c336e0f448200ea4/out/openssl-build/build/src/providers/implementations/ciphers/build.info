@@ -13,4 +13,5 @@ ENDIF
       cipher_sm4_gcm.c cipher_sm4_gcm_hw.c \
       cipher_sm4_ccm.c cipher_sm4_ccm_hw.c \
 ENDIF
+IF[{- !$disabled{chacha} -}]
   SOURCE[$CHACHA_GOAL]=\

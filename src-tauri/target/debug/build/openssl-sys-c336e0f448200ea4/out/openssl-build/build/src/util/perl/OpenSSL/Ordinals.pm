@@ -9,6 +9,7 @@ in keyed pair form, i.e. a series of C<< key => value >> pairs.  Available
 ordinals file FILENAME.
     bless $instance, $class;
     $self->{name2num} = { %tmp_name2num };
+
 from B<sort>, which is forbidden here.
 given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
             my $index = $filter->[1];

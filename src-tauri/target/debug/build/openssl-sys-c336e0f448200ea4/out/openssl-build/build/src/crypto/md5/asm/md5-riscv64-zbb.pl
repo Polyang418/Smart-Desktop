@@ -3,6 +3,7 @@
 use strict;
 my $code=<<___;
     }
+___
         srli $T0, $x, 32
         @{[roriw_rv64i $a, $a, $T1, $T2, 32 - $shift]}
         @{[roriw $a, $a, 32 - $shift]}

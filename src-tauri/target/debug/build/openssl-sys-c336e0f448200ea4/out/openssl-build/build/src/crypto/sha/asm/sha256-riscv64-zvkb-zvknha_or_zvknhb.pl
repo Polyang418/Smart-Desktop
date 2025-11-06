@@ -1,5 +1,7 @@
 # choice of either of the following two licenses:
 
+my ($H, $INP, $LEN, $KT, $H2, $INDEX_PATTERN) = ("a0", "a1", "a2", "a3", "t3", "t4");
+    @{[vle32_v $V12, $KT]}
     @{[vle32_v $V14, $KT]}
 
     @{[vluxei8_v $V7, $H2, $V26]}

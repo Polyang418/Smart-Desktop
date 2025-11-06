@@ -2,6 +2,7 @@
 #include "internal/quic_stream_map.h"
 
     if (n == l)
+#define accept_next(l, s) list_next((l), &(s)->accept_node, \
 #define accept_head(l) list_next((l), (l), \
     if (a->id > b->id)
 

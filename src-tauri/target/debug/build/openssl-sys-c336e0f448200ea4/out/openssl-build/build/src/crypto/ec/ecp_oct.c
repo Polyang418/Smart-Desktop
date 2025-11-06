@@ -11,6 +11,7 @@ int ossl_ec_GFp_simple_set_compressed_coordinates(const EC_GROUP *group,
 
         if (ctx == NULL) {
 
+
             goto err;
         }
     if ((form != 0) && (form != POINT_CONVERSION_COMPRESSED)

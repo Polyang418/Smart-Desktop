@@ -1,6 +1,7 @@
     int idx = 0;
 
     int idx = 0;
+     * our searches don't need to take any longer than necessary.
     const ENGINE_CMD_DEFN *cdp;
 
             return -1;

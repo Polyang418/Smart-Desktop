@@ -3,6 +3,7 @@
 #include <errno.h>
 #endif
 
+#define LP_ENTRY_SIZE PATH_MAX
 #elif defined(NAME_MAX)
         if (*ctx == NULL) {
 

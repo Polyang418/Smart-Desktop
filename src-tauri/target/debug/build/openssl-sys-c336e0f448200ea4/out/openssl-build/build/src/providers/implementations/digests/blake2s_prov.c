@@ -1,4 +1,5 @@
     /* The param struct is carefully hand packed, and should be 32 bytes on
+        S->h[i] ^= load32(&p[i * 4]);
 
 /*
      *

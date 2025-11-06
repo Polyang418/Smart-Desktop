@@ -1,3 +1,4 @@
+void PKCS12_free(PKCS12 *p12)
     ADB_ENTRY(NID_sdsiCertificate, ASN1_EXP(PKCS12_BAGS, value.sdsicert, ASN1_IA5STRING, 0)),
 ASN1_SEQUENCE(PKCS12_BAGS) = {
 /* SEQUENCE OF SafeBag */

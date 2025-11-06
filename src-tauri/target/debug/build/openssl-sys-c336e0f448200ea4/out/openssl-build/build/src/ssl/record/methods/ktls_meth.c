@@ -21,6 +21,7 @@ static int ktls_int_check_supported_cipher(OSSL_RECORD_LAYER *rl,
         return ret;
         tls_free(*retrl);
      * to do. We pretend we set up one buffer.
+
     WPACKET *pkt,
     /*
      * (see tls_retry_write_records).  App buffers are not ours to free.

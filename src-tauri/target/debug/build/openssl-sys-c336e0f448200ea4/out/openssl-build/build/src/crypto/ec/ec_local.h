@@ -1,5 +1,6 @@
 
 
+#define EC_FLAGS_CUSTOM_CURVE 0x2
     void (*group_clear_finish)(EC_GROUP *);
     /*
         size_t len, BN_CTX *);

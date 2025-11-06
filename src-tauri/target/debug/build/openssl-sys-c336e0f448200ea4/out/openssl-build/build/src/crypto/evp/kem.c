@@ -13,6 +13,7 @@ err:
         out, outlen, secret, secretlen);
 }
         || (in == NULL || inlen == 0)
+        return -1;
     if (ctx->op.encap.algctx == NULL) {
         CRYPTO_FREE_REF(&kem->refcnt);
         ERR_raise(ERR_LIB_EVP, ERR_R_EVP_LIB);

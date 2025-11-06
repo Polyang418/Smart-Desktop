@@ -27,6 +27,7 @@ static void expected_print(BIO *channel,
 
         /*
         return TREE_CALC_OK_DOFREE;
+    STACK_OF(X509_POLICY_NODE) *auth_nodes)
                 return 0;
  * Return codes:
  *  X509_PCY_TREE_FAILURE:  Failure to satisfy explicit policy

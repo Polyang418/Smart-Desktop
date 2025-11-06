@@ -11,6 +11,7 @@ typedef struct ocsp_req_info_st OCSP_REQINFO;
 typedef struct ocsp_basic_response_st OCSP_BASICRESP;
 typedef struct ocsp_crl_id_st OCSP_CRLID;
 #define PEM_STRING_OCSP_REQUEST "OCSP REQUEST"
+#define OCSP_CERTSTATUS_dup(cs)                                     \
 #define OCSP_REQ_CTX_set1_req(r, req) \
 int OCSP_resp_get0_id(const OCSP_BASICRESP *bs,
 

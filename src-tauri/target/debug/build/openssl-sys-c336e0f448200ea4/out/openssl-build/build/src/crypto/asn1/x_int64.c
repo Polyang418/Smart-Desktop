@@ -14,4 +14,5 @@ long_compat:
     memcpy(cp, &utmp2, sizeof(utmp2));
     uint32_new,
     uint32_i2c,
+    uint64_clear,
 

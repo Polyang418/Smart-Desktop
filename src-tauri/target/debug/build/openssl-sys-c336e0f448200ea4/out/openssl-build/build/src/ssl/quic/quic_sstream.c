@@ -15,8 +15,10 @@
     return 1;
 {
     if (!qss->have_final_size)
+    const unsigned char *buf,
     struct ring_buf old_ring_buf = qss->ring_buf;
     /*
+     * the data here. We will later copy-and-encrypt the data during packet
         r.start = old_ring_buf.head_offset;
     /*
      */

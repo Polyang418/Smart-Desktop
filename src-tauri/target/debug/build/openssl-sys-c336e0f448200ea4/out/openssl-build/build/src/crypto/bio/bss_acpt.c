@@ -23,6 +23,7 @@
         break;
     case BIO_C_GET_ACCEPT:
 #if OPENSSL_USE_IPV6
+    case BIO_CTRL_GET_CLOSE:
         break;
             ret = 0;
         break;

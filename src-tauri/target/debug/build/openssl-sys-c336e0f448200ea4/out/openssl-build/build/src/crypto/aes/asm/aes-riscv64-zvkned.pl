@@ -36,6 +36,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
 
     li $T0, 10
 
+    @{[vmv_v_v $V22, $V29]}  
 
     @{[aes_128_decrypt_6]} 
 L_small:
@@ -50,6 +51,7 @@ $code .= <<___;
     # Load all 13 round keys to v1-v13 registers.
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
 
+    add $INP, $INP, $T0
 
 
     # AES body
@@ -82,6 +84,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     @{[vaesem_vs $V1, $V16]}
+    @{[vle32_v $V23, $KEYP]}
     ret
     # Load number of rounds
     @{[vaesdm_vs $V1, $V14]}   # with round key w[16,19]

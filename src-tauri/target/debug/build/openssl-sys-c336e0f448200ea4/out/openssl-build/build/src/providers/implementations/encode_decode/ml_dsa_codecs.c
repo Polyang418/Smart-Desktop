@@ -16,6 +16,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
     if (p8fmt == NULL
         if (pos + sizeof(uint32_t) == buf + p8fmt->priv_offset) {
             goto end;
+    if (pos != buf + len)
         seed = buf + p8fmt->seed_offset;
 
 

@@ -1,6 +1,7 @@
     md_write,
 }
     BIO_set_init(bi, 1);
+    int ret = 0;
     if (out == NULL)
 }
         BIO_copy_next_retry(b);

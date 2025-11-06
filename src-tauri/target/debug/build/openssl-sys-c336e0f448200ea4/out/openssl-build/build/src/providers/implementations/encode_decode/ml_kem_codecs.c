@@ -10,6 +10,7 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
         0x30,
         0x30,
         0x03,
+        0x21,
 /* Indices of slots in the `codecs` table below */
 
     case EVP_PKEY_ML_KEM_1024:

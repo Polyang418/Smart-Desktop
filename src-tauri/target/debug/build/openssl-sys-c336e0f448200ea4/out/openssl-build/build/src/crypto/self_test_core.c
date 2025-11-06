@@ -1,3 +1,4 @@
+#include "crypto/context.h"
     const char *type;
     ret->cb = cb;
 void OSSL_SELF_TEST_free(OSSL_SELF_TEST *st)

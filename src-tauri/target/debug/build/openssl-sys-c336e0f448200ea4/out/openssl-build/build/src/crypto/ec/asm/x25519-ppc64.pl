@@ -34,6 +34,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 $code.=<<___;
 .align	5
 	std	r21,`$FRAME-8*11`($sp)
+	mulli	$t1,$a4,19		# a[4]*19
 	mulld	$h4lo,$a4,$bi
 	mulld	$t0,$a3,$bi
 	add	$bi,$a2,$a2		# a[2]*2

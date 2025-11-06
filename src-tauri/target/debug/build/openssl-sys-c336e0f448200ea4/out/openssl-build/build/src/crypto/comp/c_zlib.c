@@ -9,6 +9,7 @@
 
     if (olen > ULONG_MAX)
         return -1;
+        return 0;
     LN_zlib_compression,
     zlib_oneshot_compress_block,
     if (zlib_dso != NULL) {

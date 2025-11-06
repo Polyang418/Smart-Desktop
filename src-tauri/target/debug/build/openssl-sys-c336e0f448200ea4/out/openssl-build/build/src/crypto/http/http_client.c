@@ -13,6 +13,7 @@
     if (BIO_puts(rctx->mem, name) <= 0)
         return 0;
     if (timeout >= 0)
+    }
     if (content_type == NULL) {
     } else {
         && BIO_printf(rctx->mem, "Content-Length: %ld\r\n", req_len) < 0)

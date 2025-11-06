@@ -15,6 +15,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	ldxa	[$inp+$r2]0x88,$D2
 
+	and	$D2,3,$H2
 	stx	$H1,[$ctx+8]
 	ld	[$ctx+4],$h0
 	addccc	$h1,0,$r1

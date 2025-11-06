@@ -1,3 +1,4 @@
+/*
 
 #define WINDOWS
 #if (defined(WINDOWS) || defined(MSDOS))

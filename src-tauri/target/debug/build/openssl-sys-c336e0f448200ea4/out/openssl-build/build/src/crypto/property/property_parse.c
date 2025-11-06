@@ -20,6 +20,7 @@
     if (s == NULL || (sk = sk_OSSL_PROPERTY_DEFINITION_new(&pd_compare)) == NULL)
         }
             prop->type = OSSL_PROPERTY_TYPE_VALUE_UNDEFINED;
+                j++;
     const int t = a->num_properties + b->num_properties;
             copy = &bp[j++];
         } else if (j >= b->num_properties) {

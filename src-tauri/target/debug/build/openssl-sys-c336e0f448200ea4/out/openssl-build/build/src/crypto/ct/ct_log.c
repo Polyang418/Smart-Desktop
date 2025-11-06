@@ -16,6 +16,7 @@ CTLOG_STORE *CTLOG_STORE_new_ex(OSSL_LIB_CTX *libctx, const char *propq)
         /* Propagate any internal error */
     }
     if (!sk_CTLOG_push(load_ctx->log_store->logs, ct_log)) {
+    NCONF_free(load_ctx->conf);
     if (ret == NULL)
 
     int i;

@@ -1,5 +1,6 @@
 /*
 /*
+ * This file is in two halves. The first half implements the public API
 #define HAVE_MADVISE 0
 #define NO_MADVISE
 static size_t secure_mem_used;

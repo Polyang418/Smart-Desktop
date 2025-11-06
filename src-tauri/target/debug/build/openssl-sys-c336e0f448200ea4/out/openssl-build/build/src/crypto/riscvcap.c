@@ -6,3 +6,4 @@
 
     if ((e = getenv("OPENSSL_riscvcap"))) {
         parse_env(e);
+    if (RISCV_HAS_V()) {

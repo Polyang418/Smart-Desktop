@@ -1,3 +1,4 @@
+} else {
 $rp=$a0;	# BN_ULONG *rp,
 .set	noat
 	bnez	$at,bn_mul_mont_internal

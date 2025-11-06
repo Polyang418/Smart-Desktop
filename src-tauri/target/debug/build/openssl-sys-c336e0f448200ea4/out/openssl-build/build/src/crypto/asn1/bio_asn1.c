@@ -10,6 +10,7 @@ static int asn1_bio_write(BIO *b, const char *in, int inl)
 
     next = BIO_next(b);
     for (;;) {
+            if (!ossl_assert(ctx->buflen <= ctx->bufsize))
                 ctx->bufpos = 0;
             if (ret <= 0)
 

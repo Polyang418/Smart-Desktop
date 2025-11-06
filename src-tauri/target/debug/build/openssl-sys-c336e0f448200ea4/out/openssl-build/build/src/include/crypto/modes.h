@@ -9,6 +9,7 @@ typedef long i64;
 #else
     block128_f decrypt;
     ocb128_f stream; /* direction dependent */
+    /* Key dependent variables. Can be reused if key remains the same */
         OCB_BLOCK sum;
 
 typedef union siv_block_u {

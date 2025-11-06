@@ -14,6 +14,7 @@
 	&mov	($len,$chunk);
 	&mov	("ebp",$PADLOCK_PREFETCH{$mode}-1);
 	&lea	("ebx",&DWP(16,$ctx));		# key
+	&movaps	("xmm0",&QWP(0,"eax"));
 						}
 	&mov	("eax","ebp");
 	&and	("ebp",-16);

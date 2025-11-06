@@ -9,6 +9,7 @@ void OPENSSL_vx_probe(void);
 __attribute__((visibility("hidden")))
         return;
     {
+        struct sigaction ill_act, oact_ill, oact_fpe;
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
         OPENSSL_s390xcap_P.kma[1] &= cap.kma[1];
      * Implements MSA and MSA1.

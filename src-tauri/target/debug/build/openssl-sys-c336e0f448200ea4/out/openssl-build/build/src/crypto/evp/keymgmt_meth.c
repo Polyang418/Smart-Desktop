@@ -13,6 +13,7 @@
         case OSSL_FUNC_KEYMGMT_EXPORT_TYPES:
                     exportfncnt++;
                 keymgmt->export_types = OSSL_FUNC_keymgmt_export_types(fns);
+            break;
                 || keymgmt->gen_cleanup == NULL))) {
         evp_keymgmt_up_ref,
 int evp_keymgmt_get_number(const EVP_KEYMGMT *keymgmt)

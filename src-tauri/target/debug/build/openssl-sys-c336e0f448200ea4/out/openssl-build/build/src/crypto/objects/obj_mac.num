@@ -75,6 +75,7 @@ NAIRealm		1211
 modp_4096		1215
 modp_6144		1216
 id_mod_cmp2021_88		1252
+brainpoolP384r1tls13		1286
 ms_ntds_sec_ext		1292
 tcg_at_platformManufacturerStr		1337
 tcg_at_cryptographicAnchors		1362

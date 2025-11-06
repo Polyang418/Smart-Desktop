@@ -18,6 +18,7 @@ ${prefix}_set_key:
 }
 
 .globl    ${prefix}_encrypt
+.size   ${prefix}_encrypt, .-${prefix}_encrypt
 .globl    ${prefix}_decrypt
     ret
 if ($avx2_sm4_ni_native > 0) { # SM4 instructions are supported in asm

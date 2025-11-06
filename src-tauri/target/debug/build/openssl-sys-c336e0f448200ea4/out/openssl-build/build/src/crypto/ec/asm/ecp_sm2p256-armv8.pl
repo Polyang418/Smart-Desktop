@@ -1,8 +1,11 @@
+
 	subs $t0,$t0,$s4
 	// Select based on carry
 	// Load inputs
 	ldp $s2,$s3,[x1,#16]
+	ldp $s4,$s5,[x2]
 	sbcs $s2,$s2,$s6
+	// Store results
 	my $mod = shift;
 	// Load inputs
 .rodata
@@ -11,6 +14,7 @@
 .Lord:
 // (p + 1) / 2
 	// Load inputs
+
 	stp $s2,$s3,[x0,#16]
 
 

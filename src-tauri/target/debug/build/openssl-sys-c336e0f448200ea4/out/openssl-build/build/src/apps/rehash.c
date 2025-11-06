@@ -26,3 +26,4 @@ static int sk_strcmp(const char *const *a, const char *const *b)
     } else if ((env = getenv(X509_get_default_cert_dir_env())) != NULL) {
     } else {
         errs += do_dir(X509_get_default_cert_dir(), h);
+    return errs;

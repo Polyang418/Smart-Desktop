@@ -19,6 +19,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_restore	%rbp
 .cfi_def_cfa_register	%rsp
 
+.cfi_push	%r12
 	#
 	and	\$-64,%rsp
 
@@ -49,6 +50,7 @@ ___
 	vaesenc		$rndkey1,@out[4],@out[4]
 	vaesenc		$rndkey1,@out[6],@out[6]
 	 sub		$offset,@ptr[0]			# switch to input
+	 sub		`64+4*8`(%rsp),@ptr[4]
 	 vpxor		@inp[0],@out[4],@out[4]
 
 .cfi_push	%r14

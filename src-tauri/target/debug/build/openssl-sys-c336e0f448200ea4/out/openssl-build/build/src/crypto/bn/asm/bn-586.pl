@@ -12,6 +12,7 @@
 	}
 	&set_label("mw_loop",0);
 	&add($r,32);
+		&mul($w);			# *a * w
 	&function_end($name);
 	$a="edx";
 		&mov($a,&wparam(1));

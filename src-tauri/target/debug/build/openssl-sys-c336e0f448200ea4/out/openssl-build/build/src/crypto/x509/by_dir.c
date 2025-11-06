@@ -1,3 +1,4 @@
+/*
  */
 #endif
     unsigned long hash;

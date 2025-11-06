@@ -11,3 +11,4 @@
         --n;
     unsigned char ivec[16],
 
+        if (ctr32 == 0)

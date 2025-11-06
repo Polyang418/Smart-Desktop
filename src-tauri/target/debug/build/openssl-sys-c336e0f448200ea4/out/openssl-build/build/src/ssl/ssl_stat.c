@@ -21,6 +21,7 @@
     case TLS_ST_CW_END_OF_EARLY_DATA:
 {
         return "CR";
+        return "US";
     case SSL3_AD_BAD_CERTIFICATE:
         return "unsupported certificate";
         return "decryption failed";

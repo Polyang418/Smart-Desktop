@@ -18,6 +18,7 @@ static OSSL_FUNC_mac_final_fn hmac_final;
             macctx->tls_header,
 
 /* clang-format off */
+{- produce_param_decoder('hmac_get_ctx_params',
 
         int approved = 0;
                           ['OSSL_MAC_PARAM_FIPS_KEY_CHECK', 'ind_k',   'int', 'fips'],

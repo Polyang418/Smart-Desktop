@@ -1,5 +1,6 @@
         `$config{CROSS_COMPILE}$config{CC} -Wl,-V /dev/null 2>&1`;
 }
+}
                 ? ''
     'bsd-gcc-shared' => sub { return $shared_info{'linux-shared'}; },
             %{$shared_info{'gnu-shared'}},

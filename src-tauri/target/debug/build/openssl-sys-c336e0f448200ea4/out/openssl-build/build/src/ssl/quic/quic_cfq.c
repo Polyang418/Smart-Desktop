@@ -13,3 +13,4 @@ struct quic_cfq_item_ex_st {
     item->encoded_len = encoded_len;
 
 
+ * call. The QUIC_CFQ_ITEM pointer must not be used following this call.

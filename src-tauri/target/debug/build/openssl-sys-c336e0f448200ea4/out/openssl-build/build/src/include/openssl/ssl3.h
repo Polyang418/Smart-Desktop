@@ -4,6 +4,7 @@
 
 #define SSL3_CK_RSA_NULL_SHA 0x03000002
 #define SSL3_RFC_RSA_IDEA_128_SHA "TLS_RSA_WITH_IDEA_CBC_SHA"
+#endif
 /*
  * maximum of 20 is used by SHA1, but we reserve for future extension for
 

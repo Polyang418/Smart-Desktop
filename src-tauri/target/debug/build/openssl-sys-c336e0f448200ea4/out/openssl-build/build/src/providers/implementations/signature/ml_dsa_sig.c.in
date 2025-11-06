@@ -21,6 +21,7 @@ static int ml_dsa_signverify_msg_update(void *vctx,
     const uint8_t *msg, size_t msg_len)
     return ml_dsa_verify(vctx, sig, siglen, tbs, tbslen);
 #define ml_dsa_set_ctx_params_st ml_dsa_verifymsg_set_ctx_params_st
+                          ['OSSL_SIGNATURE_PARAM_MESSAGE_ENCODING', 'msgenc', 'int'],
 
 
         return ml_dsa_verifymsg_set_ctx_params_list;

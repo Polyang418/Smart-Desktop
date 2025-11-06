@@ -19,3 +19,4 @@
         ret = 1;
     if (bp->flags & BIO_FLAGS_MEM_RDONLY)
      */
+    /* memory semantics is that it will always work */

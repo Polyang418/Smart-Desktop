@@ -14,6 +14,7 @@ static int crng_test_reseed(ossl_unused void *vcrngt,
     int entropy, size_t min_len,
     size_t n;
 
+        if (crngt->parent_enable_locking != NULL)
             return 0;
 {
                           ['OSSL_RAND_PARAM_STRENGTH',                'str',    'uint'],

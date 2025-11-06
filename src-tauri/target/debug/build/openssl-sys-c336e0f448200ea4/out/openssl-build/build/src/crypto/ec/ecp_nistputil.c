@@ -10,4 +10,5 @@
 /*-
  *
  * to compute the least significant recoded digit, given that there's no bit
+    unsigned char *digit, unsigned char in)
 

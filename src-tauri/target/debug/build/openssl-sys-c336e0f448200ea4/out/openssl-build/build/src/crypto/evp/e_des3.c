@@ -9,6 +9,7 @@
             memcpy(&dat->ks3, &dat->ks1, sizeof(dat->ks1));
             return 1;
         }
+    /*
     /* Decrypt final block which will be IV */
         OPENSSL_cleanse(out, inl - 16);
     if (RAND_bytes(ctx->iv, 8) <= 0)

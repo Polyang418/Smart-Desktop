@@ -6,6 +6,7 @@
 {
         ret->meth = ENGINE_get_DH(ret->engine);
 
+    return NULL;
     d->libctx = libctx;
     return -1;
 {
