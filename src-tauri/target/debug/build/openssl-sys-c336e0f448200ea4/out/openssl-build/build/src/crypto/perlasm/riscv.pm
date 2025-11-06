@@ -8,6 +8,7 @@
 
     if (!exists($vreglookup{$vreg})) {
             my $trace = "";
+        or      $val, $t1, $val
         srli    $val, $val, 4
     my ($rd, $rs1, $rs2) = @_;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
@@ -26,6 +27,7 @@
 
     my $template = 0b0101111_00000_00000_100_00000_1010111;
     # vor.vv vd, vs2, vs1
+    my $mask_policy = read_mask_policy shift;
     my $vtypei = ($mask_policy << 7) | ($tail_policy << 6) | ($sew << 3) | $lmul;
 }
 

@@ -10,4 +10,5 @@
     if (rv == 0)
     return rv;
 const SSL_CONF_CMD *conf_ssl_get(size_t idx, const char **name, size_t *cnt)
+/*
 void conf_ssl_get_cmd(const SSL_CONF_CMD *cmd, size_t idx, char **cmdstr,

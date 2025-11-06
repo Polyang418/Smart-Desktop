@@ -1,6 +1,7 @@
 #include "internal/cryptlib.h"
 #include "crypto/aria.h"
     union {
+    int tls_aad_len; /* TLS AAD length */
     CRYPTO_cfb128_1_encrypt(in, out, length, key, ivec, num, enc,
     size_t length, const ARIA_KEY *key,
     0, aria_init_key, NULL,
@@ -35,4 +36,5 @@
 
     }
     static const EVP_CIPHER aria_##keylen##_##mode = { \
+        ARIA_AUTH_FLAGS | EVP_CIPH_##MODE##_MODE,      \
         aria_##mode##_init_key,                        \

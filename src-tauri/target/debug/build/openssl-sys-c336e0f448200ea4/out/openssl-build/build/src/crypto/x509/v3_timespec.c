@@ -20,6 +20,7 @@ IMPLEMENT_ASN1_FUNCTIONS(OSSL_TIME_SPEC_X_DAY_OF)
     case (OSSL_NAMED_DAY_INT_FRI):
 }
             if (!i2r_OSSL_DAY_TIME_BAND(method, band, out, indent + 8))
+                if (i > 0 && !BIO_puts(out, ", "))
                 nd = p->days->choice.dayOf->choice.second;
                     return 0;
             }

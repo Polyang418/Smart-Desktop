@@ -33,6 +33,7 @@ typedef struct {
             sha_off = 0;
 
             unsigned int u[SHA_DIGEST_LENGTH / sizeof(unsigned int)];
+            size_t inp_len, mask, j, i;
             int ret = 1;
 
             /*

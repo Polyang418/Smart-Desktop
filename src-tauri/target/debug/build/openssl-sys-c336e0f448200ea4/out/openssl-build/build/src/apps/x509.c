@@ -49,6 +49,7 @@
                 "CA certificate and CA private key do not match\n");
             STACK_OF(OPENSSL_STRING) *emlst = i == email ? X509_get1_email(x) : X509_get1_ocsp(x);
             else
+                BN_free(dsapub);
                 BIO_printf(bio_err, "Unknown digest\n");
                 goto err;
             EVP_MD_free(fdig);
@@ -61,6 +62,7 @@
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");
             BIO_printf(bio, "Yes\n");
+
 
         if (*q != ',' && *q != '\0') {
         }

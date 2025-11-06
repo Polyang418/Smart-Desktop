@@ -1,5 +1,6 @@
 /*
 #include "crypto/decoder.h"
+static void dealloc_tmp_evp_method_store(void *store)
  * We limit this composite number to 31 bits, thus leaving the top uint32_t
      * get_evp_method_from_store() is only called to try and get the method
 

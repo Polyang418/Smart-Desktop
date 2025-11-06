@@ -9,6 +9,7 @@
             av->value.octet_string->length);
         return BIO_printf(out, "%*s%.*s", indent, "",
 
+            xn = d2i_X509_NAME(NULL,
                 return 0;
         }
             >= 0;

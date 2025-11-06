@@ -16,6 +16,7 @@ void UI_free(UI *ui)
 
 
     }
+    if (ret <= 0)
             goto err;
 
         if (text_copy == NULL)

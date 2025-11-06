@@ -25,6 +25,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	&xor	($Zlo,$tmp);
 
 	mov	-32(%rsi),%r13
+	mov	-16(%rsi),%rbp
 ($T1,$T2,$T3)=("%xmm3","%xmm4","%xmm5");
 	psrlq		\$1,$Xi			#
   my $HK="%xmm6";

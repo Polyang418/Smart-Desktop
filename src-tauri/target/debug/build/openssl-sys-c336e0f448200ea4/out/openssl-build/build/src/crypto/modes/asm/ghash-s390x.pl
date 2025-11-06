@@ -4,6 +4,7 @@ $nhi="%r9";
 	# Key (Htable[8]) 128byte
 $code.=<<___;
 	stg	$Zhi,0+1($Xi)
+
 	sllg	$nlo,$xi,4
 	ngr	$rem1,$x78
 	srlg	$Zhi,$Zhi,4

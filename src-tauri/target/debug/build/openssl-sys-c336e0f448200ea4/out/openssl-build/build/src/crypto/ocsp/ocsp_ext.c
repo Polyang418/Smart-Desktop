@@ -18,5 +18,6 @@ int OCSP_REQUEST_add1_ext_i2d(OCSP_REQUEST *x, int nid, void *value, int crit,
             goto err;
     if ((sk = sk_ASN1_OBJECT_new_null()) == NULL)
 /*  ArchiveCutoff ::= GeneralizedTime */
+err:
  * per ACCESS_DESCRIPTION parameter are oids, of which there are currently
     ASN1_IA5STRING_free(ia5);

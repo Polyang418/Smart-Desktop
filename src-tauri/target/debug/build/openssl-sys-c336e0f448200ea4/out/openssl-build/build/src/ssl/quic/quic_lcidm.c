@@ -26,4 +26,5 @@ static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
     if (containing_pkt_dcid != NULL
 
     if (opaque != NULL)
+int ossl_quic_lcidm_debug_remove(QUIC_LCIDM *lcidm,
 int ossl_quic_lcidm_debug_add(QUIC_LCIDM *lcidm, void *opaque,

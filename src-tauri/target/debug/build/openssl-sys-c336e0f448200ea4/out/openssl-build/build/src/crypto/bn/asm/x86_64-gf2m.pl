@@ -8,6 +8,7 @@
 .cfi_adjust_cfa_offset	-128-8
 	movq		$b1,%xmm1
 ___
+	movdqa		%xmm1,%xmm5
 	xorps		%xmm0,%xmm4
 .cfi_adjust_cfa_offset	8*17
 $code.=<<___;

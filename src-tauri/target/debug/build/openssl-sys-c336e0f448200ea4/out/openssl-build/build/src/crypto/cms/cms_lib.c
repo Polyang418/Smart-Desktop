@@ -21,6 +21,7 @@
     ASN1_OBJECT_free(*petype);
     return 1;
 
+
     OBJ_obj2txt(alg, sizeof(alg), digestoid, 0);
     mdbio = BIO_new(BIO_f_md());
     }

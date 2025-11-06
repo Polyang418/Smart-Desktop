@@ -1,5 +1,6 @@
  * this file except in compliance with the License.  You can obtain a copy
 
+#ifndef OSSL_CRYPTO_BN_RSAZ_EXP_H
 
 #include "internal/constant_time.h"
     const BN_ULONG base_norm[16],

@@ -49,6 +49,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
         ERR_raise(ERR_LIB_CMP, CMP_R_MULTIPLE_REQUESTS_NOT_SUPPORTED);
     if (orig_req != NULL) {
         if ((msg = ossl_cmp_pollRep_new(srv_ctx->ctx, certReqId,
+    int accept_unprotected_requests)
         ossl_cmp_log1(WARN, ctx, "ignoring %s protection of request message",
             invalid_protection ? "invalid" : "missing");
     backup_secret = ctx->secretValue;

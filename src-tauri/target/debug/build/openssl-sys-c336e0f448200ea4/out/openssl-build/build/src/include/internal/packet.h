@@ -66,5 +66,6 @@ int WPACKET_allocate_bytes(WPACKET *pkt, size_t len,
 /* Set |len| bytes of data to |ch| into the WPACKET. */
 int WPACKET_memset(WPACKET *pkt, int ch, size_t len);
  * Copy |len| bytes of data from |*src| into the WPACKET and prefix with its
+    WPACKET_sub_memcpy__((pkt), (src), (len), 2)
  * Returns the length of the current sub-packet. This excludes any bytes
 /*

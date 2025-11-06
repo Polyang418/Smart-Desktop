@@ -15,3 +15,4 @@ ___
 	ldi		1,$tick
 }
 	s/(\.LEVEL\s+2\.0)W/$1w/	if ($gnuas && $SIZE_T==8);
+	s/\bbv\b/bve/			if ($SIZE_T==8);

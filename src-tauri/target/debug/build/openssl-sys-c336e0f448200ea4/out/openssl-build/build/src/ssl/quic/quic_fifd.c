@@ -7,6 +7,7 @@
         if (chunks[i].end >= chunks[i].start)
 
             fifd->confirm_frame(OSSL_QUIC_FRAME_TYPE_RESET_STREAM,
+        ossl_quic_cfq_release(fifd->cfq, cfq_item);
         sstream_updated = 0;
         }
          * Inform caller that stream needs an FC frame.

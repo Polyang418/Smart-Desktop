@@ -21,6 +21,7 @@ Lgcm_ghash_p8_4x:
 
 	vpmsumd		$Xh3,$t1,$H21h		# H^2.hi·Xi+1.hi+H.hi·Xi+2.hi
 	vperm		$t1,$zero,$IN1,$hiperm
+	vpmsumd		$Xh3,$t1, $H21h		# H.hi·Xi+1.hi
 	lvx		v20,r10,$sp
 	addi		r11,r11,32
 	addi		$sp,$sp,$FRAME

@@ -7,6 +7,7 @@
 ||	EXTU	$s[1],EXT2,24,$Te2[1]
 ||	ROTL	$Te2[1],TBL2,$Te2[1]		; t3
 ||	EXTU	$s[3],EXT2,24,$Te2[3]
+||	LDBU	*${TEB}[$Te2[1]],$Te2[1]	; Te2[s1>>16],	t3
 ||	XOR	$K[1],$Te0[1],$Te0[1]		; s[1]
 	XOR	$K[2],$Te1[3],$Te1[3]		; s[2]
 	.endasmfunc
@@ -41,6 +42,7 @@
 	GMPY4	$K[0],A25,$KxD[0]		; ·0x0D
 ||	SWAP2	$Kx9[0],$Kx9[0]			; rotate by 16
 || [B0]	LDW	*${KPA}[6],$K[2]
+||	STW	$KxE[0],*${KPA}[-4]
 # (*)	Even though ABI doesn't specify GFPGFR as non-volatile, there
 	.byte	0x00,0x00,0x00,0x00,	0xc1,0xed,0xed,0x2c
 	.byte	0xd8,0x6c,0x6c,0xb4,	0xac,0x56,0x56,0xfa

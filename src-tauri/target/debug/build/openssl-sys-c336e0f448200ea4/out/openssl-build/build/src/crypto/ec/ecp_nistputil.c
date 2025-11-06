@@ -1,3 +1,4 @@
+ * You may obtain a copy of the License at
  *  Unless required by applicable law or agreed to in writing, software
  */
  * Convert an array of points into affine coordinates. (If the point at

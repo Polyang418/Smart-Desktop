@@ -6,6 +6,7 @@ $code=<<___;
 #include "crypto/sparc_arch.h"
 	bl,a,pn %icc,.Lret
 
+
 	ld	[%o5+0],$nlo_	! load n[j] as pair of 32-bit words
 	! transfer b[i] to FPU as 4x16-bit values
 	! transfer ap[0]*b[0]*n0 to FPU as 4x16-bit values

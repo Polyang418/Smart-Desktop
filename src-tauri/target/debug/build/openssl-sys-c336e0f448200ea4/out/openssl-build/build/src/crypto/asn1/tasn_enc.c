@@ -1,6 +1,7 @@
 #include <openssl/asn1t.h>
 #include "asn1_local.h"
     const ASN1_ITEM *it, int tag, int aclass);
+static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 
 }
  * allocated and populated with the encoding.
@@ -16,6 +17,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
     }
     int cmplen, i;
     *out = p;
+static int asn1_i2d_ex_primitive(const ASN1_VALUE **pval, unsigned char **out,
 
      */
     else

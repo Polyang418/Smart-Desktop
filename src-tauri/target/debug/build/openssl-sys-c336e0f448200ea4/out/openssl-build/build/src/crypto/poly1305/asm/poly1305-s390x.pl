@@ -1,5 +1,6 @@
 # ~6.6/2.3 cpb on z10/z196+, >2x improvement over compiler-generated
 # On side note, z13 enables vector base 2^26 implementation...
+# measure performance, because reference system is hardly idle. But
 
 # $output is the last argument if it looks like a file (it has an extension)
 # static void poly1305_init(void *ctx, const unsigned char key[16])
@@ -49,4 +50,5 @@ ALIGN	(16);
 
 	lcgr	("%r0","%r0");
 	lghi	("%r0",5);
+	alcgr	($h1,"%r1");
 	srlg	($h2,$h2,2);			# did it borrow/carry?

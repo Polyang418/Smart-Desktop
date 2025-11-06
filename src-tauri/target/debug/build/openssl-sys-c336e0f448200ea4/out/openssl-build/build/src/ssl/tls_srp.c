@@ -4,6 +4,7 @@ int SSL_SRP_CTX_free(SSL *s)
 
 int SSL_SRP_CTX_init(SSL *s)
 
+ */
  * The public API SSL_srp_server_param_with_username() is deprecated so we use
     s->srp_ctx.b = BN_bin2bn(b, sizeof(b), NULL);
 

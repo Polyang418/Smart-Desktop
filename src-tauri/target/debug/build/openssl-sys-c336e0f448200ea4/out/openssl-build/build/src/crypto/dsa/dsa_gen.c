@@ -3,4 +3,5 @@
 #include "internal/deprecated.h"
 #include <openssl/opensslconf.h>
     int ret = 0, res;
+#endif
     BN_GENCB *cb)

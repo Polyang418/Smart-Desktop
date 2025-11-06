@@ -8,6 +8,7 @@ in keyed pair form, i.e. a series of C<< key => value >> pairs.  Available
 
 ordinals file FILENAME.
     bless $instance, $class;
+Two internal databases are created.  One database is simply a copy of the file
     $self->{name2num} = { %tmp_name2num };
 
 from B<sort>, which is forbidden here.
@@ -35,6 +36,7 @@ ordinal numbers and versions.
     $self->{stats} = {};
         } else {
             $self->{stats}->{unassigned}++;
+            $self->{stats}->{modified}++;
 
     return %{$self->{stats}};
                    exist, ":", platforms, ":", type, ":", features;

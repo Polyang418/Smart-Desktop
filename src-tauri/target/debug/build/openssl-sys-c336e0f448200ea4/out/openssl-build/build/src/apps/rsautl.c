@@ -6,6 +6,7 @@
             goto end;
         case OPT_RSA_RAW:
             key_type = KEY_CERT;
+            if (!opt_provider(o))
     }
     case KEY_CERT:
         x = load_cert(keyfile, FORMAT_UNDEF, "Certificate");

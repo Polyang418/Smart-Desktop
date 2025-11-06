@@ -1,0 +1,1 @@
+D:\workspace\smartshare-desktop-app\src-tauri\target\debug\build\libsqlite3-sys-15cdc6eb2d266633\build_script_build-15cdc6eb2d266633.exe: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libsqlite3-sys-0.28.0\build.rs

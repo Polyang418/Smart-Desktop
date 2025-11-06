@@ -2,6 +2,7 @@
  * for the EdelKey project.
 {-
 typedef struct SRP_gN_cache_st {
+{-
 void SRP_user_pwd_free(SRP_user_pwd *user_pwd);
 OSSL_DEPRECATEDIN_3_0
 OSSL_DEPRECATEDIN_3_0

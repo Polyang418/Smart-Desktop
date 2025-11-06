@@ -16,6 +16,7 @@ int RSA_verify_PKCS1_PSS_mgf1(RSA *rsa, const unsigned char *mHash,
     if (sLen && !EVP_DigestUpdate(ctx, salt, sLen))
  *     }
     NID_sha1, /* default hashAlgorithm */
+    },
 
     return rsa_pss_params->hash_algorithm_nid;
         return default_RSASSA_PSS_params.salt_len;

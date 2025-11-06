@@ -6,6 +6,7 @@ $t0 ="r15";
 	xor	@X[$j%16],@X[$j%16],@X[($j+2)%16]
 	add	$f,$f,@X[$i%16]
 Lcross_page:
+Ldone:
 	$POP	r16,`$FRAME-$SIZE_T*16`($sp)
 	$POP	r28,`$FRAME-$SIZE_T*4`($sp)
 # This is private block function, which uses tailored calling

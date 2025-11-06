@@ -7,3 +7,4 @@
     }
     sp1 = c->state;
             t = state[j + 4] ^= S[t];
+{

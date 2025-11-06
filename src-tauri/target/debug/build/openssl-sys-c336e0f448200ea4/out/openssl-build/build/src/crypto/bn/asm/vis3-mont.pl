@@ -13,6 +13,7 @@ $rp="%o0";	# BN_ULONG *rp,
 	add	$ap,	8,	$ap
 	or	$t2,	$nj,	$nj
 
+	addxc	%g0,	$hi1,	$hi1
 
 
 	ldx	[$anp+16],	$aj	! ap[1]

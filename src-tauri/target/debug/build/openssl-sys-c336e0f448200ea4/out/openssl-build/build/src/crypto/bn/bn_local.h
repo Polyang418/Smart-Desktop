@@ -25,6 +25,7 @@
         (c) = high;                        \
 
         high = BN_UMULT_HIGH(w, tmp);       \
+#define mul(r, a, w, c)                    \
 #define LBITS(a) ((a) & BN_MASK2l)
     {                                      \
         lt = (lt + m1) & BN_MASK2;         \

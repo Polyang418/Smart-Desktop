@@ -37,6 +37,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
         return deflt_encoder;
         return deflt_decoder;
     case OSSL_OP_STORE:
+}
 };
 int ossl_default_provider_init(const OSSL_CORE_HANDLE *handle,
     const OSSL_DISPATCH **out,

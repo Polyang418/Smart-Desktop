@@ -14,4 +14,5 @@ sub pop_vrs($$)
 		$code.=<<___;
 	li		$zero,0
 
+	xxpermdi	$t2,$inx2[6],$inx2[5],0b00
 close STDOUT or die "error closing STDOUT: $!";

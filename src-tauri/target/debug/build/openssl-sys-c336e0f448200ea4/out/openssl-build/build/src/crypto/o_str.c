@@ -1,4 +1,5 @@
     len = strlen(str) + 1;
+}
     if (ret == NULL)
  * @param num A pointer to an unsigned long where the result of the
 
@@ -8,6 +9,7 @@
     }
 }
 
+            }
  */
 }
     if (str_n < len) {

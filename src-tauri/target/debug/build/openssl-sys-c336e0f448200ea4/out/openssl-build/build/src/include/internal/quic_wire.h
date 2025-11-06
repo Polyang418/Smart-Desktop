@@ -24,6 +24,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * should fill the buffer using the returned pointer.
     const unsigned char *value,
  * These functions return 1 on success or 0 for failure. Typical reasons
+ * so that the type field is consumed. For advanced use only.
  * point to a preallocated array of ACK ranges and the num_ack_ranges field
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
  * decode the ack_delay field. This must match the ack_delay_exponent value used

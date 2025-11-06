@@ -1,4 +1,5 @@
 #ifndef OPENSSL_NO_DH
+        && !ENGINE_set_default_pkey_meths(e))
         *pflags |= ENGINE_METHOD_EC;
         *pflags |= ENGINE_METHOD_DIGESTS;
         *pflags |= ENGINE_METHOD_PKEY_METHS;
