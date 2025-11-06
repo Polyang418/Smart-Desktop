@@ -8,6 +8,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
         return asn1_i2d_ex_primitive(pval, out, it, -1, aclass);
     case ASN1_ITYPE_SEQUENCE:
         /* An error occurred */
+            return 0;
         /* If no IMPLICIT tagging set to SEQUENCE, UNIVERSAL */
 static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 

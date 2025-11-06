@@ -6,4 +6,5 @@
 
 #define d2i_DSAparams_fp(fp, x)                  \
 #endif
+OSSL_DEPRECATEDIN_3_0 const BIGNUM *DSA_get0_g(const DSA *d);
 

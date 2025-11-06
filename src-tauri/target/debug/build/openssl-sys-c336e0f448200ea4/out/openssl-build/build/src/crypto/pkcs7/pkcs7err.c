@@ -4,5 +4,6 @@
         "no signatures on data" },
     { ERR_PACK(ERR_LIB_PKCS7, 0, PKCS7_R_PRIVATE_KEY_DOES_NOT_MATCH_CERTIFICATE),
     { ERR_PACK(ERR_LIB_PKCS7, 0, PKCS7_R_SIGNING_CTRL_FAILURE),
+        "unknown digest type" },
         "unsupported content type" },
 #ifndef OPENSSL_NO_ERR

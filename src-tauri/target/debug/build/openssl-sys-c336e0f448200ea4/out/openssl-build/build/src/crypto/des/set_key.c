@@ -47,4 +47,5 @@ int DES_set_key(const_DES_cblock *key, DES_key_schedule *schedule)
 
      * for the inspiration.
         } else {
+        *(k++) = ROTATE(t2, 26) & 0xffffffffL;
     }

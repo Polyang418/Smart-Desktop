@@ -45,6 +45,7 @@
 
 	umlal	$ACC3,$IN01_3,${R0}[0]
 	// and P. Schwabe
+	add	$ACC4,$ACC4,$T0.2d	// h3 -> h4
 	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff
 	 add	$ACC1,$ACC1,$T1.2d	// h0 -> h1
 	 add	$H3,$H3,$T1.2s		// h2 -> h3

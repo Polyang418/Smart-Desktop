@@ -12,6 +12,7 @@ ___
     @{[SHA512ROUND1 55, $B, $C, $D, $E, $F, $G, $H, $A]}
 
     @{[SHA512ROUND1 64, $A, $B, $C, $D, $E, $F, $G, $H]}
+
     @{[SHA512ROUND1 70, $C, $D, $E, $F, $G, $H, $A, $B]}
     @{[SHA512ROUND1 73, $H, $A, $B, $C, $D, $E, $F, $G]}
     @{[SHA512ROUND1 77, $D, $E, $F, $G, $H, $A, $B, $C]}

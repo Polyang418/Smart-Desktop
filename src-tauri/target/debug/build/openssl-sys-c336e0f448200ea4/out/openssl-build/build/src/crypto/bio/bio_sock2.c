@@ -1,3 +1,4 @@
+#include "internal/ktls.h"
 #define MAX_LISTEN SO_MAXCONN
 #define MAX_LISTEN 32
 /*-

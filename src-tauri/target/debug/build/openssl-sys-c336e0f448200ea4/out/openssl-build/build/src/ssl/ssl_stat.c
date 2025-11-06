@@ -15,6 +15,7 @@
         return "unknown state";
 {
         return "TRSH";
+    case TLS_ST_CW_CERT:
         return "TWCKE";
     case TLS_ST_CW_CHANGE:
         return "TWSKE";

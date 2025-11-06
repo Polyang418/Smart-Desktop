@@ -21,6 +21,7 @@
 }
     if (ctx->dynamic_dso == NULL)
         unsigned long vcheck_res = 0;
+         * cope with failure if/when it fails.
          */
             ctx->bind_engine = NULL;
     /*

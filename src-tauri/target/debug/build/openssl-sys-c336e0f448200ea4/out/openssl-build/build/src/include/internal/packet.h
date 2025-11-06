@@ -21,6 +21,7 @@
         *data = (size_t)i;
  */
         return 0;
+    return 1;
 
 
         return 0;

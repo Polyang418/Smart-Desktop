@@ -6,6 +6,7 @@
     if (!cont) {
     switch (OBJ_obj2nid(cms->contentType)) {
 
+    if (cmsbio)
         BIO *mbio;
             ERR_raise(ERR_LIB_CMS, CMS_R_CONTENT_NOT_FOUND);
     switch (OBJ_obj2nid(cms->contentType)) {

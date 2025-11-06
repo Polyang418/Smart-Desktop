@@ -6,6 +6,7 @@
 }
         my $trace = "";
 
+
     if (!exists($vreglookup{$vreg})) {
             my $trace = "";
         or      $val, $t1, $val

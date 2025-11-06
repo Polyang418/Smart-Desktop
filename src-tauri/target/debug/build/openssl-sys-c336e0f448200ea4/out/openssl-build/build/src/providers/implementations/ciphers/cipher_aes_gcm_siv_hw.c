@@ -10,6 +10,7 @@
     if (len64 > ((int64_t)1 << 36))
     ctx->generated_tag = !error;
     ctx->used_dec = 1;
+    ret = !CRYPTO_memcmp(ctx->tag, ctx->user_tag, sizeof(ctx->tag));
 }
     EVP_CIPHER_CTX_free(ctx->ecb_ctx);
 }

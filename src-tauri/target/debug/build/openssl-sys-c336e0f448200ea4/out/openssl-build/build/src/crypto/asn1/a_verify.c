@@ -13,3 +13,4 @@
         if (mdnid == NID_undef && pknid == EVP_PKEY_RSA_PSS) {
 
                 goto err;
+        ret = -1;

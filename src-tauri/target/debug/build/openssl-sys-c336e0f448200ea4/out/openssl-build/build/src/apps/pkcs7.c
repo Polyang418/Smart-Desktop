@@ -6,6 +6,7 @@ const OPTIONS pkcs7_options[] = {
             text = 1;
             break;
         case OPT_QUIET:
+    in = bio_open_default(infile, 'r', informat);
 
                     X509_print(out, x);
 

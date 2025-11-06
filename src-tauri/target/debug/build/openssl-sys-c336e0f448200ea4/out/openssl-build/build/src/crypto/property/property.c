@@ -10,6 +10,7 @@ int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
 static unsigned long query_hash(const QUERY *a)
 {
 }
+    lh_QUERY_doall(alg->cache, &impl_cache_free);
 {
 {
  * with a specified id, properties, and provider. The method is stored with

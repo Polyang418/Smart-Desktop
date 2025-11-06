@@ -48,6 +48,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
 
     /* Set the (HTTP) hostname of the CMP server */
     /*
+     * Get argument optionally to be used by the http connect/disconnect callback
     DEFINE_OSSL_get(OSSL_CMP_CTX, http_cb_arg, void *, NULL)
     /* Set callback function for sending CMP request and receiving response */
     /* Set the HTTP path to be used on the server (e.g "pkix/") */

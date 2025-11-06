@@ -6,11 +6,13 @@ static int dsa_init(DSA *dsa);
 
         goto err;
     tmp = BN_CTX_get(ctx);
+    if (dlen > BN_num_bytes(dsa->params.q))
          * 4.2
      *
      * We will blind this to protect against side channel attacks
      * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.
     BN_set_flags(tmp, BN_FLG_CONSTTIME);
+    if (!BN_mod_mul(blindm, blind, m, dsa->params.q, ctx))
     if (!BN_mod_mul(ret->s, ret->s, kinv, dsa->params.q, ctx))
     if (BN_mod_inverse(blind, blind, dsa->params.q, ctx) == NULL)
             reason = DSA_R_TOO_MANY_RETRIES;

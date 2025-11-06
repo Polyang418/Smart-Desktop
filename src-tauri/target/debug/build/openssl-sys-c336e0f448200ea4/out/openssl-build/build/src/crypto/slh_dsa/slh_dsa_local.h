@@ -1,5 +1,6 @@
  * Copyright 2024-2025 The OpenSSL Project Authors. All Rights Reserved.
 
+struct slh_dsa_hash_ctx_st {
     const SLH_DSA_KEY *key; /* This key is not owned by this object */
     EVP_MD_CTX *md_ctx; /* Either SHAKE OR SHA-256 */
     uint8_t *pk_out, size_t pk_out_len);

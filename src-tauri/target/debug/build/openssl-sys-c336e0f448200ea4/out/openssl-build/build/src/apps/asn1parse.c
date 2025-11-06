@@ -11,6 +11,7 @@
                 BIO_puts(bio_err, "Supported types:\n");
 
 
+    if (genconf == NULL && genstr == NULL && informat == FORMAT_PEM) {
             goto end;
         if (!BUF_MEM_grow(buf, BUFSIZ * 8))
                 num += i;

@@ -8,6 +8,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 
      * is not valid.
 #endif
+    /* If this is set then the generated k is not random */
 
     ctx->verify_message = 1;
     }
@@ -27,6 +28,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     if (ctx == NULL)
      */
 }
+static int ecdsa_verify_directly(void *vctx,
         (unsigned char *)sig, siglen);
     unsigned char digest[EVP_MAX_MD_SIZE];
      * The digests used here are all known (see ecdsa_get_md_nid()), so they
@@ -67,6 +69,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 {
     if (ctx != NULL && ctx->operation == EVP_PKEY_OP_VERIFYMSG)
 }
+    struct ecdsa_all_set_ctx_params_st p;
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
             params, MD,                                                 \
         const OSSL_PARAM params[])                                      \

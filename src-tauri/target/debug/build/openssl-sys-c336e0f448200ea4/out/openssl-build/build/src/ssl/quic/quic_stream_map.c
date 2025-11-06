@@ -17,6 +17,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     QUIC_STREAM key;
     case QUIC_SSTREAM_STATE_DATA_SENT:
          * We can still have data to send in DATA_SENT due to retransmissions,
+
     assert(!qs->deleted
     }
         ossl_quic_stream_map_notify_totally_acked(qsm, s);

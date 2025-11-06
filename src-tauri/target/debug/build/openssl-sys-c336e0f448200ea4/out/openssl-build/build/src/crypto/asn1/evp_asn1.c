@@ -5,6 +5,7 @@
 int ASN1_TYPE_get_octetstring(const ASN1_TYPE *a, unsigned char *data, int max_len)
     if (num > 0 && data != NULL)
         memcpy(data, p, num);
+{
 /*
     ret = asn1_type_get_int_oct(atmp->oct, atmp->num, num, data, max_len);
 } asn1_oct_int;

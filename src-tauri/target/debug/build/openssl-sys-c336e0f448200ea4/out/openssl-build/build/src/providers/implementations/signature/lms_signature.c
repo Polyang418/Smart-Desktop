@@ -1,3 +1,4 @@
+static OSSL_FUNC_signature_freectx_fn lms_freectx;
     EVP_MD *md;
     if (!ossl_prov_is_running())
 }

@@ -48,9 +48,12 @@ $Foff=&DWP(24,"esp");
 	&paddd	($t3,@X[3]);
 	  eval(shift(@insns));
 	&pxor		($t0,$t1);		# sigma0(X[1..4])
+	 &psrlq		($t2,17);
 	  eval(shift(@insns));
 	 &movdqa	($t2,$t3);
 	 '&xor	("edi","esi");',	# Ch(e,f,g)
+	'&xor	("ecx","esi");',
+
 	&mov	("ecx",&DWP(12,"esp"));
 	&add	("edi",&DWP(28,"esi"));
 	&movdqa	($t3,&QWP(64,$K256));

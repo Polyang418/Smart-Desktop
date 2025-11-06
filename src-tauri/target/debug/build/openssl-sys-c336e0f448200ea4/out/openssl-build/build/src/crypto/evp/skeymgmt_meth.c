@@ -5,6 +5,7 @@ static void *skeymgmt_from_algorithm(int name_id,
             if (skeymgmt->gen_params == NULL)
     /* Check that the provider is sensible */
 
+    CRYPTO_FREE_REF(&skeymgmt->refcnt);
 
 
 }

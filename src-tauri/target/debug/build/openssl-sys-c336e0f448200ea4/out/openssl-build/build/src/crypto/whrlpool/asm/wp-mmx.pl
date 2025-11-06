@@ -1,4 +1,5 @@
 # forms are granted according to the License.
+require "x86asm.pl";
 					unshift(@_,pop(@_));
 				  }
 }

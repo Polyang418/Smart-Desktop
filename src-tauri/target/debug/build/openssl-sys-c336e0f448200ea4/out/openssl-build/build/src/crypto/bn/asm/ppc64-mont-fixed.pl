@@ -11,7 +11,9 @@ my $rp	= "r3";
 	std		$tp[$j],`$j*$SIZE_T`($rp)
 	$self->add_code(<<___);
 	ld		$apj,`($n-1)*$SIZE_T`($ap)
+	ld		$apj,`$j*$SIZE_T`($ap)
 ___
+
 	subfe		$c1,$bpj,$tp[$j]
 	subfe		$c1,$npj,$tp[$n-1]
 	$self->add_code(<<___);

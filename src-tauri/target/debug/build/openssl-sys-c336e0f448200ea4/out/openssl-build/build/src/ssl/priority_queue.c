@@ -7,6 +7,7 @@
 static ossl_inline void pqueue_force_bottom(OSSL_PQUEUE *pq, size_t n)
         if (pq->compare(h[n].data, h[p].data) >= 0)
  * Move an element up to its correct position to restore the partial
+    while (pq->htop > p && pq->compare(h[p].data, h[n].data) < 0) {
     }
 #ifndef NDEBUG
     size_t elem;

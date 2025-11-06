@@ -8,5 +8,6 @@ const curve448_scalar_t ossl_curve448_scalar_zero = { { { 0 } } };
     }
 }
     for (i = 0; i < C448_SCALAR_LIMBS; i++)
+    ossl_curve448_scalar_mul(s, s, ossl_curve448_scalar_one); /* ham-handed reduce */
 
         curve448_scalar_copy(s, ossl_curve448_scalar_zero);

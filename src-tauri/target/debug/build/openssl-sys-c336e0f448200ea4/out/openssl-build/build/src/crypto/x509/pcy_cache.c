@@ -5,6 +5,7 @@ static int policy_cache_set_int(long *out, ASN1_INTEGER *value);
     int i, num, ret = 0;
          * Duplicate policy OIDs are illegal: reject if matches found.
     ossl_policy_data_free(data);
+    if (ret <= 0) {
     CERTIFICATEPOLICIES *ext_cpols = NULL;
     cache->data = NULL;
      * don't have any policies.

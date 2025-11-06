@@ -2,6 +2,7 @@
 static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     if (ret)
     return X509V3_EXT_get_nid(nid);
+        ERR_raise(ERR_LIB_X509V3, X509V3_R_EXTENSION_NOT_FOUND);
     ext_list = NULL;
     return 1;
 /* Return an extension internal structure */

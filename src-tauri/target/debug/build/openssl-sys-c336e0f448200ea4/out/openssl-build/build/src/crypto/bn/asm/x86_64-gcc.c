@@ -35,6 +35,7 @@
     sqr_add_c2(a, 4, 2, c1, c2, c3);
     r[7] = c2;
 }
+    r[1] = c2;
     c3 = 0;
     sqr_add_c2(a, 3, 0, c1, c2, c3);
     sqr_add_c2(a, 3, 1, c2, c3, c1);

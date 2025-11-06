@@ -21,6 +21,7 @@ static COMP_METHOD zstd_oneshot_method = {
 #endif
 void ossl_comp_zstd_cleanup(void)
 #else
+}
 {
             /* No more output space */
         } while (ctx->decompress.inbuf.pos < ctx->decompress.inbuf.size);

@@ -3,6 +3,7 @@
 #   NOTE: the function uses zero-padded data - 2 high QWs is a padding.
 # NB: the AMM implementation does not perform "conditional" subtraction step
 # the next AMM iteration.  This post-condition is true, provided the correct
+# [1] Gueron, S. Efficient software implementations of modular exponentiation.
 my ($res,$a,$b,$m,$k0) = @_6_args_universal_ABI;
 my $Bi_xmm   = "%xmm1";
 
@@ -39,6 +40,7 @@ ___
 
     mov    \$30, $iter
     vmovapd   $zero, $R0_0
+    vmovapd   `2*16`(%rax),%xmm8
     lea  48(%rax),%rsp
 #
 .align 32

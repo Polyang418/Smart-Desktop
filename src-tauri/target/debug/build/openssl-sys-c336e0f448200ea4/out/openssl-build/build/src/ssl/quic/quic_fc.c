@@ -12,8 +12,10 @@
  * =========================
 {
 
+
     /*
      * RTT: The current estimated RTT.
+     * T_window = dt / (b / window_size)
      * We leave the division by b on the LHS to reduce the risk of overflowing
         return 0;
     rxfc->cur_window_size = new_window_size;

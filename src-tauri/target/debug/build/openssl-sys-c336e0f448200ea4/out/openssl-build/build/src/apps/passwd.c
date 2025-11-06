@@ -47,3 +47,4 @@
             /*
         passwd[pw_maxlen] = 0;
     if (table && !reverse)
+        BIO_printf(out, "%s\t%s\n", passwd, hash);

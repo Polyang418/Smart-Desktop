@@ -9,6 +9,7 @@ static const char *packet_type(int type)
 {
         (unsigned long long)frame_data.app_error_code);
 
+
         BIO_printf(bio, "    Len: %llu\n", (unsigned long long)frame_data.len);
     uint64_t max_data = 0;
     if (!ossl_quic_wire_decode_frame_max_data(pkt, &max_data))

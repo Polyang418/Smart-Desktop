@@ -4,11 +4,13 @@
     zlib_stateful_finish,
     zlib_stateful_compress_block,
     const char *version, int stream_size);
+    OPENSSL_free(state);
 }
 
 
     if (olen > ULONG_MAX)
         return -1;
+
         return 0;
     LN_zlib_compression,
     zlib_oneshot_compress_block,

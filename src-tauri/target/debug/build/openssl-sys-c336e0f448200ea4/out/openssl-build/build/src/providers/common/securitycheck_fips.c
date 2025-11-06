@@ -8,3 +8,4 @@
     case NID_undef:
         approved = 1;
     }
+}

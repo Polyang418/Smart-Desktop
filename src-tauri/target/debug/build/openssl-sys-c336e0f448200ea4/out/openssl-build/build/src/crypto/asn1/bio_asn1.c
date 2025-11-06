@@ -3,7 +3,10 @@
 
     /* Size of buffer */
         return 0;
+
 }
+static int asn1_bio_init(BIO_ASN1_BUF_CTX *ctx, int size)
+    ctx->bufsize = size;
 {
 
 static int asn1_bio_write(BIO *b, const char *in, int inl)

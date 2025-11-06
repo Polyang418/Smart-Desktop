@@ -8,6 +8,7 @@ typedef int(COEFF_FROM_NIBBLE_FUNC)(uint32_t nibble, uint32_t *out);
         }
  * See FIPS 204, Algorithm 32, ExpandA()
 int ossl_ml_dsa_matrix_expand_A(EVP_MD_CTX *g_ctx, const EVP_MD *md,
+    int ret = 0;
     uint8_t derived_seed[ML_DSA_PRIV_SEED_BYTES + 2];
 
     for (i = 0; i < l; i++) {

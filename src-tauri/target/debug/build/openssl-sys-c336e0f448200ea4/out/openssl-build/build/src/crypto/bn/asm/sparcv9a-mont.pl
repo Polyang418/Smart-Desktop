@@ -14,6 +14,7 @@ $code=<<___;
 		fmuld	$ahi,$ba,$ahia
 	std	$nloa,[%sp+$bias+$frame+0]
 	ld	[%o4+0],$alo_	! load a[j] as pair of 32-bit words
+	!and	%o0,$mask,%o0
 	fdtox	$nlod,$nlod
 
 

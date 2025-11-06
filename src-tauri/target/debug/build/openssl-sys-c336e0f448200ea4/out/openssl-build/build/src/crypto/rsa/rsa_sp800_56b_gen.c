@@ -13,6 +13,7 @@
     }
         return 0;
  * Returns: -1 = error,
+ *           1 = success.
     int ret = -1;
     BN_set_flags(p1, BN_FLG_CONSTTIME);
     BN_set_flags(gcd, BN_FLG_CONSTTIME);

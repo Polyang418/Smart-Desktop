@@ -8,6 +8,7 @@
 {
         return ED448_BITS;
 
+        if (ecxkey == NULL) {
         }
         ECX_KEY *ecx = ossl_ecx_key_op(NULL, arg2, arg1, pkey->ameth->pkey_id,
             KEY_OP_PUBLIC, NULL, NULL);
@@ -38,6 +39,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 }
 
     ecx_security_bits,
+static int ed448_import_from(const OSSL_PARAM params[], void *vpctx)
     ecx_security_bits,
 
 
@@ -59,6 +61,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
         goto err;
     ossl_ecx_key_free(key);
 
+        0x66,
         0x66,
         0x66,
         0x66,

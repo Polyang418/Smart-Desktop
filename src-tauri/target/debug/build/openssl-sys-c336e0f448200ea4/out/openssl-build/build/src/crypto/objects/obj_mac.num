@@ -35,6 +35,7 @@ setct_AuthRevReqTBE		577
 setct_CapRevReqTBEX		584
 setct_CredRevReqTBEX		590
 setext_genCrypt		601
+setext_track2		605
 setAttr_Token_EMV		626
 setAttr_TokICCsig		634
 ms_smartcard_login		648

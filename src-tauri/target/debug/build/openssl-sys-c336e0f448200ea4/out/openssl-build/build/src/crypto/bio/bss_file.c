@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  * this file except in compliance with the License.  You can obtain a copy
 #if defined(__linux) || defined(__sun) || defined(__hpux)
  * Following definition aliases fopen to fopen64 on above mentioned

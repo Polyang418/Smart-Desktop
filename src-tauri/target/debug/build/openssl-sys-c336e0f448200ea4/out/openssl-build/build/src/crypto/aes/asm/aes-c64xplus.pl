@@ -21,6 +21,7 @@
 ||	XOR	$s[3],$Td2[1],$s[3]
 ||	XOR.L	$s[2],$Td1[2],$s[2]
 	LDBU	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
+||	EXTU	$s[0],EXT3,24,$Td3[0]
 ||	LDBU	*${TEA}[$Td1[2]],$Td1[2]	; Td1[s2>>8],	t3
 	PACKL4	$Td0[0],$Td2[2],$Td0[0]
 	MV	INP,A0
@@ -30,6 +31,7 @@
 	PACKL4	$Te4[3],$Te4[1],$Te4[3]
 	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
+	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	STW	$K[4],*$KPA++[2]
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	LDBU	*${TEA}[A0],$Te4[3]
