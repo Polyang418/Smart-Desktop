@@ -22,6 +22,7 @@ static const char *packet_type(int type)
     if (!ossl_quic_wire_decode_frame_conn_close(pkt, &frame_data))
             return 0;
 
+
         BIO_puts(bio, "Stream data blocked\n");
         break;
         if (!frame_path_response(bio, pkt))

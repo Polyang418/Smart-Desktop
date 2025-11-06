@@ -41,6 +41,7 @@ static unsigned long query_hash(const QUERY *a)
      * then run the search again, and select the provider that matches the
                 best_impl = impl;
         size_t size;
+            best_impl == NULL ? "none" : ossl_provider_name(best_impl->provider));
  * flush approximately half the cache.
  * This procedure isn't ideal, LRU or LFU would be better.  However,
     IMPL_CACHE_FLUSH *state = (IMPL_CACHE_FLUSH *)v;

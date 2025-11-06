@@ -16,6 +16,7 @@ static ossl_inline unsigned char constant_time_is_zero_8(unsigned int a)
 static ossl_inline size_t constant_time_eq_s(size_t a, size_t b)
 {
 
+}
 static ossl_inline unsigned char constant_time_eq_int_8(int a, int b)
 }
     return r;

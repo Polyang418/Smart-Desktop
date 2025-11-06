@@ -24,6 +24,7 @@ point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
 EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #ifndef OPENSSL_NO_EC2M
  *  \param  p    BIGNUM with the polynomial defining the underlying field
+ *  \param  libctx The associated library context or NULL for the default
 
 
  */

@@ -6,3 +6,4 @@
 #endif
 #if defined(AF_INET6)
 
+#elif defined(OPENSSL_SYS_VXWORKS)

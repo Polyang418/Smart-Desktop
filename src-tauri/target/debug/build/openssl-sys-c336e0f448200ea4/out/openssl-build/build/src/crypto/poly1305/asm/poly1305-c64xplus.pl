@@ -5,6 +5,7 @@
 	STDW	B17:B16,*${CTXA}[5]	; save s3:s1
 	.align	32
 _poly1305_blocks:
+	MV	$R0,$R0b
 
 ||	MPY32U	B27,$R1,B17:B16		; MPY32U	$H0,$R1,B17:B16
 	MPY32U	A24,$R1,A23:A22		; MPY32U	$H1,$R1,A23:A22

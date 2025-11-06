@@ -14,6 +14,8 @@
         _t3 = RightRotate(_t3, 8);                 \
  * adjusting n accordingly, e.g. RotLeft128(s1,s2,s3,s0,n-32).
 int Camellia_Ekeygen(int keyBitLength, const u8 *rawKey, KEY_TABLE_TYPE k)
+    k[1] = s1 = GETU32(rawKey + 4);
+
     if (keyBitLength != 128) {
             k[10] = s2 = GETU32(rawKey + 24);
         RotLeft128(s0, s1, s2, s3, 30); /* KA <<< 45 */

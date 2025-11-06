@@ -16,6 +16,7 @@
             trace_attach_cb, trace_detach_cb);
         return category;
 {
+    suffix = trace_channels[category].suffix;
                 (void)BIO_puts(channel, suffix);
             (void)BIO_ctrl(channel, OSSL_TRACE_CTRL_END,
                 suffix == NULL ? 0 : (int)strlen(suffix), suffix);

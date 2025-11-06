@@ -30,3 +30,4 @@
      * simply be dropped. It's only used to track that our UPDATING timer is
     unsigned int net_error : 1;
      */
+    size_t num_ack_range_scratch;

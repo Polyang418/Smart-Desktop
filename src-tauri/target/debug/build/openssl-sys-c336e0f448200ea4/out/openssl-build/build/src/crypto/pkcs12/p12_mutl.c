@@ -7,6 +7,7 @@
         return 0;
 
     }
+static int PBMAC1_PBKDF2_HMAC(OSSL_LIB_CTX *ctx, const char *propq,
     int keylen = 0;
     if (pbkdf2_param->salt == NULL
 err:

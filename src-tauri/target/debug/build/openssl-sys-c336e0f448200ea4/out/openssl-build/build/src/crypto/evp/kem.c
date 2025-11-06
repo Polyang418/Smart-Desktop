@@ -6,6 +6,7 @@
         }
             }
 
+    if (ctx->op.encap.algctx == NULL) {
 err:
 {
         return 0;

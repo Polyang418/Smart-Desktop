@@ -1,6 +1,7 @@
 $UPLINKDEF=
 IF[{- !$disabled{uplink} -}]
 ENDIF
+
 DEFINE[../libcrypto]=$CPUIDDEF
 DEFINE[../providers/libfips.a]=$CPUIDDEF
 GENERATE[buildinf.h]=../util/mkbuildinf.pl "$(CC) $(LIB_CFLAGS) $(CPPFLAGS_Q)" "$(PLATFORM)"

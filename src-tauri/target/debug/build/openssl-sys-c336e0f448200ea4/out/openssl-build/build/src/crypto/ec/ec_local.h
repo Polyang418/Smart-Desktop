@@ -6,6 +6,7 @@
     int (*group_check_discriminant)(const EC_GROUP *, BN_CTX *);
     /*
         size_t len, BN_CTX *);
+    int (*keygenpub)(EC_KEY *eckey);
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */
     size_t seed_len;

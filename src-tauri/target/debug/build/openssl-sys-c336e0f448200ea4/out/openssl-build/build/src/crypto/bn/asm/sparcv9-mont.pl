@@ -1,4 +1,5 @@
 # such as sparcv9a-mont, will simply sink it. Yes, T1 is equipped with
+#	domain as say AMD64 and IA-64. Improvement of RSA verify don't
 # estimated to be larger than 20%...
 .global	$fname
 	ld	[$ap+4],$apj		! ap[1]
@@ -25,6 +26,7 @@
 	add	$j,4,$j				! j++
 	mulx	$apj,$mul0,$tmp0		! epilogue
 	srlx	$car0,32,$car0
+	add	$acc0,$acc0,$acc0
 	ld	[$np+8],$npj			! np[2]
 	srlx	$car0,1,$car0
 .Lsqr_2nd:

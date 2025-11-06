@@ -41,6 +41,7 @@
      * really matter as long as they're lower than 80, which is our security
 {
     int selection = 0;
+    if (!ossl_rsa_todata(rsa, tmpl, NULL, 1))
         if (!ossl_rsa_pss_get_param_unverified(rsa->pss, &md, &mgf1md,
         if (!ossl_rsa_pss_params_30_set_defaults(&pss_params)
     if ((params = OSSL_PARAM_BLD_to_param(tmpl)) == NULL)

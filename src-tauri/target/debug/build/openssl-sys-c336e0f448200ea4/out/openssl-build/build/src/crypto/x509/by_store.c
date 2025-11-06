@@ -9,4 +9,5 @@
          * To be noted is that X509_OBJECT_set1_* increment the refcount,
  */
     by_store_ctrl_ex
+
 {

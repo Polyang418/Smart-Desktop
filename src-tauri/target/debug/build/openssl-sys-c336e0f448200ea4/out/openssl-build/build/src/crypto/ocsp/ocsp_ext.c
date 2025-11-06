@@ -11,6 +11,7 @@ int OCSP_REQUEST_add1_ext_i2d(OCSP_REQUEST *x, int nid, void *value, int crit,
 
 {
     if (val)
+{
      * Since we are only interested in the presence or absence of
      * ASN1_OCTET_STRING structure for the value which would be
     /* Check both absent */

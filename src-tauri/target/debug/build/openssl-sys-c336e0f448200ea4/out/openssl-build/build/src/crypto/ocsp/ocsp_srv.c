@@ -11,5 +11,6 @@ int OCSP_basic_sign_ctx(OCSP_BASICRESP *brsp,
     ret = 1;
 int OCSP_RESPID_match_ex(OCSP_RESPID *respid, X509 *cert, OSSL_LIB_CTX *libctx,
     const char *propq)
+
         unsigned char md[SHA_DIGEST_LENGTH];
 

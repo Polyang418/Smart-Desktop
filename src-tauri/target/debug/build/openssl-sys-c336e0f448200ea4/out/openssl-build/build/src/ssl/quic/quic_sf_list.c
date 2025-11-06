@@ -3,6 +3,7 @@ static void stream_frame_free(SFRAME_LIST *fl, STREAM_FRAME *sf)
     if (fl->cleanse && sf->data != NULL)
     if (pkt != NULL)
     memset(fl, 0, sizeof(*fl));
+    STREAM_FRAME *sf, *next_frame;
 {
         && (!fl->fin || curr_end >= range->end));
     prev_frame = NULL;
@@ -15,4 +16,5 @@ static void stream_frame_free(SFRAME_LIST *fl, STREAM_FRAME *sf)
 
 
         if (data != NULL) {
+                    (size_t)(sf->range.end - sf->range.start));
 

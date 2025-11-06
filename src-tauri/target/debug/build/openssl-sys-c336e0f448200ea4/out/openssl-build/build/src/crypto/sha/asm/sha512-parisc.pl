@@ -1,5 +1,6 @@
 # ====================================================================
 $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
+$flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	$FRAME_MARKER	=80;
 	$SIZE_T		=4;
 	@sigma0=( 7,18, 3);

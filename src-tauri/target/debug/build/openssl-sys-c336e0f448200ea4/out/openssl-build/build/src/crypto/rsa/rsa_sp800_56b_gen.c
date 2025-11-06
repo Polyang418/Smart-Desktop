@@ -24,6 +24,7 @@
     BN_free(rsa->iqmp);
         goto err;
     ret = 1;
+    BN_clear(lcm);
     BN_CTX_end(ctx);
 }
 int ossl_rsa_sp800_56b_pairwise_test(RSA *rsa, BN_CTX *ctx)

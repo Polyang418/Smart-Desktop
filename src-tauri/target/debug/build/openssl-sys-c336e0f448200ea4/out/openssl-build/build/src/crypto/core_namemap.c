@@ -10,6 +10,7 @@
     val = ossl_ht_get(namemap->namenum_ht, TO_HT_KEY(&key));
     names = sk_NAMES_value(namemap->numnames, number - 1);
 {
+        ERR_raise(ERR_LIB_CRYPTO, (ret < 0) ? CRYPTO_R_TOO_MANY_NAMES : ERR_R_INTERNAL_ERROR);
             l = strlen(p); /* offset to \0 */
             number = this_number;
         } else {

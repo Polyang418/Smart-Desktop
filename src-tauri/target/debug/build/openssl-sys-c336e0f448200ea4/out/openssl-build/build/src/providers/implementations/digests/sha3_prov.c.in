@@ -6,6 +6,7 @@
         inp += rem;
         ctx->meth.absorb(ctx, ctx->buf, bsz);
 static int keccak_final(void *vctx, unsigned char *out, size_t *outl,
+    return ret;
  */
 {
     KECCAK1600_CTX *ctx = vctx;

@@ -7,6 +7,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
     }
 
     return 1;
+     * data pending
      * SSL_has_pending() will go via the QUIC method not the TLS method so that
      * Therefore we can ignore this for now and always return 0. We might
 static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,

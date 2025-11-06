@@ -6,6 +6,7 @@ static const OSSL_HPKE_AEAD_INFO hpke_aead_tab[] = {
 #endif
     { OSSL_HPKE_KEM_ID_P384,
 #ifndef OPENSSL_NO_ECX
+    { OSSL_HPKE_KEM_ID_X448,
         { OSSL_HPKE_KDFSTR_256, "0x1", "0x01", "1" } },
 };
     { OSSL_HPKE_AEAD_ID_AES_GCM_256,
@@ -21,6 +22,7 @@ int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
     return ret;
 
  * @param synp is the synonyms labels array
+        for (j = 0; j < OSSL_NELEM(synp[i].synonyms); ++j) {
     }
     instrcp = OPENSSL_memdup(suitestr, inplen + 1);
             st = NULL;

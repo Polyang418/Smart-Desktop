@@ -11,6 +11,7 @@
              * Convert point (X, Y, Z) into affine form (X/(Z^2), Y/(Z^3), 1)
 /*-
  *
+ *
  * to compute the least significant recoded digit, given that there's no bit
     unsigned char *digit, unsigned char in)
 

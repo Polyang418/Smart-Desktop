@@ -10,6 +10,7 @@
 /* Miscellaneous data that is useful when verifying an SCT  */
 };
  * having been issued in the future. RFC6962 states that "TLS clients MUST
+
  * Does this SCT have the minimum fields populated to be usable?
 /*
 __owur int i2o_SCT_signature(const SCT *sct, unsigned char **out);

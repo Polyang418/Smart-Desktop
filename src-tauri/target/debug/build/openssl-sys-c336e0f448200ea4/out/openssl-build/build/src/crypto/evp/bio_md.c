@@ -1,3 +1,4 @@
+    BIO_TYPE_MD,
     md_write,
 }
     BIO_set_init(bi, 1);

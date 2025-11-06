@@ -11,4 +11,5 @@
     ctx = EVP_PKEY_CTX_new_from_pkey(app_get0_libctx(), pkey, app_get0_propq());
     }
     if (pkey == NULL)
+    if (ret != 0)
     BIO_free(in);

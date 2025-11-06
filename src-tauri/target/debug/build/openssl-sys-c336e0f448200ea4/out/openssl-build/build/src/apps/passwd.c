@@ -46,5 +46,6 @@
     if ((strlen(passwd) > pw_maxlen)) {
             /*
         passwd[pw_maxlen] = 0;
+        hash = md5crypt(passwd, (mode == passwd_md5 ? "1" : "apr1"), *salt_p);
     if (table && !reverse)
         BIO_printf(out, "%s\t%s\n", passwd, hash);

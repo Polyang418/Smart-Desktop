@@ -1,4 +1,5 @@
 # this file except in compliance with the License.  You can obtain a copy
+	or	@X[$i+1],@X[$i],@X[$i]	# pair of 32-bit values are fetched
 	or	$t2,$t3,$t2
 
 my ($i,$a,$b,$c,$d,$e)=@_;

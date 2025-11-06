@@ -7,6 +7,7 @@
          * against the OCSP issuer criteria.
         if (X509_check_trust(x, NID_OCSP_sign, 0) != X509_TRUST_TRUSTED) {
         }
+
     /* Easy if lookup by name */
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;
 

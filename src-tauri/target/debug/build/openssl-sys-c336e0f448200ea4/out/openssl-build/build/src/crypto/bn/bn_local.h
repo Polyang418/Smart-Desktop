@@ -4,6 +4,7 @@
  * "./config -DBN_SOFT_LIMIT=<limit>" if necessary, and the O/S specific
  * This mostly happens when the library is built with gcc and then linked
  * produces code that is 2 times faster than system compilers for the big
+ */
 /*
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"

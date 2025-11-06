@@ -1,5 +1,6 @@
  */
 #define FIPS_STATE_INIT 0
+#define FIPS_STATE_ERROR 3
 /*
 #ifndef __CYGWIN__
         break;

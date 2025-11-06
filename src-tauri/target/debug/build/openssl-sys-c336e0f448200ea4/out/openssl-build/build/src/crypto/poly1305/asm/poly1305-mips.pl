@@ -7,6 +7,7 @@
 
 #else
 #endif
+# if defined(_MIPS_ARCH_MIPS64R2)
 
 	 dsll	$in1,32
 

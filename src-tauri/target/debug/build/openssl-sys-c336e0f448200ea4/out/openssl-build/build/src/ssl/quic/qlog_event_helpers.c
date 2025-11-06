@@ -7,6 +7,7 @@
         else
     QLOG_STR_LEN("reason", tcause->reason, tcause->reason_len);
     switch (pkt_type) {
+        return "unknown";
     const QUIC_TXPIM_PKT *tpkt)
 {
 

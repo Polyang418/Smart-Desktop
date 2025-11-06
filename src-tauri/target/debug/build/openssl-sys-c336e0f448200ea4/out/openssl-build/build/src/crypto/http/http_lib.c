@@ -1,4 +1,5 @@
 #ifndef NI_MAXHOST
+#define NI_MAXHOST 255
 #include "crypto/ctype.h" /* for ossl_isspace() */
 {
 {

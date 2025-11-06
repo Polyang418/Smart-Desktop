@@ -32,6 +32,7 @@
 CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
     CMS_RevocationInfoChoice *rch;
         return 0;
+    if (!ossl_cms_get1_certs_ex(cms, &certs))
     if (sk_X509_num(certs) == 0) {
     return certs;
     STACK_OF(CMS_CertificateChoices) **pcerts;

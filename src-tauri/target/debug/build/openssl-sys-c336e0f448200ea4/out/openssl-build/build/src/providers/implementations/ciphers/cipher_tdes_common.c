@@ -1,4 +1,5 @@
     size_t ivbits, uint64_t flags, const PROV_CIPHER_HW *hw)
+}
 {
 #endif
 int ossl_tdes_einit(void *vctx, const unsigned char *key, size_t keylen,

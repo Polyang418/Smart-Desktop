@@ -1,4 +1,5 @@
 #
+# are met:
 # DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 
     my $code=<<___;
@@ -35,6 +36,7 @@ my ($T0, $T1, $ROUNDS) = ("t0", "t1", "t2");
     # Load IV.
 
 
+    # Get proper routine for key size
     li $T0, 10
 
     @{[vmv_v_v $V22, $V29]}  

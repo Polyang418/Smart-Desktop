@@ -9,6 +9,7 @@ DEFINE_RUN_ONCE(do_engine_lock_init)
         return 0;
     if (item != NULL) {
 }
+}
 
     return CRYPTO_get_ex_data(&e->ex_data, idx);
 }

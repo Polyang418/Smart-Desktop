@@ -1,5 +1,6 @@
  */
 ASN1_CHOICE(X509_ACERT_ISSUER) = {
+} ASN1_SEQUENCE_END(X509_HOLDER)
     if (digestedObjectType != NULL)
     if (digest != NULL)
     return get_dirName(isss->issuer);

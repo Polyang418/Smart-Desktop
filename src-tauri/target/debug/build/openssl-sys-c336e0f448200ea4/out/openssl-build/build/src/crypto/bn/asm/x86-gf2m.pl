@@ -10,6 +10,7 @@
 	 &and	($a2,0x7fffffff);
 	 &mov	(&DWP(4*4,"esp"),$a4);	# a4
 	&shl	(@T[1],3*$n);
+	&mov	(@i[1],&DWP(0,"esp",@i[0],4));
 	&xor	($lo,@i[1]);
 	&mov	("edx",&DWP(4,"edx"));
 	&jz	(&label("mmx"));

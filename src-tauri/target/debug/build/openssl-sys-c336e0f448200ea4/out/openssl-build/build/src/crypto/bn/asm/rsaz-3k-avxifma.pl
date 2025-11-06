@@ -54,6 +54,7 @@ ___
 foreach (8..15) {
     $code.="vmovdqu   $t[$_], `${_}*32`($out) \n";
 .Lones:
+    jb  .Lcommon_seh_tail
     mov     4(%r11),%r10d      # HandlerData[1]
 
 

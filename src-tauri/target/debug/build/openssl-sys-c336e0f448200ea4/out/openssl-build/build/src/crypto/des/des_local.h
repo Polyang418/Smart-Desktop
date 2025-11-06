@@ -3,6 +3,7 @@
 
 #define ROTATE(a, n) (_lrotr(a, n))
 #define ROTATE(a, n) (_rotr(a, n))
+    register unsigned int ret; \
     asm("rorl %1,%0"           \
 #define ROTATE(x, n) ({ register unsigned int ret; \
  */
