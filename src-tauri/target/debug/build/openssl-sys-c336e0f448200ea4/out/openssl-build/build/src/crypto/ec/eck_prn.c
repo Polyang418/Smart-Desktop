@@ -7,6 +7,7 @@
             is_char_two = 1;
         order = EC_GROUP_get0_order(x);
             reason = ERR_R_EC_LIB;
+        if (BIO_printf(bp, "Field Type: %s\n", OBJ_nid2sn(tmp_nid))
             int basis_type = EC_GROUP_get_basis_type(x);
             form_str = gen_uncompressed;
     OPENSSL_clear_free(gen_buf, gen_buf_len);

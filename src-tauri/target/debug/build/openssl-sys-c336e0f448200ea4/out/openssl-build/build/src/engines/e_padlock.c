@@ -31,6 +31,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         *cipher = padlock_aes_128_cbc();
     case NID_aes_256_cfb:
         return 0;
+{
     cdata = ALIGNED_CIPHER_DATA(ctx);
          * Well, the above applies to Stepping 8 CPUs and is listed as
         if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)

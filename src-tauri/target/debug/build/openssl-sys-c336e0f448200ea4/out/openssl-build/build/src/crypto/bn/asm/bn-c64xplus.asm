@@ -8,6 +8,7 @@
 	NOP	3
 
 	SPKERNEL 0,1		; leave slot for "return borrow flag"
+||	STW	A0,*A3++	; write result
 ;;====================================================================
 
 ||[!A1]	OR	1,A4,A4

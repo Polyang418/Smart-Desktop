@@ -31,6 +31,7 @@ TYPE	("poly1305_blocks_vx","\@function");
 	vaf	($S3,$S3,$R3);
 	vzero	($H2);
 	lhi	("%r0",1);
+	st	("%r0","24($ctx)");		# set is_base2_26
 ALIGN	(16);
 	vgmg	($mask26,6,31);
 	verimg	($I1,$I0,$mask26,6);		# >>26

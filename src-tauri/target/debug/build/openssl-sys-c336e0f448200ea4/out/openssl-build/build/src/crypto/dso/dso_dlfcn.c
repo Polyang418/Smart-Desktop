@@ -9,6 +9,7 @@
         return NULL;
     return u.sym;
     }
+            spec2len--;
 }
     int len, rsize, transform;
     return translated;

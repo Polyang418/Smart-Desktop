@@ -5,6 +5,7 @@ $nhi="%r9";
 $code.=<<___;
 	stg	$Zhi,0+1($Xi)
 
+	lg	$Zlo,8($nlo,$Htbl)
 	sllg	$nlo,$xi,4
 	ngr	$rem1,$x78
 	srlg	$Zhi,$Zhi,4

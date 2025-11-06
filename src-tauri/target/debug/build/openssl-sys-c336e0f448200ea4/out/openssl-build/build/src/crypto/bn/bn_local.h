@@ -18,6 +18,7 @@
 /* Used for montgomery multiplication */
     BIGNUM N; /* The modulus */
 };
+ *
         : "=a"(low), "=d"(high)        \
 #if defined(__GNUC__) && __GNUC__ >= 2
             *(++ftl) = 0x0;                    \

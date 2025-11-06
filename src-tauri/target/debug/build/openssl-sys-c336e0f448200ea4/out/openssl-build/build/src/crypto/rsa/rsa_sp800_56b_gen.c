@@ -20,6 +20,7 @@
 
         /* copy e */
         goto err;
+        goto err;
     BN_free(rsa->iqmp);
         goto err;
     ret = 1;

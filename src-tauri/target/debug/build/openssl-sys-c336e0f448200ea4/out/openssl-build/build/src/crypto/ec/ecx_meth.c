@@ -30,6 +30,7 @@ static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     int ret;
     if (ecx != NULL) {
+    NULL,
 
     "X448",
     ecx_get_pub_key,
@@ -88,5 +89,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
         } ed448;
     memcpy(param.ed448.sig, sig, 57);
     s390x_pkey_ecx_derive25519,
+    pkey_ecx_ctrl,
     pkey_ecd_ctrl,
+const EVP_PKEY_METHOD *ossl_ed25519_pkey_method(void)
         && OPENSSL_s390xcap_P.kdsa[0]

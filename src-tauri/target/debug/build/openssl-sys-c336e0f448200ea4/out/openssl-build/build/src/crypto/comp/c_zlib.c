@@ -26,6 +26,7 @@
 static int bio_zlib_free(BIO *bi)
         zin->avail_in = 0;
 static int bio_zlib_write(BIO *b, const char *in, int inl)
+
         if (ctx->obuf == NULL)
     BIO_clear_retry_flags(b);
             if (ret <= 0) {

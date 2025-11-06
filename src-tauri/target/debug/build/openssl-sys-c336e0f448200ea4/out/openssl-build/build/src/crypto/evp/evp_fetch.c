@@ -11,6 +11,7 @@ static void dealloc_tmp_evp_method_store(void *store)
 }
 #endif /* FIPS_MODULE */
     }
+     * If we have a name id, calculate a method id with evp_method_id().
 
              * there is a correct name_id and meth_id, since those have
                     "Algorithm %s cannot be found", name);

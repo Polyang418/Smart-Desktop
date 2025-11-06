@@ -47,6 +47,7 @@ $code .= <<___;
 ###############################################################################
     li $T0, 10
     li $T0, 14
+    @{[aes_128_load_key $KEYP]}
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}
     # Load all 13 round keys to v1-v13 registers.
     @{[vsetvli $VL, $LEN32, "e32", "m4", "ta", "ma"]}

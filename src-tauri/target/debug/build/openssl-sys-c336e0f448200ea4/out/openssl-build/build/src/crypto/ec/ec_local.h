@@ -3,6 +3,7 @@
 #define EC_FLAGS_DEFAULT_OCT 0x1
 #define EC_FLAGS_CUSTOM_CURVE 0x2
     void (*group_clear_finish)(EC_GROUP *);
+    int (*group_check_discriminant)(const EC_GROUP *, BN_CTX *);
     /*
         size_t len, BN_CTX *);
         const BIGNUM *kinv, const BIGNUM *r,
@@ -21,6 +22,7 @@ int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
     EC_POINT *r, EC_POINT *s,
 int ossl_ec_GFp_mont_field_decode(const EC_GROUP *, BIGNUM *r, const BIGNUM *a,
 
+int ossl_ec_GFp_nist_field_mul(const EC_GROUP *, BIGNUM *r, const BIGNUM *a,
     const BIGNUM *scalars[], BN_CTX *ctx);
 int ossl_ec_GFp_nistp521_group_set_curve(EC_GROUP *group, const BIGNUM *p,
     const EC_POINT *point,

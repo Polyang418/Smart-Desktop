@@ -4,3 +4,4 @@
 }
 /* clang-format on */
 
+    if (ctx == NULL || !pvk_set_ctx_params_decoder(params, &p))

@@ -17,4 +17,5 @@ $rp=$a0;	# BN_ULONG *rp,
 	$PTR_ADD $np,$BNSZ
 	or	$hi0,$at
 	$PTR_ADD $rp,$BNSZ
+	li	$t0,1
 $code.=<<___;

@@ -9,6 +9,7 @@ size_t OPENSSL_instrument_bus2_mfspr268(unsigned int *, size_t, size_t);
 #define HWCAP_VSX (1U << 7)
 __attribute__((constructor))
 void OPENSSL_cpuid_setup(void)
+        struct utsname uts;
         OPENSSL_ppccap_P |= PPC_ALTIVEC;
 #if defined(__APPLE__) && defined(__MACH__)
         }

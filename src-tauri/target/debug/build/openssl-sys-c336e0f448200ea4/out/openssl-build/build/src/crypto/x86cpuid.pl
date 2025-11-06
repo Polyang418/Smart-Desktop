@@ -4,9 +4,11 @@
 	&cpuid	();
 	&mov	("esi","edx");		# %ebp:%esi is copy of %ecx:%edx
 	&mov	("edi",&wparam(0));
+	&cmp	("edx",0x0);
 	&je (&label("no_extended_info"));
 
 
+	&jnc	(&label("clear_avx"));
 	&xor	("eax","eax");
 	&picmeup("ecx","OPENSSL_ia32cap_P");
 	&ret	();

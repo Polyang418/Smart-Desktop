@@ -4,6 +4,7 @@
     if (!pkey_ec_init(dst))
     dctx = dst->data;
     dctx->kdf_md = sctx->kdf_md;
+    dctx->kdf_outlen = sctx->kdf_outlen;
 }
     const unsigned char *tbs, size_t tbslen)
         return ret;

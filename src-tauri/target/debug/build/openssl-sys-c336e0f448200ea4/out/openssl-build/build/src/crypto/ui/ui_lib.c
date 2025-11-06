@@ -29,6 +29,7 @@ int UI_dup_user_data(UI *ui, void *user_data)
     return UI_get0_result_string(sk_UI_STRING_value(ui->strings, i));
 
     }
+        && ui->meth->ui_open_session(ui) <= 0) {
             && (ui->meth->ui_write_string(ui,
             ok = -2;
 

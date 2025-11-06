@@ -30,6 +30,7 @@ $a1 ="%r18";
 	xor	$t3,$t1,$t1
 	 shd	$a2,$a3,$sigma1[0],$a1
 
+$code.=<<___;
 	ldw	`2*4`($inp),$t2
 for ($i=2;$i<=(128/4-8);$i++) {
 	$POP	`-$FRAME_MARKER-2*$SIZE_T`(%sp),$ctx	; restore arguments

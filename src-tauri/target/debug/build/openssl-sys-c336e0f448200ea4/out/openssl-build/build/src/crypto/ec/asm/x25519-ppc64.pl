@@ -5,6 +5,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	mulld	$acc2,$a2,$bi		# a[2]*b[0]
 	mulld	$t3,$a3,$bi
 	mulhdu	$t1,$a1,$bi
+	mulld	$t0,$acc4,$bi
 	adde	$acc2,$acc2,$t1
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |

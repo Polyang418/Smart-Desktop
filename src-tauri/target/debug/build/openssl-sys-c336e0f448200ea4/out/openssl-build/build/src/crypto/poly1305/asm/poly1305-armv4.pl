@@ -29,6 +29,7 @@ poly1305_emit:
 	@ >>+ denotes Hnext += Hn>>26, Hn &= 0x3ffffff. This means that
 	@ can be 27. However! In cases when their width exceeds 26 bits
 	@ In key setup procedure pre-reduced H0 is limited by 5*4+1 and
+	@ by 26 bits fits in 32 bits. This is also useful on x86,
 	vshr.u64	$T0,$D3,#26
 	vmovn.i64	$D3#lo,$D3
 	vadd.i64	$D4,$D4,$T0		@ h3 -> h4

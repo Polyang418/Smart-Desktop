@@ -1,5 +1,6 @@
  * Copyright 2020-2025 The OpenSSL Project Authors. All Rights Reserved.
 #include <string.h>
+static OSSL_FUNC_decoder_newctx_fn spki2typespki_newctx;
  * Context used for SubjectPublicKeyInfo to Type specific SubjectPublicKeyInfo
     struct spki2typespki_ctx_st *ctx = OPENSSL_zalloc(sizeof(*ctx));
     OPENSSL_free(ctx);

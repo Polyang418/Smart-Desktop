@@ -13,6 +13,7 @@
 my ($H21l,$H21h,$loperm,$hiperm) = ($Hl,$Hh,$H2l,$H2h);
 Lgcm_ghash_p8_4x:
 	addi		r10,r10,32
+	vspltisb	$t1,8			# 0x0808..0808
 	lvx_u		$IN0,0,$inp		# load input
 	subic.		$len,$len,8
 	blt		Ltail_4x

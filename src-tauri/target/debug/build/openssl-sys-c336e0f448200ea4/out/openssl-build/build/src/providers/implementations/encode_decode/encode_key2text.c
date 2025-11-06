@@ -1,4 +1,5 @@
     }
+        ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_KEY);
         && !ossl_bio_print_labeled_bignum(out, "private-key:", priv_key))
     if (pub_key != NULL
     const char *type_label = NULL;

@@ -19,6 +19,7 @@
 }
 {
 void EC_KEY_METHOD_get_compute_key(const EC_KEY_METHOD *meth,
+        const EC_POINT *pub_key,
         int dgst_len,
 {
         *pverify = meth->verify;

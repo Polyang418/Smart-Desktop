@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+    p8info = d2i_PKCS8_PRIV_KEY_INFO(NULL, pp, length);
             *pp = p;
     if (dctx == NULL)
         }

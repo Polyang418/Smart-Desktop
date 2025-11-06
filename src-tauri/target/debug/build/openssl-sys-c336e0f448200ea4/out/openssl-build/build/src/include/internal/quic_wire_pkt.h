@@ -18,6 +18,7 @@ static ossl_inline ossl_unused int
      * other packet types (decode will fail if it is not set). Ignored when
      * The 'Reserved' bits in an Initial, Handshake, 0-RTT or 1-RTT packet
     QUIC_CONN_ID dst_conn_id;
+     * For Version Negotiation packets, points to the array of supported
 } QUIC_PKT_HDR;
  * known contextually, and should be passed as short_conn_id_len. If
 

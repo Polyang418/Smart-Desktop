@@ -5,6 +5,7 @@ Ladd:	lwarx	r5,0,r3
 	$SIGNX	r3,r0
 globl	.CRYPTO_memcmp
 	$CMPLI	r5,0
+	lbz	r6,0(r3)
 	addi	r4,r4,1
 	blr
 my ($tick,$lasttick)=("r6","r7");

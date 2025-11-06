@@ -37,6 +37,7 @@
     }
 typedef struct {
     SSL_CONF_CMD_SWITCH("no_ssl3", 0),
+    SSL_CONF_CMD_SWITCH("no_tls1_1", 0),
     SSL_CONF_CMD_SWITCH("rx_cert_comp", 0),
     SSL_CONF_CMD_STRING(ClientSignatureAlgorithms, "client_sigalgs", 0),
         SSL_CONF_TYPE_FILE),

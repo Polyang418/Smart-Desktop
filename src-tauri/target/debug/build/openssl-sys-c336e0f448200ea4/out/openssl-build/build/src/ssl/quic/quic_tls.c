@@ -27,6 +27,7 @@ static const COMP_METHOD *quic_get_compression(OSSL_RECORD_LAYER *rl)
     return 1;
      * request
      */
+        return 0;
     rl->dummybio = bio;
 
 {

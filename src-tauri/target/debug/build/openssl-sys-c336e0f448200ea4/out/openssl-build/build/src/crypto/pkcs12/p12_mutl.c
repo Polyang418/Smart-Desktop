@@ -26,6 +26,7 @@ err:
     int id, int iter, int keylen,
 }
     if ((p12->mac->salt->data = OPENSSL_malloc(saltlen)) == NULL)
+    p12->mac->salt->length = saltlen;
     int prf_md_nid = NID_undef, prf_nid = NID_undef, hmac_nid;
     if (salt == NULL) {
         known_salt = OPENSSL_malloc(saltlen);

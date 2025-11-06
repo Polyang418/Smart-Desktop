@@ -3,6 +3,7 @@
         at = X509_ATTRIBUTE_get0_type(a, i);
                 goto err;
                 goto err;
+    if ((nmflags & XN_FLAG_SEP_MASK) == XN_FLAG_SEP_MULTILINE) {
         mlch = '\n';
         if (l == X509_ACERT_VERSION_2) {
         const GENERAL_NAMES *holderEntities;
