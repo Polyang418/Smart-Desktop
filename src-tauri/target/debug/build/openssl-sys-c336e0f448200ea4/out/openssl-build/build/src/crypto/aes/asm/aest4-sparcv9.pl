@@ -23,6 +23,7 @@
     $code.=<<___;
 	mov		14, $tmp
 	aes_kexpand2	%f4, %f2, %f4
+	brz,pt		$tmp, .L128aligned
 	std		%f0, [$inp + 0]
 .align	32
 	aes_eround01	%f`16+8*$i+0`, %f0, %f2, %f4

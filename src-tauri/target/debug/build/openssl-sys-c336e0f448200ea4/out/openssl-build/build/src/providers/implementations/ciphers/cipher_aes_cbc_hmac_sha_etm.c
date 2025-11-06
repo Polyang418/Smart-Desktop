@@ -8,6 +8,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
         && !OSSL_PARAM_set_octet_string(p, ctx->base.oiv, ctx->base.ivlen)
     return 1;
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
+
     OSSL_PARAM_END
     return ctx;
 }

@@ -10,6 +10,7 @@ static int linebuffer_read(BIO *h, char *buf, int size);
                     return ((num > 0) ? num : i);
             inl -= i;
     /*
+     * free up some space in our obuf so we can make forward progress.
 
     long ret = 1;
         break;

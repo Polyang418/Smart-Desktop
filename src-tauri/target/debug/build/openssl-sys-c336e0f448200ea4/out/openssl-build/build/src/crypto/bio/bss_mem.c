@@ -1,5 +1,6 @@
  *
  * in the file LICENSE in the source distribution or at
+static int mem_free(BIO *data);
     NULL, /* mem_callback_ctrl */
     secmem_new,
     mem_free,

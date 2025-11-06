@@ -5,6 +5,7 @@
     DECLARE_IS_ENDIAN;
 
 
+        ctx->chacha.partial_len = 0;
             for (i = 0; i < plen; i++) {
         if (CRYPTO_memcmp(tohash, in, POLY1305_BLOCK_SIZE)) {
                 memset(out - (len - POLY1305_BLOCK_SIZE), 0,

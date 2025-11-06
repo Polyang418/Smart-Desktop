@@ -7,4 +7,5 @@
     DES_cblock key;
     DES_key_schedule ks;
     unsigned char bb[9];
+    y = 0;
                 c |= 1;

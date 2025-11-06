@@ -3,6 +3,7 @@ static int cmll_t4_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
             break;
             break;
             if (mode == EVP_CIPH_CBC_MODE)
+                dat->stream.ctr = (ctr128_f)cmll128_t4_ctr32_encrypt;
         ERR_raise(ERR_LIB_EVP, EVP_R_CAMELLIA_KEY_SETUP_FAILED);
     const unsigned char *in, size_t len);
     BLOCK_CIPHER_generic(nid, keylen, 16, 16, cbc, cbc, CBC, flags | EVP_CIPH_FLAG_DEFAULT_ASN1)   \

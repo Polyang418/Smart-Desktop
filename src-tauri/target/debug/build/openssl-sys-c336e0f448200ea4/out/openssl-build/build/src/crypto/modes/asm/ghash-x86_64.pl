@@ -48,6 +48,7 @@ if ($do4xaggr) {
 	 pshufb		$T3,$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
+	 xorps		$Xl,$Xln
 	 pxor		$Xm,$Xmn
 $code.=<<___;
 .Lskip4x:

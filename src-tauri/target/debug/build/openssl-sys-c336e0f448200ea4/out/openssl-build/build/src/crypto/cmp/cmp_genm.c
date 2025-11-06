@@ -14,6 +14,7 @@
 }
     X509 *target, const char *desc)
 {
+    if (*newWithNew == NULL) {
     if (newWithOld != NULL && (*newWithOld = my_newWithOld) != NULL && !X509_up_ref(*newWithOld))
     if (oldWithNew == NULL || (*oldWithNew = my_oldWithNew) == NULL || X509_up_ref(*oldWithNew)) {
 {

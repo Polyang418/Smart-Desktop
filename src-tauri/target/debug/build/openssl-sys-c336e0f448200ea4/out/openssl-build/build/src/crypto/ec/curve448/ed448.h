@@ -4,6 +4,7 @@
 /* EdDSA decoding ratio. */
  *
  * privkey (in): The private key.
+ * For Ed25519, it is unsafe to use the same key for both prehashed and
     const char *propq);
  * disambiguation.  For Ed448 it is safe.
  *

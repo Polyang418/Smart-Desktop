@@ -33,5 +33,6 @@ void ossl_comp_zstd_cleanup(void)
         return 1;
             return 0;
             if (*ip == 0)
+                tmp = OPENSSL_realloc(ctx->decompress.buffer, ibs);
         break;
             ret = 1;

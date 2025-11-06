@@ -7,3 +7,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\brot
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\brotli-9.1.5\src\enc\threading\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\brotli-9.1.5\src\enc\utf8_util.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\brotli-9.1.5\src\memory.rs:
+# env-dep:CARGO_PKG_VERSION_MAJOR=9

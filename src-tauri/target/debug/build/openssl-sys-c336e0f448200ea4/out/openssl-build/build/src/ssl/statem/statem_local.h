@@ -11,6 +11,7 @@ __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
     unsigned int context,
     size_t binderoffset, const unsigned char *binderin,
 int tls_parse_ctos_server_name(SSL_CONNECTION *s, PACKET *pkt,
+    unsigned int context,
     X509 *x, size_t chainidx);
     size_t chainidx);
 #endif

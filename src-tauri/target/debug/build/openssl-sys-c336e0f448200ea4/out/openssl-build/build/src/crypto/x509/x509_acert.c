@@ -11,6 +11,7 @@ const OSSL_OBJECT_DIGEST_INFO *X509_ACERT_get0_holder_digest(const X509_ACERT *x
 X509_ATTRIBUTE *X509_ACERT_get_attr(const X509_ACERT *x, int loc)
 }
 
+            OPENSSL_free(att_data);
     }
 {
 const STACK_OF(X509_EXTENSION) *X509_ACERT_get0_extensions(const X509_ACERT *x)

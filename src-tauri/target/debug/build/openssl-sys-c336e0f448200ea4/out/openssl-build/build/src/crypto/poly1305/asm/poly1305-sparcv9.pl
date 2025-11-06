@@ -60,3 +60,4 @@ $code.=<<___;
 
     $ref = "$mnemonic\t$rs1,$rs2,$rd";
 		"fmaddd"	=> 0x2,
+		&unfma($1,$2,$3,$4,$5)

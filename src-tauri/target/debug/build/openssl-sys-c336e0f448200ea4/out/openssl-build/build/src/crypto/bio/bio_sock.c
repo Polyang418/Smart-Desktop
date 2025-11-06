@@ -14,6 +14,7 @@
             strcat(*ip_port, port);
 #endif
     return (ret == 0);
+{
 #elif defined(F_GETFL) && defined(F_SETFL) && (defined(O_NONBLOCK) || defined(FNDELAY))
     }
         }

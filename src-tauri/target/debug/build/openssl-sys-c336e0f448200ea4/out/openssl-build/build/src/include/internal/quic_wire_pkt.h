@@ -6,6 +6,7 @@
 static ossl_inline ossl_unused int
  * Initialises a header protector.
  *      This must be the "quic hp" key derived from a traffic secret.
+ *
  * first_byte:
  *   Pointer to the start of the PN field. The caller is responsible
  *   1i0hr          Fixed Bit (always 1)

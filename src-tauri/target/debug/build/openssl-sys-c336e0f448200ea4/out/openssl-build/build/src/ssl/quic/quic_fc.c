@@ -21,6 +21,7 @@
     rxfc->cur_window_size = new_window_size;
         rxfc->cwm = new_cwm;
     }
+}
     return r;
 {
     return 1;

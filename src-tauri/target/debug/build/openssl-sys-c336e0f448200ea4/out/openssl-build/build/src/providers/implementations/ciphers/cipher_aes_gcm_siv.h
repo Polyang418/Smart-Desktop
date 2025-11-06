@@ -4,4 +4,5 @@
     OSSL_PROVIDER *provctx;
     unsigned int have_user_tag : 1;
 
+        | ((n & 0xFF000000) >> 24));
     uint64_t result;

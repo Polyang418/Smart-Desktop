@@ -9,6 +9,7 @@
 {
             return EVP_DigestSignInit(ctx, NULL, type, impl, NULL);
 
+        type = ctx->digest;
 
     }
         /* We only do explicit fetches inside the FIPS module */

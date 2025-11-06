@@ -8,6 +8,7 @@
 	LDW	*${CTXA}[10^.LITTLE_ENDIAN],$Fhi
 ||	MVD	$Hlo,$Hctxlo
 ||	SHL	$Ehi,32-14,$S1lo
+||	ROTL	$Glo,0,$Hlo				; h = g
 	XOR	$t0hi,$S1hi,$S1hi
 ||	OR	$Ahi,$Bhi,$MAJhi
 ||	SHRU	$Ehi,41-32,$t0lo
