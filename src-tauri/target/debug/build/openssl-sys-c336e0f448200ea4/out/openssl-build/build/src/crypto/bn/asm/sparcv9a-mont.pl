@@ -58,6 +58,7 @@ $code=<<___;
 	bcs,a	%xcc,.+8
 	addcc	%o7,%o0,%o0
 
+	ldx	[$tp+%o7],%o0
 	st	%o2,[%g1+0]
 	brnz,pt	%o7,.Lzap
 # Below substitution makes it possible to compile without demanding

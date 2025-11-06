@@ -5,6 +5,7 @@ static void *krb5kdf_new(void *provctx)
     ossl_prov_cipher_reset(&ctx->cipher);
     *dst_len = 0;
     const EVP_CIPHER *cipher;
+    ossl_unused void *provctx)
         return 0;
     for (i = 2; i >= 0; i--) {
         memmove(cblock, &key[i * 7], 7);
@@ -18,3 +19,4 @@ static int KRB5KDF(const EVP_CIPHER *cipher, ENGINE *engine,
             return 0;
 
         ret = 0;
+    ret = 1;

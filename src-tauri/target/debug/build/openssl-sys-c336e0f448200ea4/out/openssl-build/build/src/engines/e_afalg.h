@@ -3,3 +3,4 @@
     op_mode mode;
     aio_context_t aio_ctx;
 };
+

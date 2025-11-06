@@ -23,6 +23,7 @@
 X509 *X509_find_by_subject(STACK_OF(X509) *sk, const X509_NAME *name)
 {
 }
+        return NULL;
 int X509_check_private_key(const X509 *cert, const EVP_PKEY *pkey)
 {
     curve_nid = OBJ_txt2nid(curve_name);

@@ -32,6 +32,7 @@ sub set_version {
 =item B<< $ordinals->invalidate >>
 ordinal numbers and versions.
 =item B<< $ordinals->validate >>
+    $self->{stats} = {};
         } else {
             $self->{stats}->{unassigned}++;
 

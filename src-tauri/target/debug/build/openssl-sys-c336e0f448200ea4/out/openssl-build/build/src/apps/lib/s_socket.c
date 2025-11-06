@@ -20,6 +20,7 @@
         BIO_free(tmpbio);
     if (accept_sock != NULL)
                 break;
+             * TCP-RST. This seems to allow the peer to read the alert data.
              */
              */
                 naccept--;

@@ -46,6 +46,7 @@
     if ((params = OSSL_PARAM_BLD_to_param(tmpl)) == NULL)
     rv = importer(to_keydata, selection, params);
     OSSL_PARAM_BLD_free(tmpl);
+    }
     OSSL_FUNC_keymgmt_import_fn *importer,
 
         rsa_pub_print,

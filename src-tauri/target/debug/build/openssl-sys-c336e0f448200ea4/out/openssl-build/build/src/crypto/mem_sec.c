@@ -22,6 +22,7 @@ static size_t secure_mem_used;
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);
         chunk = sh.arena + ((bit & ((ONE << list) - 1)) * (sh.arena_size >> list));
 
+        OPENSSL_assert(!sh_testbit(temp, (int)slist, sh.bitmalloc));
     OPENSSL_assert(sh_testbit(chunk, (int)list, sh.bittable));
 {
         sh_remove_from_list(ptr);

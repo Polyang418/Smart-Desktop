@@ -1,4 +1,5 @@
 
+    recp->shift = 0;
     BN_RECP_CTX *recp, BN_CTX *ctx)
     r = (rem != NULL) ? rem : BN_CTX_get(ctx);
         goto err;

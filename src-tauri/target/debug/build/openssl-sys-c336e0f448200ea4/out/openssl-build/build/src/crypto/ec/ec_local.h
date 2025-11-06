@@ -1,5 +1,6 @@
 
 
+#define EC_FLAGS_DEFAULT_OCT 0x1
 #define EC_FLAGS_CUSTOM_CURVE 0x2
     void (*group_clear_finish)(EC_GROUP *);
     /*
@@ -21,6 +22,7 @@ int ossl_ec_GFp_simple_points_make_affine(const EC_GROUP *, size_t num,
 int ossl_ec_GFp_mont_field_decode(const EC_GROUP *, BIGNUM *r, const BIGNUM *a,
 
     const BIGNUM *scalars[], BN_CTX *ctx);
+int ossl_ec_GFp_nistp521_group_set_curve(EC_GROUP *group, const BIGNUM *p,
     const EC_POINT *point,
     void (*felem_square)(void *out, const void *in),
  *  \param   libctx The associated library context or NULL for the default

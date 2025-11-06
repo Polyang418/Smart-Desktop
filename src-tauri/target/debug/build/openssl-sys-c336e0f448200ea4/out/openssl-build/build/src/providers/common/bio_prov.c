@@ -9,6 +9,7 @@
     }
 
 {
+
     return ossl_prov_bio_ctrl(BIO_get_data(bio), cmd, num, ptr);
 static int bio_core_new(BIO *bio)
 {

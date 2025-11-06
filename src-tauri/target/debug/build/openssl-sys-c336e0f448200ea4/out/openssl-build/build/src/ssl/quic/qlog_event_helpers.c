@@ -3,6 +3,7 @@
         return NULL;
 #ifndef OPENSSL_NO_QLOG
 #endif
+        const char *m = quic_err_to_qlog(tcause->error_code);
         else
     QLOG_STR_LEN("reason", tcause->reason, tcause->reason_len);
     switch (pkt_type) {
@@ -10,6 +11,7 @@
 {
 
  * to log them. We should do this separately to the RXDP code because we want to
+    OSSL_QUIC_FRAME_ACK ack;
             goto unknown;
             QLOG_U64("ect1", ack.ect0);
             QLOG_U64("ect0", ack.ect1);

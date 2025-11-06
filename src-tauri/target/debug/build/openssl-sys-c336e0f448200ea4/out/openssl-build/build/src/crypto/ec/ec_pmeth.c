@@ -6,6 +6,7 @@
     dctx->kdf_md = sctx->kdf_md;
 }
     const unsigned char *tbs, size_t tbslen)
+        return ret;
 
         ERR_raise(ERR_LIB_EC, EC_R_KEYS_NOT_SET);
     }

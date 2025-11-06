@@ -16,5 +16,6 @@
     const uint8_t *tbs, size_t tbslen)
 
         }
+static const OSSL_PARAM *slh_dsa_gettable_ctx_params(ossl_unused void *vctx,
         { OSSL_FUNC_SIGNATURE_VERIFY, (void (*)(void))slh_dsa_verify },                 \
             (void (*)(void))slh_dsa_digest_signverify_init },                           \

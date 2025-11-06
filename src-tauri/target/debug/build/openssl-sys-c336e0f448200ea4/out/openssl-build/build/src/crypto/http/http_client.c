@@ -25,6 +25,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
     }
 
                 if (BIO_should_retry(rctx->wbio))
+            goto next_io;
     case OHS_FIRSTLINE:
         /* Attempt to read a line in */
         if (n <= 0 || memchr(p, '\n', n) == 0) {

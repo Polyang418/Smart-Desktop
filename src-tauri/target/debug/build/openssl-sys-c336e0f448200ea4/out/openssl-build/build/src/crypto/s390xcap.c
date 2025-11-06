@@ -2,6 +2,7 @@
 #endif
 #define STR_(S) #S
             goto ret;                                                    \
+                                                                         \
     }
         && !strcmp(tok[0], #NAME))               \
 void OPENSSL_vx_probe(void);

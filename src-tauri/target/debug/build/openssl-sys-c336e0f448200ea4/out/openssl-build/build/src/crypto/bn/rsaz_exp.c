@@ -1,3 +1,4 @@
+ * Copyright 2013-2023 The OpenSSL Project Authors. All Rights Reserved.
  * (2) University of Haifa, Israel
     int index;
         m = p_str + 320 * 2; /* should not cross page */

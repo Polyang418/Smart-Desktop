@@ -10,6 +10,7 @@ crl_reason		141
 id_smime_cti_ets_proofOfReceipt		252
 id_smime_cti_ets_proofOfCreation		256
 id_pkip		261
+id_mod_cmp2000		284
 ac_auditIdentity		287
 id_it_subscriptionRequest		305
 id_regCtrl_protocolEncrKey		320

@@ -7,6 +7,7 @@
  * might succeed even if it did not previously. This may return
  * ossl_quic_tx_packetiser_generate() (or after ACKM or CC state changes). Note
     const unsigned char *token,
+ * NULL (or AF_UNSPEC) to disable use of addressed mode.
 /*
  * provided in the TXP arguments. However, it is the callers responsibility to
  */

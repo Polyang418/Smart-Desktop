@@ -47,6 +47,7 @@
 	csel $s1,$s1,$s5,cs
 	umulh $t1,$s3,$s4
 	adcs $t6,$t6,$t1
+
 	mul $t0,$s2,$s5
 	adcs $t6,$t6,$t1
 
@@ -58,4 +59,5 @@
 	umulh $s5,$s5,$s5
 	mul $t7,$s7,$s7
 	mov $s0,$t5
+// ### Reduction ###
 	stp $s2,$s3,[x0,#16]

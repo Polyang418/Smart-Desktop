@@ -26,6 +26,7 @@ EVP_PKEY *PEM_read_bio_PUBKEY(BIO *bp, EVP_PKEY **x, pem_password_cb *cb,
 }
 
     ret = PEM_ASN1_write_bio((i2d_of_void *)i2d_PrivateKey,
+    return -1;
 }
     const char *propq)
         ERR_raise(ERR_LIB_PEM, ERR_R_BUF_LIB);

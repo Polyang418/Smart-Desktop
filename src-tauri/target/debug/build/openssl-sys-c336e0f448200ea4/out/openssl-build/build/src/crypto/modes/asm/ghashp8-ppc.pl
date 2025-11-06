@@ -23,6 +23,7 @@ Lgcm_ghash_p8_4x:
 	vperm		$t1,$zero,$IN1,$hiperm
 	lvx		v20,r10,$sp
 	addi		r11,r11,32
+	addi		$sp,$sp,$FRAME
 	.long		0
 
 foreach (split("\n",$code)) {

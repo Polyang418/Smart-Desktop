@@ -25,6 +25,7 @@ typedef struct {
         mctx->A[i] = sctx->tail.h0;
         ciph_d[i].inp = ciph_d[i].out;
         /* write MAC */
+        PUTU32(out + 8, mctx->C[i]);
         out0[0] = ((u8 *)sctx->md.data)[8];
 
             return 0;

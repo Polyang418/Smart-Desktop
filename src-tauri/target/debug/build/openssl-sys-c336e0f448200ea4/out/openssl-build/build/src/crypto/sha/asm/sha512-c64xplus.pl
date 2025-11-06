@@ -9,6 +9,7 @@
 ||	MVD	$Hlo,$Hctxlo
 ||	SHL	$Ehi,32-14,$S1lo
 	XOR	$t0hi,$S1hi,$S1hi
+||	OR	$Ahi,$Bhi,$MAJhi
 ||	SHRU	$Ehi,41-32,$t0lo
 ||	ROTL	$Dhi,0,$Ehi
 ||	OR	$t1lo,$MAJlo,$MAJlo			; Maj(a,b,c) = ((a|b)&c)|(a&b)

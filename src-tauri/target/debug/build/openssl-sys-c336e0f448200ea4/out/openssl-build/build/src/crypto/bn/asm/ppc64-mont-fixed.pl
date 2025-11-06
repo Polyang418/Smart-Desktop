@@ -6,6 +6,7 @@ my $rp	= "r3";
 		die "Can't unroll for BN length ${n} (maximum 10)"
 	return $self->{code};
 	my ($self, $l) = @_;
+}
 	}
 	std		$tp[$j],`$j*$SIZE_T`($rp)
 	$self->add_code(<<___);
@@ -25,6 +26,7 @@ ___
 sub mul_add($$$$$$)
 	mulld		$lo,$a,$w
 
+	maddld		$r,$a,$w,$c
 	maddld		$r1,$a,$w,$c
 	maddld		$lo,$a,$w,$r_in
 	maddhdu		$c,$a,$w,$r_in

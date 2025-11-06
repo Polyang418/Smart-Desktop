@@ -38,6 +38,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
         return 0;
         qs->recv_state = QUIC_RSTREAM_STATE_RESET_READ;
          * of a stream which has a known size (because we have received a FIN)
+
      */
         return NULL;
     }

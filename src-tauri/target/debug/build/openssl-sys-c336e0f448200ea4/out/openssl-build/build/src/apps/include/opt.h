@@ -4,6 +4,7 @@
         { "suiteB_128_only", OPT_V_SUITEB_128_ONLY, '-', "Suite B 128-bit-only mode" },    \
     case OPT_V_IGNORE_CRITICAL:   \
         { "xchain", OPT_X_CHAIN, '<', "chain for Extended certificates" },   \
+    OPT_S_LEGACYCONN,                                                 \
     OPT_S_CURVES, OPT_S_NAMEDCURVE, OPT_S_CIPHER, OPT_S_CIPHERSUITES, \
         { "strict", OPT_S_STRICT, '-',                                                                          \
         { "min_protocol", OPT_S_MINPROTO, 's', "Specify the minimum protocol version to be used" },             \

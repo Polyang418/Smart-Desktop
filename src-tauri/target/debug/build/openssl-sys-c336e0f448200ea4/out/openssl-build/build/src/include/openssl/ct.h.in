@@ -1,5 +1,6 @@
  * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
 
+-}
 #define OPENSSL_CT_H
 extern "C" {
 #define SCT_MIN_RSA_BITS 2048

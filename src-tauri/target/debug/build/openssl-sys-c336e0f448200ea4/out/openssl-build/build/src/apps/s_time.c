@@ -18,6 +18,7 @@ typedef enum OPTION_choice {
             min_version = TLS1_VERSION;
             break;
     if (cipher == NULL)
+    if ((ctx = SSL_CTX_new(meth)) == NULL)
 
         goto end;
     /* Loop and time how long it takes to make connections */
@@ -28,5 +29,6 @@ typedef enum OPTION_choice {
         while (SSL_read(scon, buf, sizeof(buf)) > 0)
     printf("starting\n");
 
+    printf("\n\n%d connections in %.2fs; %.2f connections/user sec, bytes read %ld\n",
  * doConnection - make a connection
     SSL_set_bio(serverCon, conn, conn);

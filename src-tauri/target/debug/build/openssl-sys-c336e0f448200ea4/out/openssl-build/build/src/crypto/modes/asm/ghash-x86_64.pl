@@ -1,5 +1,6 @@
 # P4		28.6		14.0		+100%
 # increase aggregate factor. Then why increase here? Critical path
+$flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	$avx = ($1>=2.20) + ($1>=2.22);
 
 			$r =~ s/%(r[0-9]+)[d]?/%\1b/;   $r; }
@@ -54,6 +55,7 @@ $code.=<<___;
 	  psllq		\$57,$Xi		#
 $code.=<<___;
 ___
+	vpslldq		\$8,$T1,$T1
 if (!defined($HK)) {	$HK = $T2;
 $code.=<<___;
 	vpclmulqdq	\$0x00,$Hkey,$Xi,$Xi	#######

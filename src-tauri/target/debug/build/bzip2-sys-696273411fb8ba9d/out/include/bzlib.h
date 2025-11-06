@@ -10,6 +10,7 @@
       void* unused,    
       BZFILE* b, 
       int*          bzerror, 
+      BZFILE*       b, 
       int           blockSize100k, 
 
 --*/

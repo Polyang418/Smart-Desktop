@@ -7,6 +7,7 @@
     /* add to buffer and return */
             i = BIO_write(b->next_bio, &(ctx->obuf[ctx->obuf_off]),
     }
+    /* we now have inl bytes to write */
                 return ((num > 0) ? num : i);
         if (b->next_bio == NULL)
         }

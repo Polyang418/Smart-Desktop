@@ -7,6 +7,7 @@ ___
 $code.=<<___ if ($i==79);	# with context fetch
 	sll	$b,30,$t3
 	srl	$a,27,$t0
+	and	$b,$d,$t3
 	xor	@X[($j+8)%16],@X[$j%16],@X[$j%16]
 }
 #include <asm/regdef.h>

@@ -14,3 +14,4 @@ ___
 	mfctl		%cr16,$tick
 	ldi		1,$tick
 }
+	s/(\.LEVEL\s+2\.0)W/$1w/	if ($gnuas && $SIZE_T==8);

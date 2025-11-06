@@ -34,4 +34,5 @@
 
 
     }
+    static const EVP_CIPHER aria_##keylen##_##mode = { \
         aria_##mode##_init_key,                        \

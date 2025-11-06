@@ -2,6 +2,7 @@
  * TX Flow Controller (TXFC)
 struct quic_rxfc_st {
     OSSL_TIME (*now)(void *arg);
+    OSSL_TIME (*now)(void *arg),
  * rtt should be the current best understanding of the RTT to the peer, as
 
  */

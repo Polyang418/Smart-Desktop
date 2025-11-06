@@ -3,6 +3,7 @@
     biom->bwrite_old = NULL;
 }
 {
+    return biom->bread;
 {
 int BIO_meth_set_ctrl(BIO_METHOD *biom,
     return biom->create;

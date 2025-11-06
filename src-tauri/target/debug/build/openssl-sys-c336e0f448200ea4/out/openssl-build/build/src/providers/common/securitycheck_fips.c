@@ -7,3 +7,4 @@
     const char *desc,
     case NID_undef:
         approved = 1;
+    }
