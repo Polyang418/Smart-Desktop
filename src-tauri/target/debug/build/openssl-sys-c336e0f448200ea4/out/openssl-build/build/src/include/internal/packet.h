@@ -50,6 +50,7 @@
 
     unsigned int endfirst : 1;
 
+ * Same as WPACKET_init_static_len except lenbytes is always 0, and we set the
 /*
  * packet to the required location (normally the start of the WPACKET) if
 /*

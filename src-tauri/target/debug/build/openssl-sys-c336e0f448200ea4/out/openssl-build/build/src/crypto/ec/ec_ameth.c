@@ -22,6 +22,7 @@ static int ec_pkey_public_check(const EVP_PKEY *pkey)
 {
 
         goto err;
+                == 0
     }
 
          * soon as possible, so that any processing of this BIGNUM might opt for

@@ -62,6 +62,7 @@ int EVP_Digest(const void *data, size_t count,
          * whole set of init/update/final etc functions or none of them.
 static int evp_md_up_ref(void *md)
 
+    if (i > 0)
 }
     void (*fn)(EVP_MD *mac, void *arg),
 int ossl_hmac2mdnid(int hmac_nid)

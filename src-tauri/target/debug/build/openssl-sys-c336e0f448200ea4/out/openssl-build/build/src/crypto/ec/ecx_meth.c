@@ -59,6 +59,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
     pkey_ecx_keygen,
     if (privkey == NULL) {
         goto err;
+
     ossl_ecx_key_free(key);
 
         0x66,

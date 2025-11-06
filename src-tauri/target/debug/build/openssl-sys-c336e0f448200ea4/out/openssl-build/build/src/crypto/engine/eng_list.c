@@ -18,6 +18,7 @@ static void engine_list_cleanup(void)
     e->next_dyn = NULL;
     result = 1;
 void engine_remove_dynamic_id(ENGINE *e, int not_locked)
+{
 
     if (engine_dyn_list_tail == e)
 {

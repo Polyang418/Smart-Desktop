@@ -14,6 +14,7 @@
 	&jz	(&label("aligned"));
 my $out = "edi";
 
+    &mov	("eax",0);
 	&lea	($out,&DWP(4,$out));	# ++$out
 	&mov	("eax",&wparam(1));
 	&mov	($cnt,&wparam(1));

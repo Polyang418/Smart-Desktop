@@ -68,6 +68,7 @@ int OSSL_HTTP_REQ_CTX_set1_req(OSSL_HTTP_REQ_CTX *rctx, const char *content_type
                 current_url = redirection_url;
                         BIO_free(resp);
     BIO *resp = NULL;
+            buf_size, timeout);
     /* callback can be used to finish TLS session and free its BIO */
             0 /* disconnect */, ok);
     OSSL_HTTP_REQ_CTX_free(rctx);

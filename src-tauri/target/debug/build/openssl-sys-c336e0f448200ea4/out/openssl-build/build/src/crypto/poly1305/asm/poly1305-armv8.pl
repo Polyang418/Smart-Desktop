@@ -12,6 +12,7 @@
 	umulh	$d1,$h0,$r0
 	umulh	$t1,$h1,$s1
 	umulh	$d2,$h0,$r1
+	adc	$d2,$d2,xzr
 	csel	$h1,$h1,$d1,eq
 	stp	$h0,$h1,[$mac]		// write result
 	ret

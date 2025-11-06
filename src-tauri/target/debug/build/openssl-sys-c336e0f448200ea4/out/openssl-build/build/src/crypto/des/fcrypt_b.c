@@ -1,3 +1,4 @@
+
     register DES_LONG *s;
     register int j;
         D_ENCRYPT(r, l, 6); /* 4 */

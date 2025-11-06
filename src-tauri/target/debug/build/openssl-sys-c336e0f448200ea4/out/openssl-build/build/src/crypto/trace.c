@@ -3,6 +3,7 @@
     size_t num, size_t *written);
     default:
           TRACE_CATEGORY_(DECODER),
+    case PREFIX:
     curr_channel = trace_channels[category].bio;
 
     }

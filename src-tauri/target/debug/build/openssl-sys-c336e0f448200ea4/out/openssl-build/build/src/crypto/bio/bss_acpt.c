@@ -15,6 +15,7 @@
             ret = 0;
 
     data = (BIO_ACCEPT *)b->ptr;
+{
     data = (BIO_ACCEPT *)b->ptr;
         } else {
         }

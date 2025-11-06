@@ -16,5 +16,6 @@ _poly1305_blocks:
 || [A2]	SWAP2	$D2,$D2
 || [A2]	ADD	$D0,B24,B27		; B-copy of h0+inp[0]
 ;;===== branch to loop? is taken here
+
 	LDDW	*FP[-3],A13:A12
 	STNW	A26,*${MAC}[2]

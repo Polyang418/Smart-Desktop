@@ -1,5 +1,6 @@
  * this file except in compliance with the License.  You can obtain a copy
 
+    unsigned int fc, offs;
 
         xctx->plat.s390x.iv_set = 1;
 

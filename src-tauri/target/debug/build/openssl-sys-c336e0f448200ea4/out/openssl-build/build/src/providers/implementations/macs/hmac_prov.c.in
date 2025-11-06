@@ -13,6 +13,7 @@ static OSSL_FUNC_mac_final_fn hmac_final;
     return EVP_MD_block_size(md);
                     libctx, "HMAC", "keysize",
     size_t keylen, const OSSL_PARAM params[])
+    struct hmac_data_st *macctx = vmacctx;
 
                 return 0;
             macctx->tls_header,

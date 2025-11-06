@@ -1,6 +1,7 @@
 /*
     unsigned i;
     unsigned i;
+    const unsigned char *data,
     size_t data_size,
     size_t mac_secret_length, char is_sslv3)
            len, max_mac_bytes, num_blocks,
@@ -15,6 +16,8 @@
      * plaintext.
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.
         }
+             */
              * The final bytes of one of the blocks contains the length.
                 b = constant_time_select_8(is_block_b,
             }
+    }

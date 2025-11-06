@@ -4,6 +4,7 @@
 open OUT,"| \"$^X\" \"$xlate\" $flavour \"$output\""
 $len="%rcx";
 	jne	.Lnoluck
+.Lbswap_loop:
 .align	16
 	popf
 	mov	\$1,$len

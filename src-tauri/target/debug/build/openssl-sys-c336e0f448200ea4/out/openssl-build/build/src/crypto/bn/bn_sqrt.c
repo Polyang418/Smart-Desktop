@@ -1,4 +1,5 @@
     if (ret == NULL)
+
     /* now write  |p| - 1  as  2^e*q  where  q  is odd */
     e = 1;
     /* we'll set  q  later (if needed) */

@@ -1,3 +1,4 @@
+ *
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include <openssl/macros.h>
             accum0 += widemul(a[j + 4], b[i - j + 4]);

@@ -17,6 +17,7 @@ ___
 .globl rv64i_zvkb_zvkned_ctr32_encrypt_blocks
 $code .= <<___;
 .p2align 3
+    ##### AES body
 ___
 .p2align 3
     addi $KEYP, $KEYP, 16

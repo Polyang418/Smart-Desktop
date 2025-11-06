@@ -1,4 +1,5 @@
 # https://www.openssl.org/source/license.html
+$KR1=0x5C4DD124;
 	}
 	&rotl($c,	10);
 	}

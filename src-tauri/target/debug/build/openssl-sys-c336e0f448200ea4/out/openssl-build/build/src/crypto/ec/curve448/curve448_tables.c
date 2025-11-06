@@ -17,6 +17,7 @@
             { FIELD_LITERAL(0x00d687d16d4ee8baULL, 0x0071520bdd069dffULL,
             { FIELD_LITERAL(0x001b2fc57bf3c738ULL, 0x006a3f918993fb80ULL,
                 0x00c46bac0aa9a688ULL, 0x00ab23e2800da204ULL) },
+        } },
                 0x001776e129bc5c30ULL, 0x009955134c9eef2aULL,
         { {
                 0x002a05af8a8b199aULL, 0x004bf8354558407cULL) },

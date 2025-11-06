@@ -35,6 +35,7 @@
 	ld	[$np],$car1			! np[0]
 	ld	[$np+4],$npj			! np[1]
 
+	add	$tpj,$car1,$car1
 	add	$tmp0,$sbit,$sbit
 
 .Lsqr_inner2:

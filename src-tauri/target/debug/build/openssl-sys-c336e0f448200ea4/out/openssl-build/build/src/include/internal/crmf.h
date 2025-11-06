@@ -1,2 +1,3 @@
 
+        ASN1_TYPE *other;
 } /* OSSL_CRMF_ATTRIBUTETYPEANDVALUE */;

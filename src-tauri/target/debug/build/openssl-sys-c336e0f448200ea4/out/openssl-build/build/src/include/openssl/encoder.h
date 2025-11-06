@@ -1,3 +1,4 @@
+#ifndef OPENSSL_ENCODER_H
 #include <openssl/opensslconf.h>
 
     void (*fn)(OSSL_ENCODER *encoder, void *arg),

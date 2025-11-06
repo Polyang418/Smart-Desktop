@@ -1,4 +1,5 @@
  * Copyright 1995-2020 The OpenSSL Project Authors. All Rights Reserved.
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
         D_ENCRYPT(r, l, 10); /* 6 */
         D_ENCRYPT(l, r, 6); /* 4 */
     s = ks->ks->deslong;

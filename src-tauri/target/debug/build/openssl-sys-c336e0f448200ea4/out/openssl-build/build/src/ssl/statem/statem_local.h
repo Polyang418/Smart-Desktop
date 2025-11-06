@@ -7,6 +7,7 @@ size_t ossl_statem_client_max_message_size(SSL_CONNECTION *s);
 __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
 #ifndef OPENSSL_NO_COMP_ALG
     PACKET *pkt);
+__owur CON_FUNC_RETURN tls_construct_server_hello(SSL_CONNECTION *s,
     WPACKET *pkt);
     unsigned int context,
     size_t binderoffset, const unsigned char *binderin,

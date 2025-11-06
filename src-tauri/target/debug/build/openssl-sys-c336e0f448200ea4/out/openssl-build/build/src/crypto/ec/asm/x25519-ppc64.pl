@@ -31,6 +31,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	unshift(@a,pop(@a));
 
 	and	$a4,$h4lo,$mask
+	std	$a1,8($rp)
 	ld	r21,`$FRAME-8*11`($sp)
 $code.=<<___;
 .align	5

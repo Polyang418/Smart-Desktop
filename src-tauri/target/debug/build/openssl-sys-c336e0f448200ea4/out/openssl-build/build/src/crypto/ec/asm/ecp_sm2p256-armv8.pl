@@ -52,6 +52,7 @@
 	adcs $t6,$t6,$t1
 
 	adds $t6,$t6,$t0
+// ### Reduction ###
 	// ========================
 	//          s5 s5 s5 s5
 	umulh $s3,$s6,$s4

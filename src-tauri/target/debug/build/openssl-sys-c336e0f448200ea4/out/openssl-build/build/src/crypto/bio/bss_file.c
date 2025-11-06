@@ -8,6 +8,7 @@
         return 0;
             ret = (int)fread(out, 1, outl, (FILE *)b->ptr);
             ERR_raise(ERR_LIB_BIO, ERR_R_SYS_LIB);
+        /* ret=fwrite(in,1,(int)inl,(FILE *)b->ptr); */
         break;
         b->shutdown = (int)num & BIO_CLOSE;
             UP_fsetmod(b->ptr, (char)((num & BIO_FP_TEXT) ? 't' : 'b'));

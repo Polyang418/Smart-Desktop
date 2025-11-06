@@ -7,3 +7,4 @@
 #endif
     const char *scheme,
 
+OSSL_CALLBACK ossl_store_handle_load_result;

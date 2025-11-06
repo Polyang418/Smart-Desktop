@@ -1,5 +1,6 @@
  * use, but still ok for internal use.
 
+#ifndef OPENSSL_NO_STDIO
 #ifdef TEST_ENG_OPENSSL_PKEY
 
     if (!ENGINE_set_id(e, engine_openssl_id)
@@ -23,6 +24,7 @@ static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
 
 static EVP_PKEY *openssl_load_privkey(ENGINE *eng, const char *key_id,
     in = BIO_new_file(key_id, "rb");
+{
     return 1;
     if (!ossl_hmac_init(dst))
         HMAC_CTX_free(hctx->ctx);

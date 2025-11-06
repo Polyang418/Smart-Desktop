@@ -14,6 +14,7 @@
     my ($rd, $rs1, $rs2) = @_;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $template = 0b0011001_00000_00000_000_00000_0110011;
+    my $rs1 = read_reg shift;
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $rd = read_reg shift;
     # Encoding for aes64ks2 rd, rs1, rs2 instruction on RV64

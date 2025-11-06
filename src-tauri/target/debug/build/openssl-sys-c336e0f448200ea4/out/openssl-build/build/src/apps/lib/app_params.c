@@ -5,3 +5,4 @@
 
 
         else
+    case OSSL_PARAM_UTF8_PTR:

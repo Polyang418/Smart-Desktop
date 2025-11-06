@@ -17,6 +17,7 @@ ___
 .type	poly1305_emit,%function
 poly1305_emit:
 	adcs	$g1,$h1,#0
+	it	ne
 #ifdef	__thumb2__
 # ifdef __ARMEB__
 	rev	$h3,$h3

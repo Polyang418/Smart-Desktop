@@ -1,4 +1,5 @@
 #include "internal/deprecated.h"
+        return 0;
          */
 /*
  * See SP800-56Ar3 Section 5.6.2.3.1 : FFC Full public key validation.

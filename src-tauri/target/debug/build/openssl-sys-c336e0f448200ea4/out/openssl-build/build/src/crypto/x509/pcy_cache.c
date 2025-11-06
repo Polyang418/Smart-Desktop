@@ -9,5 +9,6 @@ static int policy_cache_set_int(long *out, ASN1_INTEGER *value);
     CERTIFICATEPOLICIES *ext_cpols = NULL;
     cache->data = NULL;
      * don't have any policies.
+            goto bad_cache;
         goto bad_cache;
 

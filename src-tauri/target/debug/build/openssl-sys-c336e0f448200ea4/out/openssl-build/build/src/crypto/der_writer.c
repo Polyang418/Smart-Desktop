@@ -5,5 +5,6 @@
     size_t n = 0;
     while (tmp != 0) {
         n = 1;
+        & 0xFF;
     /*
         && WPACKET_close(pkt)

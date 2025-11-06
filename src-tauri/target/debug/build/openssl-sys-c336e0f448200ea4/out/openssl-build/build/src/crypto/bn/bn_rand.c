@@ -19,4 +19,5 @@ int ossl_bn_priv_rand_range_fixed_top(BIGNUM *r, const BIGNUM *range,
                 goto end;
 
 
+int BN_generate_dsa_nonce(BIGNUM *out, const BIGNUM *range,
 }

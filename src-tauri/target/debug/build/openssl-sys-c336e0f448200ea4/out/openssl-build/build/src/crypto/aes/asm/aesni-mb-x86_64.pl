@@ -52,6 +52,7 @@ ___
 	 sub		$offset,@ptr[0]			# switch to input
 	 sub		`64+4*8`(%rsp),@ptr[4]
 	 vpxor		@inp[0],@out[4],@out[4]
+	 sub		`64+7*8`(%rsp),@ptr[7]
 
 .cfi_push	%r14
 	# +64	distances between inputs and outputs

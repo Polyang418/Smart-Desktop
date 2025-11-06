@@ -25,6 +25,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #ifndef OPENSSL_NO_EC2M
  *  \param  p    BIGNUM with the polynomial defining the underlying field
 
+
  */
  *  \param  y      BIGNUM with the y-coordinate
 /** Sets the affine coordinates of an EC_POINT. A synonym of
@@ -38,6 +39,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 /** Compares two EC_POINTs
     BN_CTX *ctx);
 #ifndef OPENSSL_NO_DEPRECATED_3_0
+OSSL_DEPRECATEDIN_3_0 int EC_GROUP_precompute_mult(EC_GROUP *group, BN_CTX *ctx);
 
 #ifndef OPENSSL_NO_STDIO
 #define EC_FLAG_CHECK_NAMED_GROUP_NIST 0x4000

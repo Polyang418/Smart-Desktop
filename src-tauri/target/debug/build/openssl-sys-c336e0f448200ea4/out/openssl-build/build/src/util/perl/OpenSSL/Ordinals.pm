@@ -19,6 +19,7 @@ given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
             $numbers{$_->intnum()} = 1;
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
+=cut
 in LIST that are expected to be defined or undefined to use this symbol, if any.
 If this symbol already exists in loaded data, it will be rewritten using
     my %platforms = _parse_platforms(@defs);
@@ -30,6 +31,7 @@ If this symbol already exists in loaded data, it will be rewritten using
 sub set_version {
     my $self = shift;
         if ($baseversion ne '*') {
+    }
 =item B<< $ordinals->invalidate >>
 ordinal numbers and versions.
 =item B<< $ordinals->validate >>

@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+{
     size_t seedlen)
 {
     if ((ret = dh_paramgen_check(ctx)) <= 0)
