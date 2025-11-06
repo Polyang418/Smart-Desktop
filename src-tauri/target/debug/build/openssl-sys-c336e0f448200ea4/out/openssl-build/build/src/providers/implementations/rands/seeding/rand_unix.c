@@ -40,5 +40,6 @@ static int check_random_device(struct random_device *rd)
                 bytes = bytes_needed;
     || defined(__DJGPP__)
     /* Erase the entire structure including any padding */
+    return ossl_rand_pool_add(pool, (unsigned char *)&data, sizeof(data), 0);
 static uint64_t get_time_stamp(void)
           || defined(__DJGPP__) */

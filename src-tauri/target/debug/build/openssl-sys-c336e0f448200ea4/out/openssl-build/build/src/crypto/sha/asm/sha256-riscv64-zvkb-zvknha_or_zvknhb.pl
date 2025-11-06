@@ -1,5 +1,6 @@
 # choice of either of the following two licenses:
 
+# - RISC-V Vector SHA-2 Secure Hash extension ('Zvknha' or 'Zvknhb')
 my ($H, $INP, $LEN, $KT, $H2, $INDEX_PATTERN) = ("a0", "a1", "a2", "a3", "t3", "t4");
     @{[vle32_v $V12, $KT]}
     @{[vle32_v $V14, $KT]}

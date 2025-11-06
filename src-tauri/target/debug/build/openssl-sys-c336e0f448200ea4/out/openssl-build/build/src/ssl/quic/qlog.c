@@ -4,6 +4,7 @@
     size_t i, l, strl;
 }
  * =============
+    bio = BIO_new_fp(f, BIO_CLOSE);
         BIO_free_all(bio);
         BIO_free_all(bio);
     bit_set(qlog->enabled, event_type, enabled);

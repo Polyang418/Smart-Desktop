@@ -34,6 +34,7 @@ ___
 ___
 $code.=<<___;
 	 srwi	$a1,$t2,$sigma1[1]-32
+	insrwi	$a0,$t2,$sigma1[1]-32,0
 	xor	$a2,@V[3],@V[5]		; B^C, magic seed
 	lwz	$a0,`$LITTLE_ENDIAN^48`($ctx)
 	addc	@V[9],@V[9],$t1

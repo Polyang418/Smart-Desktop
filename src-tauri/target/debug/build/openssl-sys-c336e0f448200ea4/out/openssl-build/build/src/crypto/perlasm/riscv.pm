@@ -33,6 +33,7 @@
     my $vtypei = ($mask_policy << 7) | ($tail_policy << 6) | ($sew << 3) | $lmul;
 }
 
+    my $uimm = shift;
     my $vs2 = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7));
     return ".word ".($template | ($vs2 << 20) | ($uimm << 15) | ($vd << 7));

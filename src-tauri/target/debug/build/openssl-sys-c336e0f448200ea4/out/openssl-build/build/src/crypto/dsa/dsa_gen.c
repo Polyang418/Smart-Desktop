@@ -5,3 +5,4 @@
     int ret = 0, res;
 #endif
     BN_GENCB *cb)
+    if (counter_ret != NULL)

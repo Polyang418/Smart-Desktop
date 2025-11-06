@@ -6,6 +6,7 @@ static ossl_inline int evp_pkey_ctx_getset_ecdh_param_checks(const EVP_PKEY_CTX 
     int ret, mode;
     ret = evp_pkey_ctx_getset_ecdh_param_checks(ctx);
  * simply because that's easier.
+ * simply because that's easier.
          * This would ideally be -1 or 0, but we have to retain compatibility
          * in <= 0
 

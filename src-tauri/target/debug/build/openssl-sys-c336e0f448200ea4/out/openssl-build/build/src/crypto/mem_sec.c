@@ -14,6 +14,7 @@ static size_t secure_mem_used;
 
     size_t map_size;
     ossl_ssize_t freelist_size;
+{
 
         goto err;
     /* Allocate space for heap, and two extra pages as guards */

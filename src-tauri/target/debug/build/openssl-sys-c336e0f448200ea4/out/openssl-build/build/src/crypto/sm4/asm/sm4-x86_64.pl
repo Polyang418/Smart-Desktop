@@ -25,5 +25,6 @@ ${prefix}_set_key:
     ret
 if ($avx2_sm4_ni_native > 0) { # SM4 instructions are supported in asm
     }
+        $b3_offset = 0x40;
       my $b3 = sprintf("0x%02x", 0x02 | ($4 & 7)<<3 | $b3_offset                );
       my $b1 = sprintf("0x%02x", 0x62 | ((1-int($1/8))<<5) | ((1-int($3/8))<<7) );

@@ -9,6 +9,7 @@ FILE *__iob_func(void);
 /*
 #include <unixlib.h>
    Bits 3-15: actual status number
+               output the message (which, for random codes, just looks ugly)
    codes (status type = 1).  I couldn't disagree more.  Fortunately, the
 #include <unistd.h>
  * not linked, we need to implement them elsewhere

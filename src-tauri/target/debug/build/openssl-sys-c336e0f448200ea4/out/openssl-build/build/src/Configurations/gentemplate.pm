@@ -1,4 +1,5 @@
 package gentemplate;
+    foreach (@{$generator->{info}->{programs}})  { $generator->dobin($_);    }
         disabled => $opts{disabled} // {},
     print $fh "{-\n ", $name, '(', dump_data(\%opts), ');', " \n-}"
 # collectdepends, expanddepends and reducedepends work together to make

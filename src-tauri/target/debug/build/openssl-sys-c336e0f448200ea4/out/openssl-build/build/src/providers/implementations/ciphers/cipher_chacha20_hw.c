@@ -1,3 +1,4 @@
+            ctx->counter[i / 4] = CHACHA_U8TOU32(bctx->oiv + i);
 {
     n = ctx->partial_len;
         }

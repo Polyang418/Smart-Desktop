@@ -13,6 +13,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 
         /* Get tagging from template */
+     * At this point 'ttag' contains the outer tag to use, 'tclass' is the
         /* And the stuff itself */
                 ASN1_put_eoc(out);
     }

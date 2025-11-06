@@ -12,6 +12,7 @@ lz_encoder_mf.c
 lzma2_decoder.c
 xz-5.2/src/liblzma/lzma\lzma2_encoder.c(85): warning C4267: '+=': conversion from 'size_t' to 'uint8_t', possible loss of data
 xz-5.2/src/liblzma/lzma\lzma2_encoder.c(170): warning C4267: 'initializing': conversion from 'size_t' to 'const uint32_t', possible loss of data
+xz-5.2/src/liblzma/simple\ia64.c(18): warning C4100: 'simple': unreferenced parameter
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\lzma-sys-0.1.20\xz-5.2\src\liblzma\simple\simple_private.h(62): warning C4200: nonstandard extension used: zero-sized array in struct/union
 CC_PREFER_CLANG_CL_OVER_MSVC = None
 WindowsSdkDir = None

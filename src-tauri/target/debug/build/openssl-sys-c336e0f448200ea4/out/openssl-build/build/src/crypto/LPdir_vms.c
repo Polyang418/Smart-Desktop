@@ -4,6 +4,7 @@
 #include <stdlib.h>
 #include <stsdef.h>
 #ifndef EVMSERR
+            errno = ENOENT;
             errno = ENAMETOOLONG;
         memset(*ctx, 0, sizeof(**ctx));
     if (!$VMS_STATUS_SUCCESS(status)) {

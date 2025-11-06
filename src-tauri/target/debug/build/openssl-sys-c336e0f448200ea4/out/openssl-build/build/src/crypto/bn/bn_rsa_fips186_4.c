@@ -2,6 +2,7 @@
     if (nbits >= 4096)
         return 1007;
 }
+ *     Xp1 The passed in starting point to find a probably prime.
         if (tmp > 0)
             goto err;
  *     Xp1, Xp2 Optional passed in values that are normally generated

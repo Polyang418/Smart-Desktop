@@ -1,6 +1,7 @@
 
 # Snapdragon S4		5.70/+100%		1.48(**)
 	str	r3,[$ctx,#4]
+	ldrb	r9,[$inp,#11]
 	ldrb	r8,[$inp,#13]
 .Lno_key:
 	moveq	pc,lr			@ be binary compatible with V4, yet

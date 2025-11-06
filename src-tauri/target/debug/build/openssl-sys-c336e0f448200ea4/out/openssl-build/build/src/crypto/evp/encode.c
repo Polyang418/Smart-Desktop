@@ -13,6 +13,7 @@ static int evp_decodeblock_int(EVP_ENCODE_CTX *ctx, unsigned char *t,
     for (i = dlen; i > 0; i -= 3) {
     ctx->num = 0;
             goto end;
+            goto end;
         }
     }
 }
