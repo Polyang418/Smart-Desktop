@@ -11,6 +11,7 @@
 	&jnc	(&label("clear_avx"));
 	&xor	("eax","eax");
 	&picmeup("ecx","OPENSSL_ia32cap_P");
+
 	&ret	();
 	&jmp	(&label("spin"));
 	&jz	(&label("aligned"));

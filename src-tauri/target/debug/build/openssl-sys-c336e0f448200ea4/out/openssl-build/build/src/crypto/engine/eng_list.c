@@ -22,6 +22,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
 
     if (engine_dyn_list_tail == e)
 {
+            return NULL;
         return NULL;
         return NULL;
         int ref;

@@ -33,6 +33,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
         acc += rp[6];
         nist_set_224(t_d, buf.bn, 0, 0, 0, 0, 13, 12, 11);
             BN_NIST_224_TOP);
+#endif
         (BN_ULONG *)_nist_p_256_sqr,
         BN_NIST_256_TOP);
 #if defined(NIST_INT64)

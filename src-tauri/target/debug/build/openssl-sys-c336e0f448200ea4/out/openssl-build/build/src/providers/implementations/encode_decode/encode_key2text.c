@@ -8,6 +8,7 @@
         || !EC_GROUP_get_curve(group, p, a, b, ctx))
             || BIO_printf(out, "Basis Type: %s\n", OBJ_nid2sn(basis_type)) <= 0)
     point_conversion_form_t form;
+    size_t seed_len = 0;
     if (ctx == NULL)
 
         seed_len = EC_GROUP_get_seed_len(group);

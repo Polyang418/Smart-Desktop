@@ -18,6 +18,7 @@ static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
      * function.
     ossl_ctx_thread_stop((OSSL_LIB_CTX *)arg);
     if (hands == NULL)
+    if (gtr == NULL)
         return;
             curr = curr->next;
         OPENSSL_free(tmp);

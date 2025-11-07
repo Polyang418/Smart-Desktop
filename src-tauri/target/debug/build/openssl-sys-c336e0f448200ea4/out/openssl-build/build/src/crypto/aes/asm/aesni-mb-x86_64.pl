@@ -34,6 +34,7 @@ ___
 	push	%r13
 	push	%r14
 	lea	-0xa8(%rsp),%rsp
+.cfi_cfa_expression	%rsp+16,deref,+8
 	vmovups	0x20-0x78($key),$rndkey0
 	vpxor	(@ptr[3]),$zero,@inp[3]
 	 vpxor	@inp[0],@out[4],@out[4]

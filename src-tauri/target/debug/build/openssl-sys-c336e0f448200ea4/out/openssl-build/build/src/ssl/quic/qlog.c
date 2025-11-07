@@ -14,6 +14,7 @@
         ossl_json_object_end(&qlog->json);
 
 static void qlog_event_prologue(QLOG *qlog)
+
         OSSL_TIME delta = ossl_time_subtract(qlog->event_time,
  */
 }

@@ -10,6 +10,7 @@
         goto end;
     if (!ossl_X509_check_all(ctx, "genp", certs, 1 /* CA */,
         ret = 0;
+
         ERR_raise(ERR_LIB_CMP, ERR_R_PASSED_NULL_PARAMETER);
 }
     X509 *target, const char *desc)

@@ -1,3 +1,4 @@
+#include <openssl/x509.h>
 #include "crypto/x509.h"
 
         OPENSSL_free(copy);

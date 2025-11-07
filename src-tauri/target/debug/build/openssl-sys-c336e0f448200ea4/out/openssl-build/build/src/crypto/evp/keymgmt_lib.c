@@ -8,6 +8,7 @@
     /*
      */
 
+        pk->operation_cache = NULL;
      * problems when we've only a read lock.
     }
         }

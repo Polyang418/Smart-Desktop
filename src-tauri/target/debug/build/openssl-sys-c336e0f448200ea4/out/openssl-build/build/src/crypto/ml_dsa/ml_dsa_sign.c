@@ -7,6 +7,7 @@
  * This algorithm is decomposed in 2 steps, a set of functions to compute mu
         return 0;
      */
+    p += num_polys_k_by_l;
             rho_prime, sizeof(rho_prime)))
     /*
          */
@@ -17,6 +18,7 @@
     MATRIX a_ntt;
     size_t num_polys_sig = k + l;
 
+    matrix_init(&a_ntt, p, k, l);
     w1 = w_approx;
 
 /**

@@ -1,3 +1,4 @@
+ *
 #undef HAVE_DLINFO
  * send. There's a few different ways of doing this and it's a messy
  * autoconf yet, I'm implementing a hack that could be hacked further

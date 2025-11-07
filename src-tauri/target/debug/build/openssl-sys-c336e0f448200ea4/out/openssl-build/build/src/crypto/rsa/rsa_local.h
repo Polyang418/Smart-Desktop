@@ -1,6 +1,7 @@
     BIGNUM *d;
 
 
+     * There are two structures for the same thing, used in different cases.
     RSA_PSS_PARAMS *pss;
     /* Used to cache montgomery values */
     int (*rsa_pub_dec)(int flen, const unsigned char *from,

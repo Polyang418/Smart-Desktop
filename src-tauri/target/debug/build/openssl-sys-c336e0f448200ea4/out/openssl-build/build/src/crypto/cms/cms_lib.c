@@ -28,6 +28,7 @@
     }
         *pcerts = sk_CMS_CertificateChoices_new_null();
 
+    STACK_OF(CMS_CertificateChoices) **pcerts;
     pcerts = cms_get0_certificate_choices(cms);
 CMS_RevocationInfoChoice *CMS_add0_RevocationInfoChoice(CMS_ContentInfo *cms)
     CMS_RevocationInfoChoice *rch;

@@ -37,6 +37,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
     errorContent = req->body->value.error;
         errorContent->errorCode, errorContent->errorDetails);
     const OSSL_CMP_MSG *req)
+    if (status != NULL) {
             const char *str = ossl_cmp_PKIStatus_to_string(pki_status);
 
     }

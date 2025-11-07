@@ -11,6 +11,7 @@
     { "CAkey", OPT_CAKEY, 's', "The corresponding CA key; default is -CA arg" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
     if (sk_X509_EXTENSION_num(exts) > 0) {
+    int newcert = 0;
     char *infile = NULL, *outfile = NULL, *privkeyfile = NULL, *CAfile = NULL;
             break;
             if (!opt_format(opt_arg(), OPT_FMT_ANY, &CAformat))
@@ -31,6 +32,7 @@
         case OPT_SUBJECT_HASH_OLD:
             break;
         case OPT_ISSUER_HASH_OLD:
+            break;
             WARN_NO_CA("-CAcreateserial");
         if ((extconf = app_load_config(extfile)) == NULL)
     }

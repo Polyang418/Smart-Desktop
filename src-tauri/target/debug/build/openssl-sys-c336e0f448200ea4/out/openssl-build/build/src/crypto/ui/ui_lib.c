@@ -15,6 +15,7 @@ void UI_free(UI *ui)
     char *result_buf, int minsize, int maxsize)
 
 
+        maxsize, test_buf);
     }
     if (ret <= 0)
             goto err;

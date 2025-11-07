@@ -1,6 +1,7 @@
 #include <openssl/err.h>
  * @param msg The message to sign. This may be encoded beforehand.
  * @param opt_rand An optional random value to use of size |n|. It can be NULL.
+    const SLH_DSA_PARAMS *params = priv->params;
     size_t sig_len_expected = params->sig_len;
     /* Points to |m_digest| buffer, it is also reused to point to |sig_fors| */
     sig_fors = WPACKET_get_curr(wpkt);

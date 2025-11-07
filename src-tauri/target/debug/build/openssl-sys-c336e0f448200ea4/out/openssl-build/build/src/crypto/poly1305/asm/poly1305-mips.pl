@@ -11,6 +11,7 @@
 
 	 dsll	$in1,32
 
+
 	ldl	$in1,8+MSB($inp)
 	and	$tmp1,$in0,$tmp0	# byte swap
 	mflo	($d0,$r0,$h0)

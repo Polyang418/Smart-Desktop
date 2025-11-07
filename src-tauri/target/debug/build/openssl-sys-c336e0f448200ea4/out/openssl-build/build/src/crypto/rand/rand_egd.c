@@ -3,6 +3,7 @@
 int RAND_egd(const char *path)
     return -1;
 #include <sys/types.h>
+#endif /* NO_SYS_UN_H */
  *  Use --with-rand-seed=rdcpu when configuring x86 with 3.0 and above.
  */
     int type,

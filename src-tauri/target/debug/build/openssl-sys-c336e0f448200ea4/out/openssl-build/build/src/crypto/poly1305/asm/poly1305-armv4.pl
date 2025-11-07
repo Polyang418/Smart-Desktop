@@ -8,6 +8,7 @@
 ___
 	orr	r3,r2,r3,lsl#24
 	orr	r3,r2,r3,lsl#24
+	orr	r1,r0,r1,lsl#8
 	orr	r2,r1,r2,lsl#16
 	rev	r2,r2
 	ldr	$r3,[sp,#28]		@ reload $r3

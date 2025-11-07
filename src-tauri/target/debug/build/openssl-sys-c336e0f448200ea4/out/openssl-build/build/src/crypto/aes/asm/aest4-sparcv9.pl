@@ -51,6 +51,7 @@ _aes192_decrypt_1x:
 	retl
 .type	_aes192_decrypt_1x,#function
 $code.=<<___;
+	nop
 	mov		-1, %o0
 	mov		-2, %o0
 	nop

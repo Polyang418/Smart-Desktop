@@ -1,4 +1,5 @@
 #include <openssl/e_os2.h> /* For 'ossl_inline' */
+        type b,                                                      \
         return a < 0 ? min : max;                                    \
 
     static ossl_inline ossl_unused type safe_add_##type_name(type a, \

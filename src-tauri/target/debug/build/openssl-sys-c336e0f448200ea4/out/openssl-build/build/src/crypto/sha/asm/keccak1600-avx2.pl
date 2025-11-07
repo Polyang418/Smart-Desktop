@@ -19,6 +19,7 @@
 	mov	$bsz,%rax
 .Loop_squeeze_avx2:
 	dec	%eax
+	call	__KeccakF1600
 	vmovq	%xmm0,-96($A_flat)
 
 	lea	(%r11),%rsp

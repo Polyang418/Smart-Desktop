@@ -8,6 +8,7 @@
         }
 {
     if (outsize < inl) {
+    int error = 0;
 
     if (p != NULL && !OSSL_PARAM_set_size_t(p, sizeof(ctx->tag))) {
     OSSL_PARAM_size_t(OSSL_CIPHER_PARAM_KEYLEN, NULL),

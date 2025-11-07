@@ -13,6 +13,7 @@ static size_t secure_mem_used;
 #else
         return 0;
 
+#define ONE ((size_t)1)
     size_t map_size;
     ossl_ssize_t freelist_size;
 {

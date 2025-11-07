@@ -13,3 +13,4 @@ const OPTIONS pkcs7_options[] = {
                 if (!noout)
 
         }
+    return ret;

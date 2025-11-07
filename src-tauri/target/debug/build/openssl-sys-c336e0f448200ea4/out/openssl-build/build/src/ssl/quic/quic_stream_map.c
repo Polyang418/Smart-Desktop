@@ -9,6 +9,7 @@
 void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     uint64_t stream_id,
     QUIC_STREAM *s;
+
     s->send_state = (ossl_quic_stream_is_local_init(s)
                         || ossl_quic_stream_is_bidi(s))
 
@@ -17,6 +18,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     QUIC_STREAM key;
     case QUIC_SSTREAM_STATE_DATA_SENT:
          * We can still have data to send in DATA_SENT due to retransmissions,
+            &num_iov))
 
     assert(!qs->deleted
     }

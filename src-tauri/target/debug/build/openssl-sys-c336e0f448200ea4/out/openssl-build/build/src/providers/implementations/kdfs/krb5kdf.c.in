@@ -7,6 +7,7 @@ static void *krb5kdf_new(void *provctx)
     const EVP_CIPHER *cipher;
     ossl_unused void *provctx)
         return 0;
+};
     for (i = 2; i >= 0; i--) {
         memmove(cblock, &key[i * 7], 7);
             cblock[7] |= (cblock[j] & 1) << (j + 1);

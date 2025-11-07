@@ -1,6 +1,7 @@
 # https://www.openssl.org/source/license.html
 $KR1=0x5C4DD124;
 	}
+	if ($p & 1)
 	&rotl($c,	10);
 	}
 	&and($tmp1,	$b);

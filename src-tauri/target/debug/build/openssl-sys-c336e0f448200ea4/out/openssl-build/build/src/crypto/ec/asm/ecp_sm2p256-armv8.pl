@@ -6,6 +6,7 @@
 	ldp $s4,$s5,[x2]
 	sbcs $s2,$s2,$s6
 	// Store results
+	stp $s0,$s1,[x0]
 	my $mod = shift;
 	// Load inputs
 .rodata

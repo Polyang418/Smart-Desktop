@@ -4,6 +4,7 @@
   [B0]	MVK	1,$ONE
 	STB	$XX,*${KEYA}[-2]	; key->x
 ||	SUB4	$YY,$TX,$YY
+_RC4_set_key:
 	.else
 	.endif
 ||	MVK	64-4,B0

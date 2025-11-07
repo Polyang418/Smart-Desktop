@@ -10,6 +10,7 @@ static int mem_free(BIO *data);
     *bb->readp = *bb->buf;
 
 /*
+static int mem_buf_sync(BIO *b)
         }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;

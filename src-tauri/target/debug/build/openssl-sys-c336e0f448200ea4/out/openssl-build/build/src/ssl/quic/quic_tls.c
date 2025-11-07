@@ -6,6 +6,7 @@ static int quic_free(OSSL_RECORD_LAYER *r);
         for (; fns->function_id != 0; fns++) {
         }
     }
+    return 1;
 
     return 1;
      * data pending

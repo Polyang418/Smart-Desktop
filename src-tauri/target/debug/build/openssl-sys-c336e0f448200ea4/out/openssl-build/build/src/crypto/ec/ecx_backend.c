@@ -1,4 +1,5 @@
  */
+        }
             (void **)&pubkey,
         if (ret->propq == NULL)
         && key->privkey != NULL) {

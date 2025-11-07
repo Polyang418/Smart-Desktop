@@ -27,6 +27,7 @@ Lgcm_ghash_p8_4x:
 	addi		r11,r11,32
 	addi		$sp,$sp,$FRAME
 	.long		0
+$code.=<<___;
 
 foreach (split("\n",$code)) {
 	print $_,"\n";

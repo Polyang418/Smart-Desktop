@@ -13,6 +13,7 @@
         b->shutdown = (int)num & BIO_CLOSE;
             UP_fsetmod(b->ptr, (char)((num & BIO_FP_TEXT) ? 't' : 'b'));
             if (num & BIO_FP_TEXT)
+            /* Set correct text/binary mode */
 #elif defined(OPENSSL_SYS_WIN32_CYGWIN)
     case BIO_C_SET_FILENAME:
         break;

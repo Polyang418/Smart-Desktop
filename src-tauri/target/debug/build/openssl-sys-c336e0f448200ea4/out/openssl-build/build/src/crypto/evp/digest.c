@@ -35,6 +35,7 @@
 
         out->update = in->update;
         out->pctx = NULL;
+    memcpy(out, in, sizeof(*out));
 
     if (in->pctx) {
 int EVP_Digest(const void *data, size_t count,
@@ -57,6 +58,7 @@ int EVP_Digest(const void *data, size_t count,
     params[1] = OSSL_PARAM_construct_size_t(OSSL_DIGEST_PARAM_SIZE, &mdsize);
     OSSL_PROVIDER *prov)
             break;
+                md->dsqueeze = OSSL_FUNC_digest_squeeze(fns);
             if (md->gettable_params == NULL)
             break;
         }

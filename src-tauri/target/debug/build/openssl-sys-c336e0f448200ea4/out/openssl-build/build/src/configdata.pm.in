@@ -18,6 +18,7 @@ use lib '{- sourcedir('Configurations') -}';
         foreach my $what (@disablables) {
         }
             if ($disabled{$what}) {
+            } else {
         if ($verbose) {
 As data bank module:
 If run with no arguments, it will rebuild the build file (Makefile or

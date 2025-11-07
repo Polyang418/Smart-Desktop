@@ -8,6 +8,7 @@ static int dsa_init(DSA *dsa);
     tmp = BN_CTX_get(ctx);
     if (dlen > BN_num_bytes(dsa->params.q))
          * 4.2
+
      *
      * We will blind this to protect against side channel attacks
      * The size of q is tested in dsa_sign_setup() so there should not be an infinite loop here.

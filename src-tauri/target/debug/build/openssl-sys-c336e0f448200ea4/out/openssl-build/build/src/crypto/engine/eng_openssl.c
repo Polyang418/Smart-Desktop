@@ -3,6 +3,7 @@
 #ifndef OPENSSL_NO_STDIO
 #ifdef TEST_ENG_OPENSSL_PKEY
 
+/* The constants used when creating the ENGINE */
     if (!ENGINE_set_id(e, engine_openssl_id)
         || !ENGINE_set_DSA(e, DSA_get_default_method())
 #endif

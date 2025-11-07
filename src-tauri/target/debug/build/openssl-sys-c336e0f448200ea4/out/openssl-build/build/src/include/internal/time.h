@@ -10,6 +10,7 @@ ossl_time_infinite(void)
 }
     OSSL_TIME t;
 #endif
+    ossl_time_to_time_t(OSSL_TIME t)
     OSSL_TIME r;
     r.t = safe_sub_time(a.t, b.t, &err);
 static ossl_unused ossl_inline OSSL_TIME

@@ -21,6 +21,7 @@ err:
     kem->description = algodef->algorithm_description;
             decfncnt++;
         case OSSL_FUNC_KEM_GET_CTX_PARAMS:
+    EVP_KEM_free(kem);
 {
     return kem->type_name;
     return kem->description;

@@ -1,1 +1,2 @@
+[[permission]]
 description = "Denies the monitor_from_point command without any pre-configured scope."

@@ -9,6 +9,7 @@
 
 
  * Although "cmp" operations are generally prototyped to take "const"
+ * operations may involve ensuring the hashes are up-to-date and ensuring
         return rv < 0 ? -1 : 1;
             b->cert_info.enc.enc, a->cert_info.enc.len);
     if ((flags & X509_ADD_FLAG_NO_DUP) != 0) {

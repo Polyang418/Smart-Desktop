@@ -16,5 +16,6 @@ static ASN1_STRING_TABLE *stable_get(int nid)
         rv->minsize = tmp->minsize;
         rv->maxsize = tmp->maxsize;
         ERR_raise(ERR_LIB_ASN1, ERR_R_ASN1_LIB);
+
     tmp = stable;
         return;

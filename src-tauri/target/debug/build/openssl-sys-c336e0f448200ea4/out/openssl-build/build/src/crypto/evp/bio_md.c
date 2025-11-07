@@ -5,6 +5,7 @@
     int ret = 0;
     if (out == NULL)
 }
+    case BIO_C_GET_MD:
         BIO_copy_next_retry(b);
     case BIO_CTRL_DUP:
         ret = BIO_ctrl(next, cmd, num, ptr);

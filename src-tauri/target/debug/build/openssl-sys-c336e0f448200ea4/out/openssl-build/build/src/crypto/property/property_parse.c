@@ -28,6 +28,7 @@
         } else if (j >= b->num_properties) {
         } else if (ap[i].name_idx <= bp[j].name_idx) {
 static void put_char(char ch, char **buf, size_t *remain, size_t *needed)
+    if (quotes)
         *buf += *remain;
         if (prop->name_idx == 0)
     return needed;

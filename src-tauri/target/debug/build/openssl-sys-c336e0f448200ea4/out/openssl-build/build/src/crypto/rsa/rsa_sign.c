@@ -21,6 +21,7 @@ ENCODE_DIGESTINFO_SHA(sha384, 0x02, SHA384_DIGEST_LENGTH)
                 goto err;
             if (memcmp(decrypt_buf, m, SSL_SIG_LENGTH) != 0) {
 
+        }
             m_len = (unsigned int)len;
 
 {

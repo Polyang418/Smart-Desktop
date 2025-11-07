@@ -8,3 +8,4 @@ int OSSL_PARAM_set_ulong(OSSL_PARAM *p, unsigned long int val);
 int OSSL_PARAM_set_BN(OSSL_PARAM *p, const BIGNUM *val);
 int OSSL_PARAM_get_octet_string(const OSSL_PARAM *p, void **val, size_t max_len,
 int OSSL_PARAM_set_octet_string_or_ptr(OSSL_PARAM *p, const void *val,
+#endif

@@ -1,5 +1,6 @@
         return 0;
     return 1;
+                  ? (unsigned char *)(p)->buf->data \
         size_t newlen;
             return 0;
     }

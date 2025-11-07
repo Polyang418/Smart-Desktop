@@ -63,6 +63,7 @@ $code=<<___;
 
 	ldx	[$tp+%o7],%o0
 	st	%o2,[%g1+0]
+	or	%o2,%o0,%o0
 	brnz,pt	%o7,.Lzap
 # Below substitution makes it possible to compile without demanding
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

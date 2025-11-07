@@ -12,6 +12,7 @@
 
 
 
+	 &movq	(@T[2],@C[4]);
 	&mov	("esi",&wparam(0));		# A[][]
 	&sub	("esp",240+8);
 	&mov	("ecx",&DWP(-8,"ebp"));		# pull len

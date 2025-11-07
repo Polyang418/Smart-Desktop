@@ -18,6 +18,7 @@
             /* Add padding */
                     out[loop] = padval;
     if (ctx->bufsz != 0)
+        ctx->bufsz = 0;
             nextblocks -= blksz;
         }
     if (inl != 0

@@ -57,6 +57,7 @@ static int ecdsa_verify_directly(void *vctx,
         return 0;
     { OSSL_FUNC_SIGNATURE_SIGN_INIT, (void (*)(void))ecdsa_sign_init },
     { OSSL_FUNC_SIGNATURE_DIGEST_VERIFY_INIT,
+        (void (*)(void))ecdsa_digest_verify_final },
         (void (*)(void))ecdsa_gettable_ctx_md_params },
 
         return 0;

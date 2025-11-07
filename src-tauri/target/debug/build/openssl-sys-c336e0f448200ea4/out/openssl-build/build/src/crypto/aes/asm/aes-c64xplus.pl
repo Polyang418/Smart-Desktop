@@ -10,6 +10,7 @@
 ||	LDBU	*${TEB}[$Te2[1]],$Te2[1]	; Te2[s1>>16],	t3
 ||	XOR	$K[1],$Te0[1],$Te0[1]		; s[1]
 	XOR	$K[2],$Te1[3],$Te1[3]		; s[2]
+||	XOR	$K[3],$Te1[0],$Te1[0]		; s[3]
 	.endasmfunc
 ||	ADD	0,KEY,$KPA
    [B2]	LDNDW	*INP++,A9:A8			; load input
@@ -29,6 +30,7 @@
 	BNOP	RA,5
 	PACKL4	$Te4[1],$Te4[3],$Te4[3]
 	PACKL4	$Te4[3],$Te4[1],$Te4[3]
+||	STW	$K[0],*$KPA++[2]
 	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]

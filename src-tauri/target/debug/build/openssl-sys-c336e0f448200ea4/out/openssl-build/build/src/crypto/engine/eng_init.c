@@ -1,4 +1,5 @@
  * Copyright 2001-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * this file except in compliance with the License.  You can obtain a copy
  * https://www.openssl.org/source/license.html
          * initialisation so we do it now.
          * OK, we return a functional reference which is also a structural
