@@ -3,6 +3,7 @@
 #include <openssl/macros.h>
  *        superseded              (4),
 
+#ifdef __cplusplus
 #define OCSP_NOCERTS 0x1
 #define OCSP_NOEXPLICIT 0x20
 #define OCSP_NOCHECKS 0x100

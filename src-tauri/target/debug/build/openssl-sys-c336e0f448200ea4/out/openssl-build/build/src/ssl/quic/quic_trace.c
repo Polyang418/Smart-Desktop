@@ -33,3 +33,4 @@ static const char *packet_type(int type)
          * about the datagram through the msg_callback API such as the peer
         BIO_printf(bio, "  Payload length: %zu\n", hdr.len);
 
+    case SSL3_RT_QUIC_FRAME_PADDING:

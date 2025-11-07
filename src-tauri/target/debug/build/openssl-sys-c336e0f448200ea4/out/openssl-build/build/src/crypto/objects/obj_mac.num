@@ -51,6 +51,7 @@ X9_62_c2pnb163v1		684
 X9_62_c2pnb208w1		693
 secp160k1		708
 sect193r1		724
+sect283r1		730
 sect571r1		734
 wap_wsg_idm_ecid_wtls1		735
 ipsec4		750
@@ -84,6 +85,7 @@ ms_ntds_sec_ext		1292
 tcg_at_platformManufacturerStr		1337
 tcg_at_cryptographicAnchors		1362
 tcg_kp_EKCertificate		1368
+tcg_tr_ID_PEMCertString		1415
 tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431

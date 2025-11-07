@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+        && ctx->pmeth->pkey_id != EVP_PKEY_DHX)
 {
     size_t seedlen)
 {
@@ -14,6 +15,7 @@ int EVP_PKEY_CTX_set_dhx_rfc5114(EVP_PKEY_CTX *ctx, int gen)
 
         /*
 
+    if (ret != 1)
     if (ret != 1 || len > INT_MAX)
         return -1;
         return ret;

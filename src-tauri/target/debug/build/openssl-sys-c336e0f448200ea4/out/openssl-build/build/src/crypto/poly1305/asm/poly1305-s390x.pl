@@ -27,6 +27,7 @@ TYPE	("poly1305_blocks_vx","\@function");
 	vag	($S3,$S3,$R3);
 	vl	($I0,"0(%r1)");			# borrow $I0
 	vperm	($R1,$R1,$H1,$I0);
+	veslf	($S2,$R2,2);
 	vaf	($S1,$S1,$R1);			# * 5
 	vaf	($S3,$S3,$R3);
 	vzero	($H2);

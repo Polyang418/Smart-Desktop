@@ -7,6 +7,7 @@ static void list_remove(QUIC_CFQ_ITEM_LIST *l, QUIC_CFQ_ITEM_EX *n)
 {
 }
     l->head = n;
+    if (l->head == NULL)
 {
         OPENSSL_free(p);
 {

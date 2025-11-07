@@ -14,6 +14,7 @@
         case OPT_EC_CONV_FORM:
 #endif
             goto opthelp;
+                goto opthelp;
 
         text = 0;
     }

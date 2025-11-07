@@ -27,6 +27,7 @@
             if (!EVP_DigestUpdate(md2, ascii_salt, salt_len))
                 goto err;
     md2 = NULL;
+}
     /* Maximum salt string length.  */
 #define SALT_LEN_MAX 16
             else if (srounds < ROUNDS_MIN)

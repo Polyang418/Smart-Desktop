@@ -19,6 +19,7 @@
             /* We'll use the ENGINE's private digest definition */
             ctx->engine = impl;
         cleanup_old_md_data(ctx, 1);
+}
         goto legacy;
 }
 /* The caller can assume that this removes any secret data from the context */

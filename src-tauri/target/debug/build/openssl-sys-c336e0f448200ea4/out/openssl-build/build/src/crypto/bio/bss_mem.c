@@ -14,6 +14,7 @@ static int mem_buf_sync(BIO *b)
         }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;
+    BUF_MEM *bm, *bo; /* bio_mem, bio_other */
     off = (bm->data == bo->data) ? 0 : bm->data - bo->data;
         bm->max = bo->max - num;
     case BIO_C_SET_BUF_MEM:

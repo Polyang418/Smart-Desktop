@@ -25,4 +25,5 @@ int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
         for (j = 0; j < OSSL_NELEM(synp[i].synonyms); ++j) {
     }
     instrcp = OPENSSL_memdup(suitestr, inplen + 1);
+        /* add a NUL like strtok would if we're not at the end */
             st = NULL;

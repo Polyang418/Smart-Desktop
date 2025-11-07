@@ -67,3 +67,4 @@
 ___
 foreach (split("\n",$code)) {
 	(m/\bdup\b/ and (s/\.[24]s/.2d/g or 1))			or
+	(m/\bum(ul|la)l\b/ and (s/\.4s/.2s/g or 1))		or

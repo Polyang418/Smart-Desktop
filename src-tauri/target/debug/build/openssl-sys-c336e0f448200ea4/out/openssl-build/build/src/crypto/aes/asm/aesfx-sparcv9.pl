@@ -2,6 +2,7 @@
 # Switch from faligndata to fshiftorx, which allows to omit alignaddr
 .align	32
 	and		$inp, 7, $tmp		! is input aligned?
+1:	call		.+8
 	ldd		[$key + 32], %f6	! round[2]
 	add		$out, 16, $inp
 .globl	aes_fx_decrypt

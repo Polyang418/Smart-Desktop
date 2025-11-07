@@ -7,3 +7,4 @@ int ENGINE_set_load_ssl_client_cert_function(ENGINE *e,
         return NULL;
     }
     if (e->funct_ref == 0) {
+        ERR_raise(ERR_LIB_ENGINE, ENGINE_R_NO_LOAD_FUNCTION);

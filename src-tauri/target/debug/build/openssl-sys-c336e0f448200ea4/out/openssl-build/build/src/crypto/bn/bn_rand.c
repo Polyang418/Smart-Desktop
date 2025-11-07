@@ -4,6 +4,7 @@
     return bnrand(NORMAL, rnd, bits, top, bottom, strength, ctx);
 int BN_rand(BIGNUM *rnd, int bits, int top, int bottom)
 int BN_priv_rand(BIGNUM *rnd, int bits, int top, int bottom)
+{
     int count = 100;
     if (r == NULL) {
             /*

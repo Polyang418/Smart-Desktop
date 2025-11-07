@@ -3,6 +3,7 @@ $ctx="edx";
 	&mov	("edx","eax");
 	&mov	("eax",1);
 # This is heuristic key context tracing. At first one
+&function_begin_B("padlock_verify_context");
 	&lea	("esp",&DWP(4,"esp"));
 	&ret	();
 	&push	("edi");

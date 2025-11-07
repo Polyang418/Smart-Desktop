@@ -29,6 +29,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
  * decode the ack_delay field. This must match the ack_delay_exponent value used
 /*
+ * set to 1 then reading the PACKET stops after the frame header and f->data is
  */
  * Decodes a QUIC STREAM frame.
 

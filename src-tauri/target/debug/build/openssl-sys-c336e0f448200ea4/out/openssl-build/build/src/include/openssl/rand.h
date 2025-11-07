@@ -1,4 +1,5 @@
  *
+ * https://www.openssl.org/source/license.html
 
 #define HEADER_RAND_H
 

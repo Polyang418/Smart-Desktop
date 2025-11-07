@@ -9,6 +9,7 @@
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"
 #define BN_MASK2h (0xffff0000L)
+
 #ifdef BN_DEBUG
 #ifdef BN_RAND_DEBUG
         if (_bnum1->top < _bnum1->dmax) {                                                   \
@@ -20,6 +21,7 @@
     BIGNUM N; /* The modulus */
 };
  *
+
         : "=a"(low), "=d"(high)        \
 #if defined(__GNUC__) && __GNUC__ >= 2
             *(++ftl) = 0x0;                    \

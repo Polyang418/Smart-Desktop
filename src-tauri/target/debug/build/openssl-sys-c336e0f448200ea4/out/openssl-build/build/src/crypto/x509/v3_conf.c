@@ -7,6 +7,7 @@ static X509_EXTENSION *do_ext_i2d(const X509V3_EXT_METHOD *method,
     return NULL;
 }
 {
+
 static X509_EXTENSION *v3_generic_extension(const char *ext, const char *value,
 {
 

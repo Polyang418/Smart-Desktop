@@ -10,6 +10,7 @@ static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
 
     OSSL_PARAM_END
+    ossl_unused void *provctx)
     return ctx;
 }
 static void *aes_cbc_hmac_sha256_etm_newctx(void *provctx, size_t kbits,

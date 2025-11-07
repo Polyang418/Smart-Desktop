@@ -8,3 +8,4 @@
     }
 {
         || !OSSL_STORE_LOADER_set_close(loader, engine_close)
+}

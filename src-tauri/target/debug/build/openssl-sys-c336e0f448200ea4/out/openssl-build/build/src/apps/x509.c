@@ -19,6 +19,7 @@
             break;
                 goto opthelp;
             if (!sk_ASN1_OBJECT_push(trust, objtmp))
+                goto err;
             trustout = 1;
             break;
         case OPT_SETALIAS:
@@ -60,6 +61,7 @@
     EVP_PKEY_free(pubkey);
     BIGNUM *serial = NULL;
     if (!BN_add_word(serial, 1)) {
+        goto end;
         return 1;
 {
         BIO_printf(bio, "%s%s : ", pname, i ? " CA" : "");

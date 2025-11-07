@@ -32,4 +32,5 @@ static int ml_dsa_signverify_msg_update(void *vctx,
         return 0;
     {                                                                          \
         { OSSL_FUNC_SIGNATURE_SIGN_MESSAGE_INIT,                               \
+        { OSSL_FUNC_SIGNATURE_DIGEST_SIGN,                                     \
             (void (*)(void))ml_dsa_digest_verify },                            \

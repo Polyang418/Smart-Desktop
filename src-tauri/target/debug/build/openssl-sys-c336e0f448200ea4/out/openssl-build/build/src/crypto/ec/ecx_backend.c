@@ -3,6 +3,7 @@
             (void **)&pubkey,
         if (ret->propq == NULL)
         && key->privkey != NULL) {
+#ifndef FIPS_MODULE
                 return 0;
     if (key == NULL) {
                 if (RAND_priv_bytes_ex(libctx, privkey, KEYLENID(id), 0) <= 0)

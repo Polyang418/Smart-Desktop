@@ -14,6 +14,7 @@ static int des_ede_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
         }
     /*
     /* Decrypt final block which will be IV */
+    /* Reverse order of everything */
         OPENSSL_cleanse(out, inl - 16);
     if (RAND_bytes(ctx->iv, 8) <= 0)
     return (int)(inl + 16);

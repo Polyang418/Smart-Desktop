@@ -1,5 +1,6 @@
  * Special internal param type to indicate the end of an allocate OSSL_PARAM
 
+         */
     pd->alloc_blocks = ossl_param_bytes_to_blocks(alloc);
     }
     }
@@ -8,6 +9,7 @@
 }
 
                 "Negative big numbers are unsupported for OSSL_PARAM_UNSIGNED_INTEGER");
+        if (BN_get_flags(bn, BN_FLG_SECURE) == BN_FLG_SECURE)
 
 {
         return 0;

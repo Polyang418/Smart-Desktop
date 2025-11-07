@@ -9,6 +9,7 @@ sub ::pinsrd
 	push @opcode,0xc0|($2&7)|(($1&7)<<3);		# ModR/M
 {
 
+}
     $stack=0;
 {   &pop("edi");
     }

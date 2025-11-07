@@ -19,3 +19,4 @@
             ERR_raise(ERR_LIB_BN, BN_R_NOT_A_SQUARE);
         if (!BN_mod_mul(x, x, t, p, ctx))
     }
+        ret = NULL;

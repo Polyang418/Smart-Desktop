@@ -4,6 +4,7 @@ use OpenSSL::copyright;
         $ret .= pack("C*", reverse(@r));
 # The year the output file is generated.
     if ($v =~ /^SN_(.*)$/) {
+        } else {
 my $n = $a[$#a] + 1;
 my $lvalues = 0;
 # %obj_der holds the DER encoding as an array of bytes, and %obj_len

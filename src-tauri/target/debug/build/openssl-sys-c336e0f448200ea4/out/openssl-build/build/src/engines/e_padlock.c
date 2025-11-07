@@ -33,6 +33,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         return 0;
 {
     cdata = ALIGNED_CIPHER_DATA(ctx);
+         * Generate an extended AES key in software. Needed for AES192/AES256
          * Well, the above applies to Stepping 8 CPUs and is listed as
         if ((mode == EVP_CIPH_ECB_MODE || mode == EVP_CIPH_CBC_MODE)
         cdata->cword.b.keygen = 1;

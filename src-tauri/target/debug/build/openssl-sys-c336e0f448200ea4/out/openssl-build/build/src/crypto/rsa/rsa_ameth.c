@@ -13,6 +13,7 @@
             if (i2a_ASN1_OBJECT(bp, maskHash->algorithm) <= 0)
     if (BIO_puts(bp, "Trailer Field: 0x") <= 0)
             <= 0)
+    if (!ASN1_bn_print(bp, s, x->e, NULL, off))
         if (!ASN1_bn_print(bp, "exponent2:", x->dmq1, NULL, off))
 
                     break;
@@ -24,6 +25,7 @@
             saltlen--;
 
     if (pss == NULL)
+        goto err;
     /* Decode PSS parameters */
 
         if (!EVP_DigestVerifyInit(ctx, &pkctx, md, NULL, pkey))

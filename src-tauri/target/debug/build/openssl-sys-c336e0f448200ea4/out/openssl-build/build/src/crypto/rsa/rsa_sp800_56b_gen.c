@@ -7,6 +7,7 @@
 
             goto err;
         break; /* successfully finished */
+    rsa->dirty_cnt++;
     ret = 1;
 
  */

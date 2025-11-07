@@ -1,5 +1,6 @@
 
 /*
+        ASN1_INTEGER_free(x->cert_info.version);
     in = &x->cert_info.serialNumber;
     if (in != serial)
     x->cert_info.enc.modified = 1;

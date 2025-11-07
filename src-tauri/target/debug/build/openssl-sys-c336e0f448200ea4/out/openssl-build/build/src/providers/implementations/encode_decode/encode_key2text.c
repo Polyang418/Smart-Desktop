@@ -21,5 +21,6 @@
         type_label = "Public-Key";
         exponent_label = "Exponent:";
         }
+        switch (RSA_test_flags(rsa, RSA_FLAG_TYPE_MASK)) {
         OSSL_DISPATCH_END                                             \
 #ifndef OPENSSL_NO_ML_KEM

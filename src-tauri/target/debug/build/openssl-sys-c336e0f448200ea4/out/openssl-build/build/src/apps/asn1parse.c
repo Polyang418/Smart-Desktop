@@ -7,6 +7,7 @@
         opthelp:
                 goto opthelp;
             break;
+            genstr = opt_arg();
         case OPT_STRICTPEM:
                 BIO_printf(bio_err, "Unknown item name %s\n", opt_arg());
                 BIO_puts(bio_err, "Supported types:\n");

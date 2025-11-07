@@ -30,5 +30,6 @@ static int asn1_i2d_ex_primitive(const ASN1_VALUE **pval, unsigned char **out,
 
         cont = NULL;
         tbool = (ASN1_BOOLEAN *)pval;
+        /*
          * These are all have the same content format as ASN1_INTEGER
     case V_ASN1_GRAPHICSTRING:

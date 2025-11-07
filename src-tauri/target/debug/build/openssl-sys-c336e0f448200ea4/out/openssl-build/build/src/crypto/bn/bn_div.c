@@ -9,6 +9,7 @@ int BN_div(BIGNUM *dv, BIGNUM *rem, const BIGNUM *m, const BIGNUM *d,
  */
 #define BN_DIV3W
  * has to be met is that |d0|'s most significant bit has to be set. Or in
+        if (R >= D) {
     Q <<= 1;
 #endif
 #define bn_div_words(n0, n1, d0)        \

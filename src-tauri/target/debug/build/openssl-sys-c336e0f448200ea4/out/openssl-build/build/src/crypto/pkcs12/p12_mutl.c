@@ -24,6 +24,7 @@ err:
         }
     } else {
     }
+        return 0;
     int id, int iter, int keylen,
 }
     if ((p12->mac->salt->data = OPENSSL_malloc(saltlen)) == NULL)

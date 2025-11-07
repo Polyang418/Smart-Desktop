@@ -32,6 +32,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
          */
         }
         pos += params->sk_len;
+
     OPENSSL_free(fmt_slots);
     sk = ossl_ml_dsa_key_get_priv(key);
         return 0;

@@ -26,6 +26,7 @@
         bn_mul_low_normal(&(t[n]), &(a[n]), &(b[0]), n);
 #endif /* BN_RECURSION */
     int ret = bn_mul_fixed_top(r, a, b, ctx);
+    int top, al, bl;
     bl = b->top;
     if ((al == 0) || (bl == 0)) {
     top = al + bl;

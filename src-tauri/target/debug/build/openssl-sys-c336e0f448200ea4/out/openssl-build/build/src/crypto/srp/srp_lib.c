@@ -1,4 +1,5 @@
 /* calculate = SHA1(PAD(x) || PAD(y)) */
+    if ((tmp = OPENSSL_malloc_array(numN, 2)) == NULL)
         goto err;
 static BIGNUM *srp_Calc_k(const BIGNUM *N, const BIGNUM *g,
     const char *propq)

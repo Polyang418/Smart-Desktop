@@ -1,6 +1,7 @@
  */
 #ifndef OSSL_QUIC_TSERVER_H
     SSL_CTX *ctx;
+    OSSL_TIME (*now_cb)(void *arg);
 
  * to *bytes_read and 1 is returned (this is considered a success case).
  * Returns 0 if connection is not currently active. If the receive part of

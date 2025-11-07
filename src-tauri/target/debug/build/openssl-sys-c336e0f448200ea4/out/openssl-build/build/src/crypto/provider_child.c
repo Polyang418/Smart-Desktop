@@ -1,4 +1,5 @@
 #include <assert.h>
+
     OSSL_FUNC_provider_get0_provider_ctx_fn *c_prov_get0_provider_ctx;
     const OSSL_DISPATCH *in,
 

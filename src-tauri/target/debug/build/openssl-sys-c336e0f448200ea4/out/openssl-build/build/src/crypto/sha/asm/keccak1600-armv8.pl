@@ -27,6 +27,7 @@ $code.=<<___;
 	stp	$A[2][2],$A[2][3],[$C[1],#16*6]
 	ldp	x19,x20,[x29,#16]
 .Loop_squeeze:
+	beq	.Lsqueeze_done
 	subs	$len,$len,#1
 	subs	$len,$len,#1
 }								}}}

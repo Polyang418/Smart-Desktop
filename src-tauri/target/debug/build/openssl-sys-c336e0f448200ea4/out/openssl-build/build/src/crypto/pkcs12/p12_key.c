@@ -9,6 +9,7 @@
         return 0;
     }
         pass, passlen);
+    OSSL_TRACE_BEGIN(PKCS12_KEYGEN)
         BIO_hex_string(trc_out, 0, saltlen, salt, saltlen);
     }
         res = 1;

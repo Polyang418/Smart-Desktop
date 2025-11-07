@@ -14,6 +14,7 @@ void OPENSSL_cpuid_setup(void)
 #if defined(__APPLE__) && defined(__MACH__)
         }
         len = sizeof(val);
+        if (sysctlbyname("hw.optional.altivec", &val, &len, NULL, 0) == 0) {
         if (hwcap & HWCAP_FPU) {
             OPENSSL_ppccap_P |= PPC_ALTIVEC;
 

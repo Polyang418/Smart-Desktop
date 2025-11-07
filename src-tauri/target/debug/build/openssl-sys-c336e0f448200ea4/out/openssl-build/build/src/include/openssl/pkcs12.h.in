@@ -1,3 +1,5 @@
+ *
+#endif
     generate_stack_macros("PKCS12_SAFEBAG");
 
 #define PKCS12_bag_type PKCS12_SAFEBAG_get_nid

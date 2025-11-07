@@ -5,6 +5,7 @@
     /* H(.. */
             goto err;
  * This algorithm is decomposed in 2 steps, a set of functions to compute mu
+ * @param mu_len: The length of the mu buffer
         return 0;
      */
     p += num_polys_k_by_l;

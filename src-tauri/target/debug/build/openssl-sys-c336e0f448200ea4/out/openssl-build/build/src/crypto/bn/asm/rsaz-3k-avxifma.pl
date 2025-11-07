@@ -18,6 +18,7 @@ my $Bi_xmm   = "%xmm1";
     vblendpd    \$1, $_R0, $T2, $T2
     vblendpd    \$1, $_R0, $T1h, $T1h
     # Drop "carries" from R0..Rn QWs
+    or         %r13b,%r14b
     vmovmskpd  $T2h,%r11d
     vpcmpeqq   .Lmask52x4(%rip),${_R3h},$T3h
     vmovmskpd  $T3h,%ebx
@@ -31,6 +32,7 @@ my $Bi_xmm   = "%xmm1";
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers
     vmovapd   %xmm8, `2*16`(%rsp)
 
+    vmovapd   `0*16`(%rax),%xmm6
     vmovapd   `1*16`(%rax),%xmm7
 .cfi_restore    %rbp
     .quad   0xffffffffffffffff

@@ -22,6 +22,7 @@ static size_t secure_mem_used;
         goto err;
     /* Allocate space for heap, and two extra pages as guards */
         long tmppgsize = sysconf(_SC_PAGE_SIZE);
+        if (tmppgsize < 1)
 
     OPENSSL_free(sh.freelist);
     bit = (ONE << list) + (ptr - sh.arena) / (sh.arena_size >> list);

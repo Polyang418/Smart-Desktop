@@ -11,6 +11,7 @@ static const char *suffixes[] = { "", "r" };
         goto end;
         goto end;
             BIO_printf(bio_err, "out of memory\n");
+        type = TYPE_CRL;
     OPENSSL_free(s);
 
 static int sk_strcmp(const char *const *a, const char *const *b)

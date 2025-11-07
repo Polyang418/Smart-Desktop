@@ -16,6 +16,7 @@
 	jne	.Lnotskylakex
 					# ZMM state support even if one uses
 	lea	8($arg1),$arg1
+	jnz	.Laligned
 	je	.Lno_data
 	cmovnz	$arg3,%rax
 	clflush	($out)

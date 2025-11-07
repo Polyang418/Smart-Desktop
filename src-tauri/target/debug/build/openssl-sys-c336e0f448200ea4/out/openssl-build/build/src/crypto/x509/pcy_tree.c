@@ -6,6 +6,7 @@ static void expected_print(BIO *channel,
     tree->node_maximum = OPENSSL_POLICY_TREE_NODES_MAX;
         goto bad_tree;
      * policy mapping are inhibited at each level.
+        X509 *x = sk_X509_value(certs, i);
         uint32_t ex_flags = X509_get_extension_flags(x);
         cache = ossl_policy_cache_set(x);
             level->flags |= X509_V_FLAG_INHIBIT_ANY;

@@ -1,6 +1,7 @@
 /*
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
+ * cryptographic resources needed to decrypt QUIC packets for that connection.
  * to any particular DCID resolution mechanism.
  * unprocessed (i.e., encrypted, unvalidated) data received from the network.
  *

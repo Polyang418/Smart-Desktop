@@ -1,4 +1,5 @@
 # March 2010
+#
 # 64-bit build	56				50	(+12%)
 # cycles to process one byte on UltraSPARC pre-Tx CPU and ~24 on T1.
 .register	%g2,#scratch

@@ -8,6 +8,7 @@
             verbose = 1;
                 "Error, unable to initialise %s parameters\n",
             goto end;
+    }
         }
     BIO_free_all(out);
     if (!EVP_PKEY_get_bn_param(dh, OSSL_PKEY_PARAM_FFC_P, &bn_p)

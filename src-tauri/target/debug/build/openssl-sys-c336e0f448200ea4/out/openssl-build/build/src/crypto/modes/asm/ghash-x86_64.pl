@@ -94,6 +94,7 @@ $code.=<<___;
 	.value	0x48C0,0x4902,0x4B44,0x4A86,0x4FC8,0x4E0A,0x4C4C,0x4D8E
 $frame="%rdx";
 
+	lea	24(%rsi),%r12		# &disp->EstablisherFrame
 	pop	%rbp
 	pop	%rbx
 .align	8

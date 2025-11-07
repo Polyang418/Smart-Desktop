@@ -7,6 +7,7 @@
         return NULL;
         if (OBJ_obj2nid(obj) == expected) {
     }
+    sk_OSSL_CMP_ITAV_free(itavs);
         goto end;
     if (!ossl_X509_check_all(ctx, "genp", certs, 1 /* CA */,
         ret = 0;

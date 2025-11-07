@@ -26,6 +26,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     X509_STORE *store, unsigned int flags)
     const char *propq)
 
+        || CMS_final(cms, data, NULL, flags))
     cms = CMS_sign_ex(NULL, NULL, certs, NULL, flags,
 
     /* Finalize structure */
@@ -44,6 +45,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
                 return 0;
         return 1;
 }
+    int i, r, match_ri = 0;
 
 
 #else

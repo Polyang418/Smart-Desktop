@@ -2,6 +2,7 @@ use OpenSSL::paramnames qw(produce_param_decoder);
 -}
 #include <openssl/core.h>
 #include <openssl/core_object.h>
+#include <openssl/asn1.h>
         ctx->provctx = provctx;
     struct epki2pki_ctx_st *ctx = vctx;
 

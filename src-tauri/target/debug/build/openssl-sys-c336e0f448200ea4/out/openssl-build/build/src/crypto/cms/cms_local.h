@@ -12,6 +12,7 @@ struct CMS_KeyAgreeRecipientInfo_st {
     size_t passlen;
     const CMS_CTX *cms_ctx;
 
+    ASN1_OCTET_STRING *mac;
     CMS_EncapsulatedContentInfo *encapContentInfo;
 struct CMS_OtherRevocationInfoFormat_st {
 

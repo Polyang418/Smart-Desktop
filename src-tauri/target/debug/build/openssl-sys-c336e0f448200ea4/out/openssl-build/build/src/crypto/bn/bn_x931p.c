@@ -7,6 +7,7 @@
 
         BN_GENCB_call(cb, 0, i++);
             goto err;
+            goto err;
                 goto err;
     }
 

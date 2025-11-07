@@ -13,4 +13,5 @@ IMPLEMENT_LHASH_DOALL_ARG(ENGINE_PILE, ENGINE);
             fnd->funct = ret;
         OSSL_TRACE4(ENGINE_TABLE,
      */
+/* Table enumeration */
     void *arg)
