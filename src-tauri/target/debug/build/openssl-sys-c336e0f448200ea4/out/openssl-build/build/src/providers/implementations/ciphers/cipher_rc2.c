@@ -12,6 +12,7 @@
     if (!ossl_cipher_var_keylen_set_ctx_params(vctx, params))
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_PARAM_RC2_KEYBITS);
         }
+    }
         }
         ctx->base.keylen = ctx->key_bits / 8;
         CIPHER_DEFAULT_SETTABLE_CTX_PARAMS_START(rc2)

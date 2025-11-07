@@ -13,6 +13,7 @@
     BIO_ADDRINFO_free(res);
             strcat(*ip_port, ":");
             strcat(*ip_port, port);
+
 #endif
     return (ret == 0);
 {

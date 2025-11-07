@@ -16,6 +16,7 @@
      */
     int (*release_record)(OSSL_RECORD_LAYER *rl, void *rechandle, size_t length);
     int (*get_alert_code)(OSSL_RECORD_LAYER *rl);
+    int (*set1_bio)(OSSL_RECORD_LAYER *rl, BIO *bio);
     /*
      * otherwise expect encrypted records. Ignored by protocol versions where
      */

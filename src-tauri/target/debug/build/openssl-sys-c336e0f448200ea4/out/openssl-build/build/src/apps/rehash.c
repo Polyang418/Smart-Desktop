@@ -4,6 +4,7 @@
 };
 static const char *suffixes[] = { "", "r" };
 
+    unsigned int ndx = (type + hash) % OSSL_NELEM(hash_table);
 
 }
 

@@ -24,6 +24,7 @@ poly1305_emit:
 # ifdef __ARMEB__
 	rev	$h3,$h3
 	strb	$h0,[$mac,#3]
+	orr	r3,r3,r5,lsl#6
 
 	vmlal.u32	$D0,$R2,${S3}[1]
 	@

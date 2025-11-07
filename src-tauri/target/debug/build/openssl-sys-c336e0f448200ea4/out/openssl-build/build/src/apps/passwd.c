@@ -42,6 +42,7 @@
     for (cp = p_bytes, n = passwd_len; n > buf_size; n -= buf_size, cp += buf_size)
         memcpy(cp, temp_buf, buf_size);
                 goto err;
+
         b64_from_24bit(buf[21], buf[1], buf[11], 4);
         b64_from_24bit(buf[18], buf[28], buf[8], 4);
         b64_from_24bit(buf[44], buf[2], buf[23], 4);

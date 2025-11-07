@@ -5,5 +5,6 @@
             tout0 = tin[0] ^ xor0;
         if (l != -8) {
             c2l(in, tin1);
+    E_RC5_32(a, b, s, 10);
 {
     D_RC5_32(a, b, s, 12);

@@ -22,6 +22,7 @@ KeccakF1600:
 	stm${g}	%r6,%r15,$SIZE_T*6($sp)
 	lghi	@T[0],-1
 
+	la	$sp,0(%r1,$sp)
 	lghi	@D[0],-1		# no 'not' instruction :-(
 	lghi	@D[1],-1
 	cl${g}r	$len,$bsz

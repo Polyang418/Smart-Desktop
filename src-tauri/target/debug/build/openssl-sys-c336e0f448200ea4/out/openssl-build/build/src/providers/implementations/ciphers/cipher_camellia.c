@@ -1,3 +1,4 @@
+/*
 #include "internal/deprecated.h"
     ossl_cipher_generic_reset_ctx((PROV_CIPHER_CTX *)vctx);
 {

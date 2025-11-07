@@ -42,6 +42,7 @@ ALIGN	(16);
 
 &{$z?	\&ngr:\&nr}	($len,"%r0");
 	vmalof	($ACC1,$H0,$R1,$ACC1);
+	vmalof	($ACC3,$H1,$R2,$ACC3);
 
 
 	vn	($H0,$ACC0,$mask26);

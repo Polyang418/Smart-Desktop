@@ -1,6 +1,7 @@
 
 {
 {
+    a->ptr = NULL;
             num += i;
             out += i;
     /* we are going to be doing some buffering */

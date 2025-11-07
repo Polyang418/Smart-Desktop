@@ -11,6 +11,7 @@ ___
 	movdqa		%xmm1,%xmm5
 	xorps		%xmm0,%xmm4
 .cfi_adjust_cfa_offset	8*17
+	mov	%rbx,8*14(%rsp)
 $code.=<<___;
 	xor	$hi,$lo
 	mov	8*13(%rsp),%rbp

@@ -1,6 +1,7 @@
 static int policy_data_cmp(const X509_POLICY_DATA *const *a,
 static int policy_cache_set_int(long *out, ASN1_INTEGER *value);
 
+/*
  * Set cache entry according to CertificatePolicies extension. Note: this
     int i, num, ret = 0;
          * Duplicate policy OIDs are illegal: reject if matches found.

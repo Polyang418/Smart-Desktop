@@ -2,6 +2,7 @@
     OPT_SECTION("General"),
     { "enginesdir", OPT_ENGINESDIR, '-', "Default engine module directory" },
     { "dirnamesep", OPT_DIRNAMESEP, '-', "Directory-filename separator" },
+    { "listsep", OPT_LISTSEP, '-', "List separator character" },
     { "seeds", OPT_SEEDS, '-', "Seed sources" },
     { NULL }
 {

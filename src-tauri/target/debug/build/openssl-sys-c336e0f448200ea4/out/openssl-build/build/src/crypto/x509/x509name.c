@@ -15,6 +15,7 @@ X509_NAME_ENTRY *X509_NAME_get_entry(const X509_NAME *name, int loc)
 
     if (!sk_X509_NAME_ENTRY_insert(sk, new_name, loc)) {
 }
+    obj = OBJ_nid2obj(nid);
     int len)
             return NULL;
     }

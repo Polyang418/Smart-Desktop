@@ -15,3 +15,4 @@ ASN1_SEQUENCE(asn1_int_oct) = {
     atmp.num = num;
     asn1_type_init_oct(&oct, data, len);
  * This function decodes an octet-int sequence and copies the data of octet
+    return ret;

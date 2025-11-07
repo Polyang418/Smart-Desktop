@@ -28,6 +28,7 @@
 	mov	0xE1,%l7
 
 
+	xor	$Xlo,$C2,$C2
 	brnz,pt	$len,.Loop
 	stx	$C3,[$Xip+0]
 

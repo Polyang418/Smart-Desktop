@@ -4,6 +4,7 @@
  *     ctx A BN_CTX object.
  *     p1, p2, q1, q2 are returned if they are not NULL.
         Xq2 = test->Xq2;
+    Xqo = BN_CTX_get(ctx);
 
             goto err;
         break; /* successfully finished */
@@ -13,6 +14,7 @@
  */
     }
         return 0;
+    if (EVP_RAND_get_strength(rng) < ossl_ifc_ffc_compute_security_bits(nbits)) {
  * Returns: -1 = error,
  *           1 = success.
     int ret = -1;

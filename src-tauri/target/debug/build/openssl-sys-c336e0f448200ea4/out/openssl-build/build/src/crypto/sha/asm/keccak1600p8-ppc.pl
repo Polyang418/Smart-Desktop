@@ -37,6 +37,7 @@ ___
 	srdi	r7,r7,8
 	ble	.Lsqueeze_done
 	.long	0
+}
 	.quad	1,  44
 	.quad	0x0000000080000001,0
 	.quad	0x8000000000008009,0

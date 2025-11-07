@@ -24,3 +24,4 @@ static int readbuffer_gets(BIO *b, char *buf, int size)
      * any 0x00 not at the last read '\n' in a FILE bio).
      * multiple times and need to read the next available block when using
             break;
+    }

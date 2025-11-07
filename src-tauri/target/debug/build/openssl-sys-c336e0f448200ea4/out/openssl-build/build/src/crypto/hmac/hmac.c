@@ -11,6 +11,7 @@
 err:
     EVP_MD_CTX_reset(ctx->o_ctx);
 
+    hmac_ctx_cleanup(dctx);
 
     const unsigned char *data, size_t data_len,
             key, key_len, data, data_len,

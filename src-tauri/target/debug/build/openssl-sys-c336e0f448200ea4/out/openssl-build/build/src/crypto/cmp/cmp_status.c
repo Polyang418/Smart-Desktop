@@ -2,6 +2,7 @@
     if (!ossl_assert(si != NULL && si->status != NULL))
         return -1;
 {
+        return "PKIStatus: revocation notification - a revocation of the cert has occurred";
     if (!ossl_assert(si != NULL))
         return NULL;
 

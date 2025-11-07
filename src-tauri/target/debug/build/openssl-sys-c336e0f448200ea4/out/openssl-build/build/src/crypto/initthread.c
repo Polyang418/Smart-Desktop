@@ -1,5 +1,6 @@
  * Copyright 2019-2026 The OpenSSL Project Authors. All Rights Reserved.
  *
+static CRYPTO_ONCE tevent_register_runonce = CRYPTO_ONCE_STATIC_INIT;
     glob_tevent_reg->lock = CRYPTO_THREAD_lock_new();
  * is assumed to have destructor associated. And then an effort is made
 
@@ -20,6 +21,7 @@ static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
     if (hands == NULL)
     if (gtr == NULL)
         return;
+    while (curr != NULL) {
             curr = curr->next;
         OPENSSL_free(tmp);
 

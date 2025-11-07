@@ -1,6 +1,7 @@
  */
     while (l_index < idx) {
 /*
+    int ret;
     ocb128_f stream)
     ctx->keyenc = keyenc;
 

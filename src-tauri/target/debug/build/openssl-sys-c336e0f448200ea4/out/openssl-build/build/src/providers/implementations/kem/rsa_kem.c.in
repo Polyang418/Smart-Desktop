@@ -7,6 +7,7 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
     return name2id(name, rsakem_opname_id_map, OSSL_NELEM(rsakem_opname_id_map));
     if (dstctx == NULL)
         return NULL;
+        return 0;
     if (!ossl_rsa_key_op_get_protect(vrsa, operation, &protect))
     prsactx->rsa = vrsa;
 

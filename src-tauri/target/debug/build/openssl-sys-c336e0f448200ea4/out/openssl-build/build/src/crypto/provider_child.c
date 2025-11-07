@@ -13,6 +13,7 @@
             break;
             gbl->c_prov_up_ref
             /* Just ignore anything we don't understand */
+        }
     gbl->c_provider_deregister_child_cb(gbl->handle);
 }
 

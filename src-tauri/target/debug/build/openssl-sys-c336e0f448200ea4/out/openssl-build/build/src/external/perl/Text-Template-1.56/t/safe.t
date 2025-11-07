@@ -5,4 +5,5 @@ else {
 
 
 isa_ok $template1, 'Text::Template';
+sub my_broken {
 }

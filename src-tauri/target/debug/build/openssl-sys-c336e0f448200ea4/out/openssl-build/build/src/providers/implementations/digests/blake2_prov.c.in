@@ -6,6 +6,7 @@
 }
 /* clang-format on */
                                                                                                                   \
+            ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);                                              \
         return 1;                                                                                                 \
     static OSSL_FUNC_digest_final_fn blake##variantsize##_internal_final;                                         \
     }                                                                                                             \

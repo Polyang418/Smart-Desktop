@@ -43,8 +43,10 @@
 	umlal	$ACC4,$IN23_3,${R1}[2]
 	 ubfx	x11,x13,#14,#26
 	add	$IN01_3,$IN01_3,$H3
+	 fmov	$IN01_0,x4
 
 	umlal	$ACC3,$IN01_3,${R0}[0]
+	 add	x13,$padbit,x13,lsr#40
 	// and P. Schwabe
 	add	$ACC4,$ACC4,$T0.2d	// h3 -> h4
 	bic	$H3,#0xfc,lsl#24	// &=0x03ffffff

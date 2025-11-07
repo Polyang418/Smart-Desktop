@@ -8,6 +8,7 @@
 #endif
 /* Check availability of the engine */
 #define AES_set_encrypt_key padlock_aes_set_encrypt_key
+ */
 /* ===== Here comes the "real" engine ===== */
             int rounds : 4;
     struct padlock_cipher_data *ctx);
@@ -24,6 +25,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
         }
             return 0;
     unsigned char *out, size_t blocks,
+#define EVP_CIPHER_block_size_ECB AES_BLOCK_SIZE
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
 
     /* No specific cipher => return a list of supported nids ... */

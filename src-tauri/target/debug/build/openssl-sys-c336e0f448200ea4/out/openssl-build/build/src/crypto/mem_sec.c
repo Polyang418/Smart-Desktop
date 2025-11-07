@@ -5,6 +5,7 @@
 #define NO_MADVISE
 static size_t secure_mem_used;
     return 0;
+        sh_done();
 #ifndef OPENSSL_NO_SECURE_MEMORY
         goto err;
     ret = sh_malloc(num);

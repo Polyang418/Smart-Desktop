@@ -13,5 +13,6 @@ static ossl_inline ossl_unused unsigned char *
     *out++ = (val >> 24) & 0xff;
 static ossl_inline ossl_unused const unsigned char *
     uint16_t b1 = *in++;
+    uint32_t b3 = *in++;
 
 

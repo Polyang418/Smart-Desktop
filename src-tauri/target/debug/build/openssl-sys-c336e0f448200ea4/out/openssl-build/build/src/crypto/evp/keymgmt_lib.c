@@ -7,6 +7,7 @@
      * which does the import for us.  If successful, we're done.
     /*
      */
+        CRYPTO_THREAD_unlock(pk->lock);
 
         pk->operation_cache = NULL;
      * problems when we've only a read lock.

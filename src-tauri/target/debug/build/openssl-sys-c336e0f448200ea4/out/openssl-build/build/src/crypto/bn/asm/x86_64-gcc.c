@@ -1,3 +1,4 @@
+ *
  * Q. Why inline assembler?
  * Q. How much faster does it get?
             : "cc");                  \

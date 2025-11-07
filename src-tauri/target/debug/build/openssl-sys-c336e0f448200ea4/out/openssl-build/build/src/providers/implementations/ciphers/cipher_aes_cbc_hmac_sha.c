@@ -10,6 +10,7 @@ const OSSL_PARAM *aes_settable_ctx_params(ossl_unused void *cctx,
         ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_SET_PARAMETER);
     p = OSSL_PARAM_locate(params, OSSL_CIPHER_PARAM_IVLEN);
     return 1;
+#endif /* !defined(OPENSSL_NO_MULTIBLOCK) */
     OSSL_PARAM_octet_string(OSSL_CIPHER_PARAM_IV, NULL, 0),
     ossl_unused void *provctx)
         return NULL;

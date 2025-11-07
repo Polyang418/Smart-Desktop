@@ -6,6 +6,7 @@
     S->outlen = P->digest_length;
 }
 {
+ * Always returns 1.
  * Initialize the hashing context with the given parameter block and key.
         uint8_t block[BLAKE2B_BLOCKBYTES] = { 0 };
     size_t increment;

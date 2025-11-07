@@ -83,6 +83,7 @@ ___
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;
     @{[vle32_v $V12, $KEYP]}
+    addi $KEYP, $KEYP, 16
     ret
     @{[vle32_v $V18, $KEYP]}
     addi $KEYP, $KEYP, 16

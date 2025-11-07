@@ -75,6 +75,7 @@ err:
             0 /* disconnect */, ok);
     OSSL_HTTP_REQ_CTX_free(rctx);
     char *mbuf = NULL;
+    time_t max_time = timeout > 0 ? time(NULL) + timeout : 0;
 
 
         if (proxypass != NULL)

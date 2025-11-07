@@ -56,6 +56,7 @@ ___
 	 sub		`64+7*8`(%rsp),@ptr[7]
 
 .cfi_push	%r14
+___
 	# +64	distances between inputs and outputs
 	vmovdqu	($key),$zero			# 0-round key
 	vmovdqu	(@ptr[6]),@out[6]

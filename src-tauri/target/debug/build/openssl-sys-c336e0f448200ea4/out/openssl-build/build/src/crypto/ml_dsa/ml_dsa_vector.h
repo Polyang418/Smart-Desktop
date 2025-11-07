@@ -13,3 +13,4 @@ static ossl_inline ossl_unused void
 {
 {
     for (i = 0; i < out->num_poly; i++)
+}

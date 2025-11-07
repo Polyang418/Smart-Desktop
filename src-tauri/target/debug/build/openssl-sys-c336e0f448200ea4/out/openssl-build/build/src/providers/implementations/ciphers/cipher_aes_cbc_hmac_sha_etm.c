@@ -1,6 +1,7 @@
 #include "cipher_aes_cbc_hmac_sha_etm.h"
 
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_PARAM_AEAD_MAC_KEY);
+    p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_HMAC_PARAM_MAC);
             ERR_raise(ERR_LIB_PROV, PROV_R_FAILED_TO_GET_PARAMETER);
         ctx->taglen = sz;
 static int aes_dinit(void *ctx, const unsigned char *key, size_t keylen,

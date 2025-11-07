@@ -13,6 +13,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 
     ctx->verify_message = 1;
         goto err;
+    if (EVP_MD_xof(md)) {
     }
     OSSL_FUNC_signature_set_ctx_params_fn *set_ctx_params,
         if (!EC_KEY_up_ref(ec))

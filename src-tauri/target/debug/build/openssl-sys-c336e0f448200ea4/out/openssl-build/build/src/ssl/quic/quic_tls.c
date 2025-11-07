@@ -4,6 +4,7 @@
 static int quic_free(OSSL_RECORD_LAYER *r);
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
         for (; fns->function_id != 0; fns++) {
+         * We only look up the suite_id/MD for internal callers. Not used in the
         }
     }
     return 1;

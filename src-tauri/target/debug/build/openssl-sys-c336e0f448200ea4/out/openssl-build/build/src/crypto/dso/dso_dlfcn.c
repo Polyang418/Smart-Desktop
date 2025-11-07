@@ -20,6 +20,7 @@
  * See IBM's AIX Version 7.2, Technical Reference:
  */
 #include <sys/ldr.h>
+ * address of a function, which is just located in the DATA segment instead of
 
         dl->dli_fname = NULL;
             member = this_ldi->ldinfo_filename + buffer_sz;

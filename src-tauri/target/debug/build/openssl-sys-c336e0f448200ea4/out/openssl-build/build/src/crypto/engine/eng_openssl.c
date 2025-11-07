@@ -41,4 +41,5 @@ static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
 
         return 1;
 
+
     *pmeth = NULL;

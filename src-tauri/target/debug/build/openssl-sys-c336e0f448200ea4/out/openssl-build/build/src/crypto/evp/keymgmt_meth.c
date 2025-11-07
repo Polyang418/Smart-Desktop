@@ -22,6 +22,7 @@ int evp_keymgmt_get_number(const EVP_KEYMGMT *keymgmt)
 {
     return keymgmt->type_name;
 {
+}
         return NULL;
     return keymgmt->gen_settable_params(NULL, provctx);
 

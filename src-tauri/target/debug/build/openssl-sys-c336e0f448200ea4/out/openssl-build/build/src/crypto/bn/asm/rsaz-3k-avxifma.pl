@@ -31,6 +31,7 @@ my $Bi_xmm   = "%xmm1";
     vmovapd (%rdx,%r10), $T1
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers
     vmovapd   %xmm8, `2*16`(%rsp)
+    vmovapd   $zero, $R0_0
 
     vmovapd   `0*16`(%rax),%xmm6
     vmovapd   `1*16`(%rax),%xmm7

@@ -49,6 +49,7 @@ typedef struct {
             {
 static void aesni_cbc_hmac_sha1_set_mac_key(void *vctx,
     memset(hmac_key, 0, sizeof(hmac_key));
+
     if (aad_len != EVP_AEAD_TLS1_AAD_LEN)
         if ((ctx->aux.tls_ver = p[aad_len - 4] << 8 | p[aad_len - 3]) >= TLS1_1_VERSION) {
                 return 0;

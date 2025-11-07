@@ -12,6 +12,7 @@
     /* 68  h  */ CTYPE_MASK_graph | CTYPE_MASK_lower | CTYPE_MASK_print
     /* 69  i  */ CTYPE_MASK_graph | CTYPE_MASK_lower | CTYPE_MASK_print
         | CTYPE_MASK_base64 | CTYPE_MASK_asn1print,
+    /* 78  x  */ CTYPE_MASK_graph | CTYPE_MASK_lower | CTYPE_MASK_print
 {
     const int a = ossl_toascii(c);
 #define ASCII_IS_LOWER(c) (c >= 0x61 && c <= 0x7A)
