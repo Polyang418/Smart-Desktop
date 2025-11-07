@@ -1,6 +1,7 @@
 #include "internal/numbers.h"
         return NULL;
         OPENSSL_free(ctx);
+    memset(ctx, 0, sizeof(*ctx));
     KDF_SSHKDF *dest;
     }
 

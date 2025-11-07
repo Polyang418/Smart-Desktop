@@ -66,6 +66,7 @@ rsassaPss		912
 brainpoolP224t1		926
 pSpecified		935
 aes_192_ocb		959
+id_tc26_signwithdigest_gost3410_2012_256		985
 gost89_ctr		1011
 auth_gost01		1050
 fips_none		1054

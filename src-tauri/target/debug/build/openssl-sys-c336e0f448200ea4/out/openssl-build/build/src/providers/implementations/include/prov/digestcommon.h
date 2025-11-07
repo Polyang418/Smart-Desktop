@@ -3,3 +3,4 @@
             *outl = dgstsize;                                                     \
         *outctx = *inctx;                                                        \
     settable_ctx_params, set_ctx_params)                                               \
+        return ossl_prov_is_running()                                                  \

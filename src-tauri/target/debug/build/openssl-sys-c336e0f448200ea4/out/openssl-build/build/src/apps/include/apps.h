@@ -10,5 +10,6 @@ int set_ext_copy(int *copy_type, const char *arg);
 
 
 extern char *psk_key;
+
 int app_isdir(const char *);
 } VERIFY_CB_ARGS;

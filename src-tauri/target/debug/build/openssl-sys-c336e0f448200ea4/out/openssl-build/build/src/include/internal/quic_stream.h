@@ -13,9 +13,11 @@
  * ossl_quic_sstream_get_stream_frame() cease to be valid after calling this function.
  */
 size_t ossl_quic_sstream_get_buffer_used(QUIC_SSTREAM *qss);
+    size_t num_iov);
 
  * Frees a QUIC_RSTREAM and any associated storage.
 
  * Adds received stream frame data to `qrs`. The `pkt_wrap` refcount is
  * times without calling ossl_quic_rstream_get_record() in between.
  */
+ * Returns 1 on success, 0 on error.

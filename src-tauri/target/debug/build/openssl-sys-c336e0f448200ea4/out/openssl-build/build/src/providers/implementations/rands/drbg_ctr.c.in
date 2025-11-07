@@ -2,6 +2,7 @@
 #include <openssl/crypto.h>
 #include <openssl/proverr.h>
     EVP_CIPHER_CTX *ctx_ecb;
+    int use_df;
         --n;
 __owur static int ctr_BCC_block(PROV_DRBG_CTR *ctr, unsigned char *out,
     return 1;

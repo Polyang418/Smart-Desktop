@@ -1,3 +1,4 @@
+ *
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
 #include <openssl/err.h>
@@ -15,6 +16,7 @@
             goto end;
         if (!BUF_MEM_grow(buf, BUFSIZ * 8))
                 num += i;
+    if (sk_OPENSSL_STRING_num(osk)) {
         for (i = 0; i < sk_OPENSSL_STRING_num(osk); i++) {
                 BIO_printf(bio_err, "'%s' is out of range\n",
             }

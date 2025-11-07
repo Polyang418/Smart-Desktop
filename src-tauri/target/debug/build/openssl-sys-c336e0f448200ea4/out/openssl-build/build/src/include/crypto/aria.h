@@ -2,3 +2,4 @@
 #define ARIA_ENCRYPT 1
 
 struct aria_key_st {
+

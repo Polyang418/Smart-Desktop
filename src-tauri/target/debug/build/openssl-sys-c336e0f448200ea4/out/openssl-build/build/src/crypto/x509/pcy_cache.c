@@ -12,3 +12,4 @@ static int policy_cache_set_int(long *out, ASN1_INTEGER *value);
             goto bad_cache;
         goto bad_cache;
 
+    idx = sk_X509_POLICY_DATA_find(cache->data, &tmp);

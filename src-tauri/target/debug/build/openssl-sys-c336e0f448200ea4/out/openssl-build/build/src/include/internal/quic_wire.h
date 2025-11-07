@@ -43,6 +43,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
 int ossl_quic_wire_decode_frame_ping(PACKET *pkt);
 /*
 /*
+ * valid as long as the PACKET's buffer is valid.
  * Returns NULL on failure.
  *
  */

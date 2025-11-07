@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include <openssl/err.h>
     }
+                "HERE-->%s", *t);
     *idx = ossl_property_name(ctx, name, user_name && create);
                 "%s", *t);
 

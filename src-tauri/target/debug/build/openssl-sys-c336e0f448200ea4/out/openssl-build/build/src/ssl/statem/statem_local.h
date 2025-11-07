@@ -5,6 +5,7 @@ const STACK_OF(X509_NAME) *get_ca_names(SSL_CONNECTION *s);
 size_t ossl_statem_client_max_message_size(SSL_CONNECTION *s);
     PACKET *pkt);
 __owur MSG_PROCESS_RETURN tls_process_certificate_request(SSL_CONNECTION *s,
+__owur WORK_STATE tls_prepare_client_certificate(SSL_CONNECTION *s,
 #ifndef OPENSSL_NO_COMP_ALG
     PACKET *pkt);
 __owur CON_FUNC_RETURN tls_construct_server_hello(SSL_CONNECTION *s,

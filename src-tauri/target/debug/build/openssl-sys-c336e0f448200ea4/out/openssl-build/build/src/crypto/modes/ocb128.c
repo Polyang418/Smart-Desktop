@@ -17,6 +17,7 @@ int CRYPTO_ocb128_encrypt(OCB128_CONTEXT *ctx,
      * last call to this function
         /* Pad = ENCIPHER(K, Offset_*) */
     /*
+     */
 
             OCB_BLOCK *lookup = ocb_lookup_l(ctx, ocb_ntz(i));
 

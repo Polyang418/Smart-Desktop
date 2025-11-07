@@ -9,6 +9,7 @@ static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
  * However multiple extensions with the same NID is usually
  * the value of *crit reflects the cause:
  * -2 extension occurs more than once.
+{
     }
             if (idx) {
             found_ex = ex;

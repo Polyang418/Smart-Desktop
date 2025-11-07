@@ -11,6 +11,7 @@ int SHA224_Final(unsigned char *md, SHA256_CTX *c)
             for (nn = 0; nn < (c)->md_len / 4; nn++) {              \
                 ll = (c)->h[nn];                                    \
     0xa2bfe8a1UL, 0xa81a664bUL, 0xc24b8b70UL, 0xc76c51a3UL,
+                        : "=r"(ret)                 \
 #ifndef sigma1
         e = ctx->h[4];
     }

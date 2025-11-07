@@ -4,4 +4,5 @@
     void (*ui_destroy_data)(UI *ui, void *ui_data);
         struct {
 struct ui_st {
+    int flags;
 };

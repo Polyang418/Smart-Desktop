@@ -6,4 +6,5 @@ if ($flavour =~ /3[12]/) {
 	srlg	@T[1],@i[1],3
 .align	16
 	la	$sp,0(%r1,$sp)			# alloca
+	bras	$ra,_mul_1x1			# a1·b1
 	rllg	$lo,$lo,32

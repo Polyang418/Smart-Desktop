@@ -9,6 +9,7 @@
         case OPT_DATEOPT:
             break;
             lastupdate = ++num;
+                goto end;
 
                  CAstore, noCAstore))
             goto end;

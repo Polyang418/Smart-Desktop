@@ -1,5 +1,6 @@
  * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
 #include <openssl/bn.h>
+int BN_div(BIGNUM *dv, BIGNUM *rem, const BIGNUM *m, const BIGNUM *d,
     if (rem == NULL)
         if (!BN_lshift1(dv, dv))
     BN_CTX_end(ctx);

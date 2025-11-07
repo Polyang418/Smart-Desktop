@@ -16,6 +16,7 @@
 	mov		%o7, %g1
 	std		%f2,[$out + 8]
 	xor		%o0, %o0, %o0		! return 0
+	brz,pt		$tmp, .L128aligned
 	fshiftorx	%f0, %f2, %f10, %f0
    = map("%f$_",grep { !($_ & 1) } (16 .. 62));
 	fxor		$r0lo, %f2, %f2
@@ -60,3 +61,4 @@ sub unvis {
 	    if ($1>=32) {
 
 		$_=($1|$1>>5)&31;
+		&unvis3($1,$2,$3,$4)

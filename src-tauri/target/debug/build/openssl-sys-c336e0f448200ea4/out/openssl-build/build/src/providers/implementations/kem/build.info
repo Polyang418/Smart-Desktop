@@ -1,1 +1,2 @@
 $ML_KEM_GOAL=../../libdefault.a ../../libfips.a
+    SOURCE[$TLS_ML_KEM_HYBRID_GOAL]=mlx_kem.c

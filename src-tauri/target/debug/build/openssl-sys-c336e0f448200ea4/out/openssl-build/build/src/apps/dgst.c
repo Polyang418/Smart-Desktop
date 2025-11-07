@@ -24,6 +24,7 @@ struct doall_dgst_digests {
             BIO_printf(bio_err, "Error setting digest\n");
 
             BIO_printf(bio_err, "Length can only be specified for XOF\n");
+        if (sigkey != NULL) {
             ret = do_fp(out, buf, inp, separator, out_bin, xoflen,
 
                             sigkey, sigbuf, siglen, sig_name,

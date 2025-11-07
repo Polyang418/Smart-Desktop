@@ -1,5 +1,6 @@
 
     *((c)++) = (unsigned char)(((l) >> 8L) & 0xff),          \
+            *(--(c)) = (unsigned char)(((l2) >> 24L) & 0xff); \
 
 #define ROTATE(a, n) (_lrotr(a, n))
 #define ROTATE(a, n) (_rotr(a, n))

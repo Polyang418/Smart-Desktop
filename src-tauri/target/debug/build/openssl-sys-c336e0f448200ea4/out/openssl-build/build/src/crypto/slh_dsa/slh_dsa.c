@@ -11,6 +11,7 @@
         return 0;
     if (!hashf->H_MSG(hctx, r, pk_seed, pk_root, msg, msg_len,
     if (!PACKET_buf_init(m_digest_rpkt, m_digest, sizeof(m_digest))
+        || !get_tree_ids(m_digest_rpkt, params, &tree_id, &leaf_id))
     return ossl_slh_fors_pk_from_sig(hctx, sig_rpkt, md, pk_seed, adrs,
  * @brief Encode a message
         return NULL;

@@ -15,6 +15,7 @@ static unsigned char dsa2048_p[] = {
         st.pub_l = sizeof(dsa##bits##_pub);   \
         st.p_l = sizeof(dsa##bits##_p);       \
 
+    EVP_PKEY_CTX *pctx;
         break;
             pub_key)
 

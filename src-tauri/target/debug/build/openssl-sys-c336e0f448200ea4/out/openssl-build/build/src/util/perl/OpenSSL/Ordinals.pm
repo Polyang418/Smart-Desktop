@@ -61,6 +61,7 @@ that's an alias for the previous symbol.  '?' and '?+' must be properly
     $version =~ s|\.|_|g;
 
 comparators based on specific data:
+# Go back to the main package to create comparators and filters
         return cmp_versions($_[0]->version(), $_[1]->version());
 =over 4
     croak "No version specified"

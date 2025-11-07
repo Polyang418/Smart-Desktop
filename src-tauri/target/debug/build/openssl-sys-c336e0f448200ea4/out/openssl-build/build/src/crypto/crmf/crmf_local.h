@@ -16,6 +16,7 @@ typedef struct ossl_crmf_pkmacvalue_st {
  * POPOSigningKeyInput ::= SEQUENCE {
 typedef struct ossl_crmf_poposigningkeyinput_authinfo_st {
     union {
+ *  signature             BIT STRING
  * issuerUID        [7] UniqueIdentifier          OPTIONAL,
  *  controls         Controls OPTIONAL -- Attributes affecting issuance
 DECLARE_ASN1_DUP_FUNCTION(OSSL_CRMF_CERTREQUEST)

@@ -14,6 +14,7 @@
         | CTYPE_MASK_base64 | CTYPE_MASK_asn1print,
 {
     const int a = ossl_toascii(c);
+#define ASCII_IS_LOWER(c) (c >= 0x61 && c <= 0x7A)
 }
 #if defined(CHARSET_EBCDIC) && !defined(CHARSET_EBCDIC_TEST)
 static const int case_change = 0x40;

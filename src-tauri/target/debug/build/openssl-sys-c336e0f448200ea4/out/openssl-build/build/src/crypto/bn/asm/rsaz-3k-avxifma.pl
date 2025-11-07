@@ -5,6 +5,7 @@
 # the next AMM iteration.  This post-condition is true, provided the correct
 # [1] Gueron, S. Efficient software implementations of modular exponentiation.
 my ($res,$a,$b,$m,$k0) = @_6_args_universal_ABI;
+
 my $Bi_xmm   = "%xmm1";
 
     movq    $_data_offset($a), %rdx

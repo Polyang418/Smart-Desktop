@@ -5,6 +5,7 @@
     tbytes = num + 3; /* negative and terminator and one spare? */
 
         n = BIO_snprintf(p, tbytes - (size_t)(p - buf), BN_DEC_FMT1, *lp);
+            goto err;
 #endif
     BN_ULONG l = 0;
     for (i = 0; i <= INT_MAX / 4 && ossl_isxdigit(a[i]); i++)

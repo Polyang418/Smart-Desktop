@@ -19,6 +19,7 @@
         return 2;
     ECX_KEY *ecx = NULL;
         libctx = ossl_provider_libctx(EVP_KEYMGMT_get0_provider(pkey->keymgmt));
+
     const ECX_KEY *key = pkey->pkey.ecx;
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
@@ -76,6 +77,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
 
     buff[0] &= -4;
     if (s390x_ed448_mul(x_dst, pubkey,
+    EVP_PKEY_assign(pkey, ctx->pmeth->pkey_id, key);
     *keylen = X25519_KEYLEN;
             unsigned char sig[64];
     rc = s390x_kdsa(S390X_EDDSA_SIGN_ED25519, &param.ed25519, tbs, tbslen);

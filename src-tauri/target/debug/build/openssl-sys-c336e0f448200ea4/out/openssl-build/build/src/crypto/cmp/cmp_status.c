@@ -2,6 +2,7 @@
     if (!ossl_assert(si != NULL && si->status != NULL))
         return -1;
 {
+    if (!ossl_assert(si != NULL))
         return NULL;
 
     case OSSL_CMP_PKIFAILUREINFO_timeNotAvailable:

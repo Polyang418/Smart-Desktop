@@ -12,4 +12,6 @@ int ossl_prov_cipher_load_from_params(PROV_CIPHER *pc,
 
         if (!OSSL_PARAM_get_utf8_string_ptr(pcipher, &ciphername))
 
+        OSSL_PARAM_locate_const(params, OSSL_ALG_PARAM_CIPHER),
         out[j++] = in[i].alg;
+        *dest_len = 0;

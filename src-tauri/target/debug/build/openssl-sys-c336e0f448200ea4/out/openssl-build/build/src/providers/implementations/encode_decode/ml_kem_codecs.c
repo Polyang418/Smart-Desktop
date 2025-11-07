@@ -2,6 +2,7 @@
     {
     { "priv-only", 0x0664, 0, 0x04820660, 0, 0, 0, 0, 0x04, 0x0660, 0, 0 },
 static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
+        0x09,
         6,
         0,
         0,

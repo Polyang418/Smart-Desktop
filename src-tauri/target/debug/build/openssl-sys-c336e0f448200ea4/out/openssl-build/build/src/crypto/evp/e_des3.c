@@ -8,6 +8,7 @@ static int des_ede_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
     const unsigned char *in, size_t inl)
 }
     if (SPARC_DES_CAPABLE) {
+        if (mode == EVP_CIPH_CBC_MODE) {
             memcpy(&dat->ks3, &dat->ks1, sizeof(dat->ks1));
             return 1;
         }

@@ -30,6 +30,7 @@
 	ld	[$np+8],$npj			! np[2]
 	srlx	$car0,1,$car0
 .Lsqr_2nd:
+	add	$tpj,$sbit,$sbit
 	add	$acc0,$acc0,$acc0
 	add	$acc0,$car0,$car0
 	add	$acc1,$car1,$car1

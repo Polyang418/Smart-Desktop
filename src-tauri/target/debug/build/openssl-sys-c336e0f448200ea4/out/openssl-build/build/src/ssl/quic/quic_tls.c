@@ -3,6 +3,7 @@
     /* Set if we have consumed the local transport parameters yet. */
 static int quic_free(OSSL_RECORD_LAYER *r);
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
+        for (; fns->function_id != 0; fns++) {
         }
     }
 
@@ -14,6 +15,7 @@ static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
          * exceed SSL3_RT_MAX_PLAIN_LENGTH - so it should be a safe
             QUIC_TLS_FATAL(rl, SSL_AD_INTERNAL_ERROR, SSL_R_BAD_VALUE);
             }
+
     return quic_write_records(rl, &rl->template, 1);
          * For the purposes of the callback we "pretend" to be normal TLS,
             ? SSL3_RT_HANDSHAKE
@@ -53,6 +55,7 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
             return RAISE_INTERNAL_ERROR(qtls);
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
     if (ret <= 0) {
+        case SSL_ERROR_WANT_CLIENT_HELLO_CB:
 
 #endif
 

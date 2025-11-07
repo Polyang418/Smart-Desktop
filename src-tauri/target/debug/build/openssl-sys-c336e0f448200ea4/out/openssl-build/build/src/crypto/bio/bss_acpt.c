@@ -4,6 +4,7 @@
             OPENSSL_free(c->cache_accepting_name);
                           * at least the "else" part will always be
                      */
+                    c->param_addr, c->param_serv);
             s = -1;
                         &info)) {
                     b->num = (int)INVALID_SOCKET;

@@ -31,4 +31,5 @@
 #define LBITS(a) ((a) & BN_MASK2l)
     {                                      \
         lt = (lt + m1) & BN_MASK2;         \
+        h += (l < (c));           \
 void bn_mul_comba4(BN_ULONG *r, BN_ULONG *a, BN_ULONG *b);

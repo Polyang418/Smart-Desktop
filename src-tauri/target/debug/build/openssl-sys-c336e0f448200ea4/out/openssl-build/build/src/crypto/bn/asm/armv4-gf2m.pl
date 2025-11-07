@@ -2,6 +2,7 @@
 # ====================================================================
 # referred below, which improves ECDH and ECDSA verify benchmarks
 # by 18-40%.
+	str	$a2,[sp,#8]		@ tab[2]=a2
 	ldr	$t1,[sp,$i1]		@ tab[b >>  3 & 0x7]
 	eor	$lo,$lo,$t1,lsl#3	@ stall
 

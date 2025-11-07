@@ -3,3 +3,4 @@
 #ifdef SEED_LONG /* need 32-bit type */
 
 #define MOV_SEEDBLOCK(DST, SRC) \
+    word2char((I)[1], (C + 4)); \

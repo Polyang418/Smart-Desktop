@@ -4,6 +4,7 @@
 	shl	\$32,%rdx
 	or	%rdx,%rax
 	or	%eax,%r9d		# 0 indicates Intel CPU
+	or	%eax,%r10d		# 0 indicates AMD CPU
 	jb	.Lintel
 	jnc	.Lgeneric
 	mov	\$-1,%r10d

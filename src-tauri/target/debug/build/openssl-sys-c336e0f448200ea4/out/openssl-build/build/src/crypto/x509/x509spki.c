@@ -6,3 +6,4 @@
 }
 {
     int der_len;
+    if (der_len <= 0)

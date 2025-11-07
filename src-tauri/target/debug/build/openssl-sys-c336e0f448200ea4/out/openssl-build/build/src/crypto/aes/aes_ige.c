@@ -7,6 +7,7 @@
                 AES_encrypt((unsigned char *)tmp2.data,
                     tmp2.data[n] ^= iv2.data[n];
                 tmp2 = tmp;
+                in += AES_BLOCK_SIZE;
  * NB: The implementation of AES_bi_ige_encrypt has a bug. It is supposed to use
          */
             len -= AES_BLOCK_SIZE;

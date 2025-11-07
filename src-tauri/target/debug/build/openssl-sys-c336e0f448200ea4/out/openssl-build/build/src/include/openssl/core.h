@@ -1,4 +1,5 @@
  * Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
 #include <openssl/types.h>
  * These are the types that the OpenSSL core and providers have in common
  */

@@ -12,6 +12,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     /* If this is set then the generated k is not random */
 
     ctx->verify_message = 1;
+        goto err;
     }
     OSSL_FUNC_signature_set_ctx_params_fn *set_ctx_params,
         if (!EC_KEY_up_ref(ec))

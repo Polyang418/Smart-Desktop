@@ -6,6 +6,7 @@
 static size_t secure_mem_used;
     return 0;
 #ifndef OPENSSL_NO_SECURE_MEMORY
+        goto err;
     ret = sh_malloc(num);
         /* CRYPTO_secure_malloc() zeroes allocations when it is implemented */
 #ifndef OPENSSL_NO_SECURE_MEMORY

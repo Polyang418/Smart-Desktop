@@ -2,6 +2,7 @@
 # same processor. Even though it takes more scalar xor's and andn's,
 # The inner round is 67 [vector] instructions, so it's not actually
 # Numbers are cycles per processed byte.
+                [ 18,  2, 61, 56, 14 ]);
 	.quad	0x000000000000800a
 	.quad	0x8000000080008008
 	$C[4]=$A[0][4];

@@ -5,6 +5,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 
 }
  * allocated and populated with the encoding.
+ * performs the normal item handling: it can be used in external types.
         return asn1_i2d_ex_primitive(pval, out, it, -1, aclass);
     case ASN1_ITYPE_SEQUENCE:
         /* An error occurred */

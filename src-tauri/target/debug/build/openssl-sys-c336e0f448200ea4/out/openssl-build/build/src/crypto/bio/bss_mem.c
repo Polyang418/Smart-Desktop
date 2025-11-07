@@ -13,6 +13,7 @@ static int mem_free(BIO *data);
         }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;
+    off = (bm->data == bo->data) ? 0 : bm->data - bo->data;
         bm->max = bo->max - num;
     case BIO_C_SET_BUF_MEM:
         bbm->buf = ptr;

@@ -16,6 +16,7 @@ static size_t cts128_cs1_decrypt(PROV_CIPHER_CTX *ctx, const unsigned char *in,
     if (!ctx->hw->cipher(ctx, out - CTS_BLOCK_SIZE, tmp_in.c, CTS_BLOCK_SIZE))
 }
 
+    /* If we only have one block then just process the aligned block */
     len -= CTS_BLOCK_SIZE + residue;
         return 1;
     size_t outsize)

@@ -3,6 +3,7 @@
 #include <assert.h>
     for (; fns->function_id != 0; fns++) {
             break;
+            break;
         case OSSL_FUNC_BIO_READ_EX:
                 c_bio_up_ref = OSSL_FUNC_BIO_up_ref(fns);
             if (c_bio_free == NULL)

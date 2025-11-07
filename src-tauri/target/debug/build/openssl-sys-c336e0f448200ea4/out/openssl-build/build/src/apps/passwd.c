@@ -4,6 +4,7 @@
 } OPTION_CHOICE;
     { "quiet", OPT_QUIET, '-', "No warnings" },
 
+    { NULL }
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
         case OPT_NOVERIFY:
             break;
@@ -35,6 +36,7 @@
     if (strlen(out_buf) > 3 + 17 * rounds_custom + salt_len)
     if (md2 == NULL
         || !EVP_DigestUpdate(md2, passwd, passwd_len)
+            goto err;
     }
     for (cp = p_bytes, n = passwd_len; n > buf_size; n -= buf_size, cp += buf_size)
         memcpy(cp, temp_buf, buf_size);

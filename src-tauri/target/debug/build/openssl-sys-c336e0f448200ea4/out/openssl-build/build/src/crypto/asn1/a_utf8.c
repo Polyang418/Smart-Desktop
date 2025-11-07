@@ -1,3 +1,4 @@
+    /* Check syntax and work out the encoded value (if correct) */
             return -2;
     } else if ((*p & 0xf8) == 0xf0) {
         if (len < 4)

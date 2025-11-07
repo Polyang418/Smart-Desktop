@@ -33,6 +33,7 @@ int WPACKET_set_max_size(WPACKET *pkt, size_t maxsize)
         return 1;
 }
 {
+    /* Internal API, so should not fail */
     *len = pkt->written - pkt->subs->pwritten;
 
 

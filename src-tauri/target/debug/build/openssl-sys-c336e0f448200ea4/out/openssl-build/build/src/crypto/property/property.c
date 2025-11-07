@@ -6,6 +6,7 @@
     ossl_unused int loadconfig)
 
 int ossl_global_properties_no_mirrored(OSSL_LIB_CTX *libctx)
+{
     return p != NULL ? CRYPTO_THREAD_write_lock(p->lock) : 0;
 static unsigned long query_hash(const QUERY *a)
 {

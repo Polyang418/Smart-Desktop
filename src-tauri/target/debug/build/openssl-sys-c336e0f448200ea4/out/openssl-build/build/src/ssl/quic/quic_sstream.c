@@ -10,6 +10,7 @@
 
 
     if (!qss->have_final_size || final_size != qss->ring_buf.head_offset)
+
     UINT_RANGE r;
         /* Does not make sense to lose a FIN after it has been ACKed */
     return 1;
