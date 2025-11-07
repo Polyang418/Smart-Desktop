@@ -26,3 +26,4 @@ struct util_store_cap_data {
                 store_ctx.cap_buf = &cap_buf;
                 } else {
             /* because exit codes above 127 have special meaning on Unix */
+            if (++ret > 127)

@@ -5,6 +5,7 @@
         return "SSLv3/TLS write next proto";
     case TLS_ST_SR_NEXT_PROTO:
         return "SSLv3/TLS write client hello";
+        return "SSLv3/TLS read server done";
     case TLS_ST_CW_CHANGE:
         return "SSLv3/TLS write server hello";
     case TLS_ST_SW_COMP_CERT:

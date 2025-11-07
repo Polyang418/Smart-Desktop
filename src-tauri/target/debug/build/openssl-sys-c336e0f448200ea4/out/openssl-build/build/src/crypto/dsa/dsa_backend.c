@@ -1,4 +1,5 @@
 #include <openssl/err.h>
+#ifndef FIPS_MODULE
  * implementations alike.
     if (include_private) {
 err:

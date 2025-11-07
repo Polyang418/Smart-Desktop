@@ -10,6 +10,7 @@
     /* Compute the roots of k Merkle trees */
 
             || !WPACKET_allocate_bytes(wroot_pkt, n, &node0)
+                goto err;
                 set_tree_index(adrs, node_id);
     size_t consumed = 0;
     uint32_t bits = 0;

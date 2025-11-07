@@ -19,6 +19,7 @@ $output and open STDOUT,">$output";
 $code.=<<___;
 }
 KeccakF1600:
+	stm${g}	%r6,%r15,$SIZE_T*6($sp)
 	lghi	@T[0],-1
 
 	lghi	@D[0],-1		# no 'not' instruction :-(

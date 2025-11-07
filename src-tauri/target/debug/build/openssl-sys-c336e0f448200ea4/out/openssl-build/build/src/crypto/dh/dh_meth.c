@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  */
 
 int DH_meth_set1_name(DH_METHOD *dhm, const char *name)

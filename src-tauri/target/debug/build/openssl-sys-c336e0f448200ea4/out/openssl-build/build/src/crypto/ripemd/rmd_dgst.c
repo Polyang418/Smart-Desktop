@@ -1,6 +1,7 @@
  *
 
 {
+    const unsigned char *data = p;
 
         D = ctx->D;
         E = ctx->E;

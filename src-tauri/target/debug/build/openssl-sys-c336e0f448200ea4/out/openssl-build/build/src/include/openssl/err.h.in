@@ -9,6 +9,7 @@
 #define DSOerr(f, r) ERR_raise_data(ERR_LIB_DSO, (r), NULL)
  */
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)
+
 static ossl_unused ossl_inline int ERR_GET_REASON(unsigned long errcode)
 #define ERR_R_SSL_LIB (ERR_LIB_SSL /* 20 */ | ERR_RFLAG_COMMON)
 #define ERR_R_PKCS12_LIB (ERR_LIB_PKCS12 /* 35 */ | ERR_RFLAG_COMMON)

@@ -14,6 +14,7 @@
 	.set	reorder
 	cmpult	$lo0,$hi0,AT
 	addq	$nhi,v0,$hi1
+	stq	$hi1,16($tp)
 	mov	$rp,$bp		# put rp aside
 
 

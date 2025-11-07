@@ -1,3 +1,4 @@
+# and 75-30% [less for longer keys] on MIPS32 over compiler-generated
 } else {
 $rp=$a0;	# BN_ULONG *rp,
 .set	noat

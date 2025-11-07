@@ -1,6 +1,7 @@
 $0 =~ m/(.*[\/\\])[^\/\\]+$/; my $dir=$1; my $xlate;
 
 
+for($i=0;$i<8;$i++) { $code.="mov $i*8(%rdi),@mm[$i]\n"; }	# L=H
 for($i=0;$i<8;$i++) {
 	lea	(%rdx,%rdx),%rdi
 	lea	(%rdx,%rdx),%rdi
@@ -9,6 +10,7 @@ for($i=0;$i<8;$i++) {
 	movz	%bh,%edx
 	movz	%bh,%edx
 	xor	3(%rbp,%rdi,8),@mm[5]
+	movz	%al,%ecx
 .cfi_restore	%r13
 	&LL(0x35,0x35,0xd4,0x35,0xb5,0xe1,0x6a,0x80);
 	&LL(0xc2,0xc2,0x2f,0xc2,0x5e,0xed,0x99,0x9c);

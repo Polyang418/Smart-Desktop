@@ -36,6 +36,7 @@
 
     }
     static const EVP_CIPHER aria_##keylen##_##mode = { \
+        NID_aria_##keylen##_##mode,                    \
         ARIA_AUTH_FLAGS | EVP_CIPH_##MODE##_MODE,      \
         aria_##mode##_init_key,                        \
     {                                                  \

@@ -58,6 +58,7 @@
 	umlal	$ACC0,$IN01_2,${S3}
 	umlal	$ACC0,$IN01_1,${S4}
 	umlal	$ACC1,$IN01_4,${S2}
+
 	shl	$T0.2d,$T0.2d,#2
 	 ushr	$T1.2d,$ACC3,#26
 
@@ -65,3 +66,4 @@
 	ror	$t0,$t0,#32		// flip nonce words
 ___
 foreach (split("\n",$code)) {
+	(m/\bdup\b/ and (s/\.[24]s/.2d/g or 1))			or

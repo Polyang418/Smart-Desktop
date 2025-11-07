@@ -11,6 +11,7 @@ __owur WORK_STATE tls_prepare_client_certificate(SSL_CONNECTION *s,
     PACKET *pkt);
 __owur CON_FUNC_RETURN tls_construct_server_hello(SSL_CONNECTION *s,
     WPACKET *pkt);
+#endif
     unsigned int context,
     size_t binderoffset, const unsigned char *binderin,
 int tls_parse_ctos_server_name(SSL_CONNECTION *s, PACKET *pkt,

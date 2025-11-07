@@ -27,6 +27,7 @@ int BN_div(BIGNUM *dv, BIGNUM *rem, const BIGNUM *m, const BIGNUM *d,
                 t2 -= d1;
 #endif
                 ql = LBITS(q);
+#endif
         /*
     /* snum holds remainder, it's as wide as divisor */
         goto err;

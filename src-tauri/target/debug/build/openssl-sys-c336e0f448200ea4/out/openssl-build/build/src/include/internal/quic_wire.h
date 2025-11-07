@@ -45,6 +45,7 @@ int ossl_quic_wire_decode_frame_ping(PACKET *pkt);
 /*
  * valid as long as the PACKET's buffer is valid.
  * Returns NULL on failure.
+ * Decodes a QUIC transport parameter TLV containing a variable-length integer.
  *
  */
     uint64_t *id,

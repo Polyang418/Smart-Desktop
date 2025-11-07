@@ -1,9 +1,11 @@
 # https://www.openssl.org/source/license.html
+
 $KR1=0x5C4DD124;
 	}
 	if ($p & 1)
 	&rotl($c,	10);
 	}
+	local($a,$b,$c,$d,$e,$pos,$pos2,$s,$K,$o)=@_;
 	&and($tmp1,	$b);
 		{
 
@@ -12,6 +14,7 @@ $KR1=0x5C4DD124;
 	&and($tmp1,	$b);
 	&rotl($c,	10);
 		}
+	 &and($tmp2,	$c);
 	 &sub($tmp2,	&Np($d)) if $o == 1;
 		{
 	 # XXX

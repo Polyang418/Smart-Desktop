@@ -18,6 +18,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
         /* And the stuff itself */
                 ASN1_put_eoc(out);
     }
+
     int cmplen, i;
     *out = p;
 static int asn1_i2d_ex_primitive(const ASN1_VALUE **pval, unsigned char **out,
@@ -26,6 +27,7 @@ static int asn1_i2d_ex_primitive(const ASN1_VALUE **pval, unsigned char **out,
     else
     return len;
     }
+
         cont = NULL;
         tbool = (ASN1_BOOLEAN *)pval;
          * These are all have the same content format as ASN1_INTEGER

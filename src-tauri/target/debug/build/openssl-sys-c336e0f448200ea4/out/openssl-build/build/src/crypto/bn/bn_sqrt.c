@@ -8,6 +8,7 @@
         if (!BN_sub_word(t, 1))
 
             goto end;
+        if (r == 0) {
             /* m divides p */
         goto end;
      * and it satisfies

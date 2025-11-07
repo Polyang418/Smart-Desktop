@@ -6,6 +6,7 @@ err:
     *buflen = 0;
                           ['OSSL_KDF_PARAM_PASSWORD',    'pw',       'octet_string'],
     KDF_PBKDF1 *ctx = vctx;
+    if (ctx == NULL || !pbkdf1_set_ctx_params_decoder(params, &p))
 
     if (p.pw != NULL && !kdf_pbkdf1_set_membuf(&ctx->pass, &ctx->pass_len, p.pw))
     return pbkdf1_set_ctx_params_list;

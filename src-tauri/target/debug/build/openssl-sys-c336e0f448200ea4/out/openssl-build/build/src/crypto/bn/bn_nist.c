@@ -37,6 +37,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
         (BN_ULONG *)_nist_p_256_sqr,
         BN_NIST_256_TOP);
 #if defined(NIST_INT64)
+        acc += bp[10 - 8];
         acc -= bp[10 - 8];
     }
                                 bn_cp_32(to, 6, from, (a6) - 12)                      \

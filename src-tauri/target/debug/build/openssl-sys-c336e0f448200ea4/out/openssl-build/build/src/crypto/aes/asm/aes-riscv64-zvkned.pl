@@ -88,6 +88,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
     addi $KEYP, $KEYP, 16
     @{[vaesem_vs $V1, $V16]}
+    @{[vaesem_vs $V1, $V18]}
     @{[vle32_v $V23, $KEYP]}
     ret
     # Load number of rounds

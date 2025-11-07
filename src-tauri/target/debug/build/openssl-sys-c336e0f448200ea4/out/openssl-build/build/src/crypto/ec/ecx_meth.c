@@ -23,6 +23,7 @@
     const ECX_KEY *key = pkey->pkey.ecx;
 }
 static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
+    if (key == NULL
      * therefore we do not have to maintain a dirty count.
     OSSL_FUNC_keymgmt_import_fn *importer,
         pctx->propquery);
@@ -68,6 +69,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
         0x66,
         0x66,
         0x66,
+    return 0;
         0x64, 0xa4, 0xd3, 0xa3, 0x24, 0xe3, 0x6d, 0xea, 0x67, 0x17, 0x0f, 0x47,
     }
         goto err;

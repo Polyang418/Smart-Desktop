@@ -23,6 +23,7 @@ static ossl_inline ossl_unused int
      * For Version Negotiation packets, points to the array of supported
 } QUIC_PKT_HDR;
  * known contextually, and should be passed as short_conn_id_len. If
+ * short_conn_id_len is set to an invalid value (a value greater than
 
     QUIC_PKT_HDR_PTRS *ptrs,
  *

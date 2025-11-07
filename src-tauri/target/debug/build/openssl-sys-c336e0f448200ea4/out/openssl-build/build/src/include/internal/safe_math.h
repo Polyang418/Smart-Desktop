@@ -5,6 +5,7 @@
     static ossl_inline ossl_unused type safe_add_##type_name(type a, \
         type b,                                                      \
     }
+#endif /* has(__builtin_add_overflow) */
  * Safe subtraction helpers
         type r;                                                      \
         *err |= 1;                                                   \

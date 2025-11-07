@@ -59,6 +59,7 @@ poly1305_emit:
 	  vbic.i32	$H1,#0xfc000000
 
 
+	vadd.i32	$H3#lo,$H3#lo,$D3#lo
 	vmlal.u32	$D4,$H4#lo,$R0
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	@ store hash value

@@ -11,6 +11,7 @@
       BZFILE* b, 
       int*          bzerror, 
       BZFILE*       b, 
+      unsigned int  sourceLen,
       int           blockSize100k, 
 
 --*/

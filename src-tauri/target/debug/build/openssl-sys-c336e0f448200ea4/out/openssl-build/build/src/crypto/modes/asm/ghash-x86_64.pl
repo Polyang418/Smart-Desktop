@@ -50,6 +50,7 @@ if ($do4xaggr) {
 	xorps		$Xmn,$T1
 	 xorps		$Xl,$Xln
 	 pxor		$Xm,$Xmn
+
 $code.=<<___;
 .Lskip4x:
 	pxor		$T1,$Xi			# Ii+Xi

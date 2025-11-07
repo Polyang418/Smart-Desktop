@@ -6,6 +6,7 @@
     RSA *rsa = NULL;
 
         j = ERR_R_ASN1_LIB;
+end:
     p = d;
 
     int j, ret = 0;

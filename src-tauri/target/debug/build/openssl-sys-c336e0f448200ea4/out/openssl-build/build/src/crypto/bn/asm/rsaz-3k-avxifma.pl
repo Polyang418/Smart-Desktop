@@ -57,6 +57,7 @@ foreach (8..15) {
 .Lones:
     jb  .Lcommon_seh_tail
     mov     4(%r11),%r10d      # HandlerData[1]
+    mov     %r12,216($context) # restore context->R12
 
 
 }

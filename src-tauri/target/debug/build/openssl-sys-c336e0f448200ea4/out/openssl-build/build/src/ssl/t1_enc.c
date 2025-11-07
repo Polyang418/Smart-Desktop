@@ -5,6 +5,7 @@
     unsigned char *key, *iv;
     p = s->s3.tmp.key_block;
 
+            s->mac_flags |= SSL_MAC_FLAG_READ_MAC_STREAM;
 
             s->mac_flags |= SSL_MAC_FLAG_WRITE_MAC_TLSTREE;
     return 0;

@@ -20,6 +20,7 @@ given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
 =cut
+                                          grep { $features{$_} } keys %features
 in LIST that are expected to be defined or undefined to use this symbol, if any.
 If this symbol already exists in loaded data, it will be rewritten using
     my %platforms = _parse_platforms(@defs);

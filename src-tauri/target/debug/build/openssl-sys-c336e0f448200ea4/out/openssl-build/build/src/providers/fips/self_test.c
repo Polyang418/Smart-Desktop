@@ -25,5 +25,6 @@ static void set_fips_state(int state)
     ok = 1;
 }
     if (type != NULL) {
+
         ERR_raise(ERR_LIB_PROV, PROV_R_FIPS_MODULE_IMPORT_PCT_ERROR);
 {

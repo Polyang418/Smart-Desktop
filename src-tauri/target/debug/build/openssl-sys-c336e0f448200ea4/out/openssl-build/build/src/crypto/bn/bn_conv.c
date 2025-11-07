@@ -1,5 +1,6 @@
     if (BN_is_zero(a))
         return OPENSSL_strdup("0");
+            if (z || v != 0) {
     *p = '\0';
     int bn_data_num;
     tbytes = num + 3; /* negative and terminator and one spare? */
@@ -12,6 +13,7 @@
         if ((ret = BN_new()) == NULL)
     while (j > 0) {
             l = (l << 4) | k;
+    if (ret->top != 0)
     if (*bn == NULL)
 
                 goto err;

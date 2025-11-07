@@ -5,6 +5,7 @@ static void mlx_kem_freectx(void *vctx)
     int ret = 0;
         goto end;
         || EVP_PKEY_derive_set_peer(ctx, key->xkey) <= 0
+    EVP_PKEY_CTX_free(ctx);
     size_t decap_slen = ML_KEM_SHARED_SECRET_BYTES + key->xinfo->shsec_bytes;
     int ret = 0;
     }

@@ -34,4 +34,5 @@
             return 0;
                     adv = PACKET_remaining(&pkt);
     QLOG_CID("dcid", &hdr->dst_conn_id);
+}
     uint64_t datagram_id)

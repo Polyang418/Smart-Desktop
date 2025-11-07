@@ -22,6 +22,7 @@ my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	addccc	$h3,0,$r3
 
 	stb	$h3,[$mac+12]
+my ($r3lo,$r3hi,$s1lo,$s1hi) = ($c0lo,$c0hi,$c1lo,$c1hi);
 
 	ldd	[%o7+8*2],$two64
 	std	$two64,[$ctx+8*6]

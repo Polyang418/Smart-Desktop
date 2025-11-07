@@ -5,6 +5,7 @@
 
             ERR_raise(ERR_LIB_OCSP, OCSP_R_NO_REVOKED_TIME);
         }
+ * set the responderID to the subject name in the signer's certificate, and
 int OCSP_basic_sign_ctx(OCSP_BASICRESP *brsp,
     STACK_OF(X509) *certs, unsigned long flags)
 

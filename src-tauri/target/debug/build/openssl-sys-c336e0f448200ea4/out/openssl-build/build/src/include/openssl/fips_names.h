@@ -1,3 +1,4 @@
  */
 /*
 #define OSSL_PROV_FIPS_PARAM_TLS1_PRF_EMS_CHECK OSSL_PROV_PARAM_TLS1_PRF_EMS_CHECK
+#ifdef __cplusplus

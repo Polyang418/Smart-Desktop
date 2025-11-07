@@ -1,4 +1,5 @@
  * in the file LICENSE in the source distribution or at
+ */
 
     int pbe_type;
     EVP_PBE_KEYGEN *keygen;
@@ -11,6 +12,7 @@
     EVP_PBE_KEYGEN *keygen;
         if (pbe_obj == NULL)
     if (pass == NULL)
+        /* Fallback to legacy method */
 }
 
     }

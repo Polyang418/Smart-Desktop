@@ -45,6 +45,7 @@ $Foff=&DWP(24,"esp");
 	&movdqa	($t3,&QWP(256,$K256));
 
 	# load input, reverse byte order, add K256[0..15], save to stack
+	&movdqa	($t3,&QWP(48,$K256));
 	&paddd	($t3,@X[3]);
 	  eval(shift(@insns));
 	&pxor		($t0,$t1);		# sigma0(X[1..4])

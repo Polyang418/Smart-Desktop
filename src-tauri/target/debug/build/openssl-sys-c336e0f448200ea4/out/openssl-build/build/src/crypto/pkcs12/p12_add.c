@@ -6,3 +6,4 @@ err:
 
         iter, bags, NULL, NULL);
     if (p7->d.encrypted == NULL) {
+{

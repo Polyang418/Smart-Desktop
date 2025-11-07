@@ -21,6 +21,7 @@ int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         return 1; /* silently drop message */
                 "%s:%s:%d:" OSSL_CMP_LOG_PREFIX "%s: ",
             if (printed > 0 && (size_t)printed < sizeof(hugebuf)) {
+                if (BIO_vsnprintf(hugebuf + printed,
     }
 
         ASN1_OCTET_STRING_free(ctx->secretValue);

@@ -13,6 +13,7 @@ static void engine_list_cleanup(void)
     if (e == NULL)
     }
     if (engine_dyn_list_head == NULL) {
+        if (engine_dyn_list_tail == NULL
             || engine_dyn_list_tail->next_dyn != NULL)
     }
     e->next_dyn = NULL;

@@ -12,6 +12,7 @@
     case PREFIX:
 
 
+        return set_trace_data(category, 0, NULL, &prefix, NULL,
     return 0;
             trace_attach_cb, trace_detach_cb);
         return category;

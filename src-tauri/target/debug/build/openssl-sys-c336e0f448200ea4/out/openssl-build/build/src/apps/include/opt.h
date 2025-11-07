@@ -1,5 +1,6 @@
  * Copyright 2018-2025 The OpenSSL Project Authors. All Rights Reserved.
 #define OPT_COMMON OPT_ERR = -1, OPT_EOF = 0, OPT_HELP
+    OPT_V_EXPLICIT_POLICY, OPT_V_INHIBIT_ANY, OPT_V_INHIBIT_MAP,        \
         { "x509_strict", OPT_V_X509_STRICT, '-',                                           \
         { "suiteB_128_only", OPT_V_SUITEB_128_ONLY, '-', "Suite B 128-bit-only mode" },    \
     case OPT_V_IGNORE_CRITICAL:   \
