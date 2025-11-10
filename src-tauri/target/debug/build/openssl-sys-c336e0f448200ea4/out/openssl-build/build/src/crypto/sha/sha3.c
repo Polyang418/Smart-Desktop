@@ -1,6 +1,7 @@
     }
 }
         rem = bsz - num;
+         * We have enough data to fill or overflow the intermediate
         inp += rem, len -= rem;
 /*
 {

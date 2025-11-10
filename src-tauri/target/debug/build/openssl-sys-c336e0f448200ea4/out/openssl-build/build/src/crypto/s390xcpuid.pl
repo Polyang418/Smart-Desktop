@@ -4,6 +4,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 .align	16
 	stg	%r0,S390X_KIMD(%r4)	# wipe capability vectors
 	stg	%r0,S390X_KMAC(%r4)
+	jz	.Lret
 	lghi	%r0,S390X_QUERY		# query pcc capability vector
 	jz	.Lret
 	la	%r1,S390X_KDSA(%r4)

@@ -13,6 +13,7 @@ $len="%rcx";
 	sub	\$128+8,%rsp
 	mov	%rsp,%rdi
 	.byte	0xf3,0x0f,0xa6,0xd0	# rep xsha256
+	push	%rbx
 	test	\$15,$ctx
 	and	%rax,$chunk
 	cmova	$len,$chunk		# ctr32 artefact

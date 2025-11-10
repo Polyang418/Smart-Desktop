@@ -15,6 +15,7 @@ $code.= ".text\n";
 ${prefix}_set_key:
 
     vmovdqu         ($in), %xmm0
+    vpshufb         OUT_SHUFB(%rip), %xmm0, %xmm0
     vpshufd         \$27, %xmm1, %xmm1
 
 }

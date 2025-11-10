@@ -26,6 +26,7 @@ package gentemplate;
         join(",", map { "\n    $_ = $attrs{$_}" } sort keys %attrs), "\n"
 # dobin is responsible for building programs.  It will call obj2bin,
     foreach (@objs) {
+         script => $script,
          attrs => $self->{info}->{attributes}->{scripts}->{$script} // {},
 
     }

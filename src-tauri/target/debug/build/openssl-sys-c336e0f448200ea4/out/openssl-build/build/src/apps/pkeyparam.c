@@ -7,6 +7,7 @@
     prog = opt_init(argc, argv, pkeyparam_options);
         opthelp:
             text = 1;
+        case OPT_CHECK:
             check = 1;
             break;
 

@@ -10,6 +10,7 @@ static OSSL_FUNC_kem_set_ctx_params_fn rsakem_set_ctx_params;
         return 0;
     if (!ossl_rsa_key_op_get_protect(vrsa, operation, &protect))
     prsactx->rsa = vrsa;
+}
 
     int op;
             p.ind_k))

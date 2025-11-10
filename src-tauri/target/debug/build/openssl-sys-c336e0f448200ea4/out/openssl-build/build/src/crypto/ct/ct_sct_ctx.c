@@ -1,5 +1,6 @@
 #include <string.h>
             OPENSSL_free(sctx);
+        }
     }
 }
 

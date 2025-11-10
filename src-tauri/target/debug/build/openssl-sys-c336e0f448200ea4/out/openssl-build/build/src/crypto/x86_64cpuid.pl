@@ -3,6 +3,7 @@
 
 	shl	\$32,%rdx
 	or	%rdx,%rax
+.cfi_endproc
 	or	%eax,%r9d		# 0 indicates Intel CPU
 	or	%eax,%r10d		# 0 indicates AMD CPU
 	jb	.Lintel
@@ -14,6 +15,7 @@
 	jne	.Lnotintel
 	or	\$0x10000000,%edx	# 1<<28
 	jne	.Lnotskylakex
+	mov	%edx,16(%rdi)		# save cpuid(EAX=0x7, ECX=0x0).EDX to OPENSSL_ia32cap_P[4]
 					# ZMM state support even if one uses
 	lea	8($arg1),$arg1
 	jnz	.Laligned

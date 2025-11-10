@@ -1,6 +1,7 @@
 /*
     if ((ctx = OSSL_STORE_open_ex(store->uri, store->libctx, store->propq,
     if (criterion != NULL) {
+    for (;;) {
 }
     long argl, char **retp, OSSL_LIB_CTX *libctx,
     }

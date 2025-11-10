@@ -26,6 +26,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     if (si_chains != NULL) {
     X509_STORE *store, unsigned int flags)
     const char *propq)
+    if (cms == NULL || !CMS_SignedData_init(cms)) {
 
         || CMS_final(cms, data, NULL, flags))
     cms = CMS_sign_ex(NULL, NULL, certs, NULL, flags,

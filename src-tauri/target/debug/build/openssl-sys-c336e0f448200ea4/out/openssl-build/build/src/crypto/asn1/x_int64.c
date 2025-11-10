@@ -7,6 +7,7 @@
     if ((it->size & INTxx_FLAG_SIGNED) == INTxx_FLAG_SIGNED
 long_compat:
     if ((it->size & INTxx_FLAG_SIGNED) == INTxx_FLAG_SIGNED)
+    return BIO_printf(out, "%ju\n", **(uint64_t **)pval);
 /* 32-bit variants */
 
         goto long_compat;

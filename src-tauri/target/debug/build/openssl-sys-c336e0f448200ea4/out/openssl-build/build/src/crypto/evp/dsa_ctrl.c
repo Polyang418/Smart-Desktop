@@ -6,4 +6,5 @@
 }
 int EVP_PKEY_CTX_set_dsa_paramgen_seed(EVP_PKEY_CTX *ctx,
     OSSL_PARAM params[2], *p = params;
+        (char *)md_name, 0);
 }

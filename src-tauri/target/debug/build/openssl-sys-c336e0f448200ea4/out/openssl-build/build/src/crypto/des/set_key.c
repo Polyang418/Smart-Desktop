@@ -44,6 +44,7 @@
         0x00000802L,
         0x04000822L,
 int DES_set_key(const_DES_cblock *key, DES_key_schedule *schedule)
+/*-
  * return 0 if key parity is odd (correct),
 
 

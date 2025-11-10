@@ -11,6 +11,7 @@ __attribute__((visibility("hidden")))
 void OPENSSL_cpuid_setup(void)
         return;
     {
+        const unsigned long hwcap = getauxval(AT_HWCAP);
         struct sigaction ill_act, oact_ill, oact_fpe;
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
         OPENSSL_s390xcap_P.kma[1] &= cap.kma[1];

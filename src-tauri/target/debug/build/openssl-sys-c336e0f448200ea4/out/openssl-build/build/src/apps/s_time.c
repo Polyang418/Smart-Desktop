@@ -1,5 +1,6 @@
 #include <stdlib.h>
 
+
 typedef enum OPTION_choice {
     OPT_CONNECT,
     { "bugs", OPT_BUGS, '-', "Turn on SSL bug compatibility" },

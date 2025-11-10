@@ -14,6 +14,7 @@
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 }
 {
+
         const ECDSA_SIG *sig,
 {
 }

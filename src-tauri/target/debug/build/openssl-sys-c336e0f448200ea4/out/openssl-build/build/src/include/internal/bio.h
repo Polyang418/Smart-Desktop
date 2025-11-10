@@ -6,3 +6,4 @@ struct bio_method_st {
  * BIO_FLAGS_KTLS_TX means we are using ktls with this BIO for sending.
 OSSL_CORE_BIO *ossl_core_bio_new_from_bio(BIO *bio);
     size_t *readbytes);
+#endif

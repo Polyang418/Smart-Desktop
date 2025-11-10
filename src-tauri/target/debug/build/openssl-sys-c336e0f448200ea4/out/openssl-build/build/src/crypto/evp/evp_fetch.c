@@ -16,6 +16,7 @@ static void dealloc_tmp_evp_method_store(void *store)
              * there is a correct name_id and meth_id, since those have
                     "Algorithm %s cannot be found", name);
          * If we never were in the constructor, the algorithm to be fetched
+    } else {
             name == NULL ? "<null>" : name, name_id,
 }
     void *(*new_method)(int name_id,

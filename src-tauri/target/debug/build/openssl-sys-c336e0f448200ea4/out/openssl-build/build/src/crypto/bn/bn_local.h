@@ -21,6 +21,7 @@ void bn_sqr_words(BN_ULONG *rp, const BN_ULONG *ap, int num);
 /* Used for montgomery multiplication */
     BIGNUM N; /* The modulus */
 };
+    void *arg; /* callback-specific data */
  *
 
         : "=a"(low), "=d"(high)        \
@@ -34,5 +35,7 @@ void bn_sqr_words(BN_ULONG *rp, const BN_ULONG *ap, int num);
 #define LBITS(a) ((a) & BN_MASK2l)
     {                                      \
         lt = (lt + m1) & BN_MASK2;         \
+        m = (m & BN_MASK2l) << (BN_BITS4 + 1);   \
         h += (l < (c));           \
+        l = LBITS(h);                \
 void bn_mul_comba4(BN_ULONG *r, BN_ULONG *a, BN_ULONG *b);

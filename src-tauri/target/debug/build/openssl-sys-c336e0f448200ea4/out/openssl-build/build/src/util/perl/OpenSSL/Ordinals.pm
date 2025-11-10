@@ -26,6 +26,7 @@ in LIST that are expected to be defined or undefined to use this symbol, if any.
 If this symbol already exists in loaded data, it will be rewritten using
     my %platforms = _parse_platforms(@defs);
 
+    my @items = $self->items(filter => $f_byalias);
         }
         $items[0]->{platforms} = { %alias_platforms };
 

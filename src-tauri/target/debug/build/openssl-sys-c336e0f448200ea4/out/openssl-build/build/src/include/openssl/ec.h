@@ -58,6 +58,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object
 
+ *  \return 1 on success and 0 if an error occurred
 
     unsigned char *buf, size_t len);
 /** Decodes a private key from a memory buffer.

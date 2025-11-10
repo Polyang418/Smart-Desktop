@@ -4,6 +4,7 @@
 	// Load inputs
 	ldp $s2,$s3,[x1,#16]
 	ldp $s4,$s5,[x2]
+
 	sbcs $s2,$s2,$s6
 	// Store results
 	stp $s0,$s1,[x0]

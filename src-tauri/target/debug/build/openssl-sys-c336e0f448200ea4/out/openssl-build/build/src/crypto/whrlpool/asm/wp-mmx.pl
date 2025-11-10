@@ -7,6 +7,7 @@ require "x86asm.pl";
 	&lea	($tbl,&DWP(&label("table")."-".&label("pic_point"),$tbl));
 	for($i=0;$i<8;$i++) { &pxor(@mm[$i],&QWP($i*8,"edi")); }    # L^=inp
 	&scale	("edi","edx");
+	&movz	("edx",&HB("ebx"));
 	&$func	(@mm[6],&QWP(&row(6),$tbl,"esi",8));
 	&movz	("ecx",&LB("ebx"));
 

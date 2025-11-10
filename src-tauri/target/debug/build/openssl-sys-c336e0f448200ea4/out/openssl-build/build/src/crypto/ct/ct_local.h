@@ -13,5 +13,6 @@
 
  * Does this SCT have the minimum fields populated to be usable?
 /*
+ * If |out| points to a null pointer, a string will be allocated to hold the
 __owur int i2o_SCT_signature(const SCT *sct, unsigned char **out);
 extern const X509V3_EXT_METHOD ossl_v3_ct_scts[3];

@@ -1,3 +1,4 @@
+ * Copyright 2019-2025 The OpenSSL Project Authors. All Rights Reserved.
 
 static int provider_conf_params_internal(OSSL_PROVIDER *prov,
         /*
@@ -10,6 +11,7 @@ static int provider_conf_params_internal(OSSL_PROVIDER *prov,
     const char *name, const char *value,
     rc = provider_conf_params_internal(prov, provinfo, name,
         value, cnf, visited);
+    }
     const char *value, const char *path,
     int soft, const CONF *cnf)
             if (soft)

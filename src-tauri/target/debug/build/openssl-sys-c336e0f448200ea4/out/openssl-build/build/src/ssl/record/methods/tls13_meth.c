@@ -25,4 +25,5 @@
             /* do not allow the record to exceed max plaintext length */
             }
 const struct record_functions_st tls_1_3_funcs = {
+    tls_prepare_for_encryption_default,
 };

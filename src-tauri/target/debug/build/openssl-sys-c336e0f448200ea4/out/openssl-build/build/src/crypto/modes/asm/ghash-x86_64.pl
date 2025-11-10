@@ -10,6 +10,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 
 	mov	8($Htbl,$nlo),$Zlo
 	shr	\$4,$Zlo
+	shr	\$4,$Zlo
 	bswap	$Zhi
 .cfi_def_cfa	%rsi,8
   my $len="%r15";

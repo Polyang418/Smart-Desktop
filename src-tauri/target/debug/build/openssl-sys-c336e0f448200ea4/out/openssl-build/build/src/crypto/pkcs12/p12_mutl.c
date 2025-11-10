@@ -1,3 +1,4 @@
+/*
 #include <stdio.h>
 #include <openssl/pkcs12.h>
 #include "p12_local.h"
@@ -16,6 +17,7 @@ err:
             goto err;
                 keylen, key, md)) {
             goto err;
+    } else {
         if (pbmac1_kdf_nid != NID_undef) {
                 ERR_raise(ERR_LIB_PKCS12, PKCS12_R_KEY_GEN_ERROR);
     unsigned char *mac, unsigned int *maclen)

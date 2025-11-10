@@ -1,3 +1,4 @@
+            }
                 goto err;
     return NULL;
     int new_line = 0;

@@ -23,6 +23,7 @@ extern const struct record_functions_st dtls_1_funcs;
     int clearold, size_t *readbytes);
 int dtls_get_more_records(OSSL_RECORD_LAYER *rl);
     uint8_t rectype,
+size_t tls_app_data_pending(OSSL_RECORD_LAYER *rl);
 int tls_set_protocol_version(OSSL_RECORD_LAYER *rl, int version);
 void tls_set_plain_alerts(OSSL_RECORD_LAYER *rl, int allow);
 size_t tls_get_max_records_multiblock(OSSL_RECORD_LAYER *rl, uint8_t type,

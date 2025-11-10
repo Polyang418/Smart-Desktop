@@ -3,6 +3,7 @@
 #define OHS_WRITE_REQ (5 | OHS_NOREAD) /* Request content (body) being sent */
 
 }
+     * This also frees any (e.g., SSL/TLS) BIOs linked with bio and,
     /* do not free rctx->rbio */
 }
         return NULL;
@@ -58,6 +59,7 @@ err:
 
 
     return rctx;
+    size_t max_resp_len, int timeout, int keep_alive)
     if (use_http_proxy && rctx->server == NULL) {
         return 0;
 

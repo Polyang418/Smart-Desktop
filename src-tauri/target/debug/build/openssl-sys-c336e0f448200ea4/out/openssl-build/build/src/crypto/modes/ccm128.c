@@ -7,6 +7,7 @@ typedef u64 u64_a1 __attribute((__aligned__(1)));
 #endif
         return;
         ctx->cmac.c[8] ^= (u8)(alen >> 8);
+    }
 static void ctr64_inc(unsigned char *counter)
         ++c;
 }
@@ -16,6 +17,7 @@ static void ctr64_inc(unsigned char *counter)
         ctx->nonce.c[i] = 0;
             u8 c[16];
 #endif
+        ctr64_inc(ctx->nonce.c);
 
     union {
     ctx->nonce.c[0] = L = flags0 & 7;

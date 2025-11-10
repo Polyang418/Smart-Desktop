@@ -14,6 +14,7 @@ static int asn1_bio_write(BIO *b, const char *in, int inl)
 
     next = BIO_next(b);
     for (;;) {
+
         case ASN1_STATE_PRE_COPY:
             if (!ossl_assert(ctx->buflen <= ctx->bufsize))
                 ctx->bufpos = 0;

@@ -8,6 +8,7 @@
     if (!iv)
  *  @param[in]  key    Key value.
      * string on the right with octets of zeros, where final length is the
+        ret = CRYPTO_128_wrap(key, aiv, out, out, padded_len, block);
 size_t CRYPTO_128_unwrap_pad(void *key, const unsigned char *icv,
     /* n: number of 64-bit blocks in the padded key data */
          * Section 4.2 - special case in step 1: When n=1, the ciphertext

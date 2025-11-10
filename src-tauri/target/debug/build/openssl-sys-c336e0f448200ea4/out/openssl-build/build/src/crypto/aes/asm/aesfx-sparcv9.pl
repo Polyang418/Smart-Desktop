@@ -61,5 +61,6 @@ sub unvis {
 	}
 	    if ($1>=32) {
 
+    if (defined($opf=$aesopf{$mnemonic})) {
 		$_=($1|$1>>5)&31;
 		&unvis3($1,$2,$3,$4)

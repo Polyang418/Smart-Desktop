@@ -18,6 +18,7 @@
 	&je	(&label("done"));
 	&mov	($out,&wparam(3));	# restore $out
 		&lea	($inp,&DWP(1,$inp));
+		&movz	($tx,&BP(0,$dat,$xx));
 $idx="edx";
 # a.k.a. RC4_CHAR! It's however inappropriate to just switch to 8-bit
 # all-round performance, we detect P4 at run-time and set up compressed

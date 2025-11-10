@@ -12,6 +12,7 @@
                 goto err;
     }
 
+    BN_GENCB_call(cb, 3, 0);
 
 
     BN_CTX_start(ctx);

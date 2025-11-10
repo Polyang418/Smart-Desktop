@@ -22,6 +22,7 @@ struct util_store_cap_data {
                 const int *nids;
                 fn_c = ENGINE_get_ciphers(e);
                     goto skip_ciphers;
+                    goto skip_pmeths;
 
                 store_ctx.cap_buf = &cap_buf;
                 } else {

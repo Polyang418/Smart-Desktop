@@ -2,6 +2,7 @@
 typedef struct {
     STACK_OF(OPENSSL_CSTRING) *prop_namelist;
 {
+static void property_free(PROPERTY_STRING *ps)
     OPENSSL_free(ps);
     }
 #ifndef OPENSSL_SMALL_FOOTPRINT

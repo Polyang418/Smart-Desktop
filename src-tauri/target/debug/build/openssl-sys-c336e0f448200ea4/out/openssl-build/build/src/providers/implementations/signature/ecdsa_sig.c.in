@@ -53,6 +53,7 @@ static int ecdsa_verify_directly(void *vctx,
 
                           ['OSSL_SIGNATURE_PARAM_NONCE_TYPE',        'nonce',    'uint'],
 /* clang-format on */
+    }
     PROV_ECDSA_CTX *ctx = (PROV_ECDSA_CTX *)vctx;
     if (ctx->md == NULL)
         return 0;

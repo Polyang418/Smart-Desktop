@@ -46,6 +46,7 @@ static int ed448_import_from(const OSSL_PARAM params[], void *vpctx)
     ecx_security_bits,
 
 
+    ecx_set_pub_key,
     ed448_import_from,
 {
     if (!validate_ecx_derive(ctx, key, keylen, &privkey, &pubkey)

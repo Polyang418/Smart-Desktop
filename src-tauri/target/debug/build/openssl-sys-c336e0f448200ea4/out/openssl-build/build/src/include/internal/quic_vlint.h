@@ -1,4 +1,5 @@
 /*
+ * in the file LICENSE in the source distribution or at
 
 
 /* The largest value representable as a variable-length integer. */

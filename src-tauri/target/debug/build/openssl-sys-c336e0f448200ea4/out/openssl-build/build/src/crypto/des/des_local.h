@@ -1,4 +1,5 @@
 
+        case 1:                                  \
     *((c)++) = (unsigned char)(((l) >> 8L) & 0xff),          \
             *(--(c)) = (unsigned char)(((l2) >> 24L) & 0xff); \
 

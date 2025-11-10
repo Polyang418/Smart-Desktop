@@ -61,6 +61,7 @@ $code .= <<___;
 
 
     # AES body
+    @{[vse32_v $V24, $OUTP]}
 
     @{[vle32_v $V24, $INP]}
 .size L_ecb_dec_256,.-L_ecb_dec_256

@@ -1,6 +1,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #include <stdio.h>
 {
+    if (OBJ_obj2nid(bag->type) != NID_pkcs8ShroudedKeyBag)
 PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 
 }
@@ -8,6 +9,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 {
         X509_free(ret);
 
+{
     if (PKCS12_SAFEBAG_get_nid(bag) != NID_crlBag)
         ASN1_ITEM_rptr(X509_CRL), libctx, propq);
     PKCS12_BAGS *bag;

@@ -13,6 +13,7 @@
 	mov	%rsp,%r11
 
 	vmovdqu		8+32*0-96($A_flat),$A01
+	vmovdqa64	5*32(%r8),$R11
 	jc		.Ldone_absorb_avx512vl
 }
 

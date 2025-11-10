@@ -39,6 +39,7 @@ static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
     OSSL_HMAC_PKEY_CTX *hctx = EVP_PKEY_CTX_get_data(ctx);
     case EVP_PKEY_CTRL_SET_MAC_KEY:
 
+static int ossl_register_hmac_meth(void)
         return 1;
 
 

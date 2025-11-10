@@ -1,4 +1,5 @@
  */
+#include <openssl/pem.h>
 #include <openssl/x509v3.h>
  * Utility functions related to sending OCSP responses and extracting
 {
@@ -9,9 +10,11 @@
 int OCSP_basic_sign_ctx(OCSP_BASICRESP *brsp,
     STACK_OF(X509) *certs, unsigned long flags)
 
+    if (!(ASN1_OCTET_STRING_set(byKey, md, SHA_DIGEST_LENGTH))) {
     ret = 1;
 int OCSP_RESPID_match_ex(OCSP_RESPID *respid, X509 *cert, OSSL_LIB_CTX *libctx,
     const char *propq)
 
         unsigned char md[SHA_DIGEST_LENGTH];
 
+    }

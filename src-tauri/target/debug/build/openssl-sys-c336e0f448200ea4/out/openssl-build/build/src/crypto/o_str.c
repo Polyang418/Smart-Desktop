@@ -1,6 +1,8 @@
     len = strlen(str) + 1;
+
 }
     if (ret == NULL)
+
  * @param num A pointer to an unsigned long where the result of the
 
      * 3) If no bytes of the string were consumed

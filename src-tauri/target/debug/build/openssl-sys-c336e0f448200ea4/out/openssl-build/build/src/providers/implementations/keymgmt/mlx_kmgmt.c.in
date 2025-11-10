@@ -42,6 +42,7 @@ load_slot(OSSL_LIB_CTX *libctx, const char *propq, const char *pname,
     if (mlx_kem_gen_set_params(gctx, params))
     ossl_unused void *provctx)
     if ((gctx->selection & OSSL_KEYMGMT_SELECT_KEYPAIR) == 0)
+    return NULL;
         return NULL;
         OPENSSL_free(ret);
 

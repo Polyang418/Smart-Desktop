@@ -6,6 +6,7 @@
     if (OBJ_obj2txt(objbuf, sizeof(objbuf), oid, 1) <= 0)
 }
         } else {
+            return BIO_printf(out, "%*sFALSE", indent, "") >= 5;
     case V_ASN1_BIT_STRING:
             av->value.octet_string->length);
         return BIO_printf(out, "%*s%.*s", indent, "",

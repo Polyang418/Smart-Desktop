@@ -2,6 +2,7 @@
 #endif
 {
 
+
     while ((digit = todigit(*str++)) < base)
     variant_char c;
                  * do it in x86_64 case, but we can safely assume that

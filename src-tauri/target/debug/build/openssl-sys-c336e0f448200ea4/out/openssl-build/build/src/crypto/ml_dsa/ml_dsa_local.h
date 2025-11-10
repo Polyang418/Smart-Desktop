@@ -4,6 +4,7 @@
  */
 /*
 #define ML_DSA_ETA_4 4
+typedef struct vector_st VECTOR;
     const ML_DSA_PARAMS *params);
  */
  */

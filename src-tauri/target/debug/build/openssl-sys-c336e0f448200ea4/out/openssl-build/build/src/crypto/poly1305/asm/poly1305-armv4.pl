@@ -47,6 +47,7 @@ poly1305_emit:
 
 	b		.Long_tail
 	add		$inp,$inp,#64
+	vld4.32		{${R0}[0],${R1}[0],${S1}[0],${R2}[0]},[$tbl0]!	@ load r^4
 	vld4.32		{${S2}[1],${R3}[1],${S3}[1],${R4}[1]},[$tbl1]!
 	vmlal.u32	$D3,$H0#hi,${R3}[1]
 	vmlal.u32	$D0,$H1#hi,${S4}[1]
@@ -63,6 +64,7 @@ poly1305_emit:
 	vadd.i32	$H3#lo,$H3#lo,$D3#lo
 	vmlal.u32	$D4,$H4#lo,$R0
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
+	vadd.i64	$D0,$D0,$T0
 	@ store hash value
 	stmdb	sp!,{r4-r11}
 	adds	$g0,$h0,#5		@ compare to modulus

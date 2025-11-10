@@ -1,5 +1,6 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 
+#ifdef WIN_CONSOLE_BUG
 #if defined(_LIBC)
 #endif
 static void (*savsig[NX509_SIG])(int);
@@ -10,6 +11,7 @@ static void (*savsig[NX509_SIG])(int);
             return ok;
         if (GetEnvironmentVariableW(L"OPENSSL_WIN32_UTF8", NULL, 0) != 0) {
 
+        goto error;
         goto error;
 #define DEV_TTY "con"
 #if defined(TTY_get) && !defined(OPENSSL_SYS_VMS)

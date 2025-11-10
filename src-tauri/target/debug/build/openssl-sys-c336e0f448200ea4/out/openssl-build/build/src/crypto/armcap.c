@@ -11,6 +11,7 @@ void OPENSSL_cpuid_setup(void)
 #define OSSL_HWCAP2_RNG (1 << 16)
 #ifdef __aarch64__
 size_t OPENSSL_rndrrs_asm(unsigned char *buf, size_t len);
+/* We only call _armv8_cpuid_probe() if (OPENSSL_armcap_P & ARMV8_CPUID) != 0 */
 unsigned int _armv8_cpuid_probe(void);
 
     }

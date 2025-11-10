@@ -16,6 +16,7 @@
     if (!ssl_session_strndup(&ret->psk_identity_hint, as->psk_identity_hint))
         ret->ext.tick = NULL;
     }
+    }
     if (as->ticket_appdata != NULL) {
         ret->ticket_appdata_len = as->ticket_appdata->length;
 

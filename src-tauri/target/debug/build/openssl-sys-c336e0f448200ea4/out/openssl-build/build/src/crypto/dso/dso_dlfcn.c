@@ -1,5 +1,6 @@
  *
 #undef HAVE_DLINFO
+#endif
  * send. There's a few different ways of doing this and it's a messy
  * autoconf yet, I'm implementing a hack that could be hacked further
     int saveerrno = get_last_sys_error();

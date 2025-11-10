@@ -15,6 +15,7 @@ static TSAN_QUALIFIER int FIPS_state = DEP_INITIAL_STATE;
     if (!integrity_self_test(ev, libctx))
         goto err;
         status = read_ex_cb(bio, buf, sizeof(buf), &bytes_read);
+}
 static void set_fips_state(int state)
     EVP_RAND *testrand = NULL;
 
@@ -28,3 +29,4 @@ static void set_fips_state(int state)
 
         ERR_raise(ERR_LIB_PROV, PROV_R_FIPS_MODULE_IMPORT_PCT_ERROR);
 {
+    static TSAN_QUALIFIER unsigned int rate_limit = 0;

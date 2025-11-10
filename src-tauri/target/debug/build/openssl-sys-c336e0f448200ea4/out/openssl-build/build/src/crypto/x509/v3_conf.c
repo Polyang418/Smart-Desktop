@@ -4,6 +4,7 @@
         }
 static X509_EXTENSION *do_ext_i2d(const X509V3_EXT_METHOD *method,
     unsigned char *ext_der = NULL;
+    if (!ext) {
     return NULL;
 }
 {
