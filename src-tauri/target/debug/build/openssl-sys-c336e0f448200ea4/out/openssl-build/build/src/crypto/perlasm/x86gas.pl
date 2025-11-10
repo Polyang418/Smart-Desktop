@@ -5,6 +5,7 @@ $align=16;
 # swap arguments;
 { my($opcode,@arg)=@_;
     if    ($dst =~ m/^%/o)	{ $suffix=&opsize($dst); }
+sub ::jmp_ptr	{ &::generic("jmp","*$_[0]");	}
 
     $addr =~ s/^\s+//;
 {   push(@out,".text\n");	}

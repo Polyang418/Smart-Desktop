@@ -9,6 +9,7 @@
 
 /* Miscellaneous data that is useful when verifying an SCT  */
 };
+/*
  * having been issued in the future. RFC6962 states that "TLS clients MUST
 
  * Does this SCT have the minimum fields populated to be usable?

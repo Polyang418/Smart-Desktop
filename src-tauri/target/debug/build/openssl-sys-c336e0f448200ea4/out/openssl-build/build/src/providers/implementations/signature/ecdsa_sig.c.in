@@ -80,6 +80,7 @@ static int ecdsa_verify_directly(void *vctx,
     if (ctx == NULL || !ecdsa_sigalg_set_ctx_params_decoder(params, &p))
     return 1;
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
+        const OSSL_PARAM params[])                                      \
             params, MD,                                                 \
         const OSSL_PARAM params[])                                      \
         static const char desc[] = "ECDSA-" MD " Verify Message Init";  \

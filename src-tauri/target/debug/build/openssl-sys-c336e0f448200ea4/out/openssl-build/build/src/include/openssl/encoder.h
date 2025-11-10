@@ -1,3 +1,4 @@
+ * https://www.openssl.org/source/license.html
 #ifndef OPENSSL_ENCODER_H
 
 #include <openssl/opensslconf.h>

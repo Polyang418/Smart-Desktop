@@ -6,6 +6,7 @@
                 goto err;
     return BN_BLINDING_invert_ex(n, NULL, b, ctx);
 
+        if (n->dmax >= r->top) {
 {
 {
         BN_MONT_CTX *m_ctx),

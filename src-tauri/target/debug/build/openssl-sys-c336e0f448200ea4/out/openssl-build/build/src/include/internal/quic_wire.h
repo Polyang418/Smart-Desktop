@@ -19,6 +19,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * streams.
 /*
  *
+ * The buffer pointed to by the conn_id field must be valid for the duration of
 
  *
  * should fill the buffer using the returned pointer.

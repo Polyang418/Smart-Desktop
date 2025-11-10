@@ -1,4 +1,5 @@
 # to perform rotations by maintaining copy of 32-bit value in upper
+	($K_00_19, $K_20_39, $K_40_59, $K_60_79) =
 { .mmi;	ld1	tmp0=[inp],2		    // forward Xload
 else	{
 	dep	$X[$i]=$X[$i],tmp1,16,16} //;;

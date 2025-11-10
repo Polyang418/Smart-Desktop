@@ -61,6 +61,7 @@ poly1305_emit:
 	  vsri.u32	$H2,$H1,#20
 	  vbic.i32	$H1,#0xfc000000
 
+	vld4.32		{${R0}[1],${R1}[1],${S1}[1],${R2}[1]},[$tbl1]!	@ load r^1
 
 	vadd.i32	$H3#lo,$H3#lo,$D3#lo
 	vmlal.u32	$D4,$H4#lo,$R0

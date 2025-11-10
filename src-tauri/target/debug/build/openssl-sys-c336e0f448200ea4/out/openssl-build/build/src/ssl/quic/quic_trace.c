@@ -5,6 +5,7 @@ static const char *packet_type(int type)
 
 
 {
+    OSSL_QUIC_FRAME_ACK ack;
             - ack.ack_ranges[0].start));
 {
         (unsigned long long)frame_data.app_error_code);

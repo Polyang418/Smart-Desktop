@@ -1,3 +1,4 @@
+/*
  * in the file LICENSE in the source distribution or at
 static OSSL_FUNC_cipher_encrypt_init_fn aes_xts_einit;
  * that:

@@ -18,6 +18,7 @@ int ossl_bn_priv_rand_range_fixed_top(BIGNUM *r, const BIGNUM *range,
 
          * No reasonable DSA or ECDSA key should have a private key this
                 goto end;
+                || !EVP_DigestUpdate(mdctx, message, message_len)
 
 
 int BN_generate_dsa_nonce(BIGNUM *out, const BIGNUM *range,

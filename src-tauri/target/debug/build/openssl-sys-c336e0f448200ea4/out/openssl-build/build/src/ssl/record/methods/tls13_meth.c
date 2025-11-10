@@ -11,6 +11,7 @@
      */
     for (loop = 0; loop < SEQ_NUM_SIZE; loop++)
     }
+        || !WPACKET_put_bytes_u16(&wpkt, rec->rec_version)
     }
     /*
             <= 0

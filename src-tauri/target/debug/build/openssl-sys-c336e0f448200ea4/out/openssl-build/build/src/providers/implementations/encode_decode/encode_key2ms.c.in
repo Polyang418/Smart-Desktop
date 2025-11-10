@@ -4,6 +4,7 @@
     BIO *out = ossl_bio_new_from_core_bio(ctx->provctx, cout);
         ctx->provctx = provctx;
         ctx->pvk_encr_level = 2;
+    struct key2ms_ctx_st *ctx = vctx;
 
  * key using that function without freeing the existing internal key.
     int ok = 0;

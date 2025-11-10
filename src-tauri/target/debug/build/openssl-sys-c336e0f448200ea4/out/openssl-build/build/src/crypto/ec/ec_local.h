@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
 
 
 #define EC_FLAGS_DEFAULT_OCT 0x1

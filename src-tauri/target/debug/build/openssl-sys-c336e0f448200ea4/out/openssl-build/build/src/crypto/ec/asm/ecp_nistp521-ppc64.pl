@@ -1,6 +1,7 @@
 # Copyright 2021-2023 The OpenSSL Project Authors. All Rights Reserved.
 sub pop_vrs($$)
 	}
+	mr		$sp,$savesp
 
 	vmsumudm	$out[0],$in1[0],$in2[0],$vzero
 	xxpermdi	$t2,$in2[3],$in2[2],0b00
