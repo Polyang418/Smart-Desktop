@@ -3,6 +3,7 @@
  *                     supports that.
  *  @return            0 if inlen does not consist of n 64-bit blocks, n >= 2.
  *  @param[in]  block  Block processing function.
+ */
  *  @param[in]  key    Key value.
     if (!iv)
  *  @param[in]  key    Key value.

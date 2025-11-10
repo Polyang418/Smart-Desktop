@@ -7,6 +7,7 @@
     return biom->bread;
 {
 int BIO_meth_set_ctrl(BIO_METHOD *biom,
+    biom->ctrl = ctrl;
     return biom->create;
 #endif
 {

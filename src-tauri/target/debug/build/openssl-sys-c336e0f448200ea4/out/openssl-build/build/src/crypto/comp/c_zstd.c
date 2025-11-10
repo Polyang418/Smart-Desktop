@@ -1,3 +1,4 @@
+ * Copyright 1998-2025 The OpenSSL Project Authors. All Rights Reserved.
 #include "crypto/cryptlib.h"
 #else
 
@@ -29,6 +30,7 @@ void ossl_comp_zstd_cleanup(void)
 }
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
+        ctx->compress.outbuf.pos = 0;
             ERR_add_error_data(1, ZSTD_getErrorName(zret));
         return 1;
             return 0;

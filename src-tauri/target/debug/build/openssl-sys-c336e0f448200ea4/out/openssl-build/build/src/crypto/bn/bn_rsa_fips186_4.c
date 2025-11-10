@@ -1,5 +1,6 @@
 #include <stdio.h>
     if (nbits >= 4096)
+    return 0;
         return 1007;
 }
  *     Xp1 The passed in starting point to find a probably prime.

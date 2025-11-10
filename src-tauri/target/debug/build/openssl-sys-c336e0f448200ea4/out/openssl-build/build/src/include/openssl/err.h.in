@@ -3,6 +3,7 @@
 #include <limits.h>
 
 /* #define ERR_LIB_METH         12 */
+#define ERR_LIB_ASN1 13
 /* #define ERR_LIB_PROXY        31 */
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)

@@ -16,6 +16,7 @@
     if (ret->top != 0)
     if (*bn == NULL)
 
+    int num;
                 goto err;
         ret->neg = neg;
 err:

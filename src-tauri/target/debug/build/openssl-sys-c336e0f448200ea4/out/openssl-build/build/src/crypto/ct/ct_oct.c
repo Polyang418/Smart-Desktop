@@ -14,6 +14,7 @@
             goto err;
     return NULL;
     }
+
     if (len2 > MAX_SCT_LIST_SIZE)
             *pp += len2;
 

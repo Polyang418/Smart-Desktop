@@ -1,6 +1,7 @@
 /*
 use OpenSSL::paramnames qw(produce_param_decoder);
 
+#include "prov/provider_ctx.h"
     ctx = OPENSSL_zalloc(sizeof(*ctx));
     ctx->provctx = provctx;
     memset(ctx, 0, sizeof(*ctx));

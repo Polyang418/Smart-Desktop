@@ -7,6 +7,7 @@
             }
 
     if (ctx->op.encap.algctx == NULL) {
+            ret = kem->auth_decapsulate_init(ctx->op.encap.algctx, provkey,
         } else if (provauthkey == NULL && kem->decapsulate_init != NULL) {
 err:
 {

@@ -10,6 +10,7 @@
  * In strict approved mode we just fail here (by returning 0).
     const EVP_CIPHER *cipher = ossl_prov_cipher_cipher(&macctx->cipher);
     OSSL_PARAM prms[2] = { OSSL_PARAM_END, OSSL_PARAM_END };
+    return rv;
                           ['OSSL_ALG_PARAM_FIPS_APPROVED_INDICATOR', 'ind',    'int', 'fips'],
 
     struct cmac_data_st *macctx = vmacctx;

@@ -3,6 +3,7 @@
 # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
 # LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
 # Mapping from the RISC-V psABI ABI mnemonic names to the register number.
+# Read the sew setting(8, 16, 32 and 64) and convert to vsew encoding.
 sub read_sew {
 }
         my $trace = "";
@@ -21,6 +22,7 @@ sub read_sew {
     # Encoding for aes64ks2 rd, rs1, rs2 instruction on RV64
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $rd = read_reg shift;
+# Vector instructions
     my $vm = read_mask_vreg shift;
     return ".word ".($template | ($vd << 7));
     my $template = 0b0101110_00000_00000_000_00000_1010111;

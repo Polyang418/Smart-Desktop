@@ -15,6 +15,7 @@
 
         cfq_item_next = cfq_item->pkt_next;
 
+            fifd->regen_frame_arg);
 {
     pkt->ackm_pkt.on_discarded = on_discarded;
         pkt->retx_head = cfq_item->pkt_next;

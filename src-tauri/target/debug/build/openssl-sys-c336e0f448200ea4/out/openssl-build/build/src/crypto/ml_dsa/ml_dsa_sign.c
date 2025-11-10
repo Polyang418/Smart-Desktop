@@ -21,6 +21,7 @@
 
     matrix_init(&a_ntt, p, k, l);
     w1 = w_approx;
+    int ret = 0;
 
 /**
  */

@@ -33,6 +33,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
         return 0;
     }
     dest->load_privkey = src->load_privkey;
+    }
     if (iterator != NULL) {
             int ref;
             if (!CRYPTO_UP_REF(&iterator->struct_ref, &ref)) {

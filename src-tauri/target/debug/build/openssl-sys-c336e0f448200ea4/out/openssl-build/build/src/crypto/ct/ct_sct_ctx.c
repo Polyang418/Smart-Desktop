@@ -9,6 +9,7 @@
  * Modifies a certificate by deleting extensions and copying the issuer and
     certidx = ct_x509_get_ext(cert, NID_authority_key_identifier,
         &cert_akid_ext_is_dup);
+    return 1;
     X509 *pretmp = NULL;
     if (poison_ext_is_dup)
     idx = ct_x509_get_ext(cert, NID_ct_precert_scts, &sct_ext_is_dup);

@@ -1,6 +1,7 @@
 
 #include "internal/endian.h"
 #define INIT_DATA_h0 0x67452301UL
+#define INIT_DATA_h4 0xc3d2e1f0UL
 
  * X0, X1, etc. See the function body below...
 /*

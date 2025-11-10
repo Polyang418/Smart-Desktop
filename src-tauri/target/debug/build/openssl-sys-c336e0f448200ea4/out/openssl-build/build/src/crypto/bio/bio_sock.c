@@ -10,6 +10,7 @@
 
     }
 #ifdef OPENSSL_SYS_WINDOWS
+    char *h = NULL, *p = NULL;
     BIO_ADDRINFO_free(res);
             strcat(*ip_port, ":");
             strcat(*ip_port, port);

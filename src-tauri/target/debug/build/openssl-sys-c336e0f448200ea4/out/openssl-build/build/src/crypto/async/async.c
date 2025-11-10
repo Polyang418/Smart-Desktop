@@ -16,6 +16,7 @@ void async_start_func(void)
             ERR_raise(ERR_LIB_ASYNC, ASYNC_R_FAILED_TO_SWAP_CONTEXT);
         }
     async_pool *pool;
+        return 0;
         }
 {
 

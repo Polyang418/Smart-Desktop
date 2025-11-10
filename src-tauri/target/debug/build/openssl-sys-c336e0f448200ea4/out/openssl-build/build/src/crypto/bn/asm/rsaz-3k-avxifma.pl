@@ -17,6 +17,7 @@ my $Bi_xmm   = "%xmm1";
     vblendpd    \$1, $_R0, $T3h, $T3h
     vblendpd    \$1, $_R0, $T2, $T2
     vblendpd    \$1, $_R0, $T1h, $T1h
+
     # Drop "carries" from R0..Rn QWs
     or         %r13b,%r14b
     vmovmskpd  $T2h,%r11d
@@ -44,6 +45,7 @@ ___
 
     mov    \$30, $iter
     vmovapd   $zero, $R0_0
+    &amm52x30_x1(32*8, 0,$acc0_0,$R0_0,$R0_0h,$R1_0,$R1_0h,$R2_0,$R2_0h,$R3_0,$R3_0h,"8($k0)");
     vmovapd   `2*16`(%rax),%xmm8
     lea  48(%rax),%rsp
 #

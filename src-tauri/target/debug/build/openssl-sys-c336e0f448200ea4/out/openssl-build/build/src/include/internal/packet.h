@@ -15,6 +15,7 @@
 
     *data |= ((uint64_t)(*(pkt->curr + 1))) << 48;
 /* Get 4 bytes in network order from |pkt| and store the value in |*data| */
+    packet_forward(pkt, 4);
     unsigned long i;
         *data = (size_t)i;
  *

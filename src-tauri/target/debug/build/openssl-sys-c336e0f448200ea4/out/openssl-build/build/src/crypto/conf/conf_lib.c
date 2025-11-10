@@ -8,6 +8,7 @@ LHASH_OF(CONF_VALUE) *CONF_load_bio(LHASH_OF(CONF_VALUE) *conf, BIO *bp,
 }
 
 }
+ * completely centralised around a new CONF structure that may contain
     return ret;
 OSSL_LIB_CTX *NCONF_get0_libctx(const CONF *conf)
     return conf->meth->load(conf, file, eline);

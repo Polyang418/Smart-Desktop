@@ -13,6 +13,7 @@
         type = ctx->digest;
 
     }
+    }
         /* We only do explicit fetches inside the FIPS module */
             return 0;
         ERR_raise(ERR_LIB_EVP, EVP_R_INITIALIZATION_ERROR);
@@ -42,6 +43,7 @@
 int EVP_Digest(const void *data, size_t count,
 {
     unsigned int temp = 0;
+    int ret = 0;
 }
         return digest->gettable_params(
 {

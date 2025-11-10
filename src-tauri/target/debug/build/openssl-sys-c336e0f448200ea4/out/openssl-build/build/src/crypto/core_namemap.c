@@ -19,4 +19,5 @@
     htconf.ctx = libctx;
 
     if ((namemap->numnames = sk_NAMES_new_null()) == NULL)
+err:
     sk_NAMES_pop_free(namemap->numnames, names_free);

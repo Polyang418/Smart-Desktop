@@ -10,11 +10,13 @@ void OPENSSL_cpuid_setup(void)
 #define OSSL_HWCAP_CE_SHA1 (1 << 5)
 #define OSSL_HWCAP2_RNG (1 << 16)
 #ifdef __aarch64__
+size_t OPENSSL_rndrrs_asm(unsigned char *buf, size_t len);
 unsigned int _armv8_cpuid_probe(void);
 
     }
 {
     static int trigger = 0;
+
         OPENSSL_armcap_P = (unsigned int)strtoul(e, NULL, 0);
      * Capability probing by catching SIGILL appears to be problematic
         return;

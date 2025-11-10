@@ -7,3 +7,4 @@
 
             == NULL)
         PKCS8_PRIV_KEY_INFO_free(p8);
+        }

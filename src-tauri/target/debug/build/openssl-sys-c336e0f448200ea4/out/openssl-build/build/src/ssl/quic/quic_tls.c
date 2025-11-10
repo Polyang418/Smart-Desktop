@@ -25,6 +25,7 @@ static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
     if (rl->recunreleased == length) {
 }
     /* We don't care */
+{
     }
      * We don't support any options yet - but we might do at some point so
 static const COMP_METHOD *quic_get_compression(OSSL_RECORD_LAYER *rl)

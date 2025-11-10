@@ -6,6 +6,7 @@
 #define HT_SET_KEY_STRING_CASE(key, member, value)                                            \
     pfx ossl_unused int ossl_ht_##name##_##vtype##_insert(HT *h, HT_KEY *key,  \
         HT_VALUE inval;                                                        \
+                                                                               \
     pfx ossl_unused vtype *ossl_ht_##name##_##vtype##_from_value(HT_VALUE *v)  \
 #if defined(CHARSET_EBCDIC) && !defined(CHARSET_EBCDIC_TEST)
 #endif

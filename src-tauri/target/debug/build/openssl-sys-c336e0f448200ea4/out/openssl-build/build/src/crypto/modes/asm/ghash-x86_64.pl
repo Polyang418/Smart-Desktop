@@ -17,6 +17,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 
 	    &mov	($tmp,$hi[1])			if ($i>0 && $i<17);
 	  }
+	for ($j=11,$i=0;$i<15;$i++) {
 
 	    &xor	($Zhi,$rem[1])				if ($i>0);
 	    &mov	($dat,"$j($Xi)")			if (--$j%4==0);

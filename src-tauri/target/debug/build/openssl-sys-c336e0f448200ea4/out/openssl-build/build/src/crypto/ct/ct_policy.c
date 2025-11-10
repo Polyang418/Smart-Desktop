@@ -1,4 +1,5 @@
 #include <openssl/ct.h>
+ * It can be overridden by calling CT_POLICY_EVAL_CTX_set_time().
 
 
     ctx->libctx = libctx;

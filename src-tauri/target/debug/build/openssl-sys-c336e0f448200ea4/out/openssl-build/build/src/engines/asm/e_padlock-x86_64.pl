@@ -11,6 +11,7 @@ $len="%rcx";
 	mov	%r8,%rbx
 	movups	(%rdi),%xmm0		# copy-in context
 	sub	\$128+8,%rsp
+	mov	%rsp,%rdi
 	.byte	0xf3,0x0f,0xa6,0xd0	# rep xsha256
 	test	\$15,$ctx
 	and	%rax,$chunk

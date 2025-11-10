@@ -10,6 +10,7 @@
      */
         merged = OPENSSL_strdup(filespec2);
         if (merged == NULL)
+        strcpy(&merged[spec2len + 1], filespec1);
 
 /*
 

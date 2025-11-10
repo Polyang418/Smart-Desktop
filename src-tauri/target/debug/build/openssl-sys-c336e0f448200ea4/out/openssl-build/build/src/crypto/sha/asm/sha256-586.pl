@@ -25,11 +25,13 @@ $Foff=&DWP(24,"esp");
 	&mov	(&DWP(32+12*$i+8,"esp"),"esi");
       if ($i>=16) {
 	# &mov	($t2,&DWP(32+4*(($i+14)&15),"esp"));
+	 &add	($T,&DWP(32+4*($i&15),"esp"));	# T += X[-16]
 	 &mov	("edi",&off($g));
 	 &mov	(&DWP(32+4*($i&15),"esp"),$T)	if ($i>=16 && $i<62);	# save X[0]
 	 &and	($t2,$t1);
 	&xor	($E,$t1);
 
+	 &xor	($AH[1],"edi");		# h = Maj(a,b,c) = Ch(a^b,c,b)
 	&mov	("esp",&DWP(96+12,"esp"));	# restore sp
 
 	&paddd		($Wi,@MSG[0]);

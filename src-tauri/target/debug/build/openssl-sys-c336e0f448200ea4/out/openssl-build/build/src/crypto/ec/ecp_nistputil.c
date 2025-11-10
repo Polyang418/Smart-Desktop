@@ -7,6 +7,7 @@
         const void
     void (*felem_inv)(void *out,
         felem_assign(tmp_felem(0), Z(0));
+    else
 
              * Convert point (X, Y, Z) into affine form (X/(Z^2), Y/(Z^3), 1)
 /*-

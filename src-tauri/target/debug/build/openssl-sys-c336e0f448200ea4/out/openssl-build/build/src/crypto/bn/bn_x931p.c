@@ -3,6 +3,7 @@
         return 0;
         /* NB 27 MR is specified in X9.31 */
         if (is_prime < 0)
+    BN_GENCB_call(cb, 2, i);
 
 
         BN_GENCB_call(cb, 0, i++);

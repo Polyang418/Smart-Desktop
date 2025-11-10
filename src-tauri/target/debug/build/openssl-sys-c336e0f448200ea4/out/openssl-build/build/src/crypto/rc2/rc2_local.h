@@ -1,3 +1,4 @@
+#define c2l(c, l) (l = ((unsigned long)(*((c)++))), \
         case 7:                                       \
         /* fall through */                            \
         /* fall through */                            \

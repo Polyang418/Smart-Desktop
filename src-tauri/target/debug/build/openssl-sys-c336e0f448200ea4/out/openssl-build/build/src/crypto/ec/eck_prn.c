@@ -1,6 +1,7 @@
 #include "internal/deprecated.h"
     BIO *b;
     int ret;
+
         ERR_raise(ERR_LIB_EC, ERR_R_BIO_LIB);
         return 0;
         int tmp_nid = EC_GROUP_get_field_type(x);

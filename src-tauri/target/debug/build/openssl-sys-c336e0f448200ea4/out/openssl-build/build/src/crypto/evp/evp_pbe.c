@@ -7,6 +7,7 @@
     { EVP_PBE_TYPE_PRF, NID_hmacWithSHA256, -1, NID_sha256, 0 },
     { EVP_PBE_TYPE_PRF, NID_hmac_sha3_256, -1, NID_sha3_256, 0 },
     { EVP_PBE_TYPE_PRF, NID_hmac_sha3_384, -1, NID_sha3_384, 0 },
+#ifndef OPENSSL_NO_SCRYPT
 };
     OSSL_LIB_CTX *libctx, const char *propq)
     EVP_PBE_KEYGEN *keygen;

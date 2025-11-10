@@ -15,6 +15,7 @@
 
 	xor	$rem,$Zhi,$Zhi
 .align	32
+	save	%sp,-$frame,%sp
 1:	call	.+8
 .align	32
 	srlx	$Zhi,4,$Zhi
@@ -26,6 +27,7 @@
 	ldx	[$Htable+16],$V		! (0xE0·i)&0xff=0xA040608020C0E000
 
 	mov	0xE1,%l7
+.Loop:
 
 
 	xor	$Xlo,$C2,$C2

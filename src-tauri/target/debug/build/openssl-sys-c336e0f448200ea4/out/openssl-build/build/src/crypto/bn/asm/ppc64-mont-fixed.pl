@@ -15,6 +15,8 @@ my $rp	= "r3";
 	ld		$apj,`($n-1)*$SIZE_T`($ap)
 	ld		$apj,`$j*$SIZE_T`($ap)
 ___
+	for (my $j = 1; $j < $n; $j++) {
+	and.		$tp[$n],$tp[$n],$tp[$n]
 
 	subfe		$c1,$bpj,$tp[$j]
 	subfe		$c1,$npj,$tp[$n-1]

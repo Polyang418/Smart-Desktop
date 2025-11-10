@@ -9,6 +9,7 @@ use OpenSSL::paramnames qw(produce_param_decoder);
  * PrivateKeyInfo.
     BUF_MEM *mem = NULL;
     BIO_free(in);
+    der_len = (long)mem->length;
     ERR_set_mark();
         }
         ERR_pop_to_mark();

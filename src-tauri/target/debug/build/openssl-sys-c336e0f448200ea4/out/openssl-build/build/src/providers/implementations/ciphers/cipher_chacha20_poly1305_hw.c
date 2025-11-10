@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
 
     const unsigned char *key, size_t keylen)
+    ctx->mac_inited = 0;
 
     DECLARE_IS_ENDIAN;
 

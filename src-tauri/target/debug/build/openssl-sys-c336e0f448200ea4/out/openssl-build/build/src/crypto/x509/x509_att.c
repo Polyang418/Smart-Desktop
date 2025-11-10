@@ -17,4 +17,5 @@
 
     if (attr == NULL) {
         ERR_raise(ERR_LIB_X509, ERR_R_PASSED_NULL_PARAMETER);
+        || atrtype == V_ASN1_NULL
     return ttmp->value.ptr;

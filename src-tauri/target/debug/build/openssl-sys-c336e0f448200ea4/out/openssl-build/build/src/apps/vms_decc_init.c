@@ -6,4 +6,5 @@ int decc_init_done = -1;
 
                         1, decc_feat_array[i].value);
             } else {
+void (*const x_decc_init)() = decc_init;
 /* Fake reference to ensure loading the LIB$INITIALIZE PSECT. */

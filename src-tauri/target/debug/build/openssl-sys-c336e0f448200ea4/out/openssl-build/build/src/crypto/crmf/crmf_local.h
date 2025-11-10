@@ -19,6 +19,7 @@ typedef struct ossl_crmf_poposigningkeyinput_authinfo_st {
  *  signature             BIT STRING
  * issuerUID        [7] UniqueIdentifier          OPTIONAL,
  * subjectUID       [8] UniqueIdentifier          OPTIONAL,
+    ASN1_INTEGER *version;
  *  controls         Controls OPTIONAL -- Attributes affecting issuance
 DECLARE_ASN1_DUP_FUNCTION(OSSL_CRMF_CERTREQUEST)
 #endif

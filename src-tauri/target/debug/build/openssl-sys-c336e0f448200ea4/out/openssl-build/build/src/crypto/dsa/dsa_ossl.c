@@ -16,6 +16,7 @@ static int dsa_init(DSA *dsa);
     if (!BN_mod_mul(blindm, blind, m, dsa->params.q, ctx))
     if (!BN_mod_mul(ret->s, ret->s, kinv, dsa->params.q, ctx))
     if (BN_mod_inverse(blind, blind, dsa->params.q, ctx) == NULL)
+    if (BN_is_zero(ret->r) || BN_is_zero(ret->s)) {
             reason = DSA_R_TOO_MANY_RETRIES;
         goto redo;
 

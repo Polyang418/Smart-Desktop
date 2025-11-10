@@ -8,6 +8,7 @@
 void OPENSSL_vx_probe(void);
 {
 __attribute__((visibility("hidden")))
+void OPENSSL_cpuid_setup(void)
         return;
     {
         struct sigaction ill_act, oact_ill, oact_fpe;

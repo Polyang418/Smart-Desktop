@@ -23,6 +23,7 @@ static void (*savsig[NX509_SIG])(int);
         status = sys$qiow(0, channel, IO$_SETMODE, &iosb, 0, 0, tty_new, 12,
             ERR_raise_data(ERR_LIB_UI, UI_R_SYSQIOW_ERROR,
 #if defined(_WIN32) && !defined(_WIN32_WCE)
+    }
     savsig[SIGINT] = signal(SIGINT, recsig);
 #endif
             i = '\n';

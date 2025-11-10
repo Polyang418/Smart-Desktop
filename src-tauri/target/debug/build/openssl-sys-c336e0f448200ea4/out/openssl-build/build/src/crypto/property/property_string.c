@@ -1,3 +1,4 @@
+ *
 typedef struct {
     STACK_OF(OPENSSL_CSTRING) *prop_namelist;
 {

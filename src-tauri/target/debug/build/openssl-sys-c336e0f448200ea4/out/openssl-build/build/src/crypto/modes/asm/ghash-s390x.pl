@@ -1,3 +1,4 @@
+# ====================================================================
 # almost 40% better than gcc-generated code. It should be noted that
 $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 $Zhi="%r0";

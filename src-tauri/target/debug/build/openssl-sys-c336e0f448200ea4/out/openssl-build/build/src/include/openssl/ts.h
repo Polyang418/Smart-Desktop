@@ -30,6 +30,7 @@ int TS_RESP_CTX_add_failure_info(TS_RESP_CTX *ctx, int failure);
 #define TS_VFY_SIGNER (1u << 6)
     | TS_VFY_SIGNER                          \
 #endif
+#endif
 int TS_X509_ALGOR_print_bio(BIO *bio, const X509_ALGOR *alg);
     const char *policy, TS_RESP_CTX *ctx);
     TS_RESP_CTX *ctx);

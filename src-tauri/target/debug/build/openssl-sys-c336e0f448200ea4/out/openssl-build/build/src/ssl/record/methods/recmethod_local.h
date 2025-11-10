@@ -7,8 +7,10 @@
      * initialised. This must be 0 on entry and will be filled in even on error.
      * TLS_RL_RECORD ready for that encryption.
         TLS_RL_RECORD *thiswr);
+        size_t mac_size,
         OSSL_RECORD_TEMPLATE *thistempl,
     TLS_BUFFER rbuf;
+    /* How many records have we got available in the rrec buffer */
 
     unsigned char sequence[SEQ_NUM_SIZE];
     /* The number of consecutive empty records we have received */
@@ -16,6 +18,7 @@
 
 
     const struct record_functions_st *funcs;
+extern const struct record_functions_st dtls_1_funcs;
 
     int clearold, size_t *readbytes);
 int dtls_get_more_records(OSSL_RECORD_LAYER *rl);

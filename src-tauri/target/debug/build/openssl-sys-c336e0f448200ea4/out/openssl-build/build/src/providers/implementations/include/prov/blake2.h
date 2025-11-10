@@ -3,6 +3,7 @@
 
     uint8_t depth; /* 4 */
     uint8_t leaf_length[4]; /* 8 */
+    uint64_t f[2];
 };
 struct blake2b_md_data_st {
     BLAKE2B_PARAM params;

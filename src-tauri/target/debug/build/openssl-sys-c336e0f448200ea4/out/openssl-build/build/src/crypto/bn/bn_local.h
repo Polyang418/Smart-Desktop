@@ -16,6 +16,7 @@
 #define bn_check_top(a)                                                                                                                   \
         const BIGNUM *_bnum2 = (bn);                                   \
 
+void bn_sqr_words(BN_ULONG *rp, const BN_ULONG *ap, int num);
                   * a least significant chunk first order.
 /* Used for montgomery multiplication */
     BIGNUM N; /* The modulus */

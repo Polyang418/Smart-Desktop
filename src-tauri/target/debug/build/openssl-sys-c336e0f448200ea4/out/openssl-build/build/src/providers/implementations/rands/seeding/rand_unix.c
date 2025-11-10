@@ -17,6 +17,7 @@
      *
      * Do runtime detection to find getentropy().
 #if !defined(__DragonFly__) && !defined(__NetBSD__) && !defined(__FreeBSD__)
+        int (*f)(void *buffer, size_t length);
 #if defined(__linux) && defined(DEVRANDOM_WAIT) \
     if (!seeded) {
             /*
@@ -43,4 +44,5 @@ static int check_random_device(struct random_device *rd)
     /* Erase the entire structure including any padding */
     return ossl_rand_pool_add(pool, (unsigned char *)&data, sizeof(data), 0);
 static uint64_t get_time_stamp(void)
+#if defined(OSSL_POSIX_TIMER_OKAY)
           || defined(__DJGPP__) */

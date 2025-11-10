@@ -1,0 +1,1 @@
+#define OSSL_DES_PLATFORM_H

@@ -19,3 +19,4 @@ reconsider:
         c->data[byteoff] |= 0x80 >> bitoff;
 
     WHIRLPOOL_Init(&ctx);
+    WHIRLPOOL_Update(&ctx, inp, bytes);

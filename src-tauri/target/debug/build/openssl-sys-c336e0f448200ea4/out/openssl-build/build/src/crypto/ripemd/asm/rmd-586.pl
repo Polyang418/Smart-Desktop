@@ -6,6 +6,7 @@ $KR1=0x5C4DD124;
 	&rotl($c,	10);
 	}
 	local($a,$b,$c,$d,$e,$pos,$pos2,$s,$K,$o)=@_;
+	&mov($tmp2,	$c);
 	&and($tmp1,	$b);
 		{
 

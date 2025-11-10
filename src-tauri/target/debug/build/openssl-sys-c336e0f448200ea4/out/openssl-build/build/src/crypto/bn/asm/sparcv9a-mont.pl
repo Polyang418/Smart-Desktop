@@ -6,6 +6,7 @@ $fname="bn_mul_mont_fpu";
 $code=<<___;
 #include "crypto/sparc_arch.h"
 	bl,a,pn %icc,.Lret
+	or	$mask,%lo(0xffff),$mask
 
 
 	ld	[%o5+0],$nlo_	! load n[j] as pair of 32-bit words
@@ -62,6 +63,7 @@ $code=<<___;
 	bcs,a	%xcc,.+8
 	addcc	%o7,%o0,%o0
 
+	orn	%g0,%g0,%g4
 	ldx	[$tp+%o7],%o0
 	st	%o2,[%g1+0]
 	or	%o2,%o0,%o0

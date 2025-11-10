@@ -2,6 +2,7 @@
 /* Precomputed table based on a point.  Can be trivial implementation. */
  * Read a scalar from wire format or from bytes.
  * out (out): Deserialized form.
+c448_error_t
  * ser_len (in): Length of serialized form.
  */
 /*

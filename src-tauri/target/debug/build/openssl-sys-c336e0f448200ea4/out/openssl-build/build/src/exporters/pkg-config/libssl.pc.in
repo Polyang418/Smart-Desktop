@@ -1,1 +1,2 @@
           } -}
+Cflags:{- $OUT = ' -I${includedir}';
