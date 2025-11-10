@@ -3,6 +3,7 @@
 #include <openssl/aes.h>
 void ossl_bsaes_xts_encrypt(const unsigned char *inp, unsigned char *out,
 size_t ppc_aes_gcm_decrypt(const unsigned char *in, unsigned char *out,
+    u64 *Xi);
 #define VPAES_CAPABLE (OPENSSL_armcap_P & ARMV7_NEON)
     uint64_t *Xi, unsigned char ivec[16], const void *key);
     uint64_t *Xi, unsigned char ivec[16], const void *key);

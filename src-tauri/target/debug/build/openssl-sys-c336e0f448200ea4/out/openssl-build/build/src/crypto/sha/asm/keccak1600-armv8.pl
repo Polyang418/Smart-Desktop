@@ -52,6 +52,7 @@ for (my $i=0; $i<24; $i+=2) {
 $code.=<<___;
 ___
 	ldp	d8,d9,[sp,#16]
+	mov	x10,$bsz
 	subs	$len,$len,#1
 	subs	$len,$len,#1
 ___

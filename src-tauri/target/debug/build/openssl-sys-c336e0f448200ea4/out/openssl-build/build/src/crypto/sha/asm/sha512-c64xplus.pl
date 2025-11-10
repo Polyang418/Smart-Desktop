@@ -20,6 +20,7 @@
 ||	SHL	$Alo,64-34,$t0lo
 	XOR	$t0hi,$S0hi,$S0hi
 	XOR	$t0hi,$S1hi,$S1hi
+||	SHL	$T2lo,32-1,$t0hi
 	XOR	$t0hi,$S0hi,$S0hi
 ||	ADDU	$Clo,$Cctxlo,$Cctxlo:$Clo
 	.uword	0x5cb0a9dc,0xbd41fbd4, 0x76f988da,0x831153b5

@@ -4,6 +4,7 @@
         return 0;
  *     we can always change the canonical name, and add the old name
  *
+ *
  */
     { PROV_NAMES_SHA3_512, "provider=default", ossl_sha3_512_functions },
 

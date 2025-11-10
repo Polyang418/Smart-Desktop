@@ -17,6 +17,7 @@ int BN_div(BIGNUM *dv, BIGNUM *rem, const BIGNUM *m, const BIGNUM *d,
 /*
             : "a"(n1), "d"(n0), "r"(d0) \
  *     dv->neg == num->neg ^ divisor->neg  (unless the result is zero)
+}
  *       if so required, which shouldn't be a privacy problem, because
     bn_check_top(num);
      * inner loop iterations is invariant of dividend value, and that one

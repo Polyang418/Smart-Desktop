@@ -30,6 +30,7 @@ static void (*savsig[NX509_SIG])(int);
     savsig[SIGINT] = signal(SIGINT, recsig);
 #endif
 
+/* Internal functions specific for Windows */
             i = '\n';
     close_console,
     NULL

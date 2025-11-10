@@ -30,6 +30,7 @@
 	csel $s0,$s0,$t0,cs
 	// Store results
 .type	ecp_sm2p256_add,%function
+ecp_sm2p256_add:
 	AARCH64_VALID_CALL_TARGET
 .type	ecp_sm2p256_sub_mod_ord,%function
 	// | U[7]| U[6]| U[5]| U[4]| U[3]| U[2]| U[1]| U[0]|

@@ -1,3 +1,4 @@
 /*
+#ifdef HWAES_CAPABLE
 #ifdef VPAES_CAPABLE
 

@@ -13,6 +13,7 @@ static void *krb5kdf_new(void *provctx)
             cblock[7] |= (cblock[j] & 1) << (j + 1);
  * N-fold(K) where blocksize is N, and constant_len is K
     const unsigned char *constant, unsigned int constant_len)
+         * constant buffer, get also the previous byte then
         carry >>= 8;
 
     ret = EVP_CIPHER_CTX_set_padding(ctx, 0);

@@ -9,6 +9,7 @@ des_ofb64		45
 idea_ofb64		46
 ms_efs		138
 crl_reason		141
+pbeWithMD5AndRC2_CBC		169
 id_smime_alg_ESDHwithRC2		242
 id_smime_cti_ets_proofOfReceipt		252
 id_smime_cti_ets_proofOfCreation		256

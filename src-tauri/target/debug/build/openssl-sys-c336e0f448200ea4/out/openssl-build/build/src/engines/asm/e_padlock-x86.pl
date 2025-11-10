@@ -13,6 +13,7 @@ $ctx="edx";
 	&xor	("eax","eax");
 	&test	($inp,0x0f);
 	&mov	($chunk,$PADLOCK_CHUNK);
+	&lea	("ebp",&DWP(-24,"esp"));
 	&mov	("eax",$inp);		# check if prefetch crosses page
 	&movups	("xmm1",&QWP(0,$inp,$len));
 	&lea	($len,&DWP(16,$len));

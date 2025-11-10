@@ -18,6 +18,7 @@ static OSSL_FUNC_cipher_final_fn aes_wrap_final;
     if (inl == 0) {
     *outl = len;
     return 1;
+
         { OSSL_FUNC_CIPHER_NEWCTX,                                              \
         { OSSL_FUNC_CIPHER_DUPCTX, (void (*)(void))aes_##mode##_dupctx },       \
             (void (*)(void))ossl_cipher_generic_get_ctx_params },               \

@@ -6,6 +6,7 @@
 	.long	`0xE100<<16`,0,`0xFD20<<16`,0,`0xD940<<16`,0,`0xC560<<16`,0
 .size	rem_4bit,(.-rem_4bit)
 .globl	gcm_ghash_4bit
+	add	%o7,rem_4bit-1b,$rem_4bit
 	xor	$Tlo,$Zlo,$Zlo
 	and	$nlo,0xf0,$nhi
 .Lghash_inner:
@@ -21,6 +22,7 @@
 	srlx	$Zhi,4,$Zhi
 # Straightforward 128x128-bit multiplication using Karatsuba algorithm
 # which allowed to break dependency between reductions and remove one
+# with regard to sheer number of multiplications, other methods [such
 	srax	$Hhi,63,$C0		! broadcast carry
 	and	$C0,$Xlo,$Xlo
 	or	%l0,$V,$V		! (0xE0·i)&0xff=0xA040608020C0E000

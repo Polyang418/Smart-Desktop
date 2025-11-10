@@ -13,6 +13,7 @@ ASN1_TYPE *ASN1_generate_nconf(const char *str, CONF *nconf)
     cpy_start = orig_der;
         cpy_len -= (int)(cpy_start - orig_der);
         /*
+            etmp->exp_tag, etmp->exp_class);
         if (etmp->exp_pad)
 
 

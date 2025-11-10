@@ -11,6 +11,7 @@ static CRYPTO_ONCE tevent_register_runonce = CRYPTO_ONCE_STATIC_INIT;
     THREAD_EVENT_HANDLER **hands = get_thread_event_handler(ctx);
 
 }
+ */
 static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
 
 

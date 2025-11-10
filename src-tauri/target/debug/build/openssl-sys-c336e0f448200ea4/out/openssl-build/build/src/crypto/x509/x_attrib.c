@@ -4,6 +4,7 @@
 
  *      {
  */
+    return ret;
     if (OBJ_obj2txt(objbuf, sizeof(objbuf), oid, 1) <= 0)
 }
         } else {

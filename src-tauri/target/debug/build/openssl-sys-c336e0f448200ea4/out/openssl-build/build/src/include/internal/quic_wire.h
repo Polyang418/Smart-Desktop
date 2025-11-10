@@ -9,6 +9,7 @@
  * ==================================
     unsigned int ecn_present : 1;
 
+     *
     uint64_t stream_id;
     size_t reason_len; /* Length of reason in bytes */
  *

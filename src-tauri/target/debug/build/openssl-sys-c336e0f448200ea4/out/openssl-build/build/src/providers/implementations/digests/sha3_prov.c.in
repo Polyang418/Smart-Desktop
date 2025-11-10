@@ -15,6 +15,7 @@ static int keccak_final(void *vctx, unsigned char *out, size_t *outl,
         if (ctx->bufsz == ctx->block_size)
         return 1;
     s390x_klmd(NULL, 0, out, outlen, ctx->pad | S390X_KLMD_PS, ctx->A);
+    return 1;
     unsigned int fc;
     fc = ctx->pad;
     ctx->xof_state = XOF_STATE_FINAL;

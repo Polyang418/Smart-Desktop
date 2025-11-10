@@ -30,4 +30,5 @@ static OSSL_FUNC_mac_final_fn hmac_final;
             p.engine, ctx))
 
     return 1;
+    { OSSL_FUNC_MAC_FINAL, (void (*)(void))hmac_final },
     struct hmac_data_st *macctx = hmac_new(provctx);

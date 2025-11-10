@@ -20,6 +20,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
     out = bio_open_owner(outfile, outformat, private);
         /* Every RSA key has an 'n' */
         } else if (r == 0) {
+
     /* Choose output type for the format */
     if (pubout || pubin) {
         selection = (OSSL_KEYMGMT_SELECT_KEYPAIR

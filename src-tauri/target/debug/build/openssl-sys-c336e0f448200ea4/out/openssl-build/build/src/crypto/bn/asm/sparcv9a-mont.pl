@@ -69,5 +69,6 @@ $code=<<___;
 	st	%o2,[%g1+0]
 	or	%o2,%o0,%o0
 	brnz,pt	%o7,.Lzap
+	wr	%g0,%o7,%asi		! restore %asi
 # Below substitution makes it possible to compile without demanding
 # VIS extensions on command line, e.g. -xarch=v9 vs. -xarch=v9a. I

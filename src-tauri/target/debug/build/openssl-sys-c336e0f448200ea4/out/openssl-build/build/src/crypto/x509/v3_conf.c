@@ -22,6 +22,7 @@ static X509_EXTENSION *v3_generic_extension(const char *ext, const char *value,
     while ((idx = X509v3_get_ext_by_OBJ(sk, obj, -1)) >= 0)
     STACK_OF(X509_EXTENSION) **sk)
             return 0;
+            if (X509v3_add_ext(sk, ext, -1) == NULL) {
         sk = &crl->crl.extensions;
 void X509V3_section_free(X509V3_CTX *ctx, STACK_OF(CONF_VALUE) *section)
         return;

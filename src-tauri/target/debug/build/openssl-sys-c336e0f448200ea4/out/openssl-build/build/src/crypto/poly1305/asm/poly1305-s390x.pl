@@ -40,6 +40,7 @@ ALIGN	(16);
 
 	vmalef		($ACC3,$I3,$R0,$ACC3);
 
+	vag		($H3,$H3,$ACC2);	# h2 -> h3
 &{$z?	\&ngr:\&nr}	($len,"%r0");
 	vmalof	($ACC1,$H0,$R1,$ACC1);
 	vmalof	($ACC3,$H1,$R2,$ACC3);

@@ -15,5 +15,6 @@
     if (ossl_store_register_init()
     else if ((loader = lh_OSSL_STORE_LOADER_retrieve(loader_register,
 {
+            "scheme=%s", scheme);
 /*
  */

@@ -1,4 +1,5 @@
 
+#ifndef OPENSSL_NO_QUIC
  * are inserted into CFQ if queue limit is exceeded.
 
      * QUIC_PORT keeps the channels which belong to it on a list for bookkeeping

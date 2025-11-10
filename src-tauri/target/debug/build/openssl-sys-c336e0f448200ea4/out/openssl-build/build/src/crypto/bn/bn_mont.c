@@ -27,6 +27,7 @@ void BN_MONT_CTX_init(BN_MONT_CTX *ctx)
             goto err; /* R*Ri */
     }
 err:
+    to->ri = from->ri;
     }
 
 {

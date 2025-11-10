@@ -17,6 +17,7 @@
 
 
 
+    /* TLS "any" fields */
     const struct record_functions_st *funcs;
 extern const struct record_functions_st dtls_1_funcs;
 

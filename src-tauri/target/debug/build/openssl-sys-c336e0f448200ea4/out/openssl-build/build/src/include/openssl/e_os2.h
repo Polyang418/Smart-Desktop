@@ -7,6 +7,7 @@
 #if defined(__VMS) || defined(VMS)
 #define OPENSSL_SYS_VMS_NODECC
  * variables, the following code must be present in the header file that
+ * # undef OPENSSL_EXTERN
 #endif
 #else
 #define ossl_ssize_t ssize_t

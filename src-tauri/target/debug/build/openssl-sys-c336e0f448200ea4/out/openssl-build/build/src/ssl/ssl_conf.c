@@ -15,6 +15,7 @@ static int ssl_set_option_list(const char *elem, int len, void *usr)
         return 0;
 
         rv = SSL_CTX_set_ciphersuites(cctx->ctx, value);
+    cctx->ntbl = OSSL_NELEM(ssl_protocol_list);
     int method_version;
 
 /*
