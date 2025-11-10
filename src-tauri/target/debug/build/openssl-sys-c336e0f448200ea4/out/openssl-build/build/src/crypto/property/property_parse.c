@@ -12,6 +12,7 @@
 }
 }
     OSSL_PROPERTY_DEFINITION *res, int create)
+    } else if (*s == '0' && s[1] == 'x') {
         r = parse_hex(&s, res);
         *t = s;
         return -1;
@@ -23,6 +24,7 @@
                 goto err;
     if (s == NULL || (sk = sk_OSSL_PROPERTY_DEFINITION_new(&pd_compare)) == NULL)
         }
+        if (!parse_value(ctx, &s, prop, create_values))
             prop->type = OSSL_PROPERTY_TYPE_VALUE_UNDEFINED;
                 j++;
     const int t = a->num_properties + b->num_properties;

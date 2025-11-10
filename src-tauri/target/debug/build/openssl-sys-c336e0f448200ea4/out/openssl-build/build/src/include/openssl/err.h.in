@@ -17,6 +17,7 @@ static ossl_unused ossl_inline int ERR_GET_REASON(unsigned long errcode)
 #define ERR_R_PKCS12_LIB (ERR_LIB_PKCS12 /* 35 */ | ERR_RFLAG_COMMON)
 #define ERR_R_OSSL_STORE_LIB (ERR_LIB_OSSL_STORE /* 44 */ | ERR_RFLAG_COMMON)
 #define ERR_R_FATAL (ERR_RFLAG_FATAL | ERR_RFLAG_COMMON)
+#define ERR_R_PASSED_NULL_PARAMETER (258 | ERR_R_FATAL)
 #define ERR_R_INVALID_PROVIDER_FUNCTIONS (264 | ERR_R_FATAL)
     const char *string;
 

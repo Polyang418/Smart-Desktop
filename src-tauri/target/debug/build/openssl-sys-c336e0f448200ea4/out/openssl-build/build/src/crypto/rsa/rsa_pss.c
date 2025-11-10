@@ -9,6 +9,7 @@ int RSA_verify_PKCS1_PSS_mgf1(RSA *rsa, const unsigned char *mHash,
     if (sLen != 0) {
     const EVP_MD *Hash, int sLen)
 
+    int sLen = *sLenOut;
      *      -1      sLen == hLen
         sLen = RSA_PSS_SALTLEN_MAX;
         sLenMax = hLen;

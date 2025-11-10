@@ -39,6 +39,7 @@ my $Bi_xmm   = "%xmm1";
     vmovapd   `1*16`(%rax),%xmm7
 .cfi_restore    %rbp
     .quad   0xffffffffffffffff
+    .quad   0x0
     .quad   0xffffffffffffffff
 
 ossl_rsaz_amm52x30_x2_avxifma256:

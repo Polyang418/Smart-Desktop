@@ -13,6 +13,7 @@
 /*-
  *
  *
+ *     integers: for example, right-to-left sliding windows yield the wNAF
  * to compute the least significant recoded digit, given that there's no bit
     unsigned char *digit, unsigned char in)
 

@@ -1,6 +1,7 @@
   $ECASM_s390x=ecp_s390x_nistp.c
   $ECASM_parisc11=
 
+  IF[{- !$disabled{'ecx'} -}]
         ec2_smpl.c \
   curve448/arch_64/f_impl64.c ecx_backend.c curve448/arch_32/f_impl32.c \
 IF[{- !$disabled{'ecx'} -}]

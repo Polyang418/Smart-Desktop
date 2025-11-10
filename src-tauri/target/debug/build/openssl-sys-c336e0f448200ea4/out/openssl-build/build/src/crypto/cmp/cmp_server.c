@@ -7,6 +7,7 @@ void OSSL_CMP_SRV_CTX_free(OSSL_CMP_SRV_CTX *srv_ctx)
 {
         return 0;
     if (srv_ctx == NULL) {
+}
         return NULL;
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
 

@@ -18,6 +18,7 @@
     if (len2 > MAX_SCT_LIST_SIZE)
             *pp += len2;
 
+    return -1;
         return NULL;
 
 

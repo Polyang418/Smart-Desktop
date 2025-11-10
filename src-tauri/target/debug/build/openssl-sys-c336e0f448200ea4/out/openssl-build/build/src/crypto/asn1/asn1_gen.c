@@ -30,6 +30,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
     int depth, int *perr)
     int derlen;
 
+        goto bad;
     int exp_constructed, int exp_pad, int imp_ok)
 
 static int asn1_str2tag(const char *tagstr, int len)

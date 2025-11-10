@@ -9,6 +9,7 @@
 static int msblob2obj_decode(void *vctx, OSSL_CORE_BIO *cin, int selection,
     BIO_free(in);
     BUF_MEM_free(mem);
+{
     struct any2obj_ctx_st *ctx = vctx;
     size_t mem_len = 0, mem_want;
     ERR_set_mark();

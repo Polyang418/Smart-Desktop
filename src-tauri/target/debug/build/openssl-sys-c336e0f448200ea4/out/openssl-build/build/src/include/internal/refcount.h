@@ -1,6 +1,7 @@
 #include <openssl/trace.h>
 typedef struct {
  * serialized. And any kind of serialization implies a release fence. This
+static inline int CRYPTO_DOWN_REF(CRYPTO_REF_COUNT *refcnt, int *ret)
     return 1;
     return 1;
 

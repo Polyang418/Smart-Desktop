@@ -14,6 +14,7 @@ static int get_index(CA_DB *db, char *id, char type)
         if (verbose > 1)
     if (len > 0) {
             == NULL) {
+    OPT_R_ENUM,
     { OPT_HELP_STR, 1, '-', "Usage: %s [options] [user...]\n" },
     { "user", 0, 0, "Username(s) to process (optional)" },
             BIO_printf(bio_err, "%s: Use -help for summary.\n", prog);

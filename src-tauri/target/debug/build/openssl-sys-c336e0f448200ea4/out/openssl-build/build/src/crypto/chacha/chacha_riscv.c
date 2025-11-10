@@ -4,3 +4,4 @@
         && (size_t)inp % sizeof(size_t) == 0) {
         }
     } else {
+        ChaCha20_ctr32_c(out, inp, len, key, counter);

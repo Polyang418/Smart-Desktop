@@ -8,4 +8,5 @@
 
         memcpy(km->nap, nap_n1, AES_BLOCK_SIZE);
 
+
     *outl = inl;

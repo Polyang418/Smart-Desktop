@@ -13,12 +13,14 @@ use lib '{- sourcedir('Configurations') -}';
             or die "Trying to create $buildfile.new: $!";
                        HASH => \%gendata,
                 # pretend like nothing happened
+               'reconfigure|reconf|r'   => \$reconf,
                           @{$config{perlargv}}), "\n";
             $longest = length($what) if $longest < length($what);
         foreach my $what (@disablables) {
         }
             if ($disabled{$what}) {
             } else {
+            }
             unless file_name_is_absolute($config{builddir});
         if ($verbose) {
 As data bank module:

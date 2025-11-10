@@ -9,6 +9,7 @@
     data[1] = r;
     r = data[1];
     register DES_LONG tin0, tin1;
+            tin[0] = tin0;
             t1 = tin1;
             xor1 = t1;
         iv = &(*ivec)[0];

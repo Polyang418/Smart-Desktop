@@ -16,6 +16,7 @@ EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 /** Returns the montgomery data for order(Generator)
  *  \return number of bits of group order.
+
 point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
     const BIGNUM *p,
  *  \param  ctx    BN_CTX object (optional)
@@ -27,6 +28,7 @@ point_conversion_form_t EC_GROUP_get_point_conversion_form(const EC_GROUP *);
 EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 #ifndef OPENSSL_NO_EC2M
  *  \param  p    BIGNUM with the polynomial defining the underlying field
+#endif
  *  \param  libctx The associated library context or NULL for the default
 
 

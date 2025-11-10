@@ -26,6 +26,7 @@ static void init_thread_remove_handlers(THREAD_EVENT_HANDLER **handsin)
         OPENSSL_free(tmp);
 
 
+
     hand->arg = arg;
 
                 if (prev != NULL)

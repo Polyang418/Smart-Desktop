@@ -1,4 +1,5 @@
 #include "cipher_aes_cbc_hmac_sha_etm.h"
+static OSSL_FUNC_cipher_decrypt_init_fn aes_dinit;
 
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_PARAM_AEAD_MAC_KEY);
     p = OSSL_PARAM_locate_const(params, OSSL_CIPHER_HMAC_PARAM_MAC);

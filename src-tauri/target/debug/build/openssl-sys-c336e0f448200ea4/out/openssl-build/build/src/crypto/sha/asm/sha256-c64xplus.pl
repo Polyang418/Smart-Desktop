@@ -1,5 +1,6 @@
 # to give more than ~8% improvement...
 
+($Xn,$X0,$K)=("B7","B8","B9");
 _sha256_block_data_order:
 ||	ADDAW	$Xia,9,$Xia
 ||	MVD	$D,$Dctx

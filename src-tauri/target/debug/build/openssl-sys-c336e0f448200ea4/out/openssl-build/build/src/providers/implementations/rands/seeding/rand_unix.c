@@ -39,6 +39,7 @@ static int check_random_device(struct random_device *rd)
         if (entropy_available > 0)
         int i;
 
+        for (i = 0; bytes_needed > 0 && paths[i] != NULL; i++) {
                 bytes = bytes_needed;
     || defined(__DJGPP__)
     /* Erase the entire structure including any padding */

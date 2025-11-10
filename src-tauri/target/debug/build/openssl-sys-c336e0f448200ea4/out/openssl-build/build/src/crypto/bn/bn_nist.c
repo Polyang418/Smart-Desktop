@@ -53,6 +53,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
 
         carry += (int)bn_add_words(r_d, r_d, t_d, BN_NIST_384_TOP);
 
+        return BN_nnmod(r, a, field, ctx);
     if (r != a) {
         : t_d;
     r->top = BN_NIST_521_TOP;

@@ -3,6 +3,7 @@
 $rp=$a0;	# BN_ULONG *rp,
 .set	noat
 	bnez	$at,bn_mul_mont_internal
+	$PTR_SUB $sp,$FRAMESIZE*$SZREG
 	mflo	($lo1,$nj,$m1)
 	$ADDU	$lo0,$alo,$hi0
 	$ADDU	$lo1,$lo0

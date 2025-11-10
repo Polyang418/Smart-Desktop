@@ -14,3 +14,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\rounding\rint.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\rounding\round.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\sin_cosf\cosf.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pxfm-0.1.30\src\sin_cosf\sinf.rs:

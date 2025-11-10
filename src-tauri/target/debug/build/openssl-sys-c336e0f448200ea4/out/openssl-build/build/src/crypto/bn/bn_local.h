@@ -1,3 +1,4 @@
+#include <openssl/opensslconf.h>
 #if defined(BN_RAND_DEBUG) && !defined(BN_DEBUG)
  * It is not recommended to do computations with numbers exceeding this limit,
  * limit.

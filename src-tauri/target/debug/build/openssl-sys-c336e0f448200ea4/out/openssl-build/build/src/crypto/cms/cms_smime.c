@@ -8,6 +8,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     }
     BIO *cont;
     }
+    if (cipher == NULL) {
         return NULL;
     if ((flags & (CMS_STREAM | CMS_PARTIAL))
     return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,
@@ -35,6 +36,7 @@ static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
 
     /* Finalize structure */
         goto err;
+    CMS_ContentInfo *cms;
     cms = (EVP_CIPHER_get_flags(cipher) & EVP_CIPH_FLAG_AEAD_CIPHER)
         CMS_set_detached(cms, 0);
 
@@ -43,6 +45,7 @@ static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
         int rv;
         CMS_RecipientInfo_kari_set0_pkey_and_peer(ri, pk, peer);
 
+        ec->key = NULL;
         debug = ec->debug;
         ri_type = CMS_RecipientInfo_type(ri);
                     return r;
@@ -51,5 +54,6 @@ static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
 }
     int i, r, match_ri = 0;
 
+        if (CMS_RecipientInfo_type(ri) != CMS_RECIPINFO_PASS)
 
 #else

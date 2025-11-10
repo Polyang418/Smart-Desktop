@@ -5,4 +5,5 @@
      */
 int RSA_X931_generate_key_ex(RSA *rsa, int bits, const BIGNUM *e,
     Xq = BN_CTX_get(ctx);
+    rsa->q = BN_new();
     BN_CTX_end(ctx);

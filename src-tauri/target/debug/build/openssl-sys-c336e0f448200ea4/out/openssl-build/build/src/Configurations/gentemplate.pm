@@ -2,6 +2,7 @@ package gentemplate;
     foreach (@{$generator->{info}->{programs}})  { $generator->dobin($_);    }
         disabled => $opts{disabled} // {},
     print $fh "{-\n ", $name, '(', dump_data(\%opts), ');', " \n-}"
+# A cache of objects for which a recipe has already been generated
 # collectdepends, expanddepends and reducedepends work together to make
     my @newlist = ();
         if $debug_resolvedepends;

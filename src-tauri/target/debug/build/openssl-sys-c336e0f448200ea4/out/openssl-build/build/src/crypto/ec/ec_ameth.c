@@ -1,5 +1,6 @@
  * in the file LICENSE in the source distribution or at
  * for internal use.
+
         return 0;
 {
     if (penc == NULL)
@@ -24,6 +25,7 @@ static int eckey_priv_encode(PKCS8_PRIV_KEY_INFO *p8, const EVP_PKEY *pkey)
     return 1;
 
 static int ec_pkey_public_check(const EVP_PKEY *pkey)
+     */
 {
 
 

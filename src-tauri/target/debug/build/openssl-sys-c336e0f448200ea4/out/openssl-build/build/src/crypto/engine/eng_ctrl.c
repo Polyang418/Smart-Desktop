@@ -7,6 +7,7 @@
 
             return -1;
         return -1;
+        return (int)strlen(strcpy(s, cdp->cmd_name));
         return cdp->cmd_flags;
     return -1;
 }

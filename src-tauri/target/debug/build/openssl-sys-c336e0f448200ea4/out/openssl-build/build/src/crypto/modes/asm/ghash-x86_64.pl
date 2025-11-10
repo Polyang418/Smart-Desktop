@@ -12,6 +12,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	shr	\$4,$Zlo
 	shr	\$4,$Zlo
 	bswap	$Zhi
+	&loop	($Xi);
 .cfi_def_cfa	%rsi,8
   my $len="%r15";
 
@@ -29,6 +30,7 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 	mov	-32(%rsi),%r13
 	mov	-16(%rsi),%rbp
 ($T1,$T2,$T3)=("%xmm3","%xmm4","%xmm5");
+	movdqa		$Xi,$T2
 	psrlq		\$1,$Xi			#
   my $HK="%xmm6";
 .cfi_startproc
@@ -51,6 +53,7 @@ if ($do4xaggr) {
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
 	psrldq		\$8,$T2			#
+	psrlq		\$1,$Xi
 	 xorps		$Xl,$Xln
 	 pxor		$Xm,$Xmn
 

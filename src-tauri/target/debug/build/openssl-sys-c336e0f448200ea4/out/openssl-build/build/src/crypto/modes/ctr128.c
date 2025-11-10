@@ -11,5 +11,7 @@
             }
         --n;
     unsigned char ivec[16],
+    unsigned char ecount_buf[16],
 
         if (ctr32 == 0)
+            ++n;

@@ -18,6 +18,7 @@
 #endif
     return (ret == 0);
 {
+    l = mode;
 #elif defined(F_GETFL) && defined(F_SETFL) && (defined(O_NONBLOCK) || defined(FNDELAY))
     }
         }

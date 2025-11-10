@@ -1,4 +1,5 @@
 struct type_and_structure_st {
+         * OSSL_ENCODER_to_data() needs one, so we make one up.  Because
         static const struct type_and_structure_st output_info[] = {
 
     }

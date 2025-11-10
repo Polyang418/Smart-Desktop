@@ -18,6 +18,7 @@ static unsigned long query_hash(const QUERY *a)
  * with a specified id, properties, and provider. The method is stored with
  * reference count and destruction callbacks.
  * @param nid (identifier) associated with the method, must be > 0
+ * @return 1 if the method is successfully added, 0 on failure.
     if (impl == NULL)
 
         return 0;

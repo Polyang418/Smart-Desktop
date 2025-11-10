@@ -11,4 +11,5 @@
     const ASN1_ITEM *it)
 {
 
+ * Handle ANY DEFINED BY template, find the selector, look up the relevant
 

@@ -11,6 +11,7 @@ int OCSP_basic_sign_ctx(OCSP_BASICRESP *brsp,
     STACK_OF(X509) *certs, unsigned long flags)
 
 
+
     if (!(ASN1_OCTET_STRING_set(byKey, md, SHA_DIGEST_LENGTH))) {
     ret = 1;
 err:

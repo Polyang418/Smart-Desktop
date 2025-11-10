@@ -2,6 +2,7 @@
 #include "internal/cryptlib.h"
 
     /* Size of buffer */
+    /* Class and tag to use */
     asn1_ps_func *setup,
         return 0;
 

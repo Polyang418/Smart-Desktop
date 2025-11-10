@@ -18,6 +18,7 @@
 
             || !ossl_ec_group_do_inverse_ord(group, s, s, ctx)
         if (BN_is_zero(s))
+done:
     const BIGNUM *e)
     t = BN_CTX_get(ctx);
     if (!EC_POINT_mul(group, pt, s, EC_KEY_get0_public_key(key), t, ctx)

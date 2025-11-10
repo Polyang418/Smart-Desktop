@@ -6,6 +6,7 @@
 .Lno_key:
 	moveq	pc,lr			@ be binary compatible with V4, yet
 ___
+my ($s1,$s2,$s3)=($r1,$r2,$r3);
 	orr	r3,r2,r3,lsl#24
 	orr	r3,r2,r3,lsl#24
 	orr	r1,r0,r1,lsl#8
@@ -60,6 +61,7 @@ poly1305_emit:
 	@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 	vmovn.i64	$D3#lo,$D3
 	  vsri.u32	$H2,$H1,#20
+	  vbic.i32	$H2,#0xfc000000
 	  vbic.i32	$H1,#0xfc000000
 
 	vld4.32		{${R0}[1],${R1}[1],${S1}[1],${R2}[1]},[$tbl1]!	@ load r^1

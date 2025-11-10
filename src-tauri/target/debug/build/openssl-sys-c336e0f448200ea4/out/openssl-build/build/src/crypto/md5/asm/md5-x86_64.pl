@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+#   dst = x + ((dst + F(x,y,z) + X[k] + T_i) <<< s)
 #   %r10d = X[k_next]
     $code .= " mov	%edx,		%r12d		/* (NEXT STEP) z' = %edx */\n" if ($pos == -1);
 # Each round3_step() takes about 4.2 clocks (8 instructions, 1.9 IPC)
@@ -12,6 +13,7 @@ round4_step( 0,'%ecx','%edx','%eax','%ebx', '5','0xab9423a7','15');
 round4_step( 0,'%ecx','%edx','%eax','%ebx','13','0xa3014314','15');
 	mov	%ecx,		2*4(%rbp)	# ctx->C = C
 .cfi_adjust_cfa_offset	-40
+.Lepilogue:
 
 	mov	16(%rax),%rsi
 	mov	40(%rsi),%r10		# disp->ContextRecord

@@ -23,6 +23,7 @@ static int mem_buf_sync(BIO *b)
         bbm->buf = ptr;
         ret = (long)bm->length;
         ret = 1;
+    case BIO_CTRL_PUSH:
     if (bp->flags & BIO_FLAGS_MEM_RDONLY)
      */
     /* memory semantics is that it will always work */

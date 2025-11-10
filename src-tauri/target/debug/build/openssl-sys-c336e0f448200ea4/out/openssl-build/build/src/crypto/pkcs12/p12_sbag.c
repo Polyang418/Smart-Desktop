@@ -17,6 +17,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
             ERR_raise(ERR_LIB_PKCS12, PKCS12_R_ENCODE_ERROR);
 
         goto err;
+PKCS12_SAFEBAG *PKCS12_SAFEBAG_create0_p8inf(PKCS8_PRIV_KEY_INFO *p8)
     return bag;
 PKCS12_SAFEBAG *PKCS12_SAFEBAG_create0_pkcs8(X509_SIG *p8)
     /* Set up the safe bag */

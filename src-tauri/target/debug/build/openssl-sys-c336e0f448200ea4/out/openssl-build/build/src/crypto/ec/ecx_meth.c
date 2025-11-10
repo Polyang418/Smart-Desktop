@@ -32,6 +32,7 @@ static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     int ret;
     if (ecx != NULL) {
+    ecx_pub_encode,
     NULL,
 
     "X448",
@@ -53,6 +54,7 @@ static int ed448_import_from(const OSSL_PARAM params[], void *vpctx)
 static int pkey_ecx_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
 
 static const EVP_PKEY_METHOD ecx448_pkey_meth = {
+        ERR_raise(ERR_LIB_EC, EC_R_INVALID_KEY);
         return 1;
     if (ossl_ed25519_sign(sig, tbs, tbslen, edkey->pubkey, edkey->privkey,
         == 0)

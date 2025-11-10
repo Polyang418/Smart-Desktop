@@ -26,6 +26,7 @@ $code=<<___;
 	std	$nlo,[$np_l+$j]		! save smashed np[j] in double format
 	or	%o1,%o0,%o0
 		faddd	$ahib,$nhib,$nhib
+	fdtox	$nlob,$nlob
 	bnz,pt	%icc,.L1st
 	add	$tp,8,$tp
 	fdtox	$dota,$dota

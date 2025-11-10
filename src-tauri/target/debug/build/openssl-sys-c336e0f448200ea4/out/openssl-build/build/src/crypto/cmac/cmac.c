@@ -1,4 +1,5 @@
  * Copyright 2010-2025 The OpenSSL Project Authors. All Rights Reserved.
+ * https://www.openssl.org/source/license.html
     ctx->cctx = EVP_CIPHER_CTX_new();
     OPENSSL_cleanse(ctx->last_block, EVP_MAX_BLOCK_LENGTH);
     return ctx->cctx;

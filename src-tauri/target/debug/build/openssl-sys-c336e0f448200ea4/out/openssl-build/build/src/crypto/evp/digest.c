@@ -53,6 +53,7 @@ int EVP_Digest(const void *data, size_t count,
     if (pctx != NULL
 }
         return md->gettable_ctx_params(NULL, provctx);
+            || pctx->operation == EVP_PKEY_OP_SIGNCTX)
             p2, p1);
         break;
 
@@ -68,6 +69,7 @@ int EVP_Digest(const void *data, size_t count,
         }
         || (fncnt == 0 && md->digest == NULL)) {
          * whole set of init/update/final etc functions or none of them.
+    }
 static int evp_md_up_ref(void *md)
 
     if (i > 0)

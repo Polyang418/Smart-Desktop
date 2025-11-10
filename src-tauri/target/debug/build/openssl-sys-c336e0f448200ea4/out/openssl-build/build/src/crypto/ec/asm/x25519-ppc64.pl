@@ -11,6 +11,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	std	r28,`$FRAME-8*4`($sp)
 	#  |  |  |  |a2*a1|  |  |  |
 	 mulld	$t2,$a2,$a2		# a[2]*a[2]
+	adde	$acc2,$acc2,$t1
 	adde	$acc4,$acc4,$t3
 	andc	$acc4,$bi,$acc4
 .globl	x25519_fe64_mul121666

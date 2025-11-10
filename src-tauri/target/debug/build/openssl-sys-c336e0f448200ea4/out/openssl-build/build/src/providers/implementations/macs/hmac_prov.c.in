@@ -2,6 +2,7 @@
 
 static OSSL_FUNC_mac_final_fn hmac_final;
     /* Length of full TLS record including the MAC and any padding */
+#endif
 
     struct hmac_data_st *dst;
         return NULL;

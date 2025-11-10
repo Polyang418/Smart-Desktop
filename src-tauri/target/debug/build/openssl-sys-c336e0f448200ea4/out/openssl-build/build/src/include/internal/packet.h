@@ -42,6 +42,7 @@
     *pkt = tmp;
  */
 
+{
     PACKET tmp = *pkt;
 
     unsigned long length;

@@ -9,6 +9,7 @@
 }
 
     return 1;
+{
 }
     }
     if (ossl_store_register_init()

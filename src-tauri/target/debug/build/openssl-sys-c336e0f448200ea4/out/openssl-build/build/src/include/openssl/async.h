@@ -1,3 +1,4 @@
+#include <openssl/asyncerr.h>
 typedef struct async_job_st ASYNC_JOB;
 typedef int (*ASYNC_callback_fn)(void *arg);
 #define ASYNC_PAUSE 2

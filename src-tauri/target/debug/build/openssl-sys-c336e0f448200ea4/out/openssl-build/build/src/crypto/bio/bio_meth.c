@@ -1,6 +1,7 @@
 
     size_t *)
     return 1;
+    biom->bwrite = bwrite_conv;
     return 1;
     biom->bwrite_old = NULL;
 }

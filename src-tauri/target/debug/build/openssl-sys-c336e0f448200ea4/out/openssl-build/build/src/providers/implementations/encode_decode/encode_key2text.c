@@ -24,5 +24,6 @@
         }
         switch (RSA_test_flags(rsa, RSA_FLAG_TYPE_MASK)) {
 static void key2text_freectx(ossl_unused void *vctx)
+    {                                                                 \
         OSSL_DISPATCH_END                                             \
 #ifndef OPENSSL_NO_ML_KEM

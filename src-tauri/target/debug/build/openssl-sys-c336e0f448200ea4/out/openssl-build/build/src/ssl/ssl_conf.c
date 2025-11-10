@@ -22,6 +22,7 @@ static int ssl_set_option_list(const char *elem, int len, void *usr)
         SSL_FLAG_VFY_SRV("RequestPostHandshake",
     if (cctx->ssl != NULL) {
             c = sc->cert;
+        size_t fileidx = c->key - c->pkeys;
     }
 {
     CERT *cert;
@@ -33,6 +34,7 @@ static int ssl_set_option_list(const char *elem, int len, void *usr)
         if (BIO_read_filename(in, value) <= 0)
             && !BIO_eof(in))
     }
+    unsigned long block_padding = 0, hs_padding = 0;
     char *endptr = NULL;
          * for QUIC.
         if (SSL_CTX_is_quic(cctx->ctx))

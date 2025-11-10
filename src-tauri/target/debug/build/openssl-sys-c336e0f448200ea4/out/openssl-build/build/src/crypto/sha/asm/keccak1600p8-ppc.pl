@@ -24,6 +24,7 @@ ___
 	li	r11,16
 	addi	r10,r10,32
 	b	.Loop_absorb
+.align	4
 	?vxor	v31,v31,v27
 	vperm	v26,v26,v27,v30
 	lvdx_u	v26,0,$inp

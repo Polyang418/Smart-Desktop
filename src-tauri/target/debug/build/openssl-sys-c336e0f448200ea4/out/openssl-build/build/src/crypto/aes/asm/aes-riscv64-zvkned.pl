@@ -88,6 +88,7 @@ $code .= <<___;
     @{[vle32_v $V12, $KEYP]}
     addi $KEYP, $KEYP, 16
     ret
+    addi $KEYP, $KEYP, 16
     @{[vle32_v $V18, $KEYP]}
     addi $KEYP, $KEYP, 16
     @{[vse32_v $V1, $OUTP]}

@@ -13,4 +13,5 @@
         "type not digested data" },
         "type not encrypted data" },
     { ERR_PACK(ERR_LIB_CMS, 0, CMS_R_UNWRAP_FAILURE), "unwrap failure" },
+    { ERR_PACK(ERR_LIB_CMS, 0, CMS_R_VERIFICATION_FAILURE),
 }
