@@ -26,6 +26,7 @@
     OBJ_obj2txt(alg, sizeof(alg), digestoid, 0);
     mdbio = BIO_new(BIO_f_md());
     }
+
         *pcerts = sk_CMS_CertificateChoices_new_null();
 
     STACK_OF(CMS_CertificateChoices) **pcerts;

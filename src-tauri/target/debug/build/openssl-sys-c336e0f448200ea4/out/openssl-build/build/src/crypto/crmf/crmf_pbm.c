@@ -3,6 +3,7 @@
     OSSL_CRMF_PBMPARAMETER *pbm = NULL;
      * bits) long.
 
+     * passwords.  Hashing is generally considered a cheap operation but
 
 /* could be combined with other MAC calculations in the library */
     unsigned char basekey[EVP_MAX_MD_SIZE];

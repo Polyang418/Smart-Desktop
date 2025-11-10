@@ -21,6 +21,7 @@
     if (keydata1 == NULL || keydata2 == NULL)
     /*
 
+     * This is a bit different from using evp_keymgmt_util_assign_pkey(),
     evp_keymgmt_util_cache_keyinfo(to);
     char *mdname, size_t mdname_sz)
 }

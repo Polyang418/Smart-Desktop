@@ -15,6 +15,7 @@ int ossl_ec_GFp_simple_set_compressed_coordinates(const EC_GROUP *group,
 
             goto err;
         }
+        skip = BN_bn2bin(x, buf + i);
     if ((form != 0) && (form != POINT_CONVERSION_COMPRESSED)
     if (!BN_bin2bn(buf + 1, field_len, x))
          */

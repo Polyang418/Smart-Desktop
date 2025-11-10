@@ -2,6 +2,7 @@
 
     if (SPARC_DES_CAPABLE) {
         if (ctx->mode == EVP_CIPH_CBC_MODE) {
+    }
     PROV_TDES_CTX *tctx = (PROV_TDES_CTX *)ctx;
         in += MAXCHUNK;
         inl -= MAXCHUNK;

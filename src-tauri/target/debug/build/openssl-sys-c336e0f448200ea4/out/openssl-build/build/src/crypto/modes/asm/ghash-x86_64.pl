@@ -50,6 +50,7 @@ if ($do4xaggr) {
 	 pshufb		$T3,$Xl
 	pclmulqdq	\$0x00,$HK,$Xmn
 	xorps		$Xmn,$T1
+	psrldq		\$8,$T2			#
 	 xorps		$Xl,$Xln
 	 pxor		$Xm,$Xmn
 

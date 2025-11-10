@@ -10,6 +10,7 @@
         "Use the given CA certificate, conflicts with -key" },
     { "CAkey", OPT_CAKEY, 's', "The corresponding CA key; default is -CA arg" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
+        X509_EXTENSION *ex = sk_X509_EXTENSION_value(cert_exts, i);
     if (sk_X509_EXTENSION_num(exts) > 0) {
 
     int newcert = 0;

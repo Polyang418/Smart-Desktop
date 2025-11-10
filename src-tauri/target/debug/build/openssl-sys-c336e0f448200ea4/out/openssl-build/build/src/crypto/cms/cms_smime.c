@@ -13,6 +13,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,
 
 static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
+        X509_STORE_CTX_set0_crls(ctx, crls);
     r = 1;
     if (chain != NULL)
 

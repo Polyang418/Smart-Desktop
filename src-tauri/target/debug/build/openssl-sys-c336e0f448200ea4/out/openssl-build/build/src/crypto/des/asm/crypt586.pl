@@ -4,6 +4,7 @@
 	&comment("");
 
 	{
+
 	&mov(	$tmp1,		&DWP("0x600",$trans,$tmp1,0));
 sub n2a
 

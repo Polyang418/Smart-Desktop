@@ -2,6 +2,7 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/evp.h>
     ASN1_OBJECT *obj;
+}
     return i;
 }
 }

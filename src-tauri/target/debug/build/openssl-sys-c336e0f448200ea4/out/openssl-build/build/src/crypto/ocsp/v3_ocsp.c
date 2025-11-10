@@ -7,4 +7,5 @@ static void ocsp_nonce_free(void *a);
         if (BIO_write(bp, "\n", 1) <= 0)
 
 static void *d2i_ocsp_nonce(void *a, const unsigned char **pp, long length)
+
 }

@@ -14,6 +14,7 @@
         if (pbe_obj == NULL)
     if (pass == NULL)
         /* Fallback to legacy method */
+{
 }
 
     }

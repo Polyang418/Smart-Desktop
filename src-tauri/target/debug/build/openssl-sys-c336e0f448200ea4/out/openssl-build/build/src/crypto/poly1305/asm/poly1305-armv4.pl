@@ -47,6 +47,7 @@ poly1305_emit:
 
 	b		.Long_tail
 	add		$inp,$inp,#64
+
 	vld4.32		{${R0}[0],${R1}[0],${S1}[0],${R2}[0]},[$tbl0]!	@ load r^4
 	vld4.32		{${S2}[1],${R3}[1],${S3}[1],${R4}[1]},[$tbl1]!
 	vmlal.u32	$D3,$H0#hi,${R3}[1]

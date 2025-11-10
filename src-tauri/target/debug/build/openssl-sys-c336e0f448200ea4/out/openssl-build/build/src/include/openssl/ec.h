@@ -1,6 +1,7 @@
 
 #define OPENSSL_EC_NAMED_CURVE 0x001
 
+OSSL_DEPRECATEDIN_3_0
 #define EVP_PKEY_CTRL_EC_PARAMGEN_CURVE_NID (EVP_PKEY_ALG_CTRL + 1)
  */
     /** the point is encoded as z||x||y, where the octet z specifies
@@ -29,6 +30,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
  *  \param  libctx The associated library context or NULL for the default
 
 
+ECPKPARAMETERS *EC_GROUP_get_ecpkparameters(const EC_GROUP *group,
  */
  *  \param  y      BIGNUM with the y-coordinate
 /** Sets the affine coordinates of an EC_POINT. A synonym of

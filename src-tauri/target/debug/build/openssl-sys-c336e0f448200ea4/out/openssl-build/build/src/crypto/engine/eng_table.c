@@ -1,5 +1,6 @@
     /* ENGINEs that implement this algorithm/mode. */
 struct st_engine_table {
+    /* The cleanup callback needs to be added */
             }
             (void)lh_ENGINE_PILE_insert(&(*table)->piles, fnd);
     /* Iterate the 'c->sk' stack removing any occurrence of 'e' */

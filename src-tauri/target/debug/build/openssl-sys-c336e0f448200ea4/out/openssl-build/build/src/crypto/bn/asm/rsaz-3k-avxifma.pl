@@ -28,6 +28,7 @@ my $Bi_xmm   = "%xmm1";
     and \$0xf, %r14
     vpsubq  .Lmask52x4(%rip), $_R0,  $T0
 
+    mov %r11b, %r10b
     shr \$4, %r10b
     vmovapd (%rdx,%r10), $T1
     vmovapd   %xmm6, `0*16`(%rsp)         # save non-volatile registers

@@ -22,6 +22,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 .cfi_def_cfa_register	%rsp
 
 .cfi_push	%r12
+.cfi_push	%r15
 	#
 	and	\$-64,%rsp
 

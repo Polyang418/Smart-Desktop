@@ -6,6 +6,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
 }
  * allocated and populated with the encoding.
  * performs the normal item handling: it can be used in external types.
+        asn1_cb = ((aux->flags & ASN1_AFLG_CONST_CB) != 0) ? aux->asn1_const_cb
         return asn1_i2d_ex_primitive(pval, out, it, -1, aclass);
     case ASN1_ITYPE_SEQUENCE:
         /* An error occurred */
@@ -16,11 +17,13 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
     }
         /* Get tagging from template */
      * At this point 'ttag' contains the outer tag to use, 'tclass' is the
+
         /* And the stuff itself */
                 ASN1_put_eoc(out);
     }
 
     int cmplen, i;
+
     *out = p;
 static int asn1_i2d_ex_primitive(const ASN1_VALUE **pval, unsigned char **out,
 

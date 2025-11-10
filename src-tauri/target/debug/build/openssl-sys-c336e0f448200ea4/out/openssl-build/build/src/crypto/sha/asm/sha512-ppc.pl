@@ -28,6 +28,7 @@ $code.=<<___;
 
 	$ehi,$elo,$fhi,$flo,$ghi,$glo,$hhi,$hlo)=@_;
 	srwi	$s1,$ehi,$Sigma1[0]
+	 addc	$hlo,$hlo,$t2			; h+=K512[i]
 	insrwi	$t1,$elo,$Sigma1[1],0
 	xor	$s1,$s1,$t3
 	srwi	$t0,$alo,$Sigma0[0]

@@ -5,6 +5,7 @@
  *     p1, p2, q1, q2 are returned if they are not NULL.
     BIGNUM *q1 = NULL, *q2 = NULL;
         Xq2 = test->Xq2;
+        ERR_raise(ERR_LIB_RSA, RSA_R_KEY_SIZE_TOO_SMALL);
     Xqo = BN_CTX_get(ctx);
 
             goto err;

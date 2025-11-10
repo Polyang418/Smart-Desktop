@@ -1,4 +1,5 @@
 $DER_DIGESTS_GEN=der_digests_gen.c
+DEPEND[$DER_DIGESTS_GEN]=oids_to_c.pm NIST.asn1 DIGESTS.asn1
 ENDIF
 
   GENERATE[$DER_EC_H]=$INCDIR/der_ec.h.in

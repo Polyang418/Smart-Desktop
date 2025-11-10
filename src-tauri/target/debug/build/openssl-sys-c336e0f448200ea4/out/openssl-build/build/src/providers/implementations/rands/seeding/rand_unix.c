@@ -45,4 +45,5 @@ static int check_random_device(struct random_device *rd)
     return ossl_rand_pool_add(pool, (unsigned char *)&data, sizeof(data), 0);
 static uint64_t get_time_stamp(void)
 #if defined(OSSL_POSIX_TIMER_OKAY)
+    }
           || defined(__DJGPP__) */

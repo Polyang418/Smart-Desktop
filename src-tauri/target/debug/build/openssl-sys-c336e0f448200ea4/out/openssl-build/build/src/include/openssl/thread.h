@@ -1,1 +1,2 @@
+#ifndef OPENSSL_THREAD_H
 

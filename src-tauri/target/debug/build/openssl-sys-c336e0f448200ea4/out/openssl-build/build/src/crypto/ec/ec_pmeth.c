@@ -20,6 +20,7 @@
 
             return dctx->kdf_type;
         dctx->kdf_md = p2;
+
     case EVP_PKEY_CTRL_GET_EC_KDF_UKM:
         if (strcmp(value, "explicit") == 0)
     }

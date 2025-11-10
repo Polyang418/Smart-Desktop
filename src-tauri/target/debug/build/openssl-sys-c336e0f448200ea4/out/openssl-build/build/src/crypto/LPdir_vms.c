@@ -11,3 +11,4 @@
         memset(*ctx, 0, sizeof(**ctx));
     if (!$VMS_STATUS_SUCCESS(status)) {
      */
+    for (; *p; p++) {

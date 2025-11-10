@@ -15,6 +15,7 @@
 	ldl	$in1,8+MSB($inp)
 	and	$tmp1,$in0,$tmp0	# byte swap
 	mflo	($d0,$r0,$h0)
+	mflo	($tmp3,$r0,$h2)
 	sltu	$tmp2,$d1,$tmp2
 	sltu	$tmp0,$h0,$tmp0
 	daddu	$h1,$d1,$tmp0

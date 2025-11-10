@@ -15,3 +15,4 @@ end:
         goto end;
 
     long len)
+    RSA *rsa;

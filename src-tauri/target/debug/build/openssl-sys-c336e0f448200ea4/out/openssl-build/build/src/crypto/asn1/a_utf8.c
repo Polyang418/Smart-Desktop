@@ -5,4 +5,5 @@
             return -4;
 }
             *str = (unsigned char)((value & 0x3f) | 0x80);
+            return -1;
         if (str) {

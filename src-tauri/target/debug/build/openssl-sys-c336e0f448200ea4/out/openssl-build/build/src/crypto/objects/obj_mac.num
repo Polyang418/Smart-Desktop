@@ -1,3 +1,4 @@
+undef		0
 X500		11
 organizationalUnitName		18
 des_cfb64		30
@@ -75,6 +76,7 @@ gost89_ctr		1011
 X25519		1034
 auth_gost01		1050
 fips_none		1054
+aria_192_ofb128		1073
 sha512_256		1095
 hmac_sha3_384		1104
 sm4_ofb128		1135
@@ -94,6 +96,7 @@ tcg_tr_cat_componentStatus		1427
 tcg_tr_cat_componentRevision		1429
 tcg_tr_cat_EKCertificate		1431
 tcg_tr_cat_PEMCertificate		1436
+tcg_tr_cat_RebasePlatformCertificate		1439
 tcg_tr_cat_ISO9000		1444
 tcg_tr_cat_networkMAC		1445
 ML_DSA_44		1457

@@ -1,5 +1,6 @@
     OCSP_CERTID **ret);
         goto end;
+    if (chain != NULL)
 
         ERR_raise(ERR_LIB_OCSP, OCSP_R_SIGNER_CERTIFICATE_NOT_FOUND);
         ret = -1;

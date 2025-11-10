@@ -15,6 +15,7 @@
 ||	SHRU	$Ehi,41-32,$t0lo
 ||	ROTL	$Dhi,0,$Ehi
 ||	OR	$t1lo,$MAJlo,$MAJlo			; Maj(a,b,c) = ((a|b)&c)|(a&b)
+||	ADD	$S1hi,$T1hi,$T1hi
 ||	ADDU	$S1lo,$T1carry:$T1lo,$T1carry:$T1lo	; T1 += Sigma1(e)
 ||	SHL	$Alo,64-34,$t0lo
 	XOR	$t0hi,$S0hi,$S0hi

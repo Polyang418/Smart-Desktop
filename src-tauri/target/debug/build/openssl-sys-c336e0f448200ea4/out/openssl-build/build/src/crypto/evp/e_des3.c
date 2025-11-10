@@ -3,6 +3,7 @@
 #include "evp_local.h"
 void des_t4_key_expand(const void *key, DES_key_schedule *ks);
 static int des_ede_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
+{
             &data(ctx)->ks3, EVP_CIPHER_CTX_is_encrypting(ctx));
             &data(ctx)->ks3,
             (DES_cblock *)ctx->iv,

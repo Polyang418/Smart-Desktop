@@ -10,6 +10,7 @@
                 "Error, unable to initialise %s parameters\n",
                 goto end;
             goto end;
+            if (pkey == NULL)
     }
         }
     BIO_free_all(out);

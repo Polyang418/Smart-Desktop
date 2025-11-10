@@ -13,6 +13,7 @@
 
         seed_len = EC_GROUP_get_seed_len(group);
         curve_name = EC_curve_nid2nist(curve_nid);
+        ERR_raise(ERR_LIB_PROV, PROV_R_INVALID_KEY);
             goto err;
     if (priv != NULL
             return 0;

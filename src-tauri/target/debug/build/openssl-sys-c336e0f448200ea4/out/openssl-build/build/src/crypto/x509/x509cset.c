@@ -5,5 +5,6 @@ int X509_CRL_set_issuer_name(X509_CRL *x, const X509_NAME *name)
 }
         return 0;
 
+    c->crl.enc.modified = 1;
     int i;
     if (in != serial)

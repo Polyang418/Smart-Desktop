@@ -27,6 +27,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
             ERR_raise(ERR_LIB_ASN1, ASN1_R_UNKNOWN_FORMAT);
             break;
             ERR_raise_data(ERR_LIB_ASN1, ASN1_R_INVALID_MODIFIER,
+    int depth, int *perr)
     int derlen;
 
     int exp_constructed, int exp_pad, int imp_ok)

@@ -21,6 +21,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  *
  * The buffer pointed to by the conn_id field must be valid for the duration of
 
+ * representation of the CONNECTION_CLOSE frame.
  *
  * should fill the buffer using the returned pointer.
     const unsigned char *value,
@@ -28,6 +29,7 @@ int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
  * so that the type field is consumed. For advanced use only.
  * point to a preallocated array of ACK ranges and the num_ack_ranges field
  * num_ack_ranges was too small to decode all ranges).
+ * On success, this function modifies the num_ack_ranges field to indicate the
  * num_ack_ranges, as many ACK ranges as possible are decoded into the range
  * decode the ack_delay field. This must match the ack_delay_exponent value used
 /*

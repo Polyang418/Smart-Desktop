@@ -12,3 +12,4 @@
 #endif
  */
  */
+ * on key.  Returns NULL if the element was not found.

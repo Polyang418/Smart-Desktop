@@ -17,4 +17,5 @@
     if (free_policy) {
             X509V3_conf_err(cnf);
         if (*cnf->name == '@') {
+            X509V3_R_NO_PROXY_CERT_POLICY_LANGUAGE_DEFINED);
 

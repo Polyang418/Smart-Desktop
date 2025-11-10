@@ -9,6 +9,7 @@ extern "C" {
 
 CRYPTO_RWLOCK *CRYPTO_THREAD_lock_new(void);
 __owur int CRYPTO_THREAD_read_lock(CRYPTO_RWLOCK *lock);
+int CRYPTO_atomic_add(int *val, int amount, int *ret, CRYPTO_RWLOCK *lock);
 /* No longer needed, so this is a no-op */
     CRYPTO_realloc_array(addr, num, size, OPENSSL_FILE, OPENSSL_LINE)
 #define OPENSSL_secure_malloc(num) \

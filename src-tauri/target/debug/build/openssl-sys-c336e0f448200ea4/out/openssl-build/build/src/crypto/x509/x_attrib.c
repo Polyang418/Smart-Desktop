@@ -1,5 +1,6 @@
  * Copyright 1995-2024 The OpenSSL Project Authors. All Rights Reserved.
 #include <stdio.h>
+#include <openssl/x509.h>
 
  *      {
  */

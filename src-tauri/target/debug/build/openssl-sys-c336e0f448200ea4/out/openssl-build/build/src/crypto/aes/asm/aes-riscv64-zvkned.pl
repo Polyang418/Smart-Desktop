@@ -104,6 +104,7 @@ ___
     @{[vaesdm_vs $V1, $V13]}   # with round key w[12,15]
 .size L_dec_192,.-L_dec_192
     @{[vle32_v $V20, $KEYP]}
+    @{[vle32_v $V11, $KEYP]}
     @{[vaesdm_vs $V1, $V11]}   # with round key w[ 4, 7]
 .size L_dec_256,.-L_dec_256
 ___

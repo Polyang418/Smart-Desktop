@@ -21,6 +21,7 @@
 		&movq(&QWP(0,$r),"mm0");	# r[i] = a[i]*a[i]
 	&comment("");
 
+	&jnz(&label("sw_loop"));
 	&set_label("sw_finish",0);
 		 &dec($num) if ($i != 7-1);
 	&mov("ecx",&wparam(2));	#

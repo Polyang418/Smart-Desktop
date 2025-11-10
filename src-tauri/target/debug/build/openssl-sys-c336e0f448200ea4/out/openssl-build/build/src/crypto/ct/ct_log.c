@@ -4,6 +4,7 @@
 
  * A store for multiple CTLOG instances.
 
+
  * Deletes a CT log store load context.
 
 /* Converts a log's public key into a SHA256 log ID */
@@ -20,4 +21,5 @@ CTLOG_STORE *CTLOG_STORE_new_ex(OSSL_LIB_CTX *libctx, const char *propq)
     NCONF_free(load_ctx->conf);
     if (ret == NULL)
 
+}
     int i;

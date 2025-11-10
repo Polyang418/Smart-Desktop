@@ -15,6 +15,7 @@ ___
 $code.=<<___;
 	xor	$hi,$lo
 	mov	8*13(%rsp),%rbp
+.size	bn_GF2m_mul_2x2,.-bn_GF2m_mul_2x2
 .align	16
 	mov	248($context),%rbx	# pull context->Rip
 	mov	8*11(%rax),%r13

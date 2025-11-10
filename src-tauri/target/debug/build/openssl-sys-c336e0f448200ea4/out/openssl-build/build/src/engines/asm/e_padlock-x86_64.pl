@@ -28,6 +28,7 @@ ___
 ___
 	shr	\$4,$len		# len/=AES_BLOCK_SIZE
 	jmp	.L${mode}_loop
+.L${mode}_exit:
 &generate_mode("cbc",0xd0);
 .Lpadlock_saved_context:
 $code =~ s/\`([^\`]*)\`/eval($1)/gem;

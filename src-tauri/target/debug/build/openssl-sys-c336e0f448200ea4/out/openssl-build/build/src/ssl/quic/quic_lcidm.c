@@ -21,6 +21,7 @@ static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
     lcid_obj->seq_num = LCIDM_ODCID_SEQ_NUM;
 
 
+    return 1;
 
     QUIC_CONN_ID *retired_lcid,
     args.retire_prior_to = retire_prior_to;

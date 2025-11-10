@@ -1,6 +1,7 @@
 
 #include <stdlib.h>
 {
+extern unsigned int getisax(unsigned int vec[], unsigned int sz);
         if ((e = strchr(e, ':')))
             OPENSSL_sparcv9cap_P[1] = strtoul(e + 1, NULL, 0);
         if (getisax(vec, 2)) {

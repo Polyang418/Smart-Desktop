@@ -10,6 +10,7 @@ $ctx="edx";
 	&push	("edi");
 	&mov	($inp,&wparam(1));		# must be 16-byte aligned
 	&lea	($ctx,&DWP(16,$ctx));	# control word
+	&xor	("eax","eax");
 	&test	($inp,0x0f);
 	&mov	($chunk,$PADLOCK_CHUNK);
 	&mov	("eax",$inp);		# check if prefetch crosses page
@@ -24,6 +25,7 @@ $ctx="edx";
 	&and	("ebp",-16);
 	&lea	("esp",&DWP(4,"esp"));		# popf
 &generate_mode("cfb",0xe0);
+				# because hardware CTR was introduced later
 
 	&data_byte(0xf3,0x0f,0xa6,0xc8);	# rep xsha1
 	&mov	("edx","esp");			# put aside %esp
@@ -31,6 +33,7 @@ $ctx="edx";
 	&push	("edi");
 	&movups	("xmm1",&QWP(16,"edi"));
 	&mov	("esp","edx");			# restore %esp
+	&pop	("edi");
 	&and	("esp",-16);
 	&movups	("xmm3",&QWP(48,"edi"));
 	&movaps	(&QWP(16,"esp"),"xmm1");

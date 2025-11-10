@@ -30,6 +30,7 @@
     case OSSL_QUIC_FRAME_TYPE_STREAM_DATA_BLOCKED: {
     } break;
          * is unknown. We log the entire body of the rest of the packet payload
+         */
     size_t rem_before, rem_after;
 
             return 0;

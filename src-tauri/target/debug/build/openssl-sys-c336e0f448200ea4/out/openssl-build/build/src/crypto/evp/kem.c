@@ -4,6 +4,7 @@
      * We perform two iterations:
                 goto err;
         }
+         */
             }
 
     if (ctx->op.encap.algctx == NULL) {

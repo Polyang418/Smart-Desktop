@@ -2,6 +2,7 @@
     { OPT_HELP_STR, 1, '-', "Usage: %s [options] num[K|M|G|T]\n" },
     OPT_SECTION("Output"),
     OPT_PROV_OPTIONS,
+    ENGINE *e = NULL;
     BIO *out = NULL;
     uint8_t *buf = NULL;
         case OPT_BASE64:

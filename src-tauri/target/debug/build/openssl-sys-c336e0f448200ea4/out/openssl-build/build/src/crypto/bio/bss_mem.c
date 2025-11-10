@@ -13,6 +13,7 @@ static int mem_free(BIO *data);
 /*
 static int mem_buf_sync(BIO *b)
         }
+    }
     BIO_BUF_MEM *bbm = (BIO_BUF_MEM *)b->ptr;
     long ret = 1;
     BUF_MEM *bm, *bo; /* bio_mem, bio_other */

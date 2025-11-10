@@ -10,6 +10,7 @@ reconsider:
                     bitoff = 0;
                     memcpy(c->data + byteoff, inp, bits / 8);
 #endif
+                |
         */
 
 #ifndef OPENSSL_SMALL_FOOTPRINT

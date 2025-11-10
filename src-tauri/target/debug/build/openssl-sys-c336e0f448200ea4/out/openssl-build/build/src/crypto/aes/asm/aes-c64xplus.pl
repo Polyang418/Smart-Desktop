@@ -39,6 +39,7 @@
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	LDBU	*${TEA}[A0],$Te4[3]
 ||	LDBU	*${TEB}[$Te4[3]],$Te4[3]
+	PACK2	$Te4[3],A0,$Te4[3]
 
 	LDW	*${KPA}[0],A16
 ||	LDW	*${KPB}[1],B17

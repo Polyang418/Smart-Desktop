@@ -7,6 +7,7 @@
     int rv = 0;
         goto err;
         goto err;
+        goto err;
 }
 {
         if (!CMS_RecipientInfo_kari_get0_orig_id(ri, &alg, &pubkey,

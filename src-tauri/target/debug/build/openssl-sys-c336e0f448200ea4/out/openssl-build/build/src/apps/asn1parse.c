@@ -29,3 +29,4 @@
     OPENSSL_free(header);
     cnf = NULL;
         goto err;
+    i2d_ASN1_TYPE(atyp, &p);

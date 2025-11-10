@@ -24,6 +24,7 @@ static int try_legacy_encoding(EVP_PKEY *pkey, int outformat, int pubout,
     if (pubout || pubin) {
         selection = (OSSL_KEYMGMT_SELECT_KEYPAIR
     }
+            if (traditional)
                 output_structure = "PrivateKeyInfo";
         if ((!pubout && !pubin)
         else

@@ -24,6 +24,7 @@ static unsigned long query_hash(const QUERY *a)
 
      */
             goto err;
+            goto err;
     if (i == sk_IMPLEMENTATION_num(alg->impls)
     alg_cleanup(0, alg, NULL);
     ossl_property_unlock(store);

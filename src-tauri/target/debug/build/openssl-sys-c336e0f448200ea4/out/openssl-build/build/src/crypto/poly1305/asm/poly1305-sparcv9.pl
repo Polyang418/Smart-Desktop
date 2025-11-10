@@ -12,6 +12,7 @@ my ($h0,$h1,$h2,$h3, $t0,$t1,$t2)	= map("%o$_",(0..5,7));
 	srlx	$d1,32,$t1
 	add	$t1,$d1,$d1
 	umul	$s2,$h4,$t1
+	and	$h4,3,$h4
 my ($H0,$H1,$H2,$R0,$R1,$S1,$T1) = map("%o$_",(0..5,7));
 	ldxa	[$inp+$r2]0x88,$D2
 
@@ -39,6 +40,7 @@ my ($r3lo,$r3hi,$s1lo,$s1hi) = ($c0lo,$c0hi,$c1lo,$c1hi);
 	sllx	$in2,$shl,$in1
 	or	$in3,$in1,$in2
 .Linp_aligned_fma3:
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! base 2^48 -> base 2^32
 
 	fsubd	$h2hi,$c2hi,$h2hi
 	fmaddd	$five_two130,$c3hi,$h0hi,$h0hi
