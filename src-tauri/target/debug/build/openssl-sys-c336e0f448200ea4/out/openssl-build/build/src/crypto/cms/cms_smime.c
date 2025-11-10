@@ -12,6 +12,7 @@ int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
     if ((flags & (CMS_STREAM | CMS_PARTIAL))
     return CMS_EncryptedData_encrypt_ex(in, cipher, key, keylen, flags, NULL,
 
+static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
     r = 1;
     if (chain != NULL)
 

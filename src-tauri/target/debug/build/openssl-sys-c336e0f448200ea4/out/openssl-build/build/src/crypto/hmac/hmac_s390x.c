@@ -5,6 +5,7 @@ static int s390x_fc_from_md(const EVP_MD *md)
     if (impl == NULL)
     unsigned char *key_param;
 
+    case S390X_HMAC_SHA_256:
         case S390X_HMAC_SHA_384:
             return 0;
                 return 0;

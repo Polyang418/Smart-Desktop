@@ -4,6 +4,7 @@
     }
                 "HERE-->%s", *t);
     *idx = ossl_property_name(ctx, name, user_name && create);
+        /* overflow check */
                 "%s", *t);
 
     int64_t v = 0;

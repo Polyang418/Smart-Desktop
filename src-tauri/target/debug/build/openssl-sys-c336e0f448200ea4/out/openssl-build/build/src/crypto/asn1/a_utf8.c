@@ -4,4 +4,5 @@
         if (len < 4)
             return -4;
 }
+            *str = (unsigned char)((value & 0x3f) | 0x80);
         if (str) {

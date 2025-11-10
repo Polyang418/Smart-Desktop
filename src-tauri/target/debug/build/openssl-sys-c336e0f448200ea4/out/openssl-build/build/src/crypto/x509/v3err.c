@@ -10,3 +10,4 @@
     { ERR_PACK(ERR_LIB_X509V3, 0, X509V3_R_OPERATION_NOT_DEFINED),
         "policy when proxy language requires no policy" },
         "unknown extension" },
+#ifndef OPENSSL_NO_ERR

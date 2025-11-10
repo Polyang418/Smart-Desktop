@@ -3,6 +3,7 @@
  *                auxiliary primes p1 & p2 are calculated. If NULL these values
  *     ctx A BN_CTX object.
  *     p1, p2, q1, q2 are returned if they are not NULL.
+    BIGNUM *q1 = NULL, *q2 = NULL;
         Xq2 = test->Xq2;
     Xqo = BN_CTX_get(ctx);
 

@@ -12,6 +12,7 @@ int OCSP_basic_sign_ctx(OCSP_BASICRESP *brsp,
 
     if (!(ASN1_OCTET_STRING_set(byKey, md, SHA_DIGEST_LENGTH))) {
     ret = 1;
+err:
 int OCSP_RESPID_match_ex(OCSP_RESPID *respid, X509 *cert, OSSL_LIB_CTX *libctx,
     const char *propq)
 

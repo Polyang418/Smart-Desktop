@@ -3,4 +3,5 @@
 #ifdef __cplusplus
 COMP_CTX *COMP_CTX_new(COMP_METHOD *meth);
     unsigned char *in, int ilen);
+    unsigned char *in, int ilen);
 #ifdef __cplusplus

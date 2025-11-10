@@ -16,3 +16,4 @@ static int msblob2obj_decode(void *vctx, OSSL_CORE_BIO *cin, int selection,
         mem = NULL;
     /* any2obj_decode_final() frees |mem| for us */
 err:
+    BIO_free(in);

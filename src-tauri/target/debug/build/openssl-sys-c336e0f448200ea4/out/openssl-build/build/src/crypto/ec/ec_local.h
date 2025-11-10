@@ -2,6 +2,7 @@
 
 #define EC_FLAGS_DEFAULT_OCT 0x1
 #define EC_FLAGS_CUSTOM_CURVE 0x2
+    int field_type; /* a NID */
     void (*group_clear_finish)(EC_GROUP *);
     int (*group_check_discriminant)(const EC_GROUP *, BN_CTX *);
     /*

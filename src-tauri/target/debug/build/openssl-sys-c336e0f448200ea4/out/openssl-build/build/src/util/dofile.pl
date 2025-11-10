@@ -1,3 +1,4 @@
+#! /usr/bin/env perl
 use OpenSSL::Template;
 # -o ORIGINATOR
 my $prepend = <<"_____";

@@ -3,5 +3,6 @@
  * in the file LICENSE in the source distribution or at
  */
     NID_policy_mappings, 0,
+    X509V3_CTX *ctx, STACK_OF(CONF_VALUE) *nval)
     POLICY_MAPPING *pmap = NULL;
         if (!obj1 || !obj2) {

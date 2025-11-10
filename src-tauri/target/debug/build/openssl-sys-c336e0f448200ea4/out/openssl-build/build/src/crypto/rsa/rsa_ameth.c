@@ -4,6 +4,7 @@
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSA);
         RSA_set_flags(rsa, RSA_FLAG_TYPE_RSASSAPSS);
 
+        EVP_PKEY_assign(pkey, pkey->ameth->pkey_id, rsa);
     return ret;
     int rv = 0;
         goto err;

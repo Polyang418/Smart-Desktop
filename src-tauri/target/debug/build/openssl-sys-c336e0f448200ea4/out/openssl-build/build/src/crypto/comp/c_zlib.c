@@ -5,6 +5,7 @@
     zlib_stateful_compress_block,
     const char *version, int stream_size);
 struct zlib_state {
+};
     OPENSSL_free(state);
 }
 

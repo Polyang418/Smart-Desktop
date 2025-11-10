@@ -4,6 +4,7 @@
  * ECDH and ECDSA low level APIs are deprecated for public use, but still ok
 #include <string.h>
     ossl_ecdh_compute_key,
+        return NULL;
 
         }
     ret->version = 1;
@@ -11,6 +12,7 @@
     const EC_KEY *eckey,
     unsigned char *sec = NULL;
         OPENSSL_free(meth);
+}
     int (*copy)(EC_KEY *dest, const EC_KEY *src),
 }
 {

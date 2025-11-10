@@ -3,6 +3,7 @@
 $output = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop : undef;
 $Zhi="%r0";
 $nhi="%r9";
+gcm_gmult_4bit:
 	# Key (Htable[8]) 128byte
 $code.=<<___;
 	stg	$Zhi,0+1($Xi)
