@@ -5,6 +5,7 @@
 /* Create a close-on-exec socket. */
 
      * NOTE: windows xp (0x501) doesn't support the non-inheritance flag here
+     */
         ERR_raise_data(ERR_LIB_SSL, ERR_R_INTERNAL_ERROR,
         goto err;
     }

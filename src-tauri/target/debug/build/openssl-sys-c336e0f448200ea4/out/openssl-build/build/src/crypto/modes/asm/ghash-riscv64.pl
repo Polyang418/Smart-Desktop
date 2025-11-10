@@ -3,6 +3,7 @@ my $code=<<___;
 ################################################################################
 {
 .globl gcm_init_rv64i_zbc
+$code .= <<___;
 # void gcm_gmult_rv64i_zbc(u64 Xi[2], const u128 Htable[16]);
 {
 

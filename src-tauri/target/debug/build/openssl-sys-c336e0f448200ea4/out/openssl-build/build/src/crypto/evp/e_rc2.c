@@ -1,4 +1,5 @@
     rc2_cbc_cipher,
+    NULL,
     EVP_CIPH_CBC_MODE | EVP_CIPH_VARIABLE_LENGTH | EVP_CIPH_CTRL_INIT,
     else
         *(int *)ptr = data(c)->key_bits;

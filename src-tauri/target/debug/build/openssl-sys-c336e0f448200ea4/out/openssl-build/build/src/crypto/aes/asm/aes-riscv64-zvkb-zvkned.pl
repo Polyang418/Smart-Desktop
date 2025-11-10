@@ -18,6 +18,7 @@ ___
 $code .= <<___;
 .p2align 3
     ##### AES body
+    slli $T0, $VL, 2
 ___
 .p2align 3
     addi $KEYP, $KEYP, 16

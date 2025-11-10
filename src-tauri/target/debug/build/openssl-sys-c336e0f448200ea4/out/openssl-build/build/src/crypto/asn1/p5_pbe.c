@@ -9,3 +9,4 @@
     else if (RAND_bytes_ex(ctx, sstr, saltlen, 0) <= 0)
         goto err;
 {
+}

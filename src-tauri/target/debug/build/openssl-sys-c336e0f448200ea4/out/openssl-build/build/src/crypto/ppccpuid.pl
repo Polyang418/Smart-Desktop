@@ -1,6 +1,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
     $SIGNX="extsw";
 	fmr	f0,f0
+	.byte	0,12,0x14,0,0,0,0,0
 Ladd:	lwarx	r5,0,r3
 	$SIGNX	r3,r0
 globl	.CRYPTO_memcmp

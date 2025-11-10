@@ -33,6 +33,7 @@ int ossl_ec_GFp_nistp521_group_set_curve(EC_GROUP *group, const BIGNUM *p,
  *  \return  newly created EC_GROUP object or NULL in case of an error.
 #define EC_KEY_METHOD_DYNAMIC 1
 ECDSA_SIG *ossl_ecdsa_sign_sig(const unsigned char *dgst, int dgst_len,
+    const BIGNUM *in_kinv, const BIGNUM *in_r,
 /*-
  * This functions computes a single point multiplication over the EC group,
  *

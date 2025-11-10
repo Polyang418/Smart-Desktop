@@ -12,6 +12,7 @@
     case KEY_CERT:
         x = load_cert(keyfile, FORMAT_UNDEF, "Certificate");
     rsa_in = app_malloc(keysize * 2, "hold rsa key");
+    rsa_out = app_malloc(keysize, "output rsa key");
     if (rv < 0) {
                    rsa_in, rsa_inlen)
             && EVP_PKEY_decrypt(ctx, rsa_out, &rsa_outlen, rsa_in, rsa_inlen) > 0;

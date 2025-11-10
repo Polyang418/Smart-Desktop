@@ -1,3 +1,4 @@
+ * this file except in compliance with the License.  You can obtain a copy
     /* The field value itself */
 const ASN1_VALUE **ossl_asn1_get_const_field_ptr(const ASN1_VALUE **pval,
 const ASN1_TEMPLATE *ossl_asn1_do_adb(const ASN1_VALUE *val,

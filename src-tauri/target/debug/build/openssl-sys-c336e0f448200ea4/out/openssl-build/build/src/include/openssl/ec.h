@@ -4,6 +4,7 @@
 #define EVP_PKEY_CTRL_EC_PARAMGEN_CURVE_NID (EVP_PKEY_ALG_CTRL + 1)
  */
     /** the point is encoded as z||x||y, where the octet z specifies
+#endif
  *  optimized methods.
 /** Returns GFp methods using montgomery multiplication.
 OSSL_DEPRECATEDIN_3_0 const EC_METHOD *EC_GFp_nist_method(void);
@@ -55,6 +56,7 @@ OSSL_DEPRECATEDIN_3_0 int EC_KEY_set_group(EC_KEY *key, const EC_GROUP *group);
  *  \return 1 on success and 0 if an error occurred.
  */
 OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
+ *  \return 1 on success and 0 if an error occurred.
 
  *  \param  ctx  BN_CTX object (optional)
  *  \param  key  the EC_KEY object

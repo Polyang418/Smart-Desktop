@@ -23,6 +23,7 @@ static int keccak_final(void *vctx, unsigned char *out, size_t *outl,
         fc |= ctx->xof_state == XOF_STATE_INIT ? S390X_KIMD_NIP : 0;
         len = ctx->block_size - ctx->bufsz;
         return 1;
+}
 
     } else {                                 \
 #define SHAKE_SET_MD(uname, typ)                              \

@@ -1,4 +1,5 @@
 #! /usr/bin/env perl
+.ent	bn_mul_mont
 	stq	fp,32(sp)
 	ldq	$nj,8($np)
 	umulh	$aj,$bi,$ahi

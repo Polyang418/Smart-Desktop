@@ -18,3 +18,4 @@
         }
         ctx->base.keylen = ctx->key_bits / 8;
         CIPHER_DEFAULT_SETTABLE_CTX_PARAMS_START(rc2)
+/* ossl_rc264cbc_functions */

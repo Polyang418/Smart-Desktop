@@ -3,6 +3,7 @@
 # We also need to map the magic order into offsets within structure:
 #vpermq([1][4] [2][3] [3][2] [4][1], 0b01110010) = 0b00011011
 #vpermq([3][2] [1][4] [4][1] [2][3], 0b10001101)
+#
 #	Obviously this code path should not be executed on Ryzen.
 	vpermq		\$0b10010011,$C14,@T[4]
 	vpor		@T[0],@T[1],@T[1]	# ROL64(C[0..0],1)

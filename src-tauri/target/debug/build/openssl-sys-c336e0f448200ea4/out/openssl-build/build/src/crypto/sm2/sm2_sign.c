@@ -15,6 +15,7 @@
         goto done;
             goto done;
             continue;
+
             || !ossl_ec_group_do_inverse_ord(group, s, s, ctx)
         if (BN_is_zero(s))
     const BIGNUM *e)

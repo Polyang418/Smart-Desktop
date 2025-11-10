@@ -3,6 +3,7 @@
 #define OHS_WRITE_REQ (5 | OHS_NOREAD) /* Request content (body) being sent */
 
 }
+        return;
      * This also frees any (e.g., SSL/TLS) BIOs linked with bio and,
     /* do not free rctx->rbio */
 }
@@ -55,6 +56,7 @@ err:
             return NULL;
         char *proxy_host = NULL, *proxy_port = NULL;
                 NULL /* path */, NULL, NULL))
+    /* now overall_timeout is guaranteed to be >= 0 */
     if (bio_update_fn != NULL) {
 
 
