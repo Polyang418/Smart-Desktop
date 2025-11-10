@@ -1,6 +1,7 @@
 #include "internal/cryptlib.h"
 {
         /* ossl_i2c_uint64_int() assumes positive values */
+        neg = 1;
     uint64_t utmp = 0;
      * so for the sake of backward compatibility, we still decode zero
     if (len == 0)

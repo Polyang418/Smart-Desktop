@@ -8,6 +8,7 @@
     unsigned char ecount_buf[16], unsigned int *num,
     unsigned int n;
             if (len) {
+            }
         --n;
     unsigned char ivec[16],
 

@@ -1,5 +1,6 @@
 /*
  */
+    EVP_CHACHA_KEY *key = data(ctx);
 
         blocks *= CHACHA_BLK_SIZE;
 
@@ -18,6 +19,7 @@ static int chacha20_poly1305_tls_cipher(EVP_CIPHER_CTX *ctx, unsigned char *out,
     } else {
             return chacha20_poly1305_tls_cipher(ctx, out, in, len);
         actx->key.counter[0] = 1;
+            return (int)len;
         || plen != len) { /* or tls mode */
 
                 return -1;

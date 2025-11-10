@@ -8,6 +8,7 @@
 	.CALLINFO	FRAME=`$FRAME-4*$SIZE_T`,NO_CALLS,SAVE_RP,ENTRY_GR=6
 	$LDX	$XX[0]($key),$TX[0]
 	and	$mask,$YY,$YY
+L\$oop4misalignedinp
 	.ALIGN	8
 	$ST	$XX[0],`-2*$SZ`($key)
 	$ST	$YY,`-1*$SZ`($key)

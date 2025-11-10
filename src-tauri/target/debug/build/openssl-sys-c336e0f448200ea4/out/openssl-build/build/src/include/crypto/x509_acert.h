@@ -1,3 +1,4 @@
+    ASN1_ENUMERATED digestedObjectType;
 
 
     STACK_OF(GENERAL_NAME) *entityName;

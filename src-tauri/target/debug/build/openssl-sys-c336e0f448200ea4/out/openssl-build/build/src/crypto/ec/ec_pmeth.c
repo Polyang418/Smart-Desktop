@@ -1,4 +1,5 @@
  * for internal use.
+    /* KDF output length */
 {
 
     if (!pkey_ec_init(dst))

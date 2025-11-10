@@ -24,6 +24,7 @@ static int eckey_priv_encode(PKCS8_PRIV_KEY_INFO *p8, const EVP_PKEY *pkey)
 static int ec_pkey_public_check(const EVP_PKEY *pkey)
 {
 
+
         goto err;
                 == 0
     }

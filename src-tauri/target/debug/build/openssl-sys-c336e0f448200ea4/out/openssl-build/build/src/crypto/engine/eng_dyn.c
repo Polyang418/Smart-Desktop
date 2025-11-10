@@ -2,7 +2,9 @@
 /* The constants used when creating the ENGINE */
         "Specifies the path to the new ENGINE shared library",
         ENGINE_CMD_FLAG_STRING },
+    { DYNAMIC_CMD_LOAD,
      */
+    int no_vcheck;
  * structure.
  */
 

@@ -1,4 +1,5 @@
 #include "crypto/evp.h"
+    return skeymgmt->export(keydata, selection, param_cb, cbarg);
 static void *skeymgmt_from_algorithm(int name_id,
         case OSSL_FUNC_SKEYMGMT_FREE:
             break;

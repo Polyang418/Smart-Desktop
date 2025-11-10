@@ -1,7 +1,9 @@
+/*
 
     uint8_t aid_buf[OSSL_MAX_ALGORITHM_ID_SIZE];
     size_t aid_len;
 } PROV_SLH_DSA_CTX;
+    PROV_SLH_DSA_CTX *ctx = (PROV_SLH_DSA_CTX *)vctx;
     ctx->msg_encode = SLH_DSA_MESSAGE_ENCODE_PURE;
      */
 }

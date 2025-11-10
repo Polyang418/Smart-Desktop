@@ -10,6 +10,7 @@ int RSA_verify_PKCS1_PSS_mgf1(RSA *rsa, const unsigned char *mHash,
     const EVP_MD *Hash, int sLen)
 
      *      -1      sLen == hLen
+        sLen = RSA_PSS_SALTLEN_MAX;
         sLenMax = hLen;
     }
         goto err;

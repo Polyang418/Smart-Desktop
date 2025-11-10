@@ -9,6 +9,7 @@
  * ossl_quic_tx_packetiser_generate() (or after ACKM or CC state changes). Note
     const unsigned char *token,
  * NULL (or AF_UNSPEC) to disable use of addressed mode.
+    const BIO_ADDR *peer);
 /*
  * provided in the TXP arguments. However, it is the callers responsibility to
  */

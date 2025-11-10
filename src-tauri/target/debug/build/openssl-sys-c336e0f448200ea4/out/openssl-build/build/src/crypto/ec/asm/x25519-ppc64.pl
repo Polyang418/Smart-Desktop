@@ -30,6 +30,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	srdi	$t0,@a[0],8
 
 	std	r28,`$FRAME-8*4`($sp)
+
 	mulld	$h3lo,$a3,$bi		# a[3]*b[0]
 	unshift(@a,pop(@a));
 
@@ -38,6 +39,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	ld	r21,`$FRAME-8*11`($sp)
 $code.=<<___;
 .align	5
+x25519_fe51_sqr:
 	std	r21,`$FRAME-8*11`($sp)
 	mulli	$t1,$a4,19		# a[4]*19
 	mulld	$h4lo,$a4,$bi

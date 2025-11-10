@@ -1,6 +1,7 @@
 /*
 /* clang-format off */
 {-
+#include <openssl/core_names.h>
     if ((macctx = OPENSSL_zalloc(sizeof(*macctx))) == NULL
         OPENSSL_free(macctx);
     } else {

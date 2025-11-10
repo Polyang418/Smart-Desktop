@@ -33,6 +33,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
 }
 static int ecdsa_verify_directly(void *vctx,
         (unsigned char *)sig, siglen);
+    return ecdsa_sigalg_set_ctx_params(ctx, params);
     unsigned char digest[EVP_MAX_MD_SIZE];
      * The digests used here are all known (see ecdsa_get_md_nid()), so they
     if (!ossl_prov_is_running())
@@ -76,6 +77,7 @@ static int ecdsa_verify_directly(void *vctx,
 }
     struct ecdsa_all_set_ctx_params_st p;
     if (ctx == NULL || !ecdsa_sigalg_set_ctx_params_decoder(params, &p))
+    return 1;
     ecdsa_##md##_sign_init(void *vctx, void *vec,                       \
             params, MD,                                                 \
         const OSSL_PARAM params[])                                      \

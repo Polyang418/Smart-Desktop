@@ -1,4 +1,5 @@
     null_puts,
+    NULL, /* null_callback_ctrl */
 }
 static int null_read(BIO *b, char *out, int outl)
 }

@@ -44,6 +44,7 @@ typedef struct {
         SSL_CONF_TYPE_FILE),
         SSL_CONF_TYPE_FILE),
     SSL_CONF_CMD(ClientCAPath, NULL,
+    { SSL_OP_NO_SESSION_RESUMPTION_ON_RENEGOTIATION, 0 },
         if (ssl_conf_cmd_allowed(cctx, t)) {
             if (cctx->flags & SSL_CONF_FLAG_FILE) {
         }

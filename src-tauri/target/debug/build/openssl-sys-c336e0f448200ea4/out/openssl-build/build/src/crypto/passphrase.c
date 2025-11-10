@@ -15,6 +15,7 @@
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
         if (vpass == NULL)
         ERR_raise(ERR_LIB_CRYPTO, ERR_R_INTERRUPTED_OR_CANCELLED);
+        if (res < 0) {
     OPENSSL_clear_free(vpass, pass_size + 1);
     const OSSL_PARAM params[], int verify,
 

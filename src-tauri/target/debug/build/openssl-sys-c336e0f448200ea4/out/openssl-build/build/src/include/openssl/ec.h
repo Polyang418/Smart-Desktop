@@ -9,6 +9,7 @@
 OSSL_DEPRECATEDIN_3_0 const EC_METHOD *EC_GFp_nist_method(void);
 #endif
 /********************************************************************/
+/** Returns the EC_METHOD of the EC_GROUP object.
 EC_GROUP *EC_GROUP_dup(const EC_GROUP *src);
     const BIGNUM *order, const BIGNUM *cofactor);
 /** Returns the montgomery data for order(Generator)

@@ -11,6 +11,7 @@
     { "CAkey", OPT_CAKEY, 's', "The corresponding CA key; default is -CA arg" },
     int i, n = sk_X509_EXTENSION_num(cert_exts /* may be NULL */);
     if (sk_X509_EXTENSION_num(exts) > 0) {
+
     int newcert = 0;
     char *infile = NULL, *outfile = NULL, *privkeyfile = NULL, *CAfile = NULL;
             break;
@@ -39,6 +40,7 @@
     }
         if ((pkey = X509_REQ_get0_pubkey(req)) == NULL) {
         i = do_X509_REQ_verify(req, pkey, vfyopts);
+        if (privkeyfile == NULL && CAkeyfile == NULL) {
             goto err;
         X509_alias_set1(x, (unsigned char *)alias, -1);
         for (i = 0; i < sk_ASN1_OBJECT_num(trust); i++)

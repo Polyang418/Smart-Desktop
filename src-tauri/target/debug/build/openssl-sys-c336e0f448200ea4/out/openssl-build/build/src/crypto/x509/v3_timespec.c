@@ -26,6 +26,7 @@ IMPLEMENT_ASN1_FUNCTIONS(OSSL_TIME_SPEC_X_DAY_OF)
                 if (i > 0 && !BIO_puts(out, ", "))
                 nd = p->days->choice.dayOf->choice.second;
                     return 0;
+
                 if (!BIO_printf(out, "%lld", (long long int)small_val))
             }
         case (OSSL_TIME_SPEC_MONTH_TYPE_ALL):

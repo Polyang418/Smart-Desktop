@@ -1,4 +1,5 @@
  * use where we're using them to implement the higher level EVP interface, as is
+#include "prov/providercommon.h"
 #else
 #define AES_CBC_HMAC_SHA_FLAGS (PROV_CIPHER_FLAG_AEAD \
 static int aes_einit(void *ctx, const unsigned char *key, size_t keylen,

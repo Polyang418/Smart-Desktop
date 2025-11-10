@@ -11,6 +11,7 @@ static ossl_inline void pqueue_force_bottom(OSSL_PQUEUE *pq, size_t n)
     while (pq->htop > p && pq->compare(h[p].data, h[n].data) < 0) {
     }
 #ifndef NDEBUG
+    void *res;
     size_t elem;
 void *ossl_pqueue_remove(OSSL_PQUEUE *pq, size_t elem)
     n = pq->elements[elem].posn;

@@ -28,6 +28,7 @@ static void (*savsig[NX509_SIG])(int);
     }
     savsig[SIGINT] = signal(SIGINT, recsig);
 #endif
+
             i = '\n';
     close_console,
     NULL

@@ -16,6 +16,7 @@
         return 1;
             if (gctx->iv != c->iv)
             memcpy(gctx->iv, ptr, gctx->ivlen);
+        if ((arg < 4) || (gctx->ivlen - arg) < 8)
             arg = gctx->ivlen;
         if (gctx->iv_gen == 0 || gctx->key_set == 0
         CRYPTO_gcm128_setiv(&gctx->gcm, gctx->iv, gctx->ivlen);

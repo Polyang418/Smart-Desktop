@@ -2,6 +2,7 @@ static OSSL_FUNC_mac_freectx_fn poly1305_free;
 
 static size_t poly1305_size(void)
     Poly1305_Init(&ctx->poly1305, key);
+    struct poly1305_data_st *ctx = vmacctx;
         return 0;
         return 1;
     if (!ossl_prov_is_running())

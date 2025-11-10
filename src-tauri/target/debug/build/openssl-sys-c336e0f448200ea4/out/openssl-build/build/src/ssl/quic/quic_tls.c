@@ -24,6 +24,7 @@ static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
     }
     if (rl->recunreleased == length) {
 }
+{
     /* We don't care */
 {
     }

@@ -17,6 +17,7 @@ $len="%rcx";
 	test	\$15,$ctx
 	and	%rax,$chunk
 	cmova	$len,$chunk		# ctr32 artefact
+___
 	mov	-4($ctx),%eax		# pull 32-bit counter
 	add	$chunk,$out
 	cmove	$out,%rax

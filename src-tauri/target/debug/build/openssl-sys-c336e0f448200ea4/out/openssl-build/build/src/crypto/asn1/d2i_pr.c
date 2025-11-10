@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+d2i_PrivateKey_decoder(int keytype, EVP_PKEY **a, const unsigned char **pp,
     p8info = d2i_PKCS8_PRIV_KEY_INFO(NULL, pp, length);
             *pp = p;
     if (dctx == NULL)

@@ -1,3 +1,4 @@
+# September 2011
 # ECB mode, 20% in CBC. Difference in performance for aligned vs.
 $ctx="edx";
 	&mov	("edx","eax");

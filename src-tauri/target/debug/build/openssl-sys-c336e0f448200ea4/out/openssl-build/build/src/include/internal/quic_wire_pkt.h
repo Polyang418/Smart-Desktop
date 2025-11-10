@@ -13,6 +13,7 @@ static ossl_inline ossl_unused int
  *   1i0hr          Fixed Bit (always 1)
  *    i0hr          Version (note: always 0 for Version Negotiation packets)
  * For each field below, the conditions under which the field is valid are
+    /* [ALL] A QUIC_PKT_TYPE_* value. Always valid. */
     /*
     /*
      * packets are allowed to have this unset, so this will always be 1 for all

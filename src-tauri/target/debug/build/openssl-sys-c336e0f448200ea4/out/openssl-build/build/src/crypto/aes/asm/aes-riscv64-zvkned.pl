@@ -80,6 +80,7 @@ $code .= <<___;
     addi $KEYP, $KEYP, 16
 ___
 
+my ($INP,$OUTP,$KEYP) = ("a0", "a1", "a2");
 .globl rv64i_zvkned_encrypt
     beq $ROUNDS, $T6, L_enc_192
 $code .= <<___;

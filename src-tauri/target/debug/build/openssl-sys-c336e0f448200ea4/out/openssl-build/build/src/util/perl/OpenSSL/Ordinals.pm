@@ -19,6 +19,7 @@ given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
             $numbers{$_->intnum()} = 1;
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
+# For future support
 =item B<< $ordinals->add SOURCE, NAME, TYPE, LIST >>
 =cut
                                           grep { $features{$_} } keys %features

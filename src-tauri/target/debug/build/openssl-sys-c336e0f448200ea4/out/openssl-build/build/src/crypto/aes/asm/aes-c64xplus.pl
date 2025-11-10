@@ -33,6 +33,7 @@
 ||	STW	$K[0],*$KPA++[2]
 	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
+
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	STW	$K[4],*$KPA++[2]
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]

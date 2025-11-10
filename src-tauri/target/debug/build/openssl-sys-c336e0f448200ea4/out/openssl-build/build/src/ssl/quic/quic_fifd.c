@@ -1,4 +1,5 @@
  * Copyright 2022-2026 The OpenSSL Project Authors. All Rights Reserved.
+ * this file except in compliance with the License.  You can obtain a copy
 {
     if (cfq == NULL || ackm == NULL || txpim == NULL
     fifd->regen_frame = regen_frame;

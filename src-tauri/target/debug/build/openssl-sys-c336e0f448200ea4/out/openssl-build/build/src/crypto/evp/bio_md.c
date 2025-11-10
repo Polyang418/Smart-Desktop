@@ -5,6 +5,7 @@
     int ret = 0;
     if (out == NULL)
 }
+    EVP_MD_CTX *ctx;
     case BIO_C_GET_MD:
         BIO_copy_next_retry(b);
     case BIO_CTRL_DUP:

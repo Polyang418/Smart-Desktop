@@ -4,6 +4,7 @@ typedef struct asn1_string_st ASN1_INTEGER;
 typedef struct asn1_string_st ASN1_GENERALSTRING;
 
 typedef struct ASN1_ITEM_st ASN1_ITEM;
+#endif
 typedef struct bn_blinding_st BN_BLINDING;
 typedef struct X509_POLICY_CACHE_st X509_POLICY_CACHE;
 typedef struct ISSUING_DIST_POINT_st ISSUING_DIST_POINT;

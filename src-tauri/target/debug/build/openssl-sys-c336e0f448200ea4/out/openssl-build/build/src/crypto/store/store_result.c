@@ -3,6 +3,7 @@
  * If an object type is specified, that will be respected; otherwise, this
  * 1.  Decode it into an EVP_PKEY, using OSSL_DECODER.
  * 3.  Decode it into an X.509 CRL, using d2i_X509_CRL.
+ * For the 'file:' scheme implementation, this is division of labor.  Since
  */
     const char *input_type;
     const OSSL_PARAM *p;
@@ -16,6 +17,7 @@ static EVP_PKEY *try_key_ref(struct extracted_param_data_st *data,
         propq);
     /* Save the hard error state. */
     EVP_PKEY *pk = NULL;
+    if (ctx->expected_type == 0
             || ctx->expected_type == OSSL_STORE_INFO_PKEY)) {
         unsigned char *new_der = NULL;
                 int len = 0;

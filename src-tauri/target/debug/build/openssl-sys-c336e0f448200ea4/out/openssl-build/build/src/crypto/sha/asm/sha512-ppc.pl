@@ -18,6 +18,7 @@ Lunaligned:
 	andi.	$t1,$t1,`4096-16*$SZ`	; distance to closest page boundary
 Lcross_page:
 $code.=<<___;
+	bne	Lunaligned
 	$POP	r14,`$FRAME-$SIZE_T*18`($sp)
 	 rotlwi	@X[$i],$a1,8
 	$LD	r17,`1*$SZ`($ctx)
