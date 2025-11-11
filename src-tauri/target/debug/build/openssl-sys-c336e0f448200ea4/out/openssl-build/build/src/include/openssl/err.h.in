@@ -27,4 +27,5 @@ static ossl_unused ossl_inline int ERR_GET_REASON(unsigned long errcode)
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 
     void *u);
+int ERR_pop_to_mark(void);
 void OSSL_ERR_STATE_save_to_mark(ERR_STATE *es);

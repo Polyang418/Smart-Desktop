@@ -8,6 +8,7 @@
         assert(txfc->parent->parent == NULL);
 }
 
+uint64_t ossl_quic_txfc_get_cwm(QUIC_TXFC *txfc)
 {
     return txfc->cwm;
  * =========================

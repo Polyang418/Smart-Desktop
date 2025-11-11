@@ -1,3 +1,4 @@
+#! /usr/bin/env perl
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 ( $xlate="${dir}ppc-xlate.pl" and -f $xlate ) or
 my ($rp,$ap,$bp) = map("r$_",3..5);

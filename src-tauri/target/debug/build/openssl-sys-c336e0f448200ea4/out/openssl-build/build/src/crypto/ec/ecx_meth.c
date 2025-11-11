@@ -61,6 +61,7 @@ static const EVP_PKEY_METHOD ecx448_pkey_meth = {
     }
 
 }
+static int pkey_ecd_ctrl(EVP_PKEY_CTX *ctx, int type, int p1, void *p2)
             return 1;
     pkey_ecx_keygen,
     if (privkey == NULL) {

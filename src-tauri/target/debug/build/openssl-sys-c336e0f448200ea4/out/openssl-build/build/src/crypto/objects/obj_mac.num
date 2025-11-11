@@ -83,6 +83,7 @@ hmac_sha3_384		1104
 sm4_ofb128		1135
 sm4_cfb8		1138
 hmacWithDstu34311		1156
+uacurve1		1161
 NAIRealm		1211
 modp_4096		1215
 modp_6144		1216

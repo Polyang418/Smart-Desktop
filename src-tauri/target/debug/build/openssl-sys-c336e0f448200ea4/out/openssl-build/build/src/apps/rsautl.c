@@ -6,6 +6,7 @@
     { "x931", OPT_X931, '-', "Use ANSI X9.31 padding" },
             goto end;
         case OPT_RSA_RAW:
+            break;
             key_type = KEY_CERT;
             if (!opt_provider(o))
     }

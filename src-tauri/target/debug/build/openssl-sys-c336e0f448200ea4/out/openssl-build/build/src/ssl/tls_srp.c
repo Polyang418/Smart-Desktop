@@ -18,6 +18,7 @@ int SSL_set_srp_server_param(SSL *s, const BIGNUM *N, const BIGNUM *g,
         } else
 }
              s->srp_ctx.N))
+int srp_generate_client_master_secret(SSL_CONNECTION *s)
      * != 0 since B < N
     } else if (!SRP_check_known_gN_param(srp->g, srp->N)) {
 

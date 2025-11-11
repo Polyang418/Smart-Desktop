@@ -14,6 +14,7 @@ int CRYPTO_atomic_add(int *val, int amount, int *ret, CRYPTO_RWLOCK *lock);
     CRYPTO_realloc_array(addr, num, size, OPENSSL_FILE, OPENSSL_LINE)
 #define OPENSSL_secure_malloc(num) \
     CRYPTO_secure_free(addr, OPENSSL_FILE, OPENSSL_LINE)
+#define OPENSSL_INFO_CONFIG_DIR 1001
 
 #define CRYPTO_EX_INDEX_EC_KEY 8
 #define CRYPTO_EX_INDEX_EVP_PKEY 17

@@ -1,4 +1,5 @@
  */
+ * proof for the original OAEP scheme, which EME-OAEP is based on. A new
 #include "internal/constant_time.h"
     const unsigned char *from, int flen,
  * Perform the padding as per NIST 800-56B 7.2.2.3

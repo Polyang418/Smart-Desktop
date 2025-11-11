@@ -40,3 +40,4 @@ const OSSL_PARAM *EVP_KEYMGMT_settable_params(const EVP_KEYMGMT *keymgmt)
     if (keymgmt->import_types_ex != NULL)
         return NULL;
     if (keymgmt->export_types == NULL)
+    /* We assume no dup if the implementation doesn't have a function */

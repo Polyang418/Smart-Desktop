@@ -11,6 +11,7 @@ int ossl_ec_GFp_simple_set_compressed_coordinates(const EC_GROUP *group,
         if (!BN_usub(y, group->field, y))
 
         if (ctx == NULL) {
+        BN_CTX_start(ctx);
 
 
             goto err;

@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 
     unsigned int cleanse : 1;
+        return NULL;
         /* No new bytes to send, but we might have a FIN */
      * We can only send a contiguous range of logical bytes in a single
                 &src, &src_len))

@@ -1,1 +1,2 @@
 ENDIF
+IF[{- !$disabled{'acvp-tests'} -}]

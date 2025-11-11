@@ -15,6 +15,7 @@
 
     int newcert = 0;
     char *infile = NULL, *outfile = NULL, *privkeyfile = NULL, *CAfile = NULL;
+    int noout = 0, CA_createserial = 0, email = 0;
             break;
             if (!opt_format(opt_arg(), OPT_FMT_ANY, &CAformat))
         case OPT_NOT_BEFORE:

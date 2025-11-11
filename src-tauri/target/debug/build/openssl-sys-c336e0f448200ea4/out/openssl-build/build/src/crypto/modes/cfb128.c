@@ -10,6 +10,7 @@
             n = (n + 1) % 16;
     block128_f block)
     /* construct the new IV */
+            out[n] = (ovec[16 + n] = in[n] ^ ivec[n]);
     /* shift ovec left... */
 
         cfbr_encrypt_block(c, d, 1, key, ivec, enc, block);

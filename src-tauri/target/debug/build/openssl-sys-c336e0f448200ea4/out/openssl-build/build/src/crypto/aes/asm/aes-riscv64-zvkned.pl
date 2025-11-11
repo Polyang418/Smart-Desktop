@@ -99,6 +99,7 @@ $code .= <<___;
     @{[vle32_v $V23, $KEYP]}
     ret
     # Load number of rounds
+    @{[vle32_v $V18, $KEYP]}
     @{[vaesdm_vs $V1, $V14]}   # with round key w[16,19]
 .size L_dec_128,.-L_dec_128
 ___

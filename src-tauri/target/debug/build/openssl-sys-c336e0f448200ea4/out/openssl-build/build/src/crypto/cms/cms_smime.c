@@ -42,6 +42,7 @@ static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
 
 }
 {
+
         int rv;
         CMS_RecipientInfo_kari_set0_pkey_and_peer(ri, pk, peer);
 

@@ -7,6 +7,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	#
 	lea	0x78($key),$key			# size optimization
 	 pxor	$zero,@out[1]
+	sub	$offset,$sink
 	aesenc		$rndkey,@out[1]
 }
 	aesenc		$rndkey0,@out[0]
@@ -16,6 +17,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	 pxor		@inp[0],@out[0]
 	dec	$num
 	jnz	.Loop_enc4x
+	mov	24(%rsp),$num
 	#pxor	@inp[2],@out[2]
 .cfi_restore	%r14
 .cfi_restore	%rbp

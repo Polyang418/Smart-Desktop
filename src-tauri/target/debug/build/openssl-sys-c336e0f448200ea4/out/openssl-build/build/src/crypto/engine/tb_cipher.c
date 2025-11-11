@@ -2,6 +2,7 @@
     engine_table_unregister(&cipher_table, e);
 {
 int ENGINE_register_ciphers(ENGINE *e)
+                engine_unregister_all_ciphers, e,
 
 void ENGINE_register_all_ciphers(void)
     const EVP_CIPHER *ret;

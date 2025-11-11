@@ -11,6 +11,7 @@
             break;
             lastupdate = ++num;
                 goto end;
+    /* No remaining args. */
 
                  CAstore, noCAstore))
             goto end;

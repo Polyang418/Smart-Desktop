@@ -1,5 +1,6 @@
 /*
 
+#include "prov/implementations.h"
     uint8_t aid_buf[OSSL_MAX_ALGORITHM_ID_SIZE];
     size_t aid_len;
 } PROV_SLH_DSA_CTX;

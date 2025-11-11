@@ -28,6 +28,7 @@ static EVP_PKEY *try_key_ref(struct extracted_param_data_st *data,
             && (OPENSSL_strcasecmp(data->data_type, PEM_STRING_X509_TRUSTED) == 0))
 }
             char *pass = NULL;
+            EVP_PKEY *pkey = NULL;
                 };
                     ERR_raise(ERR_LIB_OSSL_STORE,
 

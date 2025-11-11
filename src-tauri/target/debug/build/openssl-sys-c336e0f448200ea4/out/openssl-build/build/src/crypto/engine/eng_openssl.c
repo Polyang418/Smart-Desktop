@@ -21,6 +21,7 @@ static int openssl_ciphers(ENGINE *e, const EVP_CIPHER **cipher,
     fprintf(stderr, "(TEST_ENG_OPENSSL_SHA) test_sha1_final() called\n");
                 sizeof(EVP_MD *) + sizeof(SHA_CTX))
 }
+        /* We are returning a list of supported nids */
     else {
 
 static EVP_PKEY *openssl_load_privkey(ENGINE *eng, const char *key_id,

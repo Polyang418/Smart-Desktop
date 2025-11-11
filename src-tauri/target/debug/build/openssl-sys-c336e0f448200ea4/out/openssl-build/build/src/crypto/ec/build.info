@@ -5,4 +5,5 @@
         ec2_smpl.c \
   curve448/arch_64/f_impl64.c ecx_backend.c curve448/arch_32/f_impl32.c \
 IF[{- !$disabled{'ecx'} -}]
+# Implementations are now spread across several libraries, so the defines
 # has, and doesn't need it added again.

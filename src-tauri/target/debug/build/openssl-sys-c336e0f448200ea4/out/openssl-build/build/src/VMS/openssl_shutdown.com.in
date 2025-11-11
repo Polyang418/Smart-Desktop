@@ -1,5 +1,6 @@
 $	! OpenSSL shutdown script
 $	status = %x10000001	! Generic success
+$	! In case there's a problem
 $	    arch := VAX
 $	sv   := {- platform->shlib_version_as_filename(); -}
 $	    DEAS OSSL$ENGINES'pz'

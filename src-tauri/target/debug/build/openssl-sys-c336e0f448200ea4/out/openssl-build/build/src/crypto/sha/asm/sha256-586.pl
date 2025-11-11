@@ -69,4 +69,5 @@ $Foff=&DWP(24,"esp");
 }
 	&mov	("edi",&DWP(96+4,"esp"));	# inp
 	&mov	(&DWP(4,"esi"),$AH[1]);
+	&add	("ecx",&DWP(24,"esi"));
 	&mov	("esp",&DWP(96+12,"esp"));	# restore sp

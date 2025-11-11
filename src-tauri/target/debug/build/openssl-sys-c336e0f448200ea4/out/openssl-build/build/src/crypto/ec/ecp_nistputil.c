@@ -4,6 +4,7 @@
  * Convert an array of points into affine coordinates. (If the point at
  * internal representation of points as used by ecp_nistp###.c rather than
     void *tmp_felems,
+            *in),
         const void
     void (*felem_inv)(void *out,
         felem_assign(tmp_felem(0), Z(0));

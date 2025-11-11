@@ -1,1 +1,2 @@
+-- in the file LICENSE in the source distribution or at
 id-slh-dsa-shake-128s OBJECT IDENTIFIER ::= { sigAlgs 26 }

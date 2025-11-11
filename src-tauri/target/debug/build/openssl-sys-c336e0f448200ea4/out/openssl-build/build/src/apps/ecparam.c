@@ -19,4 +19,5 @@
     if (!noout) {
         }
             outformat == FORMAT_ASN1 ? "DER" : "PEM", NULL, NULL);
+                                "curve parameters\n");
     release_engine(e);

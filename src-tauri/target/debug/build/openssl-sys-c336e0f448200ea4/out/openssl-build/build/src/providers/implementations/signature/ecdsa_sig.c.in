@@ -49,6 +49,7 @@ static int ecdsa_verify_directly(void *vctx,
     ecdsa_freectx(dstctx);
 /* clang-format on */
     if (p.digest != NULL
+    if (p.verify != NULL && !OSSL_PARAM_set_uint(p.verify, ctx->verify_message))
 {
  * not NULL and |params| is not empty.
             p->ind_k))
@@ -60,6 +61,7 @@ static int ecdsa_verify_directly(void *vctx,
     PROV_ECDSA_CTX *ctx = (PROV_ECDSA_CTX *)vctx;
     if (ctx->md == NULL)
         return 0;
+
     { OSSL_FUNC_SIGNATURE_SIGN_INIT, (void (*)(void))ecdsa_sign_init },
     { OSSL_FUNC_SIGNATURE_DIGEST_VERIFY_INIT,
         (void (*)(void))ecdsa_digest_verify_final },
