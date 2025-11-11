@@ -21,6 +21,7 @@
 	and	$h2,$d2,#3
 	adc	$h2,$h2,xzr
 	ubfx	x15,$h1,#14,#26
+	add	w12,w13,w13,lsl#2	// r1*5
 
 	AARCH64_SIGN_LINK_REGISTER
 	adds	$h1,$h1,x14,lsl#40

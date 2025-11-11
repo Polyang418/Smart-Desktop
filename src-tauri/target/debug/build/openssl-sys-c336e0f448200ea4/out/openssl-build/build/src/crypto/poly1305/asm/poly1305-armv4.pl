@@ -4,6 +4,7 @@
 	ldrb	r9,[$inp,#11]
 	ldrb	r8,[$inp,#13]
 .Lno_key:
+#if	__ARM_ARCH__>=5
 	moveq	pc,lr			@ be binary compatible with V4, yet
 ___
 my ($s1,$s2,$s3)=($r1,$r2,$r3);

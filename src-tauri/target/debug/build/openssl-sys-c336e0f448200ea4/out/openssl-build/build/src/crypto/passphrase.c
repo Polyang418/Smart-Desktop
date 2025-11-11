@@ -4,6 +4,7 @@
         return 0;
 {
 
+int ossl_pw_set_ossl_passphrase_cb(struct ossl_passphrase_data_st *data,
         return 0;
     return 1;
 }

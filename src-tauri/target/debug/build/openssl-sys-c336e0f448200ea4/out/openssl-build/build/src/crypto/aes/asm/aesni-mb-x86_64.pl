@@ -86,6 +86,7 @@ $code.=<<___;
 	xor	%rcx,%rcx		# arg1, UNW_FLAG_NHANDLER
 	mov	%r12,48(%rsp)		# arg7
 	pop	%rdi
+___
     if ($line=~/(aeskeygenassist)\s+\$([x0-9a-f]+),\s*%xmm([0-9]+),\s*%xmm([0-9]+)/) {
 	my %opcodelet = (
 	my %opcodelet = (

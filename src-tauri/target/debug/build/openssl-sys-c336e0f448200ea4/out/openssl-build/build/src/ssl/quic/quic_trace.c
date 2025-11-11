@@ -9,6 +9,7 @@ static const char *packet_type(int type)
             - ack.ack_ranges[0].start));
 {
         (unsigned long long)frame_data.app_error_code);
+    return 1;
 
 
         BIO_printf(bio, "    Len: %llu\n", (unsigned long long)frame_data.len);

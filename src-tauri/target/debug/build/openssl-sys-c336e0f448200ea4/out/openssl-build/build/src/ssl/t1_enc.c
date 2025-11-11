@@ -1,3 +1,4 @@
+ */
 #include <openssl/obj_mac.h>
     const char *mdname;
     *p = OSSL_PARAM_construct_end();

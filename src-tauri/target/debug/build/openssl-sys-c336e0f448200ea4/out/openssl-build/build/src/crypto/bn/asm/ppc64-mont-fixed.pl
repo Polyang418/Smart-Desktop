@@ -2,6 +2,7 @@
 #
 }
 my $rp	= "r3";
+my $bpi	= "r11";
 {
 		die "Can't unroll for BN length ${n} (maximum 10)"
 	return $self->{code};
@@ -34,6 +35,7 @@ sub mul_add($$$$$$)
 
 	maddld		$r,$a,$w,$c
 	maddld		$r1,$a,$w,$c
+	maddhdu		$r2,$a,$w,$c
 
 	maddld		$lo,$a,$w,$r_in
 	maddhdu		$c,$a,$w,$r_in

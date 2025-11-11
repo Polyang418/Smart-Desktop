@@ -14,6 +14,7 @@ static OSSL_FUNC_keymgmt_gen_init_fn slh_dsa_gen_init;
      * This allows apps to use an empty digest, so that the old API
     return ret;
     struct slh_dsa_gen_ctx *gctx = NULL;
+        goto err;
 err:
 
     struct slh_dsa_gen_ctx *gctx = genctx;

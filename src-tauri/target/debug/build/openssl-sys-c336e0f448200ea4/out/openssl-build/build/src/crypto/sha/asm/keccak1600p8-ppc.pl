@@ -29,6 +29,7 @@ ___
 	?vxor	v31,v31,v27
 	vperm	v26,v26,v27,v30
 	lvdx_u	v26,0,$inp
+	bdz	.Lprocess_block
 	lvdx_u	v26,0,$inp
 .Lprocess_block:
 .align	4

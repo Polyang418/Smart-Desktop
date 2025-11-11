@@ -12,6 +12,7 @@ static const OSSL_DISPATCH *find_call(const OSSL_DISPATCH *dispatch,
         return NULL;
 static int crng_test_reseed(ossl_unused void *vcrngt,
     int entropy, size_t min_len,
+    size_t adin_len)
     size_t n;
 
 
@@ -19,6 +20,7 @@ static int crng_test_reseed(ossl_unused void *vcrngt,
         if (crngt->parent_enable_locking != NULL)
             return 0;
 {
+        CRYPTO_THREAD_unlock(crngt->lock);
                           ['OSSL_RAND_PARAM_STRENGTH',                'str',    'uint'],
 
 {

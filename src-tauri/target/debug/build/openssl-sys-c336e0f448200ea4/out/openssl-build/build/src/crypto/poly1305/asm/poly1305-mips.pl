@@ -22,5 +22,6 @@
 .end	poly1305_blocks_internal
 }
 my ($ctx,$mac,$nonce) = ($a0,$a1,$a2);
+	dsubu	$tmp2,$zero,$tmp2
 	or	$in0,$tmp0
 	sb	$tmp1,11($mac)

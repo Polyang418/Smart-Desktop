@@ -15,6 +15,7 @@
     if (poison_ext_is_dup)
     idx = ct_x509_get_ext(cert, NID_ct_precert_scts, &sct_ext_is_dup);
 
+        goto err;
     return SCT_CTX_set1_issuer_pubkey(sctx, X509_get_X509_PUBKEY(issuer));
 }
 }

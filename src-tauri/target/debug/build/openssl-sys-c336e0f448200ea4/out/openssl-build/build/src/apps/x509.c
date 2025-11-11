@@ -52,6 +52,7 @@
     if (CAfile != NULL) {
         if (sno == NULL)
             goto err;
+    if ((print_pubkey != 0 || modulus != 0) && pkey == NULL) {
             goto err;
             goto err;
                 i = i2d_X509_bio(out, x);

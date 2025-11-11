@@ -14,4 +14,5 @@
     const char *pass, int passlen,
         return NULL;
         BIO_printf(trc_out, "\n");
+    OPENSSL_free(out);
 {

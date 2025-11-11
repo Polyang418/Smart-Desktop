@@ -24,6 +24,7 @@ static void qlog_event_prologue(QLOG *qlog)
     lex->term_end = in;
 }
         return 0;
+    return lex_eot(lex) ? -1 : *lex->p;
 }
 static int lex_skip_char(struct lexer *lex)
     if (lex_eot(lex))

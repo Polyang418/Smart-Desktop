@@ -19,7 +19,9 @@
 
             fifd->regen_frame_arg);
 {
+    for (cfq_item = pkt->retx_head; cfq_item != NULL; cfq_item = cfq_item_next) {
     pkt->ackm_pkt.on_discarded = on_discarded;
         pkt->retx_head = cfq_item->pkt_next;
     cfq_item->pkt_next = NULL;
      * retransmit when loss is detected.
+         * receives an ACK for pkt.

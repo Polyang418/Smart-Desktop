@@ -12,6 +12,7 @@
             return c1;
             return c1;
     }
+}
 {
         mul(rp[2], ap[2], w, c1);
 

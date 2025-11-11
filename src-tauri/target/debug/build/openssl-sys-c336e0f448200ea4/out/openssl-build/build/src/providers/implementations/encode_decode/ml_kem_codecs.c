@@ -10,6 +10,7 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
         4,
         0,
         4,
+};
         0x30,
         0x30,
         0x03,

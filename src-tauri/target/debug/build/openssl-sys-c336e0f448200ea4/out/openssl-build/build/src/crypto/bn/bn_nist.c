@@ -29,6 +29,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
 
         acc -= bp[12 - 7];
         acc += rp[2];
+        rp[2] = (unsigned int)acc;
         acc >>= 32;
         acc += rp[6];
         nist_set_224(t_d, buf.bn, 0, 0, 0, 0, 13, 12, 11);

@@ -6,6 +6,7 @@
  * unprocessed (i.e., encrypted, unvalidated) data received from the network.
  *
 
+     * datagram) and alloc_len stores the allocation length. The URXE will be
      * Bitfields per packet. processed indicates the packet has been processed
      * has already been removed. Used by QRX only; not used by the demuxer.
      * Address of peer we received the datagram from, and the local interface

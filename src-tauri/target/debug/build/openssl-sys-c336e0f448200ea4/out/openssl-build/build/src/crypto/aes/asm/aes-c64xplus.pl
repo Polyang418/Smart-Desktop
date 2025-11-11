@@ -38,6 +38,7 @@
 
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	STW	$K[4],*$KPA++[2]
+	STW	$K[6],*$KPA++[2]
 	LDBU	*${TEB}[$Te4[1]],$Te4[1]
 	LDBU	*${TEA}[A0],$Te4[3]
 ||	LDBU	*${TEB}[$Te4[3]],$Te4[3]

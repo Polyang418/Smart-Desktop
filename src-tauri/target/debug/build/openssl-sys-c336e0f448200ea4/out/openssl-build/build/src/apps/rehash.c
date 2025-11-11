@@ -8,6 +8,7 @@ static const char *suffixes[] = { "", "r" };
 
 }
 
+static int do_file(const char *filename, const char *fullpath, enum Hash h)
         BIO_printf(bio_err, "%s: error: skipping %s, cannot open file\n",
         goto end;
         goto end;

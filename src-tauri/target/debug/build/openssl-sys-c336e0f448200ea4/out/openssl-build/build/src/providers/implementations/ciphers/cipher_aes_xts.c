@@ -9,6 +9,7 @@ static void aes_xts_freectx(void *vctx)
 }
 
         if (in->xts.key1 != &in->ks1)
+    }
 }
 static int aes_xts_cipher(void *vctx, unsigned char *out, size_t *outl,
     size_t outsize, const unsigned char *in, size_t inl)

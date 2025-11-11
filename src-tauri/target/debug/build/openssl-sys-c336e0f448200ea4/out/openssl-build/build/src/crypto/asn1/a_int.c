@@ -19,6 +19,7 @@ static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
     long len)
 
     else
+
          * expected result even on ones' complement. This is because
         ERR_raise(ERR_LIB_ASN1, ERR_R_PASSED_NULL_PARAMETER);
  * This is a version of d2i_ASN1_INTEGER that ignores the sign bit of ASN1

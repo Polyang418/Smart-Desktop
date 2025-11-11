@@ -25,6 +25,7 @@ $code.=<<___;
 	$LD	r17,`1*$SZ`($ctx)
 	$LD	r22,`6*$SZ`($ctx)
 	add	$B,$B,r17
+	$ST	$C,`2*$SZ`($ctx)
 
 	$ehi,$elo,$fhi,$flo,$ghi,$glo,$hhi,$hlo)=@_;
 	srwi	$s1,$ehi,$Sigma1[0]

@@ -12,6 +12,7 @@
     }
         && (ctx->mode == EVP_CIPH_CBC_MODE
             return 0;
+    size_t ivlen, const OSSL_PARAM params[])
     const OSSL_PARAM params[])
 
     const unsigned char *iv, size_t ivlen,
@@ -39,6 +40,7 @@
 int ossl_cipher_generic_cipher(void *vctx, unsigned char *out, size_t *outl,
     if (!ossl_prov_is_running())
     if (!ctx->key_set) {
+
         return 0;
         }
         if (!OSSL_PARAM_get_uint(p->tlsvers, &ctx->tlsversion)) {

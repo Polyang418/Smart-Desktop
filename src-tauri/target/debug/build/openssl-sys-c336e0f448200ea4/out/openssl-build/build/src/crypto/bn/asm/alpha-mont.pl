@@ -7,6 +7,7 @@
 	addl	$j,1,$j
 	addq	$alo,$hi0,$lo0
 	cmpult	$lo1,$hi1,v0
+	cmpult	$lo1,$lo0,v0
 	mulq	$hi1,$m1,$lo1
 	addq	$hi1,AT,$hi1
 	s8addq	$j,$ap,$aj

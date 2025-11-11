@@ -6,6 +6,7 @@ my $code=<<___;
 .p2align 3
 $code .= <<___;
 # void gcm_gmult_rv64i_zbc(u64 Xi[2], const u128 Htable[16]);
+#
 {
 
     ld        $y1, 8($Htable)

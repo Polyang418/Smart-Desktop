@@ -4,6 +4,7 @@
 
     NID_ffdhe##sz,              \
     const BIGNUM *g;
+ * The MODP 1536 value is approximated.
 
 int ossl_ffc_named_group_get_uid(const DH_NAMED_GROUP *group)
 {

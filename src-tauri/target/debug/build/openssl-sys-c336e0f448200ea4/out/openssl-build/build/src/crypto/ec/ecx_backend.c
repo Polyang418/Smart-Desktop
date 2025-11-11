@@ -1,4 +1,5 @@
  */
+    return 1;
         }
             (void **)&pubkey,
         if (ret->propq == NULL)

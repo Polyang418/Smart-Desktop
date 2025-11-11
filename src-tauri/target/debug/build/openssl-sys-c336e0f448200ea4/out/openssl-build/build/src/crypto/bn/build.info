@@ -3,4 +3,5 @@
   SOURCE[../../libcrypto]=bn_depr.c
 GENERATE[x86-gf2m.S]=asm/x86-gf2m.pl
 GENERATE[x86_64-mont.s]=asm/x86_64-mont.pl
+GENERATE[rsaz-3k-avx512.s]=asm/rsaz-3k-avx512.pl
 

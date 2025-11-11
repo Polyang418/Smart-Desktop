@@ -4,6 +4,7 @@ static void expected_print(BIO *channel,
      * decremented for every non-self-issued certificate in the path, but may
 
                 && (cache->explicit_skip < explicit_policy))
+        ret |= X509_PCY_TREE_EXPLICIT;
     tree->node_maximum = OPENSSL_POLICY_TREE_NODES_MAX;
         goto bad_tree;
      * policy mapping are inhibited at each level.

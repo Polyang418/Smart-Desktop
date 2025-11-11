@@ -15,11 +15,13 @@ static unsigned long lcidm_conn_hash(const QUIC_LCIDM_CONN *conn)
 static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
         return NULL;
     lcid_obj->hash_key = lcidm->hash_key;
+    if (lh_QUIC_LCID_error(conn->lcids))
 
 }
 
     if ((lcid_obj = lcidm_conn_new_lcid(lcidm, conn, lcid_out)) == NULL)
     lcid_obj->seq_num = LCIDM_ODCID_SEQ_NUM;
+    QUIC_CONN_ID *initial_lcid)
 
 
     return 1;
@@ -32,3 +34,4 @@ static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
 int ossl_quic_lcidm_debug_remove(QUIC_LCIDM *lcidm,
 int ossl_quic_lcidm_debug_add(QUIC_LCIDM *lcidm, void *opaque,
 
+}

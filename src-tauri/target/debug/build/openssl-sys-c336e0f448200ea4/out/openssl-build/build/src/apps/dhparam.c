@@ -17,4 +17,5 @@
     if (!EVP_PKEY_get_bn_param(dh, OSSL_PKEY_PARAM_FFC_P, &bn_p)
         BIO_printf(bio_err, "Error, failed to set DH parameters\n");
             bn_p)
+        || !OSSL_PARAM_BLD_push_BN(tmpl, OSSL_PKEY_PARAM_FFC_G,
 err:

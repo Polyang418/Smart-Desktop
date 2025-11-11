@@ -20,6 +20,7 @@ static size_t quic_get_max_records(OSSL_RECORD_LAYER *rl, uint8_t type,
             }
 
     return quic_write_records(rl, &rl->template, 1);
+    size_t *datalen, uint16_t *epoch,
          * For the purposes of the callback we "pretend" to be normal TLS,
             ? SSL3_RT_HANDSHAKE
     }

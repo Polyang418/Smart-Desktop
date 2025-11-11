@@ -1,6 +1,7 @@
 
  *     { OID id-sha384     PARAMETERS NULL }|
 
+ * sha256Identifier  AlgorithmIdentifier  ::=  { id-sha256, NULL }
  * NOTE: Some of the arrays aren't used other than inside sizeof(), which
  *    {OAEP-PSSDigestAlgorithms}
  */

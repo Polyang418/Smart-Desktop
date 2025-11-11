@@ -34,5 +34,6 @@ X509_EXTENSION *X509V3_EXT_conf_nid(LHASH_OF(CONF_VALUE) *conf,
 {
     CONF *ctmp;
     ret = X509V3_EXT_add_nconf(ctmp, ctx, section, cert);
+
     CONF_set_nconf(ctmp, conf);
 

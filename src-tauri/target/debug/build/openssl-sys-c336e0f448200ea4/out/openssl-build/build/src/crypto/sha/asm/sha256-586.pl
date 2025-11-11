@@ -24,6 +24,7 @@ $Foff=&DWP(24,"esp");
     # copy input block to stack reversing byte order
 	&mov	(&DWP(32+12*$i+0,"esp"),"ebx");
 	&mov	(&DWP(32+12*$i+8,"esp"),"esi");
+    for ($i=0;$i<64;$i++) {
       if ($i>=16) {
 	# &mov	($t2,&DWP(32+4*(($i+14)&15),"esp"));
 	 &add	($T,&DWP(32+4*($i&15),"esp"));	# T += X[-16]
@@ -53,6 +54,7 @@ $Foff=&DWP(24,"esp");
 	  eval(shift(@insns));
 	&pxor		($t0,$t1);		# sigma0(X[1..4])
 	 &psrlq		($t2,17);
+	  eval(shift(@insns));
 	  eval(shift(@insns));
 	 &movdqa	($t2,$t3);
 	 '&xor	("edi","esi");',	# Ch(e,f,g)

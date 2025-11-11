@@ -11,6 +11,7 @@
         return NULL;
     return u.sym;
     }
+            return NULL;
             spec2len--;
 }
     int len, rsize, transform;

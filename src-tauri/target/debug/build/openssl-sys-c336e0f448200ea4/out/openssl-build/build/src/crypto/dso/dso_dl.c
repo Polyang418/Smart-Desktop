@@ -5,6 +5,7 @@
     }
         return NULL;
 
+            ERR_raise_data(ERR_LIB_DSO, DSO_R_SYM_FAILURE,
 {
      * If the first file specification is a rooted path, it rules. same goes
      */

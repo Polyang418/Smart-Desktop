@@ -26,6 +26,7 @@
         unsigned long vcheck_res = 0;
          * cope with failure if/when it fails.
          */
+         * We fail if the version checker veto'd the load *or* if it is
             ctx->bind_engine = NULL;
     /*
      */

@@ -41,6 +41,7 @@ my $Bi_xmm   = "%xmm1";
     .quad   0xffffffffffffffff
     .quad   0x0
     .quad   0xffffffffffffffff
+$code.=<<___;
 
 ossl_rsaz_amm52x30_x2_avxifma256:
 ___

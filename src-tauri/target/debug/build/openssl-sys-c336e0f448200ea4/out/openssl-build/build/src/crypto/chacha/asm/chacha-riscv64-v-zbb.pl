@@ -2,6 +2,7 @@
 my $output  = $#ARGV >= 0 && $ARGV[$#ARGV] =~ m|\.\w+$| ? pop   : undef;
 my ( $KEY0, $KEY1, $KEY2, $KEY3, $KEY4, $KEY5, $KEY6, $KEY7, $COUNTER0,
      $KEY4, $KEY5, $KEY6, $KEY7,
+        $A3, $B3, $C3,
 
     xor $S_C1, $S_C1, $S_A1
         @{[vsrl_vi $C0, $C0, 32 - $ROL_SHIFT]}

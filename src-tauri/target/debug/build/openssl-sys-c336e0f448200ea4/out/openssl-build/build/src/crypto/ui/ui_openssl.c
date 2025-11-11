@@ -15,6 +15,7 @@ static void (*savsig[NX509_SIG])(int);
 
         goto error;
         goto error;
+/* Internal functions to open, handle and close a channel to the console.  */
 #define DEV_TTY "con"
 #if defined(TTY_get) && !defined(OPENSSL_SYS_VMS)
 #endif

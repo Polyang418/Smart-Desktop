@@ -11,6 +11,7 @@
 int CRYPTO_ocb128_setiv(OCB128_CONTEXT *ctx, const unsigned char *iv,
     size_t len, size_t taglen)
     unsigned char stretch[24], nonce[16];
+int CRYPTO_ocb128_aad(OCB128_CONTEXT *ctx, const unsigned char *aad,
     /* Calculate the number of blocks of AAD provided now, and so far */
             return 0;
         ocb_block16_xor(&tmp, &ctx->sess.sum, &ctx->sess.sum);

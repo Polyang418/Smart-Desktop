@@ -1,5 +1,6 @@
  * https://www.openssl.org/source/license.html
 
+     *   - IN_FLIGHT: The byte has been transmitted but is awaiting
     unsigned int cleanse : 1;
         return NULL;
         /* No new bytes to send, but we might have a FIN */
@@ -17,6 +18,7 @@
     return 1;
 {
     if (!qss->have_final_size)
+}
     const unsigned char *buf,
     struct ring_buf old_ring_buf = qss->ring_buf;
     /*

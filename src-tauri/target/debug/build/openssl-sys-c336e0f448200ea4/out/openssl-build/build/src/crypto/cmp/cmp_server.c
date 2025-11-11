@@ -25,6 +25,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
             goto err;
                 ossl_cmp_hdr_has_implicitConfirm(hdr)
         srv_ctx->sendUnprotectedErrors);
+
     return msg;
     const OSSL_CMP_MSG *req)
     OSSL_CMP_MSG *msg = NULL;

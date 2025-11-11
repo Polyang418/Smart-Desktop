@@ -10,6 +10,7 @@
         } else {
             return BIO_printf(out, "%*sFALSE", indent, "") >= 5;
     case V_ASN1_BIT_STRING:
+        return ossl_bio_print_hex(out, av->value.bit_string->data,
             av->value.octet_string->length);
         return BIO_printf(out, "%*s%.*s", indent, "",
 

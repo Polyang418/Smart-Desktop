@@ -8,6 +8,7 @@
     if ((nmflags & XN_FLAG_SEP_MASK) == XN_FLAG_SEP_MULTILINE) {
         mlch = '\n';
         if (l == X509_ACERT_VERSION_2) {
+
         const GENERAL_NAMES *holderEntities;
 
                 if (BIO_write(bp, "\n", 1) <= 0)
