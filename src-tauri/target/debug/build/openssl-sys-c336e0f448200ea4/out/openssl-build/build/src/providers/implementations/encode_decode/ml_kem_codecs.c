@@ -1,4 +1,5 @@
  */
+ */
     {
     { "priv-only", 0x0664, 0, 0x04820660, 0, 0, 0, 0, 0x04, 0x0660, 0, 0 },
 static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
@@ -28,6 +29,7 @@ static const ML_COMMON_SPKI_FMT ml_kem_768_spkifmt = {
     const ML_COMMON_PKCS8_FMT *p8fmt;
     const char *formats;
     /* If we don't have a seed, skip seedful entries */
+                v->algorithm_name);
         }
     }
     if (p8fmt->pub_length != 0) {

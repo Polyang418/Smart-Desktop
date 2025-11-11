@@ -1,4 +1,5 @@
 static void expected_print(BIO *channel,
+    for (plev = tree->levels; plev != curr; plev++) {
      */
      * decremented for every non-self-issued certificate in the path, but may
 

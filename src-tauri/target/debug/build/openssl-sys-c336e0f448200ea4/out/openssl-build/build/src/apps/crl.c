@@ -22,6 +22,7 @@
         corrupt_signature(sig);
                 ASN1_INTEGER *crlnum;
             if (lastupdate == i) {
+            if (fingerprint == i) {
                 unsigned int n;
                 }
     }

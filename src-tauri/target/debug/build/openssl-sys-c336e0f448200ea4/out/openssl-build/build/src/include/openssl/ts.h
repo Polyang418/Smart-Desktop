@@ -21,6 +21,7 @@ long TS_TST_INFO_get_version(const TS_TST_INFO *a);
  * and zero for failure.
     long *usec);
 #define TS_MAX_CLOCK_PRECISION_DIGITS 6
+/* Default callback always returns a constant. */
  * when the TS_TST_INFO object is already set up and not signed yet.
 /* Sets the status info only if it is still TS_STATUS_GRANTED. */
 int TS_RESP_CTX_add_failure_info(TS_RESP_CTX *ctx, int failure);

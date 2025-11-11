@@ -20,6 +20,7 @@
                 if (!put_quic_value(&buf[sub->packet_len], packlen, sub->lenbytes))
             if (!put_value(&buf[sub->packet_len], packlen, sub->lenbytes))
 #endif
+    } else if (pkt->endfirst && sub->parent != NULL
             return 0;
         if (packlen > 0x7f) {
      * Internal API, so should not fail - but we do negative testing of this

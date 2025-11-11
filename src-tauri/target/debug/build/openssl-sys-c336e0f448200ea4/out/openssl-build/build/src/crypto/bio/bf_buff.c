@@ -2,6 +2,7 @@
 {
 {
     a->ptr = NULL;
+    ctx = (BIO_F_BUFFER_CTX *)b->ptr;
             num += i;
             out += i;
     /* we are going to be doing some buffering */

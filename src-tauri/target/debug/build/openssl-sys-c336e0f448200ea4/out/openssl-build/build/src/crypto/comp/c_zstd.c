@@ -32,6 +32,7 @@ void ossl_comp_zstd_cleanup(void)
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
         ctx->compress.outbuf.pos = 0;
             ERR_add_error_data(1, ZSTD_getErrorName(zret));
+    /* If no data written or already flush show success */
         return 1;
             return 0;
             if (*ip == 0)

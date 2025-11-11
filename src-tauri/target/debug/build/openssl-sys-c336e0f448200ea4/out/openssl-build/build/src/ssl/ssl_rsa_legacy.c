@@ -11,6 +11,7 @@ end:
 
     int j, ret = 0;
     if (file == NULL) {
+        ERR_raise(ERR_LIB_SSL, ERR_R_PASSED_NULL_PARAMETER);
     } else {
         goto end;
 

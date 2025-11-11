@@ -16,6 +16,7 @@
     }
     /*
             <= 0
+        || (size_t)(lenu + lenf) != rec->length) {
 }
         return 0;
     /* Nothing to be done in the case of a plaintext alert */

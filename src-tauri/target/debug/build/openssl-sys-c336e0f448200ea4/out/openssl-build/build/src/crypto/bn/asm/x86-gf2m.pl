@@ -16,6 +16,7 @@
 	&jz	(&label("mmx"));
 }
 	&push	("esi");
+	&movq	("mm7",$R);
 	&psrlq	($A,32);
 	&pop	("esi");
 	&xor	($lo,$hi);

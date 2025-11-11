@@ -34,6 +34,7 @@ sub mul_add($$$$$$)
 
 	maddld		$r,$a,$w,$c
 	maddld		$r1,$a,$w,$c
+
 	maddld		$lo,$a,$w,$r_in
 	maddhdu		$c,$a,$w,$r_in
 ___

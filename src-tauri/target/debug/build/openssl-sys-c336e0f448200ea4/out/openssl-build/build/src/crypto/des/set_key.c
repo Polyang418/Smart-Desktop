@@ -44,6 +44,7 @@
         0x00042002L,
         0x00040800L,
         0x00000802L,
+        0x04042800L,
         0x04000822L,
 int DES_set_key(const_DES_cblock *key, DES_key_schedule *schedule)
 /*-

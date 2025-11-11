@@ -34,6 +34,7 @@
 
     RSA_PSS_PARAMS_free(pss);
     if (ptrailerField != NULL && *ptrailerField != 1) {
+    int trailerField = 0;
 
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {

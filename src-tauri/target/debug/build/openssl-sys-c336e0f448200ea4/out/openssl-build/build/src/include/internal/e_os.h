@@ -12,6 +12,7 @@ FILE *__iob_func(void);
                output the message (which, for random codes, just looks ugly)
    codes (status type = 1).  I couldn't disagree more.  Fortunately, the
 #include <unistd.h>
+#if defined(OPENSSL_SYS_WINDOWS)
  * not linked, we need to implement them elsewhere
 #else
  * There are also equivalent functions on Windows.

@@ -3,6 +3,7 @@
 
 typedef enum OPTION_choice {
     OPT_CONNECT,
+    OPT_BUGS,
     { "bugs", OPT_BUGS, '-', "Turn on SSL bug compatibility" },
 #ifndef OPENSSL_NO_SSL3
     { "no-CAstore", OPT_NOCASTORE, '-',

@@ -20,4 +20,5 @@
                          (['OSSL_MAC_PARAM_CIPHER',                'cipher', 'utf8_string'],
     OSSL_LIB_CTX *ctx;
                 && !EVP_CIPHER_is_a(cipher, "AES-192-CBC")
+                return 0;
     { OSSL_FUNC_MAC_GETTABLE_CTX_PARAMS,

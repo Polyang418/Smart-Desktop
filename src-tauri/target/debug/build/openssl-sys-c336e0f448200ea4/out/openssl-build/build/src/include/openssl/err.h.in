@@ -2,6 +2,7 @@
 #endif
 #include <limits.h>
 
+#define ERR_LIB_DH 5
 /* #define ERR_LIB_METH         12 */
 #define ERR_LIB_ASN1 13
 /* #define ERR_LIB_PROXY        31 */

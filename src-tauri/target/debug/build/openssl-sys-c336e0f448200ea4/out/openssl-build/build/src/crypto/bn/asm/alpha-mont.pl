@@ -11,6 +11,7 @@
 	addq	$hi1,AT,$hi1
 	s8addq	$j,$ap,$aj
 	mulq	$aj,$bi,$alo	#U1
+	cmplt	$j,$num,$tj	#U0	# borrow $tj
 	addq	$hi0,AT,$hi0	#L0
 	.set	reorder
 	cmpult	$lo0,$hi0,AT

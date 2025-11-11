@@ -39,6 +39,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
 #if defined(NIST_INT64)
         acc += bp[10 - 8];
         acc -= bp[10 - 8];
+         */
     }
                                 bn_cp_32(to, 6, from, (a6) - 12)                      \
             return 0;

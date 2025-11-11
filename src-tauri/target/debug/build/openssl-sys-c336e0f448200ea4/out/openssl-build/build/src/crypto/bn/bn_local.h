@@ -15,6 +15,7 @@
 #ifdef BN_RAND_DEBUG
         if (_bnum1->top < _bnum1->dmax) {                                                   \
 #define bn_check_top(a)                                                                                                                   \
+    do {                                                                                                                                  \
         const BIGNUM *_bnum2 = (bn);                                   \
 
 void bn_sqr_words(BN_ULONG *rp, const BN_ULONG *ap, int num);

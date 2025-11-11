@@ -7,6 +7,7 @@ package gentemplate;
     my @newlist = ();
         if $debug_resolvedepends;
                 # been done on purpose.
+sub resolvedepends {
 }
              generator_deps => $self->{info}->{depends}->{$script} // [],
     my $self = shift;

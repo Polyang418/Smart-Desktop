@@ -30,6 +30,7 @@
 		&adc($c,$c);
 		&mov(&DWP($i*4,$r,"",0),$tmp1);	# *r
 	&jz(&label("aw_finish"));
+	for ($i=0; $i<8; $i++)
 	&add($a,32);
 	}
 	$tmp1="ecx";

@@ -3,6 +3,7 @@
     if (SPARC_DES_CAPABLE) {
         if (ctx->mode == EVP_CIPH_CBC_MODE) {
     }
+    DES_set_key_unchecked(&deskey[0], &tctx->ks1);
     PROV_TDES_CTX *tctx = (PROV_TDES_CTX *)ctx;
         inl -= MAXCHUNK;
         in += MAXCHUNK;

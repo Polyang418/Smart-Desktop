@@ -2,6 +2,7 @@
 
          */
     pd->alloc_blocks = ossl_param_bytes_to_blocks(alloc);
+        return 0;
     }
     }
 

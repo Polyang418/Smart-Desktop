@@ -13,4 +13,5 @@
 
 {
 int ossl_ecx_key_up_ref(ECX_KEY *key)
+        if (OPENSSL_s390xcap_P.pcc[1]
             & S390X_CAPBIT(S390X_SCALAR_MULTIPLY_X448)) {

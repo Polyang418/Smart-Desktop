@@ -1,5 +1,6 @@
  * Copyright 2006-2026 The OpenSSL Project Authors. All Rights Reserved.
  *
+ */
 #include <stdio.h>
 #include <openssl/objects.h>
 
@@ -25,6 +26,7 @@
     return ret;
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
     return cipher;
+{
     cipher->description = algodef->algorithm_description;
 
     for (; fns->function_id != 0; fns++) {

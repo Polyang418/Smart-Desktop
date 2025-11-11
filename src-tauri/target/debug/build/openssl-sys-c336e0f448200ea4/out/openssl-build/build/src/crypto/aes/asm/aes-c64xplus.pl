@@ -21,6 +21,7 @@
 ||	XOR	$s[0],$Td2[2],$s[0]
 ||	XOR	$s[3],$Td2[1],$s[3]
 ||	XOR.L	$s[2],$Td1[2],$s[2]
+||	EXTU	$s[1],EXT0,24,$Td0[1]
 	LDBU	*${TEB}[$Td1[3]],$Td1[3]	; Td1[s3>>8],	t0
 ||	EXTU	$s[0],EXT3,24,$Td3[0]
 ||	LDBU	*${TEA}[$Td1[2]],$Td1[2]	; Td1[s2>>8],	t3
@@ -31,6 +32,7 @@
 	PACKL4	$Te4[1],$Te4[3],$Te4[3]
 	PACKL4	$Te4[3],$Te4[1],$Te4[3]
 ||	STW	$K[0],*$KPA++[2]
+	MV	B16,$Te4[2]
 	LDBU	*${TEB}[$Te4[0]],$Te4[0]
 ||	STW	$K[1],*$KPB++[2]
 
@@ -51,6 +53,7 @@
 ||	STW	$KxE[0],*${KPA}[-4]
 # (*)	Even though ABI doesn't specify GFPGFR as non-volatile, there
 	.byte	0x00,0x00,0x00,0x00,	0xc1,0xed,0xed,0x2c
+	.byte	0x26,0x13,0x13,0x35,	0xc3,0xec,0xec,0x2f
 	.byte	0xd8,0x6c,0x6c,0xb4,	0xac,0x56,0x56,0xfa
 	.byte	0x90,0x48,0x48,0xd8,	0x06,0x03,0x03,0x05
 	.byte	0xc4, 0xa7, 0x7e, 0x3d, 0x64, 0x5d, 0x19, 0x73

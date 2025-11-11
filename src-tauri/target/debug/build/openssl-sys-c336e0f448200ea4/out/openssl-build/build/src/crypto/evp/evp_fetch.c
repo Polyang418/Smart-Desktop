@@ -25,6 +25,7 @@ static void dealloc_tmp_evp_method_store(void *store)
             return 0;
         ossl_property_free(pl);
     if (propq == NULL)
+    return 1;
 char *evp_get_global_properties_str(OSSL_LIB_CTX *libctx, int loadconfig)
 
         return OPENSSL_strdup("");

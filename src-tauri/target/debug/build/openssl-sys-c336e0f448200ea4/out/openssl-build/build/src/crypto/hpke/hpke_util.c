@@ -20,6 +20,7 @@ int ossl_hpke_kdf_expand(EVP_KDF_CTX *kctx,
     protocol_labellen = strlen(protocol_label);
         || !WPACKET_get_total_written(&pkt, &labeled_ikmlen)
     return ret;
+    EVP_KDF_CTX *kctx = NULL;
 
  * @param synp is the synonyms labels array
         for (j = 0; j < OSSL_NELEM(synp[i].synonyms); ++j) {

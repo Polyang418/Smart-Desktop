@@ -79,6 +79,7 @@ $code.=<<___;
 	sub		\$0x80,$len
 	 vpunpckhqdq	$Ii,$Ii,$T2
 	 vpshufb	$bswap,$Ii,$Ii
+	vpclmulqdq	\$0x11,$Hkey,$Ij,$Zhi
 	 vpshufb	$bswap,$Ij,$Ij
 	jmp		.Loop8x_avx
 	vxorps		$Zhi,$Xo,$Xo

@@ -5,6 +5,7 @@
     case OSSL_QUIC_FRAME_TYPE_CONN_CLOSE_TRANSPORT:
 
 #define QUIC_TPARAM_MAX_UDP_PAYLOAD_SIZE 0x03
+#define QUIC_TPARAM_DISABLE_ACTIVE_MIGRATION 0x0C
 #define QUIC_TPARAM_INITIAL_SCID 0x0F
  * ==================================
     unsigned int ecn_present : 1;

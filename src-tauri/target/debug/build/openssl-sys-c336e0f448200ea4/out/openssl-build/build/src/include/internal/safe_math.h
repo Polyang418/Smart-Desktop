@@ -1,3 +1,4 @@
+#ifndef OSSL_INTERNAL_SAFE_MATH_H
 #include <openssl/e_os2.h> /* For 'ossl_inline' */
         type b,                                                      \
         return a < 0 ? min : max;                                    \

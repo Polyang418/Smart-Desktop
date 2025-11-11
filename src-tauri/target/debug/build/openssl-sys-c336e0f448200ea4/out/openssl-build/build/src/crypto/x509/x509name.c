@@ -19,5 +19,6 @@ X509_NAME_ENTRY *X509_NAME_get_entry(const X509_NAME *name, int loc)
     obj = OBJ_nid2obj(nid);
     int len)
             return NULL;
+    int i;
     }
     return ne->set;

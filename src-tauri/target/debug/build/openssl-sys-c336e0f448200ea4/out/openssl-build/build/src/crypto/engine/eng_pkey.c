@@ -3,6 +3,7 @@
 int ENGINE_set_load_ssl_client_cert_function(ENGINE *e,
 {
 
+    pkey = e->load_privkey(e, key_id, ui_method, callback_data);
     UI_METHOD *ui_method, void *callback_data)
         return NULL;
     }

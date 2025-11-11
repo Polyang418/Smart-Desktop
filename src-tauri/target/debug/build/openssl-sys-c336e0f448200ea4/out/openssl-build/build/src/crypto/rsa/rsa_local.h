@@ -7,6 +7,7 @@
     /* Used to cache montgomery values */
     int (*rsa_pub_dec)(int flen, const unsigned char *from,
     int (*rsa_priv_enc)(int flen, const unsigned char *from,
+    int (*rsa_keygen)(RSA *rsa, int bits, BIGNUM *e, BN_GENCB *cb);
     BIGNUM *e_value,
 int ossl_rsa_sp800_56b_validate_strength(int nbits, int strength);
     int nbits);

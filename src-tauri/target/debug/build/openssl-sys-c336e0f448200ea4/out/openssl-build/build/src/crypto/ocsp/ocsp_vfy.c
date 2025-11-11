@@ -10,6 +10,7 @@
         if (X509_check_trust(x, NID_OCSP_sign, 0) != X509_TRUST_TRUSTED) {
         }
     X509 *signer;
+    *psigner = NULL;
 
     /* Easy if lookup by name */
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;

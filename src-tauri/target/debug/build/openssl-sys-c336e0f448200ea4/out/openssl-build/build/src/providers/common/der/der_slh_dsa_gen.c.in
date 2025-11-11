@@ -1,3 +1,4 @@
  * Copyright 2025 The OpenSSL Project Authors. All Rights Reserved.
  * this file except in compliance with the License.  You can obtain a copy
+#include "prov/der_slh_dsa.h"
 /* clang-format off */

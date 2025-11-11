@@ -11,6 +11,7 @@ static void (*savsig[NX509_SIG])(int);
             return ok;
         }
         if (GetEnvironmentVariableW(L"OPENSSL_WIN32_UTF8", NULL, 0) != 0) {
+                if (numread >= 2 && wresult[numread - 2] == L'\r' && wresult[numread - 1] == L'\n') {
 
         goto error;
         goto error;

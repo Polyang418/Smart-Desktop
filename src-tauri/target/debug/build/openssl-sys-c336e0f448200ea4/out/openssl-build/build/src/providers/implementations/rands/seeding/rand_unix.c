@@ -9,6 +9,7 @@
 #error "Seeding uses EGD but EGD is turned off or no device given"
 #if defined(OPENSSL_RAND_SEED_DEVRANDOM) && !defined(DEVRANDOM)
     size_t len;
+     * it returns a variable number of bytes with the current version supporting
 #define __NR_getrandom 355
 #if defined(__ILP32__)
 #endif

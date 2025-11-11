@@ -33,6 +33,7 @@
         case OPT_STARTDATE:
             break;
             trustout = 1;
+        case OPT_CLRTRUST:
         case OPT_SUBJECT_HASH_OLD:
             break;
         case OPT_ISSUER_HASH_OLD:
@@ -76,5 +77,7 @@
         if (*q != ',' && *q != '\0') {
         }
         p = ++q;
+    }
         BIO_printf(bio_err, "No extensions in certificate\n");
         ret = 1;
+        sn = OBJ_nid2sn(OBJ_obj2nid(obj));

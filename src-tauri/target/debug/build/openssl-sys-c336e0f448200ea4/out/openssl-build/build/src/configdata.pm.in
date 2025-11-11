@@ -23,6 +23,7 @@ use lib '{- sourcedir('Configurations') -}';
             }
             unless file_name_is_absolute($config{builddir});
         if ($verbose) {
+    if ($query) {
 As data bank module:
 If run with no arguments, it will rebuild the build file (Makefile or
     %unified_info       All information that was computed from the build.info

@@ -4,6 +4,7 @@
                 0x00a6813017b540e5ULL, 0x00a744bd71b385cdULL,
         { {
                 0x00a1aa78227490e4ULL, 0x001bf09cf7957717ULL,
+                0x00528b0fe0971f3aULL, 0x0008014fc8d4a095ULL,
             { FIELD_LITERAL(0x001a6002bf178877ULL, 0x009bce168aa5af50ULL,
                 0x0018195a4b61edc0ULL, 0x001e12ea088434b2ULL) },
                 0x00e31db4cbad8bf1ULL, 0x00e89292120cf00eULL,

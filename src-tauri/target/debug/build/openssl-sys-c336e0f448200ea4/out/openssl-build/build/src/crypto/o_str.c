@@ -3,6 +3,7 @@
 }
     if (ret == NULL)
 
+ * This function is just a wrapper around the POSIX strtoul function with
  * @param num A pointer to an unsigned long where the result of the
 
      * 3) If no bytes of the string were consumed

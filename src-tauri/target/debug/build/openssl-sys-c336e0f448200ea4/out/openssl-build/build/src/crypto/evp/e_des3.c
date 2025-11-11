@@ -15,6 +15,7 @@ static int des_ede_init_key(EVP_CIPHER_CTX *ctx, const unsigned char *key,
             memcpy(&dat->ks3, &dat->ks1, sizeof(dat->ks1));
             return 1;
         }
+static int des_ede3_unwrap(EVP_CIPHER_CTX *ctx, unsigned char *out,
     /*
     /* Decrypt final block which will be IV */
     /* Reverse order of everything */

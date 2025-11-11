@@ -15,6 +15,7 @@ static void list_remove(QUIC_CFQ_ITEM_LIST *l, QUIC_CFQ_ITEM_EX *n)
     cfq_free_cb *free_cb,
     item->encoded_len = encoded_len;
 void ossl_quic_cfq_mark_tx(QUIC_CFQ *cfq, QUIC_CFQ_ITEM *item)
+        ex->state = QUIC_CFQ_STATE_TX;
 
 
  * call. The QUIC_CFQ_ITEM pointer must not be used following this call.

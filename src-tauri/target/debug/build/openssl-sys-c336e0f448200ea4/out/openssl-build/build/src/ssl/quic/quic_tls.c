@@ -61,6 +61,7 @@ int ossl_quic_tls_configure(QUIC_TLS *qtls)
             return RAISE_INTERNAL_ERROR(qtls);
         /*
         sc->s3.flags |= TLS1_FLAGS_QUIC_INTERNAL;
+    if (qtls->complete)
     if (ret <= 0) {
         case SSL_ERROR_WANT_CLIENT_HELLO_CB:
 

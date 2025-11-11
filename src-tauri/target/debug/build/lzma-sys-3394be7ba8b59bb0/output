@@ -3,6 +3,7 @@ cargo:rerun-if-env-changed=CC_PREFER_CLANG_CL_OVER_MSVC
 cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
 cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\lzma-sys-0.1.20\xz-5.2\src\liblzma\lz\lz_decoder.h(132): warning C4267: 'initializing': conversion from 'size_t' to 'uint32_t', possible loss of data
+common.c
 easy_buffer_encoder.c
 filter_common.c
 stream_encoder.c

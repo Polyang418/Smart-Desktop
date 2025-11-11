@@ -2,6 +2,7 @@
 
 {
 {
+        return 64;
     const unsigned char *iv, size_t ivlen,
     const unsigned char *iv, size_t ivlen,
     if (p1 != NULL || p2 != NULL) {

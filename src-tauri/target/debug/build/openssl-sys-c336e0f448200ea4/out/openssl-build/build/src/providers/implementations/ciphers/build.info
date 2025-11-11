@@ -1,3 +1,4 @@
+$SIV_GCM_GOAL=../../libdefault.a
   # ghash-ia64.s doesn't work on VMS
   $GHASHDEF_ppc32=
   # appropriate one, and define the appropriate macros

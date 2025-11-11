@@ -8,6 +8,7 @@ static OSSL_FUNC_signature_set_ctx_md_params_fn ecdsa_set_ctx_md_params;
     OSSL_LIB_CTX *libctx;
 
 
+    unsigned char *sig;
      * is not valid.
 #endif
     /* If this is set then the generated k is not random */

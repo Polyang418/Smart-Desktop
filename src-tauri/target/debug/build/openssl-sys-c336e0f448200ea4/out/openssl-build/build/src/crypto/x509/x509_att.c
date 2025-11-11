@@ -10,6 +10,7 @@
     }
     X509_ATTRIBUTE_free(attr);
     if (x == NULL) {
+    }
 
     int atrtype, const void *data,
     return NULL;

@@ -59,6 +59,7 @@ int EVP_Digest(const void *data, size_t count,
 
         return;
     *legacy_nid = nid;
+    size_t blksz = 0;
     params[1] = OSSL_PARAM_construct_size_t(OSSL_DIGEST_PARAM_SIZE, &mdsize);
     OSSL_PROVIDER *prov)
             break;

@@ -28,3 +28,4 @@ struct util_store_cap_data {
                 } else {
             /* because exit codes above 127 have special meaning on Unix */
             if (++ret > 127)
+    sk_OPENSSL_STRING_free(post_cmds);

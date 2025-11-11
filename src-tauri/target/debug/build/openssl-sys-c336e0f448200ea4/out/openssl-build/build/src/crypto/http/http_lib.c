@@ -8,6 +8,7 @@
     p = strstr(url, "://");
     if (p == NULL) {
         scheme_end = p;
+    else
         host_end = strpbrk(host, ":/?#");
     if (sscanf(port, "%u", &portnum) <= 0 || portnum > 65535) {
     tmp = strchr(p, '?');

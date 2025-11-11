@@ -2,6 +2,7 @@ the same terms as the Perl 5 programming language system itself.
   The GNU General Public License, Version 1, February 1989
   When we speak of free software, we are referring to freedom, not
 source code.  And you must tell them their rights.
+disclaimer of warranty; keep intact all the notices that refer to this
 
     in whole or in part contains the Program or any part thereof, either
     with or without modifications, to be licensed at no charge to all
@@ -27,3 +28,4 @@ Preamble
   d) make other distribution arrangements with the Copyright Holder.
 may not charge a fee for this Package itself. However, you may distribute this
 7. C or perl subroutines supplied by you and linked into this Package shall not
+

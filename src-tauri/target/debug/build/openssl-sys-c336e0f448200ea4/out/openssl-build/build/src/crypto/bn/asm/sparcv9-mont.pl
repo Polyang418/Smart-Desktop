@@ -1,3 +1,4 @@
+# in the file LICENSE in the source distribution or at
 # such as sparcv9a-mont, will simply sink it. Yes, T1 is equipped with
 #	domain as say AMD64 and IA-64. Improvement of RSA verify don't
 # estimated to be larger than 20%...

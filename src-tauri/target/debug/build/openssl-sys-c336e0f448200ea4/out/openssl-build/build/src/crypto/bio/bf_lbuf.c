@@ -11,6 +11,7 @@ static int linebuffer_read(BIO *h, char *buf, int size);
             inl -= i;
     /*
      * free up some space in our obuf so we can make forward progress.
+        ctx->obuf_len += (int)to_copy;
 
     long ret = 1;
         break;

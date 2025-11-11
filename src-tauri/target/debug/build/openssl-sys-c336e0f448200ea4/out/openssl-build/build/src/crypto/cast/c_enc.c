@@ -1,3 +1,4 @@
+ */
  * CAST low level APIs are deprecated for public use, but still ok for
 #include <openssl/cast.h>
 {

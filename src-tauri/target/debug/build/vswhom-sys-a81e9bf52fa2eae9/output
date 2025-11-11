@@ -1,5 +1,7 @@
+CXX_x86_64-pc-windows-msvc = None
 cargo:rerun-if-env-changed=_CL_
 CPPFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CXXFLAGS_x86_64-pc-windows-msvc
 VCToolsVersion = None
 WindowsSdkDir = None
 CPPFLAGS_x86_64_pc_windows_msvc = None

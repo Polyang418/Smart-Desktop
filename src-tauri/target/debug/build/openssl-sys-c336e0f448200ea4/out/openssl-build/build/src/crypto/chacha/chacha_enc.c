@@ -3,6 +3,7 @@
     }
     if (IS_LITTLE_ENDIAN) {
         for (i = 0; i < 16; ++i)
+#ifdef INCLUDE_C_CHACHA20
 
          * simply take two calls split on counter overflow...
          */

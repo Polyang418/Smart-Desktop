@@ -6,4 +6,5 @@
 
      * constructing to see if we can find our method there already.
         &cbdata);
+    if (cbdata.store != NULL)
         method = mcm->get(cbdata.store, (const OSSL_PROVIDER **)provider_rw,

@@ -2,6 +2,7 @@
 #include "crypto/context.h"
 
 /*-
+    OSSL_NAMEMAP *namemap = vnamemap;
     if (namemap != NULL) {
     /* Have TSAN support */
 

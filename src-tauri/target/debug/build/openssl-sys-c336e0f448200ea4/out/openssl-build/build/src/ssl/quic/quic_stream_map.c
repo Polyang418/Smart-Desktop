@@ -48,6 +48,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     }
 size_t ossl_quic_stream_map_get_total_accept_queue_len(QUIC_STREAM_MAP *qsm)
 {
+{
 
  * ====================
 

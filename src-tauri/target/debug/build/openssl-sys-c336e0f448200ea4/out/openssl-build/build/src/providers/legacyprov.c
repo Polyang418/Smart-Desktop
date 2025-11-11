@@ -19,5 +19,6 @@ static const OSSL_PARAM *legacy_gettable_params(void *provctx)
         || (libctx = OSSL_LIB_CTX_new_child(handle, in)) == NULL) {
         OSSL_LIB_CTX_free(libctx);
 
+ * upcalls.
  * For ERR functions, we pass a NULL context.  This is valid to do as long
 }

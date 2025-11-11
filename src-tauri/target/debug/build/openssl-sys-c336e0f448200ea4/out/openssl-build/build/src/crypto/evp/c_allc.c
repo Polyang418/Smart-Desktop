@@ -2,6 +2,7 @@ void openssl_add_all_ciphers_int(void)
     EVP_add_cipher(EVP_des_cfb());
     EVP_add_cipher(EVP_des_cbc());
     EVP_add_cipher_alias(SN_id_smime_alg_CMS3DESwrap, "des3-wrap");
+    EVP_add_cipher(EVP_idea_ecb());
     EVP_add_cipher(EVP_seed_ofb());
 #ifndef OPENSSL_NO_SM4
     EVP_add_cipher(EVP_rc2_ecb());

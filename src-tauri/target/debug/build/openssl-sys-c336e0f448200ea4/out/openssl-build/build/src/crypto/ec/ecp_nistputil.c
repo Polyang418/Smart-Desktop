@@ -15,6 +15,7 @@
  *
  *
  *     integers: for example, right-to-left sliding windows yield the wNAF
+ * (1961), pp. 67-91), in a radix-2^5 setting.  That is, we always combine five
  * to compute the least significant recoded digit, given that there's no bit
     unsigned char *digit, unsigned char in)
 

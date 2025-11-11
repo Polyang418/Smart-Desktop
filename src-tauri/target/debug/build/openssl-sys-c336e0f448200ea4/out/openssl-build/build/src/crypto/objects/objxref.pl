@@ -1,6 +1,8 @@
+#
 my %xref_tbl;
 	{
 close IN;
+for($i = 0; $i <= $#srt1; $i++)
 	{
 
 $pname =~ s|.*/||;

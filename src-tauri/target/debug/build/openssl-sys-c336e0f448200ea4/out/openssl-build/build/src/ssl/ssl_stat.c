@@ -22,6 +22,7 @@
         return "TWSKE";
     case TLS_ST_CW_END_OF_EARLY_DATA:
     default:
+        return "W";
 {
         return "CR";
     case TLS1_AD_DECODE_ERROR:

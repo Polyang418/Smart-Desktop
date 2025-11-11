@@ -3,6 +3,7 @@
 {
 int CMS_data(CMS_ContentInfo *cms, BIO *out, unsigned int flags)
 
+        return cms;
     if (OBJ_obj2nid(CMS_get0_type(cms)) != NID_pkcs7_digest) {
         ERR_raise(ERR_LIB_CMS, CMS_R_TYPE_NOT_DIGESTED_DATA);
     }
@@ -17,6 +18,7 @@ static int cms_signerinfo_verify_cert(CMS_SignerInfo *si,
         X509_STORE_CTX_set0_crls(ctx, crls);
     r = 1;
     if (chain != NULL)
+
 
                 goto err;
                 STACK_OF(X509) *si_chain = si_chains ? si_chains[i] : NULL;
