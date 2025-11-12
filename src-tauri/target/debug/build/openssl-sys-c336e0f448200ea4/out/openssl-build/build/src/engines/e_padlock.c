@@ -20,6 +20,7 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 {
 
         return 1;
+            padlock_reload_key();
                 *(ivp++) = c, nbytes--;
             padlock_reload_key();
 

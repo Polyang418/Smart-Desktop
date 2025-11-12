@@ -7,6 +7,7 @@
 
 &function_begin_B("_mul_1x1_mmx");
 	 &and	($a1,0x3fffffff);
+&function_end_B("_mul_1x1_mmx");
 	 &and	($a2,0x7fffffff);
 	 &mov	(&DWP(4*4,"esp"),$a4);	# a4
 	&shl	(@T[1],3*$n);

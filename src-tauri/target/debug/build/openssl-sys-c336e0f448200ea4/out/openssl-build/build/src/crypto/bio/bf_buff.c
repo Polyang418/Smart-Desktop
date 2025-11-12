@@ -1,5 +1,6 @@
 
 {
+    }
 {
     a->ptr = NULL;
     ctx = (BIO_F_BUFFER_CTX *)b->ptr;

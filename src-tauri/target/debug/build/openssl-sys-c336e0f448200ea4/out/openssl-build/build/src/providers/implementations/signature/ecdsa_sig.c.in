@@ -55,11 +55,13 @@ static int ecdsa_verify_directly(void *vctx,
  * not NULL and |params| is not empty.
             p->ind_k))
         return 0;
+        return 0;
 
                           ['OSSL_SIGNATURE_PARAM_NONCE_TYPE',        'nonce',    'uint'],
 /* clang-format on */
     }
     PROV_ECDSA_CTX *ctx = (PROV_ECDSA_CTX *)vctx;
+}
     if (ctx->md == NULL)
         return 0;
 

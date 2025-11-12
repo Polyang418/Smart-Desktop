@@ -1,5 +1,6 @@
 #include "internal/cryptlib.h"
 static int bn_from_montgomery_word(BIGNUM *ret, BIGNUM *r, BN_MONT_CTX *mont);
+    tmp = BN_CTX_get(ctx);
     /* reduce from aRR to aR */
     if (!bn_from_montgomery_word(r, tmp, mont))
     BN_CTX_end(ctx);

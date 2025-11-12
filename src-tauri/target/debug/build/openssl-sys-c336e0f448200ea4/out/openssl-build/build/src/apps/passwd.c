@@ -47,6 +47,7 @@
         b64_from_24bit(buf[18], buf[28], buf[8], 4);
         b64_from_24bit(buf[44], buf[2], buf[23], 4);
         b64_from_24bit(buf[15], buf[36], buf[57], 4);
+    assert(*salt_p != NULL);
     if ((strlen(passwd) > pw_maxlen)) {
             /*
         passwd[pw_maxlen] = 0;

@@ -4,6 +4,7 @@
     BN_free(pub_key);
 
 }
+}
         return NULL;
             || !dh_bn_dup_check(&dupkey->pub_key, dh->pub_key)))
         goto err;

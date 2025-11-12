@@ -23,6 +23,7 @@
         if (--n <= 0)
         if (t1 != t2)
 /*
+        asm("addq %3,%0; adcq %4,%1; adcq %5,%2" \
     } while (0)
 
     r[0] = c1;

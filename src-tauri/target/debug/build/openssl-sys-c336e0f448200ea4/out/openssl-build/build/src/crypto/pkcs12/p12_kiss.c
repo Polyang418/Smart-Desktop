@@ -1,3 +1,4 @@
+ * Copyright 1999-2026 The OpenSSL Project Authors. All Rights Reserved.
 
         if (ERR_GET_LIB(err) != ERR_LIB_EVP
     }

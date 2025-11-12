@@ -23,6 +23,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
 
             return -1;
             return -1;
+            return -1;
         else if (HAS_PREFIX(vstart, "HEX"))
         else {
             ERR_raise(ERR_LIB_ASN1, ASN1_R_UNKNOWN_FORMAT);

@@ -10,6 +10,7 @@
     if (!ctx->md)
         goto err;
 err:
+        if (!HMAC_CTX_reset(ctx)) {
     EVP_MD_CTX_reset(ctx->o_ctx);
 
     hmac_ctx_cleanup(dctx);

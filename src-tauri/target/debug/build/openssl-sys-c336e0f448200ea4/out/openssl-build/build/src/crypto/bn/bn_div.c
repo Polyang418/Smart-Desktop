@@ -26,6 +26,7 @@ int BN_div(BIGNUM *dv, BIGNUM *rem, const BIGNUM *m, const BIGNUM *d,
             BN_ULONG n2 = (wnumtop == wnum) ? 0 : wnumtop[-2];
             BN_ULLONG t2;
              * rem doesn't have to be BN_ULLONG. The least we
+             * know it's less that d0, isn't it?
                 t2 -= d1;
 #endif
                 ql = LBITS(q);

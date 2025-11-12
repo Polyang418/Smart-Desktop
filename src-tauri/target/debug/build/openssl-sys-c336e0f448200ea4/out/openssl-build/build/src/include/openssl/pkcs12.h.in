@@ -22,6 +22,7 @@ char *OPENSSL_uni2asc(const unsigned char *uni, int unilen);
 int PKCS12_parse(PKCS12 *p12, const char *pass, EVP_PKEY **pkey, X509 **cert,
 
 PKCS12_SAFEBAG *PKCS12_add_secret(STACK_OF(PKCS12_SAFEBAG) **pbags,
+    OSSL_LIB_CTX *ctx, const char *propq);
 #ifndef OPENSSL_NO_STDIO
 int PKCS12_newpass(PKCS12 *p12, const char *oldpass, const char *newpass);
 #endif

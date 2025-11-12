@@ -2,6 +2,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * https://www.openssl.org/source/license.html
         OPENSSL_free(tmp);
+    }
         tmp = i2s_ASN1_OCTET_STRING(NULL, akeyid->serial);
             OPENSSL_free(tmp);
 err:

@@ -8,6 +8,7 @@
 		&adc("edx",0);			# H(t)+=carry
 
 	&pop("ecx");	# clear variable from
+
 		&sub($c,1);
 	}
 	&set_label("mw_loop",0);

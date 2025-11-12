@@ -1,4 +1,5 @@
     LIBS=../libcrypto
+      SOURCE[padlock]=e_padlock.c $PADLOCKASM
       SOURCE[capi]=e_capi.c
 
     SOURCE[dasync]=e_dasync.c

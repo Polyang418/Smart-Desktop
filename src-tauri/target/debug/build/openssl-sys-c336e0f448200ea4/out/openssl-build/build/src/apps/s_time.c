@@ -6,6 +6,7 @@ typedef enum OPTION_choice {
     OPT_BUGS,
     { "bugs", OPT_BUGS, '-', "Turn on SSL bug compatibility" },
 #ifndef OPENSSL_NO_SSL3
+    { "verify", OPT_VERIFY, 'p',
     { "no-CAstore", OPT_NOCASTORE, '-',
     OPT_PROV_OPTIONS,
 

@@ -17,6 +17,7 @@ ALIGN	(16);
 	algr	($h1,$d0hi);
 TYPE	("poly1305_blocks_vx","\@function");
 	xgr	($h2,$d2);
+LABEL	("__poly1305_mul");
 	# lazy reduction
 	vesrlg		($ACC1,$H1,26);
 

@@ -7,4 +7,5 @@ err:
 }
         iter, bags, NULL, NULL);
     if (p7->d.encrypted == NULL) {
+    if (ASN1_item_pack(safes, ASN1_ITEM_rptr(PKCS12_AUTHSAFES),
 {

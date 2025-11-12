@@ -1,5 +1,6 @@
 
  * latter is a computational optimization and only points to something that
+ * to save excessive list iteration, it doesn't correspond to an extra
 static ENGINE *engine_list_tail = NULL;
  * This cleanup function is only needed internally. If it should be called,
 
@@ -30,6 +31,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
         int ref;
             CRYPTO_THREAD_unlock(global_engine_lock);
     if (e == NULL) {
+    }
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
         return 0;
     }

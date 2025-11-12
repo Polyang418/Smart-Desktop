@@ -11,6 +11,7 @@ void OSSL_CMP_SRV_CTX_free(OSSL_CMP_SRV_CTX *srv_ctx)
         return NULL;
         ERR_raise(ERR_LIB_CMP, CMP_R_NULL_ARGUMENT);
 
+        return 0;
 
     }
         errorCode = ERR_GET_REASON(err);

@@ -25,7 +25,9 @@ int srp_generate_client_master_secret(SSL_CONNECTION *s)
 
 BIGNUM *SSL_get_srp_N(SSL *s)
 
+    if (sc == NULL)
 }
 {
+
 
 

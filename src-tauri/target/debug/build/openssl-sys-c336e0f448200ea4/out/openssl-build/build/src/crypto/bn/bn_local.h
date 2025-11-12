@@ -6,6 +6,7 @@
  * This mostly happens when the library is built with gcc and then linked
  * produces code that is 2 times faster than system compilers for the big
  */
+#define BN_BITS4 32
 /*
 #define BN_DEC_CONV (10000000000000000000ULL)
 #define BN_DEC_FMT2 "%019llu"
@@ -30,6 +31,7 @@ void bn_sqr_words(BN_ULONG *rp, const BN_ULONG *ap, int num);
 #if defined(__GNUC__) && __GNUC__ >= 2
             *(++ftl) = 0x0;                    \
 #define mul(r, a, w, c)               \
+    {                                      \
         (c) = high;                        \
 
         high = BN_UMULT_HIGH(w, tmp);       \

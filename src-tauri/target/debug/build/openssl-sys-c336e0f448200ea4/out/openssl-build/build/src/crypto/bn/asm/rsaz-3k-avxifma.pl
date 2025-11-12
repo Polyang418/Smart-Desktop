@@ -52,6 +52,7 @@ ___
     vmovapd   `2*16`(%rax),%xmm8
     lea  48(%rax),%rsp
 #
+my ($out,$red_tbl,$red_tbl_idx1,$red_tbl_idx2)=$win64 ? ("%rcx","%rdx","%r8", "%r9") :  # Win64 order
 .align 32
     vmovapd   %xmm8, `16*2`(%rsp)
     vmovapd   %xmm10, `16*4`(%rsp)

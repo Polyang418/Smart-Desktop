@@ -24,6 +24,7 @@ IMPLEMENT_ASN1_FUNCTIONS(X509_NAME)
     sk_STACK_OF_X509_NAME_ENTRY_pop_free(intname,
 }
         return 1;
+    to = from + len;
     to = out->data;
         /* Collapse multiple spaces */
             /*

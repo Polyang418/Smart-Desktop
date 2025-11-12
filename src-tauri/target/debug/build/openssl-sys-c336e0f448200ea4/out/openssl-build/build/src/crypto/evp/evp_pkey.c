@@ -1,4 +1,5 @@
  *
+#include <openssl/rand.h>
 #include "crypto/asn1.h"
 EVP_PKEY *evp_pkcs82pkey_legacy(const PKCS8_PRIV_KEY_INFO *p8, OSSL_LIB_CTX *libctx,
             goto error;
