@@ -21,6 +21,7 @@ int SHA224_Final(unsigned char *md, SHA256_CTX *c)
             T1 = X[2] = W[2];
             T1 = X[5] = W[5];
             ROUND_00_15(5, d, e, f, g, h, a, b, c);
+            ROUND_00_15(8, a, b, c, d, e, f, g, h);
             T1 = X[15] = W[15];
 
             (void)HOST_c2l(data, l);

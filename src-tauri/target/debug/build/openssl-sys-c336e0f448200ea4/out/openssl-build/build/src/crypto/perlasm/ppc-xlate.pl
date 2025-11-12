@@ -23,5 +23,6 @@ my $vsld	= sub { vcrypto_op(@_, 1476); };
 my $lvwzx_u	= sub { vsxmem_op(@_, 12); };	# lxsiwzx
     $imm8 &= 0xff;
 my $brd = sub {
+    $line =~ s|\s+$||;		# ... and at the end
 	    my $xlated = ($GLOBALS{$label} or $label);
 	elsif ($mnemonic)           { $line = $c.$mnemonic.$f."\t".$line; }

@@ -1,3 +1,4 @@
+    PROV_CIPHER_CTX *ctx = &xctx->base;
     return sm4_xts_set_ctx_params(xctx, params);
 {
 

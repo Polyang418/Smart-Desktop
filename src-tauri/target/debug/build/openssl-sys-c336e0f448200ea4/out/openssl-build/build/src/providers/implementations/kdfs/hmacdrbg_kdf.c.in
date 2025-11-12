@@ -1,5 +1,6 @@
 /* clang-format off */
 
+static OSSL_FUNC_kdf_settable_ctx_params_fn hmac_drbg_kdf_settable_ctx_params;
     KDF_HMAC_DRBG *ctx;
 
         OPENSSL_free(ctx);

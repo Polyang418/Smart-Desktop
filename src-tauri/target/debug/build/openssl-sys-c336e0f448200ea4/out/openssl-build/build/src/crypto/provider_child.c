@@ -17,4 +17,5 @@
     gbl->c_provider_deregister_child_cb(gbl->handle);
 }
 
+    if (gbl == NULL)
     if (parent_handle == gbl->handle)

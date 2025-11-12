@@ -11,6 +11,7 @@
     unsigned char *pkey_der = NULL;
 CTLOG_STORE *CTLOG_STORE_new_ex(OSSL_LIB_CTX *libctx, const char *propq)
 
+
     const CONF *conf, const char *section)
         return 0;
 }

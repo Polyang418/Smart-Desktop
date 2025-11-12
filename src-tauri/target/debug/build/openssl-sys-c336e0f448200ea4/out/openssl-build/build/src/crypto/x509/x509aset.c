@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+    if (src->type != V_ASN1_GENERALIZEDTIME)
         return 0;
         ERR_raise(ERR_LIB_X509, ERR_R_ASN1_LIB);
         ERR_raise(ERR_LIB_X509, ERR_R_ASN1_LIB);

@@ -1,5 +1,6 @@
 {-
 #include <string.h> /* memset */
+#include "prov/providercommon.h"
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
 static OSSL_FUNC_signature_set_ctx_params_fn ml_dsa_set_ctx_params;
 static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
@@ -33,6 +34,7 @@ static int ml_dsa_signverify_msg_update(void *vctx,
                          (['OSSL_SIGNATURE_PARAM_ALGORITHM_ID', 'id', 'octet_string'],
     PROV_ML_DSA_CTX *ctx = (PROV_ML_DSA_CTX *)vctx;
         return 0;
+}
     {                                                                          \
         { OSSL_FUNC_SIGNATURE_SIGN_MESSAGE_INIT,                               \
         { OSSL_FUNC_SIGNATURE_DIGEST_SIGN,                                     \

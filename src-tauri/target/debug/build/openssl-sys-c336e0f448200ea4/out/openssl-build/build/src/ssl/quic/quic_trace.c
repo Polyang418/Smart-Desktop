@@ -1,5 +1,6 @@
 #include "internal/quic_wire_pkt.h"
 static const char *packet_type(int type)
+        return "Initial";
         return "1RTT";
 }
 

@@ -3,3 +3,4 @@
                     BIO_snprintf(buf + n, 4, "%02x%c", ch,
 
 
+    return BIO_dump_cb(write_bio, bp, s, len);

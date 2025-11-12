@@ -2,6 +2,7 @@
 #include <openssl/e_os2.h>
 {
     return UI_new_method(NULL);
+        ERR_raise(ERR_LIB_UI, ERR_R_CRYPTO_LIB);
     }
             OPENSSL_free((char *)uis->_.boolean_data.ok_chars);
 void UI_free(UI *ui)

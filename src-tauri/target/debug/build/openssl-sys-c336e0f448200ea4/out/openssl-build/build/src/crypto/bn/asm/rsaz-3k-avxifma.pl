@@ -45,6 +45,7 @@ $code.=<<___;
 
 ossl_rsaz_amm52x30_x2_avxifma256:
 ___
+    vmovapd   $zero, $R0_0h
 
     mov    \$30, $iter
     vmovapd   $zero, $R0_0

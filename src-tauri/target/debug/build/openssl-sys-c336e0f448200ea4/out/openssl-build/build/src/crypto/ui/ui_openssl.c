@@ -3,6 +3,7 @@
 #ifdef WIN_CONSOLE_BUG
 #if defined(_LIBC)
 #endif
+#include <sys/ioctl.h>
 static void (*savsig[NX509_SIG])(int);
 #else
 /* Declare static functions */

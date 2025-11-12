@@ -11,6 +11,7 @@ $code.=<<___;
 	lg	$Zlo,8($nlo,$Htbl)
 	sllg	$nlo,$xi,4
 	ngr	$rem1,$x78
+.align	16
 	srlg	$Zhi,$Zhi,4
 	stg	$Zlo,8+1($Xi)
 	stg	$Zhi,0+1($Xi)

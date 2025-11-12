@@ -1,4 +1,5 @@
 {
+    neg = x->type & V_ASN1_NEG;
             return -1;
     else
  *

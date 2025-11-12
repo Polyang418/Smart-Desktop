@@ -30,6 +30,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
  *  \param  p    BIGNUM with the polynomial defining the underlying field
 #endif
  *  \param  libctx The associated library context or NULL for the default
+ *                 context
 
 
 ECPKPARAMETERS *EC_GROUP_get_ecpkparameters(const EC_GROUP *group,

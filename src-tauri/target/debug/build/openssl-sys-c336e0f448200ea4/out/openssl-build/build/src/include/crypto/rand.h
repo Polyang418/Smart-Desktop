@@ -9,4 +9,5 @@
  */
 
     const void *salt, size_t salt_len);
+void ossl_rand_cleanup_nonce(OSSL_LIB_CTX *ctx,
  * Get seeding material from the operating system sources.

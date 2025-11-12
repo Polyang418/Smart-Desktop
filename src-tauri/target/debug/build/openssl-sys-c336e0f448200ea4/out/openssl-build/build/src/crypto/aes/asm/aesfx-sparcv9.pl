@@ -20,6 +20,7 @@
 	xor		%o0, %o0, %o0		! return 0
 	brz,pt		$tmp, .L128aligned
 	fshiftorx	%f0, %f2, %f10, %f0
+
    = map("%f$_",grep { !($_ & 1) } (16 .. 62));
 	ldd		[$end + 0], $rlhi	! round[last]
 	fxor		$r0lo, %f2, %f2

@@ -10,5 +10,6 @@
     if ((mac_res = OPENSSL_malloc(EVP_MAX_MD_SIZE)) == NULL)
         goto err;
         goto err;
+        || iterations > OSSL_CRMF_PBM_MAX_ITERATION_COUNT) {
             goto err;
     if (!EVP_PBE_find(EVP_PBE_TYPE_PRF, mac_nid, NULL, &hmac_md_nid, NULL)

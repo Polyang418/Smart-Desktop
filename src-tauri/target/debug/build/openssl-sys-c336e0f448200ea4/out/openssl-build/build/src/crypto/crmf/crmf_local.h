@@ -17,6 +17,7 @@ typedef struct ossl_crmf_pkmacvalue_st {
 typedef struct ossl_crmf_poposigningkeyinput_authinfo_st {
     union {
  *  signature             BIT STRING
+DECLARE_ASN1_FUNCTIONS(OSSL_CRMF_OPTIONALVALIDITY)
  * issuerUID        [7] UniqueIdentifier          OPTIONAL,
  * subjectUID       [8] UniqueIdentifier          OPTIONAL,
     ASN1_INTEGER *version;

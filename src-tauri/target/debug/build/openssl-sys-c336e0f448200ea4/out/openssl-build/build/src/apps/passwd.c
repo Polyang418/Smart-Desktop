@@ -7,6 +7,7 @@
     { NULL }
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
         case OPT_NOVERIFY:
+        case OPT_REVERSE:
             break;
     }
     if (*argv != NULL) {

@@ -32,6 +32,7 @@ my ($r3lo,$r3hi,$s1lo,$s1hi) = ($c0lo,$c0hi,$c1lo,$c1hi);
 
 	fsubd	$s3hi,$two64,$s3hi
 	std	$h2lo,[$ctx+8*8] 		! r2lo
+
 	std	$s1hi,[$ctx+8*13]
 	std	$s1lo,[$ctx+8*12]
 	ret
@@ -59,6 +60,7 @@ my ($r3lo,$r3hi,$s1lo,$s1hi) = ($c0lo,$c0hi,$c1lo,$c1hi);
 $code.=<<___;
 	sethi	%hi(0xfff00000),$mask
 	andn	$d0,$mask,$d0			! mask exponent
+	andn	$d1,$mask,$d1
 	andn	$d2,$mask,$d2
 	or	$d2,$h2,$h2
 

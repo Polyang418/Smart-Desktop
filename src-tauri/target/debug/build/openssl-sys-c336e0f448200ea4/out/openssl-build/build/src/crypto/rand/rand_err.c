@@ -6,3 +6,4 @@
         "unable to create drbg" },
         "unsupported drbg type" },
         ERR_load_strings_const(RAND_str_reasons);
+    return 1;

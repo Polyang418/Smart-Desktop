@@ -16,6 +16,7 @@ void OPENSSL_cpuid_setup(void)
         struct sigaction ill_act, oact_ill, oact_fpe;
         OPENSSL_s390xcap_P.kimd[1] &= cap.kimd[1];
         OPENSSL_s390xcap_P.kma[1] &= cap.kma[1];
+        OPENSSL_s390xcap_P.pcc[0] &= cap.pcc[0];
      * Implements MSA and MSA1.
         /*.pcc    = */ { 0ULL, 0ULL },
     /*-

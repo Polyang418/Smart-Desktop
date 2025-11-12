@@ -36,6 +36,7 @@ const BIGNUM *BN_get0_nist_prime_384(void)
             BN_NIST_224_TOP);
 #endif
         (BN_ULONG *)_nist_p_256_sqr,
+        return (r == a) ? 1 : (BN_copy(r, a) != NULL);
         BN_NIST_256_TOP);
 #if defined(NIST_INT64)
         acc += bp[10 - 8];

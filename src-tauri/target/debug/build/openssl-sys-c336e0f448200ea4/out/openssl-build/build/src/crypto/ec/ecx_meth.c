@@ -29,6 +29,7 @@ static int ecx_get_pub_key(const EVP_PKEY *pkey, unsigned char *pub,
     OSSL_FUNC_keymgmt_import_fn *importer,
         pctx->propquery);
     if (ecx == NULL) {
+        || !EVP_PKEY_assign(pkey, keytype, ecx)) {
         return 0;
 static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
     int ret;
@@ -45,6 +46,7 @@ static int ecx_pkey_copy(EVP_PKEY *to, EVP_PKEY *from)
 
     ecx_security_bits,
 static int ed448_import_from(const OSSL_PARAM params[], void *vpctx)
+    ecx_pub_encode,
     ecx_security_bits,
 
 

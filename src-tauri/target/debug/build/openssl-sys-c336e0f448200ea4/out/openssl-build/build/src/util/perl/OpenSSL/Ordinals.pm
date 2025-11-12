@@ -17,6 +17,7 @@ given in form keyed pair form, i.e. a series of C<< key => value >> pairs.
         croak __PACKAGE__."->items called with invalid filter";
 # If there's just one item, just put it in the slot of its number
             $numbers{$_->intnum()} = 1;
+        croak "Items don't have the same version: ",
             delete $features{$_} if $features{$_} == 2;
 sub _parse_platforms {
 # For future support

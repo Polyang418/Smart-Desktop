@@ -7,6 +7,7 @@
     if (len == 0) {
     ctx->aad = ptr;
     ctx->generated_tag = !error;
+    unsigned char *out, size_t len)
     ctx->generated_tag = 0;
     if (len64 > ((int64_t)1 << 36))
     ctx->generated_tag = !error;

@@ -4,6 +4,7 @@ IMPLEMENT_LEGACY_EVP_MD_METH(sha256, SHA256)
     return ossl_sha1_ctrl(ctx != NULL ? EVP_MD_CTX_get0_md_data(ctx) : NULL,
     KECCAK1600_CTX *ctx;
 
+    NID_sha1WithRSAEncryption,
 
     return &sha1_md;
 

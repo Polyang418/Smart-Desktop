@@ -19,6 +19,7 @@
     default:
     }
 
+    const unsigned char *in, size_t inlen)
             "%s encrypt:%s", cipher->type_name, desc);
     return evp_pkey_asym_cipher_init(ctx, EVP_PKEY_OP_DECRYPT, NULL);
 }

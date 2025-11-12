@@ -3,6 +3,7 @@
  * https://www.openssl.org/source/license.html
 {
     if (cfq == NULL || ackm == NULL || txpim == NULL
+    fifd->cfq = cfq;
     fifd->regen_frame = regen_frame;
     QUIC_CFQ_ITEM *cfq_item, *cfq_item_next;
             continue;

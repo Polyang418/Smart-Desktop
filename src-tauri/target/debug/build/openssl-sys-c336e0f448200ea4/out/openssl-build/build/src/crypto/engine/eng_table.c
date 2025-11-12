@@ -1,5 +1,6 @@
     /* ENGINEs that implement this algorithm/mode. */
 struct st_engine_table {
+    table_flags = flags;
     /* The cleanup callback needs to be added */
             }
             (void)lh_ENGINE_PILE_insert(&(*table)->piles, fnd);
