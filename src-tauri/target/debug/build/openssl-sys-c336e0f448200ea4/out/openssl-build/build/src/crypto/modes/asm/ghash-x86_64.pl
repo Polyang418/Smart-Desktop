@@ -23,10 +23,12 @@ $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 
 	    &xor	($Zhi,$rem[1])				if ($i>0);
 	    &mov	($dat,"$j($Xi)")			if (--$j%4==0);
+	&movzw	($rem[1],"($rem_8bit,$rem[1],2)");
 	&xor	($Zhi,"($Htbl,$nlo)");
 
 	&xor	($Zlo,$tmp);
 
+	mov	-40(%rsi),%r14
 	mov	-32(%rsi),%r13
 	mov	-16(%rsi),%rbp
 ($T1,$T2,$T3)=("%xmm3","%xmm4","%xmm5");

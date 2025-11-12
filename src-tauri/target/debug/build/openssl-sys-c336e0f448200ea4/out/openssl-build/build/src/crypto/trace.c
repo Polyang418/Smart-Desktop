@@ -7,6 +7,7 @@
     curr_channel = trace_channels[category].bio;
 
     }
+    }
 {
 {
     return 0;

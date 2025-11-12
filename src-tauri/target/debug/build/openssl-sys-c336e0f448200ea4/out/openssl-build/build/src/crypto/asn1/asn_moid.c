@@ -1,4 +1,5 @@
  *
+#include <openssl/crypto.h>
     STACK_OF(CONF_VALUE) *sktmp;
 
         ln = name;

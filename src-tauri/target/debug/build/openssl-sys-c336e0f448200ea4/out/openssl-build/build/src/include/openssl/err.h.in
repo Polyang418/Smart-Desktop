@@ -27,6 +27,7 @@ static ossl_unused ossl_inline int ERR_GET_REASON(unsigned long errcode)
 
         ERR_set_debug(OPENSSL_FILE, OPENSSL_LINE, OPENSSL_FUNC), \
     const char **func,
+unsigned long ERR_peek_last_error_func(const char **func);
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 
     void *u);

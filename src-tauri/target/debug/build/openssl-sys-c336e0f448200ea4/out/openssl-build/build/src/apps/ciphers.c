@@ -2,6 +2,7 @@
     OPT_TLS1,
     OPT_TLS1_1,
 #ifndef OPENSSL_NO_TLS1_3
+    OPT_PARAMETERS(),
         case OPT_EOF:
             BIO_printf(bio_err, "%s: Use -help for summary.\n", prog);
             goto end;

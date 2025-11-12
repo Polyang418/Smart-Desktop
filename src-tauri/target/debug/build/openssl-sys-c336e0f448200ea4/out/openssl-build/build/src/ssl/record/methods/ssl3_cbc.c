@@ -16,6 +16,7 @@
      * plaintext.
      * for the masked HMAC key, or whole of |header| in the case of SSLv3.
         }
+             * and we're past the 0x80 value then just write zero.
              */
              * The final bytes of one of the blocks contains the length.
                 b = constant_time_select_8(is_block_b,

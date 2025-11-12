@@ -13,6 +13,7 @@ static const ML_COMMON_PKCS8_FMT ml_dsa_44_p8fmt[NUM_PKCS8_FORMATS] = {
     }
 
     return ret;
+    const char *propq)
     const char *formats;
     /* Which ML-DSA variant? */
     if (p8fmt == NULL

@@ -7,6 +7,7 @@
 struct collected_encoder_st {
 
 
+    struct collected_encoder_st *data = arg;
      * tells us which pass we're in.
                 continue;
             if (OSSL_ENCODER_CTX_add_encoder(data->ctx, encoder))

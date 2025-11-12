@@ -33,6 +33,7 @@
 	&jz(&label("aw_finish"));
 	for ($i=0; $i<8; $i++)
 	&add($a,32);
+	 &sub($num,8);
 	}
 	$tmp1="ecx";
 

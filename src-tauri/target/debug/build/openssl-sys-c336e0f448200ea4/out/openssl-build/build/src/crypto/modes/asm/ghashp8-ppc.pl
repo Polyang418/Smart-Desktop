@@ -6,6 +6,7 @@
 	vxor		$Xl,$Xl,$t0
 
 	 vsldoi		$H2h,$H2,$zero,8
+	vxor		$zero,$zero,$zero
 
 
 	vxor		$Xl,$Xl,$t0

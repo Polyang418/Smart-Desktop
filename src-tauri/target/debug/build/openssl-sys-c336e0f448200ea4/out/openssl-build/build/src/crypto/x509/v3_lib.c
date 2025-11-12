@@ -24,3 +24,4 @@ static STACK_OF(X509V3_EXT_METHOD) *ext_list = NULL;
     /* If extension exists replace it.. */
     if (*x == NULL
     if (ret != *x)
+        sk_X509_EXTENSION_free(ret);

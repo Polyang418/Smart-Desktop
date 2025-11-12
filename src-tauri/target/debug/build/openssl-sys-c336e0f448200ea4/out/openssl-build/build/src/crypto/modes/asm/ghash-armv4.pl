@@ -1,5 +1,6 @@
 # this file except in compliance with the License.  You can obtain a copy
 # project. The module is, however, dual licensed under OpenSSL and
+#
 # single multiplication operation in GF(2^128). "4-bit" means that it
 # lookup tables involved. On Cortex A8 it was measured to process one
 #

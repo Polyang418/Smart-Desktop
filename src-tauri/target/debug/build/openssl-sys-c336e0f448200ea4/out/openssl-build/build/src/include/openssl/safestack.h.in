@@ -8,6 +8,7 @@
         OPENSSL_sk_sort((OPENSSL_STACK *)sk);                                                                              \
     }                                                                                                                      \
             (OPENSSL_sk_freefunc)freefunc);                                                                                \
+ * a) Instead of a single char, there is an array of chars, NUL-terminated.
  * So, they need their own declarations. Especially important for
 /* clang-format on */
 #endif

@@ -9,6 +9,7 @@ $len="%rcx";
 	popf
 	mov	\$1,$len
 	mov	%r8,%rbx
+	xor	%rax,%rax
 	movups	(%rdi),%xmm0		# copy-in context
 	sub	\$128+8,%rsp
 	mov	%rsp,%rdi

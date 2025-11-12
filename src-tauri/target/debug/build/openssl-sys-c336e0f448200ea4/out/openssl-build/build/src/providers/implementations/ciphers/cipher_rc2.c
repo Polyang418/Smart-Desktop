@@ -10,6 +10,7 @@
             ASN1_TYPE_free(type);
         /*
 
+        ASN1_TYPE_free(type);
     }
     return 1;
     if (!ossl_cipher_var_keylen_set_ctx_params(vctx, params))

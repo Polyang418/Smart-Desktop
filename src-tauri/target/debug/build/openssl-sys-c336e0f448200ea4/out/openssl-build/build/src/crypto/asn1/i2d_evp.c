@@ -6,6 +6,7 @@ struct type_and_structure_st {
 {
     if (a->ameth != NULL && a->ameth->priv_encode != NULL) {
         int ret = 0;
+            PKCS8_PRIV_KEY_INFO_free(p8);
 {
             }
 

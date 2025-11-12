@@ -1,5 +1,6 @@
  */
 #ifndef OSSL_QUIC_TSERVER_H
+ * Note that this test server is not suitable for production use because it does
     SSL_CTX *ctx;
     OSSL_TIME (*now_cb)(void *arg);
 

@@ -1,6 +1,7 @@
 #endif
 #if defined(__DragonFly__)
 
+ * macro that might be undefined.
           || defined(__DJGPP__) */
 
  * platforms.

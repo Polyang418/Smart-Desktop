@@ -29,6 +29,7 @@ void ossl_comp_zstd_cleanup(void)
         } while (ctx->decompress.inbuf.pos < ctx->decompress.inbuf.size);
          */
 }
+static int bio_zstd_write(BIO *b, const char *in, int inl)
     ctx = BIO_get_data(b);
                 (int)(ctx->compress.outbuf.pos - ctx->compress.write_pos));
         ctx->compress.outbuf.pos = 0;

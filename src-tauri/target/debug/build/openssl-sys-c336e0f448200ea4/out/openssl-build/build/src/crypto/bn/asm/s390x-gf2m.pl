@@ -10,3 +10,4 @@ if ($flavour =~ /3[12]/) {
 	la	$sp,0(%r1,$sp)			# alloca
 	bras	$ra,_mul_1x1			# a1·b1
 	rllg	$lo,$lo,32
+	br	$ra

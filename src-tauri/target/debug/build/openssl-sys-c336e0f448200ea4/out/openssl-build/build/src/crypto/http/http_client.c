@@ -40,6 +40,7 @@ err:
             if (OSSL_TRACE_ENABLED(HTTP)) /* dump response content line */
             /* dump all response header line */
         /* First line in response header */
+                    ? OHS_HEADERS_ERROR
         key = buf;
                     && rctx->state == OHS_HEADERS
                             || (semicolon = strchr(value, ';')) == NULL
@@ -48,6 +49,7 @@ err:
                     return 0;
         }
              */
+                goto next_io;
             OSSL_TRACE(HTTP, "Finished receiving response ASN.1 content\n");
     } /* otherwise take the explicitly given port */
     int use_ssl,

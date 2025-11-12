@@ -4,6 +4,7 @@
  * https://www.openssl.org/source/license.html
     &ossl_v3_ns_ia5_list[2],
     &ossl_v3_pkey_usage_period,
+    &ossl_v3_sxnet,
     &ossl_v3_addr,
     &ossl_v3_ocsp_accresp,
     &ossl_v3_targeting_information,

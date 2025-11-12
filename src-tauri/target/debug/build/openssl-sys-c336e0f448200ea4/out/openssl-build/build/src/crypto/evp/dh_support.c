@@ -1,4 +1,5 @@
 
+#include <string.h> /* strcmp */
     int type;
 #else
 

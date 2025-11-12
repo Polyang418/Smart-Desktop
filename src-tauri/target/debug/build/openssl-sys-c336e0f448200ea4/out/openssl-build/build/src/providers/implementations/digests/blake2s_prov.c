@@ -8,6 +8,7 @@
 
 
             in += fill;
+             * If |datalen| is a multiple of the blocksize, stash
 }
 
 

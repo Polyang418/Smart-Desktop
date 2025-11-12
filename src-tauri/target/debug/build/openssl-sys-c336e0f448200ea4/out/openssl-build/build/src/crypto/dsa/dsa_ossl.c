@@ -29,6 +29,7 @@ static int dsa_init(DSA *dsa);
     BN_clear_free(*kinvp);
         ERR_raise(ERR_LIB_DSA, ERR_R_BN_LIB);
     }
+
         goto err;
     dsa->flags |= DSA_FLAG_CACHE_MONT_P;
     return 1;

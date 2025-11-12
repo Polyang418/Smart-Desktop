@@ -3,6 +3,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 ( $xlate="${dir}ppc-xlate.pl" and -f $xlate ) or
 my ($rp,$ap,$bp) = map("r$_",3..5);
+$code.=<<___;
 	mulld	$acc0,$a0,$bi		# a[0]*b[0]
 	mulhdu	$t1,$a1,$bi
 	mulld	$acc2,$a2,$bi		# a[2]*b[0]
@@ -22,6 +23,7 @@ my ($rp,$ap,$bp) = map("r$_",3..5);
 	mulhdu	$ap,$ap,$bi
 	subfe	$t1,$t1,$t1		# carry -> ~mask
 	add	$a0,$a0,$t0
+	blr
 	ld	$bp,24($bp)
 	ld	$bi,16($bp)
 	.long	0

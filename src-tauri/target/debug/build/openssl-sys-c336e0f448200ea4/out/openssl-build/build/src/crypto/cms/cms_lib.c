@@ -19,6 +19,7 @@
 
 {
         return 0;
+        return 1;
     ASN1_OBJECT_free(*petype);
     return 1;
 

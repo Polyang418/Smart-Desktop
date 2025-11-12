@@ -8,11 +8,13 @@
 
 {
 
+    if (dp != NULL)
      * in turn.
             return NULL;
         fetched_md = EVP_MD_fetch(libctx, name, NULL);
 {
 static void do_all_md_fn(const OBJ_NAME *nm, void *arg)
 {
+
 {
     struct doall_md dc;

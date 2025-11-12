@@ -5,6 +5,7 @@
     MD4_LONG XX[MD4_LBLOCK];
         X(4) = l;
         R0(B, C, D, A, X(7), 19, 0);
+        X(14) = l;
         R0(C, D, A, B, X(14), 11, 0);
         R1(B, C, D, A, X(14), 13, 0x5A827999L);
         /* Round 2 */

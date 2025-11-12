@@ -1,6 +1,7 @@
 #
 use strict;
 use OpenSSL::copyright;
+        while ($_ >= 128) {
         $ret .= pack("C*", reverse(@r));
 # The year the output file is generated.
     if ($v =~ /^SN_(.*)$/) {

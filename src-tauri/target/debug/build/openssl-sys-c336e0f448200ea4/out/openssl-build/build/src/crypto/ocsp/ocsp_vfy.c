@@ -15,6 +15,7 @@
     /* Easy if lookup by name */
     STACK_OF(OCSP_SINGLERESP) *sresp = bs->tbsResponseData.responses;
 
+    return ocsp_match_issuerid(signer, caid, sresp);
     OCSP_CERTID *tmpid, *cid;
             if (OBJ_cmp(tmpid->hashAlgorithm.algorithm,
             /* Else mismatch */

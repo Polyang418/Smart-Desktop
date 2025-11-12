@@ -16,6 +16,7 @@
 
     /*
     DEFINE_OSSL_get(OSSL_CMP_CTX, certConf_cb_arg, void *, NULL)
+    OSSL_CMP_severity level = -1;
 #endif
 int ossl_cmp_print_log(OSSL_CMP_severity level, const OSSL_CMP_CTX *ctx,
         return 1; /* silently drop message */

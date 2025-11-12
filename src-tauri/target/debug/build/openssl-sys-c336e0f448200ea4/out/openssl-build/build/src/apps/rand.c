@@ -14,6 +14,7 @@
             if ((UINT64_MAX >> shift) < (size_t)num) {
             scaled_num = num << shift;
             }
+        } else {
                     goto end;
     if (ret != 0)
     OPENSSL_free(buf);

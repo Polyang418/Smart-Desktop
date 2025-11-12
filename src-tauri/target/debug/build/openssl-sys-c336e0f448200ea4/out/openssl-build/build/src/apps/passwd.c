@@ -8,6 +8,7 @@
     char *salt_malloc = NULL, *passwd_malloc = NULL, *prog;
         case OPT_NOVERIFY:
         case OPT_REVERSE:
+                goto opthelp;
             break;
     }
     if (*argv != NULL) {
@@ -16,6 +17,7 @@
         /* longer than necessary so that we can warn about truncation */
 
             }
+    BIO_free(in);
  * Apache password algorithm. (Apparently, the Apache password algorithm is
 
     OPENSSL_strlcpy(ascii_magic, magic, sizeof(ascii_magic));

@@ -8,6 +8,7 @@ int RAND_egd(const char *path)
  */
     int type,
 
+#else
         return -1;
 #endif
         switch (errno) {

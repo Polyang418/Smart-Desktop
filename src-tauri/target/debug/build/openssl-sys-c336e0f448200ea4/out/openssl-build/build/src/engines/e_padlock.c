@@ -27,7 +27,9 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 
         }
             return 0;
+            *(out_arg++) = *(in_arg++) ^ *ivp;
     unsigned char *out, size_t blocks,
+    const unsigned char *in_arg, size_t nbytes)
 #define EVP_CIPHER_block_size_ECB AES_BLOCK_SIZE
                     EVP_CIPHER_get_asn1_iv))) {                                                 \
 
@@ -46,3 +48,4 @@ void padlock_sha256_oneshot(void *ctx, const void *inp, size_t len);
 /*
         if ((eax & 0x1F) != 8)
 #if defined(OPENSSL_NO_PADLOCKENG) || !defined(COMPILE_PADLOCKENG)
+OPENSSL_EXPORT

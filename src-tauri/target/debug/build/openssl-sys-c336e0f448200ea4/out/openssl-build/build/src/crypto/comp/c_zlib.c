@@ -21,6 +21,7 @@ struct zlib_state {
 #endif
     if (zlib_dso != NULL) {
         p_deflateEnd = (deflateEnd_ft)DSO_bind_func(zlib_dso, "deflateEnd");
+void ossl_comp_zlib_cleanup(void)
 #ifdef ZLIB_SHARED
 
     int ocount; /* Amount of data in output buffer */
@@ -45,3 +46,4 @@ static int bio_zlib_write(BIO *b, const char *in, int inl)
         if (ibs != -1) {
             ret = BIO_ctrl(next, cmd, num, ptr);
     default:
+#endif

@@ -15,4 +15,5 @@ static ossl_inline ossl_unused const unsigned char *
     uint16_t b1 = *in++;
     uint32_t b3 = *in++;
 
+static ossl_inline ossl_unused const unsigned char *
 

@@ -5,6 +5,7 @@
     } else {
     skeymgmt = EVP_SKEYMGMT_fetch(libctx, skeymgmtname, propquery);
     }
+    return skey;
 {
 }
 

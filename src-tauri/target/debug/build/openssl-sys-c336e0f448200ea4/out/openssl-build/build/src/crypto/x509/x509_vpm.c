@@ -21,6 +21,7 @@ static int int_x509_param_set1(char **pdest, size_t *pdestlen,
     ASN1_OBJECT *policy)
 {
     if (policies == NULL) {
+    param->flags |= X509_V_FLAG_POLICY_CHECK;
 
 
 
@@ -36,3 +37,4 @@ static int table_cmp(const X509_VERIFY_PARAM *a, const X509_VERIFY_PARAM *b)
 DECLARE_OBJ_BSEARCH_CMP_FN(X509_VERIFY_PARAM, X509_VERIFY_PARAM, table);
 
     param_table = NULL;
+}

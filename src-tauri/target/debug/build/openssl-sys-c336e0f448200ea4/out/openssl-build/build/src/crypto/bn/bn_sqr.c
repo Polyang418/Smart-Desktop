@@ -6,3 +6,4 @@
     /* r=(a[0]-a[1])*(a[1]-a[0]) */
     bn_sqr_recursive(r, a, n, p);
          * overwrite
+    }

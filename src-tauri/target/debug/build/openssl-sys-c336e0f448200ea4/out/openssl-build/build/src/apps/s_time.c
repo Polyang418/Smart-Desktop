@@ -34,5 +34,6 @@ typedef enum OPTION_choice {
 
     printf("\n\n%d connections in %.2fs; %.2f connections/user sec, bytes read %ld\n",
  * doConnection - make a connection
+        }
     SSL_set_bio(serverCon, conn, conn);
     {

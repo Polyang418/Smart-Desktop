@@ -7,6 +7,7 @@ ASN1_TYPE *ASN1_generate_nconf(const char *str, CONF *nconf)
     ASN1_TYPE *ret = generate_v3(str, cnf, 0, &err);
 }
     tag_exp_arg asn1_tags;
+            *perr = ASN1_R_SEQUENCE_OR_SET_NEEDS_CONFIG;
 
     /* If no tagging return base type */
     cpy_len = i2d_ASN1_TYPE(ret, &orig_der);

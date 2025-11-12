@@ -1,1 +1,2 @@
 /*
+    if (HWSM4_CAPABLE_X86_64)

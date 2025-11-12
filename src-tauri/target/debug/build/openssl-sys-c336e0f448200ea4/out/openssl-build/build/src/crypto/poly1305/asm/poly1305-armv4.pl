@@ -69,6 +69,7 @@ poly1305_emit:
 
 	vadd.i32	$H3#lo,$H3#lo,$D3#lo
 	vmlal.u32	$D4,$H4#lo,$R0
+.Lshort_tail:
 	vadd.i64	$D4#lo,$D4#lo,$D4#hi
 	vadd.i64	$D0,$D0,$T0
 	@ store hash value

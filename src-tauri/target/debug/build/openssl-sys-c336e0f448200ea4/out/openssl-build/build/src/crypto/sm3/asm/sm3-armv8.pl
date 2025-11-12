@@ -8,6 +8,7 @@ ___
                 $s0,$s1,$s2,$s3,$s4);
 $code.=".rodata\n"  if ($flavour =~ /linux64/);
 
+
         "sm3partw2"         =>   0xce60C400);
 	$arg=~ m/[qv](\d+)[^,]*,\s*[qv](\d+)[^,]*,\s*[qv](\d+)[^,]*,\s*[qv](\d+)/o
 open SELF,$0;

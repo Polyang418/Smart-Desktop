@@ -6,6 +6,7 @@
 	&lea($a,&DWP($t,$a,$tmp2,1));
 	&add($a,$tmp1);
 	&mov($tmp1,-1) if $pos < 1;	# H function - part 1
+
 	&R1( 0,$C,$D,$A,$B,$X,30,14,0x676f02d9);
 
 	&R2( 3, 0,$B,$C,$D,$A,$X,35,23,0xfde5380c);

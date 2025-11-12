@@ -17,6 +17,7 @@
             number = this_number;
         } else {
     }
+            get_legacy_md_names, namemap);
 
     htconf.ctx = libctx;
 

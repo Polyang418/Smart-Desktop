@@ -5,6 +5,7 @@ typedef long i64;
                         : "+r"(ret_));   ret_; })
                         asm ("rev %0,%0; rev %1,%1"     \
 #endif
+#endif
     unsigned int mres, ares;
 
 #else

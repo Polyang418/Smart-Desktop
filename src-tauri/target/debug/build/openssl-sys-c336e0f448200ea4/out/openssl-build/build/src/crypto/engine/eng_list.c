@@ -6,6 +6,7 @@ static ENGINE *engine_list_tail = NULL;
 
 static void engine_list_cleanup(void)
     ENGINE *iterator = engine_list_head;
+static int engine_list_add(ENGINE *e)
 {
         e->prev = engine_list_tail;
     /* However it came to be, e is the last item in the list. */
@@ -31,6 +32,7 @@ void engine_remove_dynamic_id(ENGINE *e, int not_locked)
         int ref;
             CRYPTO_THREAD_unlock(global_engine_lock);
     if (e == NULL) {
+        return NULL;
     }
     if (!CRYPTO_THREAD_write_lock(global_engine_lock))
         return 0;

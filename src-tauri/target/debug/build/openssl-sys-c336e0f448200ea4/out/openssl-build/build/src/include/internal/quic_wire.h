@@ -16,6 +16,7 @@
     size_t reason_len; /* Length of reason in bytes */
  *
  * f->offset and f->len fields are the values for the respective Stream ID,
+ *
 int ossl_quic_wire_encode_frame_stream_hdr(WPACKET *pkt,
     const OSSL_QUIC_FRAME_STREAM *f);
  * allocates space for f->len bytes of data after the header, creating a

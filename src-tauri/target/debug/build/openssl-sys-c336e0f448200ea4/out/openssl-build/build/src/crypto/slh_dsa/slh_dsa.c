@@ -7,6 +7,7 @@
     sig_fors = WPACKET_get_curr(wpkt);
         *sig_len = sig_len_expected;
  * @param msg_len The size of |msg|
+    SLH_HASH_FUNC_DECLARE(pub, hashf);
     const SLH_DSA_PARAMS *params = pub->params;
     /* Exit if signature is invalid size */
         return 0;

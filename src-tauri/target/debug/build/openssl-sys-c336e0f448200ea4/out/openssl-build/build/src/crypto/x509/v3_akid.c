@@ -8,6 +8,7 @@
 err:
         if (cnf->value != NULL && strcmp(cnf->value, "always") != 0) {
                 "name=%s option=%s", cnf->name, cnf->value);
+            keyid = 1;
             ERR_raise_data(ERR_LIB_X509V3, X509V3_R_BAD_VALUE,
         ERR_raise(ERR_LIB_X509V3, X509V3_R_NO_ISSUER_CERTIFICATE);
             ikeyid = X509V3_EXT_d2i(ext);

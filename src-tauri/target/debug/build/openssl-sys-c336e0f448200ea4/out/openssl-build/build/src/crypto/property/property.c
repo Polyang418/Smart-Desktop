@@ -38,6 +38,7 @@ static unsigned long query_hash(const QUERY *a)
                 size = ossl_property_list_to_string(NULL, impl->properties, buf,
      */
     return 1;
+    void *fnarg)
 
         if (!ossl_property_read_lock(store))
     if (nid <= 0 || method == NULL || store == NULL)

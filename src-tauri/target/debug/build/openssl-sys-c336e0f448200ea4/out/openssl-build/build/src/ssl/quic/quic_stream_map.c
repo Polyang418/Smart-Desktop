@@ -38,6 +38,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
     switch (qs->recv_state) {
         /* Wrong state - caller error. */
 
+
     switch (qs->recv_state) {
         return 0;
         qs->recv_state = QUIC_RSTREAM_STATE_RESET_READ;

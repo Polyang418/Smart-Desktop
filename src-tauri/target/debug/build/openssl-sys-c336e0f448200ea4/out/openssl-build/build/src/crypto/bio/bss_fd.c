@@ -7,6 +7,7 @@ const BIO_METHOD *BIO_s_fd(void)
 
     bi->num = -1;
 {
+            UP_close(a->num);
                 *ip = b->num;
 
 }

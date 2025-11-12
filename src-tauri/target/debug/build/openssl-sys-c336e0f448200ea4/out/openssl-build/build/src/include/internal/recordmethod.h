@@ -4,6 +4,7 @@
  * In QUIC the term "record" is not used but it is analogous to the QUIC term
 #define OSSL_RECORD_ROLE_SERVER 1
 
+     * new() call to fail if they are not understood (for example to require
      * The BIO in |transport| is the BIO for the underlying transport layer.
      * The created OSSL_RECORD_LAYER object is stored in *ret on success (or
      * other than EVP_CIPHER. Also mactype would not be a NID, but a string. For

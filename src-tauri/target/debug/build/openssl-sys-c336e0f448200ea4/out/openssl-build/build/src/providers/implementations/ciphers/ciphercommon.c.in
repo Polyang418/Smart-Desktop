@@ -33,6 +33,7 @@
             return 0;
         return 0;
         /* ERR_raise already called */
+    if (outsize < inl) {
     if (!ctx->hw->cipher(ctx, out, in, inl)) {
     if (!ossl_prov_is_running())
 

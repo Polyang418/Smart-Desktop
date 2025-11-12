@@ -23,6 +23,7 @@ sub read_sew {
     return ".word ".($template | ($rs2 << 20) | ($rs1 << 15) | ($rd << 7));
     my $rd = read_reg shift;
 # Vector instructions
+sub vsub_vx {
     my $vm = read_mask_vreg shift;
     return ".word ".($template | ($vd << 7));
     my $template = 0b0101110_00000_00000_000_00000_1010111;

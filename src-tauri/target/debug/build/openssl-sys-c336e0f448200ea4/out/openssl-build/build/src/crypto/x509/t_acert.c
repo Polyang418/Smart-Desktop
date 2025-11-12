@@ -4,6 +4,7 @@
 
         at = X509_ATTRIBUTE_get0_type(a, i);
                 goto err;
+            if (ASN1_parse_dump(bp, at->value.sequence->data,
                 goto err;
     if ((nmflags & XN_FLAG_SEP_MASK) == XN_FLAG_SEP_MULTILINE) {
         mlch = '\n';

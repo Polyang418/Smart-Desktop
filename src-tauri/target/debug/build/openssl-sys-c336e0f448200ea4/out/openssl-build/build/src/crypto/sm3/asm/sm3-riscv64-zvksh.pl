@@ -1,4 +1,5 @@
 #
+# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
     @{[vrev8_v $V0, $V0]}
     @{[vle32_v $V8, $INPUT]} # v8 := {w15, ..., w8}
     @{[vsm3c_vi $V0, $V4, 2]}

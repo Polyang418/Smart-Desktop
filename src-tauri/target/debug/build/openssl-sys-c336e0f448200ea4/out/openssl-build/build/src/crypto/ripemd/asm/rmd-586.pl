@@ -22,6 +22,7 @@ $KR1=0x5C4DD124;
 	 # XXX
 	 &mov($tmp2,	-1) if $o <= 0;
 	# parameter 1 is the RIPEMD160_CTX structure.
+	 &mov($A,	&DWP( 0,$tmp2,"",0));
 			  # that the top of the stack gets fairly
 		&mov($D,		&DWP( $z*4,$tmp1,"",0));
 	&RIP1($C,$D,$E,$A,$B,$wl[13],$sl[13],0);

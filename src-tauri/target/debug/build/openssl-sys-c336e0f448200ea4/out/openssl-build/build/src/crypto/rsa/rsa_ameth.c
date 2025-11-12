@@ -39,6 +39,7 @@
 
 {
     if (ossl_rsa_pss_to_ctx(ctx, NULL, sigalg, pkey) > 0) {
+
             /* Duplicate parameters if we have to */
             return 3;
     if (OBJ_obj2nid(sigalg->algorithm) != EVP_PKEY_RSA_PSS)

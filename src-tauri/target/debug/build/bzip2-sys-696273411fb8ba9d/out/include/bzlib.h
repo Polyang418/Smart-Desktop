@@ -1,6 +1,7 @@
 /*--- Public header file for the library.                   ---*/
    Please read the WARNING, DISCLAIMER and PATENTS sections in the 
    README file.
+#define BZ_FLUSH             1
 #   define BZ_API(func) func
       bz_stream *strm 
 /*-- High(er) level library functions --*/

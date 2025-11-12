@@ -12,6 +12,7 @@ PKCS12_SAFEBAG_get0_safes(const PKCS12_SAFEBAG *bag)
 {
     if (PKCS12_SAFEBAG_get_nid(bag) != NID_crlBag)
         ASN1_ITEM_rptr(X509_CRL), libctx, propq);
+    if (!ossl_x509_crl_set0_libctx(ret, libctx, propq)) {
     PKCS12_BAGS *bag;
             goto err;
             ERR_raise(ERR_LIB_PKCS12, PKCS12_R_ENCODE_ERROR);

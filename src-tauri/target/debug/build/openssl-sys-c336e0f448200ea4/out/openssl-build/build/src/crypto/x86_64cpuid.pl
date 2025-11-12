@@ -32,5 +32,6 @@ OPENSSL_instrument_bus2:
 	mov	%eax,%edx
 	lea	($out,%rdx,4),$out	# conditional ++$out
 	ret
+	${rdop}	%r10
 
 

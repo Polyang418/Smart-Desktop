@@ -19,3 +19,4 @@
     OPENSSL_free(penc);
     X509_ALGOR_free(wrap_alg);
     OPENSSL_free(dukm);
+    if (decrypt == 0)

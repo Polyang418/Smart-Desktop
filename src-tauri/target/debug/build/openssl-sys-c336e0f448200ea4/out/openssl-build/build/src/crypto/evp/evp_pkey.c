@@ -5,6 +5,7 @@ EVP_PKEY *evp_pkcs82pkey_legacy(const PKCS8_PRIV_KEY_INFO *p8, OSSL_LIB_CTX *lib
             goto error;
 
         return NULL;
+    len = encoded_len;
     selection = EVP_PKEY_KEYPAIR | EVP_PKEY_KEY_PARAMETERS;
     OSSL_DECODER_CTX_free(dctx);
      * key to a DER encoded PKCS#8 structure, then convert it to a

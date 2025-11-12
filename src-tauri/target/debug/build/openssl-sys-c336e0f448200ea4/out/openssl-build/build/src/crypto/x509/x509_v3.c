@@ -6,6 +6,7 @@
 }
     int lastpos)
             return lastpos;
+    STACK_OF(X509_EXTENSION) *sk = NULL;
             ERR_raise(ERR_LIB_X509, ERR_R_CRYPTO_LIB);
 }
     }

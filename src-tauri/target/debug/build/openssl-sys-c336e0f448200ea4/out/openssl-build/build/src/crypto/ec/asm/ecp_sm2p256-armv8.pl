@@ -19,6 +19,7 @@
 
 	stp $s2,$s3,[x0,#16]
 
+	AARCH64_VALID_CALL_TARGET
 
 	// Sub polynomial
 	subs $s0,$s0,$s4

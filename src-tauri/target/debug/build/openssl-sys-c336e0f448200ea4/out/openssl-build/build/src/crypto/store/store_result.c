@@ -20,6 +20,7 @@ static EVP_PKEY *try_key_ref(struct extracted_param_data_st *data,
     if (ctx->expected_type == 0
             || ctx->expected_type == OSSL_STORE_INFO_PKEY)) {
         unsigned char *new_der = NULL;
+        /* See if it's an encrypted PKCS#8 and decrypt it. */
                 int len = 0;
             if (pk == NULL)
             OSSL_PASSPHRASE_CALLBACK *cb = ossl_pw_passphrase_callback_dec;

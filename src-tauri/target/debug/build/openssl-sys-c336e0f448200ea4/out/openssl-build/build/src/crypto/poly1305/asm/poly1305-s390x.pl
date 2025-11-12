@@ -15,6 +15,7 @@ ALIGN	(16);
 	mlgr	($d0hi,$r0);			# h0*r0	  -> $d0hi:$d0lo
 	algr	($h1,$d1lo);
 	algr	($h1,$d0hi);
+################
 TYPE	("poly1305_blocks_vx","\@function");
 	xgr	($h2,$d2);
 LABEL	("__poly1305_mul");
@@ -42,6 +43,7 @@ ALIGN	(16);
 	vmalef		($ACC3,$I3,$R0,$ACC3);
 
 	vag		($H3,$H3,$ACC2);	# h2 -> h3
+	vag		($H1,$H1,$ACC0);	# h0 -> h1
 &{$z?	\&ngr:\&nr}	($len,"%r0");
 	vmalof	($ACC1,$H0,$R1,$ACC1);
 	vmalof	($ACC3,$H1,$R2,$ACC3);

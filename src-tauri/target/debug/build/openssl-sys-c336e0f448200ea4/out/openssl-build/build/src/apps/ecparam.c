@@ -6,6 +6,7 @@
     { NULL }
 
 {
+        case OPT_ERR:
                 goto opthelp;
     }
         out = bio_open_owner(outfile, outformat, private);

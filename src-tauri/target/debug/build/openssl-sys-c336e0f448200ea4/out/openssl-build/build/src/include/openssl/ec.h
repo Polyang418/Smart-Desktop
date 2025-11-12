@@ -35,6 +35,7 @@ EC_GROUP *EC_GROUP_new_curve_GFp(const BIGNUM *p, const BIGNUM *a,
 
 ECPKPARAMETERS *EC_GROUP_get_ecpkparameters(const EC_GROUP *group,
  */
+ *  \return 1 on success and 0 if an error occurred
  *  \param  y      BIGNUM with the y-coordinate
 /** Sets the affine coordinates of an EC_POINT. A synonym of
  *  \param  x      BIGNUM with the x-coordinate
@@ -64,6 +65,7 @@ OSSL_DEPRECATEDIN_3_0 const EC_POINT *EC_KEY_get0_public_key(const EC_KEY *key);
  *  \return 1 on success and 0 if an error occurred.
 
  *  \param  ctx  BN_CTX object (optional)
+
  *  \param  key  the EC_KEY object
 
  *  \return 1 on success and 0 if an error occurred
