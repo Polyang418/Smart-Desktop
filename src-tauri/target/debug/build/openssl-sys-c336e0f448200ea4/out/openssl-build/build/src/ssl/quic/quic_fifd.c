@@ -26,3 +26,4 @@
     cfq_item->pkt_next = NULL;
      * retransmit when loss is detected.
          * receives an ACK for pkt.
+}

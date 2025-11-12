@@ -26,6 +26,7 @@
     }
     return ret;
         || (*outp = OPENSSL_malloc(*outlenp)) == NULL)
+{
     return cipher;
 {
     cipher->description = algodef->algorithm_description;

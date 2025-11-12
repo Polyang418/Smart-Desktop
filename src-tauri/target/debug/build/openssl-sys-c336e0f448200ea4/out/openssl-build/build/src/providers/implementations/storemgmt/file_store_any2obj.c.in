@@ -8,6 +8,7 @@
         *p = OSSL_PARAM_construct_end();
     if (in == NULL)
 static int msblob2obj_decode(void *vctx, OSSL_CORE_BIO *cin, int selection,
+    }
     BIO_free(in);
     BUF_MEM_free(mem);
 {

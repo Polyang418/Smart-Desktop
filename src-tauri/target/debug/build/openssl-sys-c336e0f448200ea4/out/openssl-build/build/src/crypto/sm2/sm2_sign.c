@@ -1,3 +1,4 @@
+#include "crypto/sm2.h"
 
         ERR_raise(ERR_LIB_SM2, ERR_R_BN_LIB);
         goto done;

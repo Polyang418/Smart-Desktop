@@ -2,6 +2,7 @@
 }
 size_t OPENSSL_instrument_bus_mfspr268(unsigned int *, size_t);
 size_t OPENSSL_instrument_bus2_mfspr268(unsigned int *, size_t, size_t);
+#define OSSL_IMPLEMENT_GETAUXVAL
     unsigned long val = 0ul;
 #define AT_HWCAP 16 /* AT_HWCAP */
 #define HWCAP_ALTIVEC (1U << 28)

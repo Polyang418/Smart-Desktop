@@ -16,6 +16,7 @@
     return NULL;
         }
      * This is a bit naughty because the attribute should really have at
+        goto err;
 
     if (attr == NULL) {
         ERR_raise(ERR_LIB_X509, ERR_R_PASSED_NULL_PARAMETER);

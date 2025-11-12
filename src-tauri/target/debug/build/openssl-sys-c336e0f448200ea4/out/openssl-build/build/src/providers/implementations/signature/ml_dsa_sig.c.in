@@ -2,6 +2,7 @@
 #include <string.h> /* memset */
 #include <openssl/core_names.h>
 #include "prov/providercommon.h"
+static OSSL_FUNC_signature_verify_message_init_fn ml_dsa_verify_msg_init;
 static OSSL_FUNC_signature_digest_sign_init_fn ml_dsa_digest_signverify_init;
 static OSSL_FUNC_signature_set_ctx_params_fn ml_dsa_set_ctx_params;
 static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
@@ -10,6 +11,7 @@ static OSSL_FUNC_signature_settable_ctx_params_fn ml_dsa_settable_ctx_params;
 
     dstctx = OPENSSL_memdup(srcctx, sizeof(*srcctx));
         return NULL;
+        dstctx->sig = OPENSSL_memdup(srcctx->sig, srcctx->siglen);
      * still valid, just as long as it's not used to construct
      * anything that needs an AlgorithmIdentifier.
     const OSSL_PARAM params[], int operation,

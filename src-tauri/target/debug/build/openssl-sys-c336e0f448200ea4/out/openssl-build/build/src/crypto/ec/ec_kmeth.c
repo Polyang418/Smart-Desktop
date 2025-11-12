@@ -11,6 +11,7 @@
     }
     const EC_KEY *eckey,
     unsigned char *sec = NULL;
+        return 0;
         OPENSSL_free(meth);
 }
     int (*copy)(EC_KEY *dest, const EC_KEY *src),

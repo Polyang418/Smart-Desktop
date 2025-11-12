@@ -56,6 +56,7 @@ OSSL_DEPRECATEDIN_3_0 int EC_GROUP_precompute_mult(EC_GROUP *group, BN_CTX *ctx)
 
  *  \param  propq Any property query string
  *  library context and property query string.
+
  *  \param  key  EC_KEY object
 OSSL_DEPRECATEDIN_3_0 int EC_KEY_set_group(EC_KEY *key, const EC_GROUP *group);
  *  \return a BIGNUM with the private key (possibly NULL).

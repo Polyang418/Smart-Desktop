@@ -24,6 +24,7 @@ static unsigned long query_hash(const QUERY *a)
 
         return 0;
 
+
      */
             goto err;
             goto err;
@@ -48,6 +49,7 @@ static unsigned long query_hash(const QUERY *a)
                 best_impl = impl;
         size_t size;
             best_impl == NULL ? "none" : ossl_provider_name(best_impl->provider));
+    if (alg != NULL)
  * flush approximately half the cache.
  * This procedure isn't ideal, LRU or LFU would be better.  However,
     IMPL_CACHE_FLUSH *state = (IMPL_CACHE_FLUSH *)v;

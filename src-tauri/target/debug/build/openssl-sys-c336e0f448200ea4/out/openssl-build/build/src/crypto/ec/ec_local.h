@@ -8,6 +8,7 @@
     int (*group_check_discriminant)(const EC_GROUP *, BN_CTX *);
     /*
         size_t len, BN_CTX *);
+    int (*mul)(const EC_GROUP *group, EC_POINT *r, const BIGNUM *scalar,
     int (*keygenpub)(EC_KEY *eckey);
         const BIGNUM *kinv, const BIGNUM *r,
                           * ASN1) */

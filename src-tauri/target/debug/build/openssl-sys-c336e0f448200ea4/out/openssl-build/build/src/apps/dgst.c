@@ -10,6 +10,7 @@ struct doall_dgst_digests {
             goto end;
         case OPT_LIST:
             BIO_printf(bio_out, "\n");
+        case OPT_VERIFY:
             keyfile = opt_arg();
                 sigopts = sk_OPENSSL_STRING_new_null();
             break;

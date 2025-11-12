@@ -18,6 +18,7 @@ static int ktls_int_check_supported_cipher(OSSL_RECORD_LAYER *rl,
 
 
     const EVP_CIPHER *ciph, size_t taglen,
+    const EVP_MD *kdfdigest, BIO *prev, BIO *transport,
     const OSSL_DISPATCH *fns, void *cbarg, void *rlarg,
         return ret;
         tls_free(*retrl);

@@ -2,6 +2,7 @@ static OSSL_FUNC_rand_uninstantiate_fn seed_src_uninstantiate;
 static OSSL_FUNC_rand_reseed_fn seed_src_reseed;
 static OSSL_FUNC_rand_clear_seed_fn seed_clear_seed;
 typedef struct {
+        return NULL;
                                              : PROV_R_NOT_INSTANTIATED);
             ossl_rand_pool_free(pool);
 static int seed_src_reseed(void *vseed,

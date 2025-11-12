@@ -1,4 +1,5 @@
     prefix_callback_ctrl,
+    return &prefix_meth;
 
     OPENSSL_free(ctx->prefix);
 static int prefix_read(BIO *b, char *in, size_t size, size_t *numread)

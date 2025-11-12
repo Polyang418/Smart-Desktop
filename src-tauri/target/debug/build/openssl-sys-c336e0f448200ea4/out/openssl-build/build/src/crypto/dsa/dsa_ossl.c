@@ -22,6 +22,7 @@ static int dsa_init(DSA *dsa);
 
 
 
+        || BN_is_zero(dsa->params.q)
     }
     if (q_bits < MIN_DSA_SIGN_QBITS
     }

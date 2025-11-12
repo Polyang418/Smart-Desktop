@@ -8,3 +8,4 @@ typedef struct vector_st VECTOR;
     const ML_DSA_PARAMS *params);
  */
  */
+{

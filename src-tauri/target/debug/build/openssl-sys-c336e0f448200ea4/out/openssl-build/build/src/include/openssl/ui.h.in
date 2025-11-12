@@ -17,6 +17,7 @@ int UI_add_error_string(UI *ui, const char *text);
         a flusher       This function is called to flush everything that
         -1      on out-of-band events, for example if some prompting has
    closer.  Note that if you want to prompt from a terminal or other command
+void UI_destroy_method(UI_METHOD *ui_method);
         const char
 int UI_method_set_ex_data(UI_METHOD *method, int idx, void *data);
  * instruction)

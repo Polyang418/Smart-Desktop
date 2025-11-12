@@ -1,3 +1,4 @@
+#define BUFSIZE 512
         goto err;
     if ((ret->qual = OPENSSL_malloc_array(num, sizeof(*(ret->qual)))) == NULL)
                 goto err;

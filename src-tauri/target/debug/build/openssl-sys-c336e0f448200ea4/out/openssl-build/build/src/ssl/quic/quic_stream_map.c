@@ -29,6 +29,7 @@ void ossl_quic_stream_map_cleanup(QUIC_STREAM_MAP *qsm)
 {
          * Remember final size in case  SSL_get_stream_write_state()
 
+        shutdown_flush_done(qsm, qs);
         return 1;
 
     case QUIC_SSTREAM_STATE_DATA_SENT:

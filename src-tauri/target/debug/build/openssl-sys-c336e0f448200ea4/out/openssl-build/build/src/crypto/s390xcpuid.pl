@@ -2,6 +2,7 @@
 $flavour = $#ARGV >= 0 && $ARGV[0] !~ m|\.| ? shift : undef;
 .size	OPENSSL_s390x_facilities,.-OPENSSL_s390x_facilities
 .align	16
+OPENSSL_s390x_functions:
 	stg	%r0,S390X_KIMD(%r4)	# wipe capability vectors
 	stg	%r0,S390X_KMAC(%r4)
 	jz	.Lret

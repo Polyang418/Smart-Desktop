@@ -7,6 +7,7 @@
 {
     uint32_t tree_id, layer, s, tree_offset;
                 node_id + tree_id_times_two_power_a, out, sizeof(out))
+    SLH_HASH_FN_DECLARE(hashf, H);
     /* Compute the roots of k Merkle trees */
 
             || !WPACKET_allocate_bytes(wroot_pkt, n, &node0)

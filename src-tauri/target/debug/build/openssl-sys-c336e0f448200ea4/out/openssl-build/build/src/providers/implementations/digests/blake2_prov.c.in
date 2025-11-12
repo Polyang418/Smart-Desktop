@@ -12,5 +12,6 @@
     static OSSL_FUNC_digest_final_fn blake##variantsize##_internal_final;                                         \
     }                                                                                                             \
     {                                                                                                             \
+        b_ctx = (struct blake##variant##_md_data_st *)ctx;                                                        \
             return 1;                                                                                             \
     }                                                                                                             \

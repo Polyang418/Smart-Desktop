@@ -17,6 +17,7 @@
 
 static int asn1_get_int64(int64_t *pr, const unsigned char *b, size_t blen,
     if (neg) {
+            *pr = (int64_t)r;
     long len)
 
     else

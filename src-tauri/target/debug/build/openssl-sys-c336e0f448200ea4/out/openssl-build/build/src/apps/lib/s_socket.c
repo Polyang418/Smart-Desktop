@@ -5,6 +5,7 @@
             family, type, protocol, &bindaddr);
          * asked for. */
         if (bi != NULL) {
+        if (protocol == IPPROTO_SCTP) {
 
         break;
         if (bindaddr != NULL && !found) {

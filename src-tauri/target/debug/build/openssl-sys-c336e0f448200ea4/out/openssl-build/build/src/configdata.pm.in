@@ -22,6 +22,7 @@ use lib '{- sourcedir('Configurations') -}';
             } else {
             }
             unless file_name_is_absolute($config{builddir});
+    if ($reconf) {
         if ($verbose) {
     if ($query) {
 As data bank module:

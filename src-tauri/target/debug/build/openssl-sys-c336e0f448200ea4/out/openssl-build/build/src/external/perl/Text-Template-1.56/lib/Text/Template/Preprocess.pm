@@ -1,6 +1,7 @@
 
 # ABSTRACT: Expand template text with embedded Perl
         #    print "# fill_in: after <$_>\n";
+    }
 =encoding UTF-8
 
 

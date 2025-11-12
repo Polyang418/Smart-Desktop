@@ -10,6 +10,7 @@ size_t ppc_aes_gcm_decrypt(const unsigned char *in, unsigned char *out,
 #if defined(AES_ASM) && (defined(__x86_64) || defined(__x86_64__) || defined(_M_AMD64) || defined(_M_X64))
 #endif
     AES_KEY *key);
+    size_t start_block_num,
     const unsigned char iv[16]);
 #define AES_gcm_decrypt aesni_gcm_decrypt
     size_t len, const AES_KEY *key,

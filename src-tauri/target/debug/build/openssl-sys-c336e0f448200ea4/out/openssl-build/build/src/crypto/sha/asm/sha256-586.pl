@@ -52,6 +52,7 @@ $Foff=&DWP(24,"esp");
 	&movdqa	($t3,&QWP(48,$K256));
 	&paddd	($t3,@X[3]);
 	  eval(shift(@insns));
+	  eval(shift(@insns));
 	&pxor		($t0,$t1);		# sigma0(X[1..4])
 	 &psrlq		($t2,17);
 	  eval(shift(@insns));

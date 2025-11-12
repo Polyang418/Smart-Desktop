@@ -9,6 +9,7 @@ $output and open STDOUT,">$output";
 	 stg	@C[2],$A[0][1]($dst)	# R[0][1] = C[1] ^ (~C[2] | C[3])
 	lg	@C[3],$A[3][1]($src)
 	lg	@C[1],$A[1][4]($src)
+	lg	@C[2],$A[2][0]($src)
 	xgr	@C[2],@D[0]
 	xgr	@C[1],@C[4]		#	    C[4] ^ (C[1] &  C[0])
 

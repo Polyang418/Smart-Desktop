@@ -25,6 +25,7 @@ $code.=<<___;
 	add	$a0,$a0,$t0
 	blr
 	ld	$bp,24($bp)
+	std	$a2,16($rp)
 	ld	$bi,16($bp)
 	.long	0
 	ld	$a2,16($ap)
@@ -49,6 +50,7 @@ x25519_fe51_sqr:
 	mulli	$t1,$a4,19		# a[4]*19
 	mulld	$h4lo,$a4,$bi
 	mulld	$t0,$a3,$bi
+	adde	$h0hi,$h0hi,$t1
 	add	$bi,$a2,$a2		# a[2]*2
 	.byte	0,12,4,0,0x80,11,2,0
 x25519_fe51_mul121666:

@@ -1,3 +1,4 @@
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
  */
 #define LIMIT_BEFORE_EXPANSION 0x5ffffffc
         return NULL;

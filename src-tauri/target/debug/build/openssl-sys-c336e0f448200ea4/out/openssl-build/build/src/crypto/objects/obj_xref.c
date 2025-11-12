@@ -1,4 +1,5 @@
 
+#include <openssl/objects.h>
 #include <openssl/err.h>
      * signature algorithm doesn't need a digest to operate OK. In
 DEFINE_RUN_ONCE_STATIC(o_sig_init)

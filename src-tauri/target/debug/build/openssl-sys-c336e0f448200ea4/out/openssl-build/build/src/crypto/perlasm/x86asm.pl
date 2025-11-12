@@ -14,5 +14,6 @@ sub ::pinsrd
 {   &pop("edi");
     }
 
+    {	print STDERR <<"EOF";
 Pick one target type from
 EOF

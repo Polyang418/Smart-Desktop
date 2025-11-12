@@ -10,6 +10,7 @@
             max_version = TLS1_VERSION;
 #ifndef OPENSSL_NO_PSK
             break;
+            OPENSSL_cipher_name(convert));
 #ifndef OPENSSL_NO_PSK
         sk = SSL_get_ciphers(ssl);
     if (!verbose) {

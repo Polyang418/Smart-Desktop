@@ -19,4 +19,5 @@
         }
         return ASN1_parse_dump(out, av->value.set->data,
             >= 0;
+    /* CHARACTER STRING would go here. */
                    av->type)

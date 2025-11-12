@@ -21,6 +21,7 @@ int ossl_pw_set_ossl_passphrase_cb(struct ossl_passphrase_data_st *data,
     OPENSSL_clear_free(vpass, pass_size + 1);
     const OSSL_PARAM params[], int verify,
 
+
             return 0;
             ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
     ret = do_ui_passphrase(pass, pass_size, pass_len, prompt_info, verify,

@@ -14,6 +14,7 @@ size_t OPENSSL_rndrrs_asm(unsigned char *buf, size_t len);
 /* We only call _armv8_cpuid_probe() if (OPENSSL_armcap_P & ARMV8_CPUID) != 0 */
 unsigned int _armv8_cpuid_probe(void);
 
+    } else {
     }
 {
     static int trigger = 0;

@@ -55,6 +55,7 @@
 
     /*
 
+    /* Maximum number of bytes we will allow to be written to this WPACKET */
     unsigned int endfirst : 1;
 /* Error on WPACKET_close() if no data written to the WPACKET */
 
@@ -72,6 +73,7 @@ int WPACKET_allocate_bytes(WPACKET *pkt, size_t len,
 #define WPACKET_sub_allocate_bytes_u32(pkt, len, bytes) \
  * functions are called (unless the write to the allocated bytes is abandoned).
  *      goto err;
+#define WPACKET_sub_reserve_bytes_u32(pkt, len, bytes) \
  * Write the value stored in |val| into the WPACKET. The value will consume
 /* Set |len| bytes of data to |ch| into the WPACKET. */
 int WPACKET_memset(WPACKET *pkt, int ch, size_t len);

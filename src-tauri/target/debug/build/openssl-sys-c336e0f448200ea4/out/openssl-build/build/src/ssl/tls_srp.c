@@ -1,4 +1,5 @@
 
+    return 1;
     BN_free(s->srp_ctx.b);
 int SSL_SRP_CTX_free(SSL *s)
     /* the call works with NULL sc */

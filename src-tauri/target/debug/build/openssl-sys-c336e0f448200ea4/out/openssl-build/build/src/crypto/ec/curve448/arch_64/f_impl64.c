@@ -6,6 +6,7 @@
     c[5] += ((uint64_t)(accum0));
     for (i = 0; i < 4; i++)
 
+    accum1 = widemul(a[4], a[7]);
     accum0 += widemul(2 * a[4], a[5]);
     accum0 += accum2;
 

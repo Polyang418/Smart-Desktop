@@ -12,6 +12,7 @@ ASN1_TIME *X509_getm_notBefore(const X509 *x)
     return EVP_PKEY_type(OBJ_obj2nid(x->sig_alg.algorithm));
 int X509_SIG_INFO_get(const X509_SIG_INFO *siginf, int *mdnid, int *pknid,
         *pknid = siginf->pknid;
+void X509_SIG_INFO_set(X509_SIG_INFO *siginf, int mdnid, int pknid,
 
         /*
         break;

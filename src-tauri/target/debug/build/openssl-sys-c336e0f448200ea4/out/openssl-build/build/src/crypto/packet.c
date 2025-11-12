@@ -1,3 +1,4 @@
+int WPACKET_sub_allocate_bytes__(WPACKET *pkt, size_t len,
         return 0;
     return 1;
                   ? (unsigned char *)(p)->buf->data \
