@@ -88,7 +88,9 @@ $code.=<<___;
 	 vpclmulqdq	\$0x10,$HK,  $T1,$Zmi
 
 	vmovdqu		0x20-0x40($Htbl),$HK
+	sub		\$0x10,$len
 	vpxor		$Ij,$T1,$T1
+	 vpshufb	$bswap,$Ii,$Ij
 	vpsrldq		\$8,$HK,$HK
 
 	vmovdqu		0x70-0x40($Htbl),$Hkey	# $Hkey^6

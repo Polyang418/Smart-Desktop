@@ -5,6 +5,7 @@
 #include <stdio.h>
     file_read,
         if (errno == ENOENT
+    }
         return 0;
             ret = (int)fread(out, 1, outl, (FILE *)b->ptr);
             ERR_raise(ERR_LIB_BIO, ERR_R_SYS_LIB);

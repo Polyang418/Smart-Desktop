@@ -4,6 +4,7 @@
     for (;;) {
 }
     long argl, char **retp, OSSL_LIB_CTX *libctx,
+             */
     }
     return by_store_ctrl_ex(ctx, cmd, argp, argl, retp, NULL, NULL);
     const X509_NAME *name, X509_OBJECT *ret)

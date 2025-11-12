@@ -7,6 +7,7 @@ int SHA224_Final(unsigned char *md, SHA256_CTX *c)
  * Note that FIPS180-2 discusses "Truncation of the Hash Function Output."
  * Idea behind separate cases for pre-defined lengths is to let the
  */
+            break;                                                  \
             }                                                       \
             for (nn = 0; nn < (c)->md_len / 4; nn++) {              \
                 ll = (c)->h[nn];                                    \

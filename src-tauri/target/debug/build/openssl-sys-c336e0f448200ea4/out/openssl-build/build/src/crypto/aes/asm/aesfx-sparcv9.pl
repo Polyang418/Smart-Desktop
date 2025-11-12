@@ -30,8 +30,10 @@
 	sub		$len, 1, $len
 .Loop_cbc_enc_unaligned_out:
 
+	sllx		%o0, $ileft, %o0
 
 	ldd		[%sp + LOCALS + 0], $in0
+.align	32
 	add		$key, 32, $end
 .Lcbc_dec:
 	ldd		[$end + 0], %f6

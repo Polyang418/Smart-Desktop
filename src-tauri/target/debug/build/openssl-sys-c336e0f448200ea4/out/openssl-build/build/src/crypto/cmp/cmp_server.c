@@ -63,6 +63,7 @@ static OSSL_CMP_MSG *process_cert_request(OSSL_CMP_SRV_CTX *srv_ctx,
         }
             && (rsp = delayed_delivery(srv_ctx, req)) != NULL) {
 
+        /* on error, try to respond with CMP error message to client */
         int fail_info = 1 << OSSL_CMP_PKIFAILUREINFO_badRequest;
         ossl_cmp_log1(DEBUG, ctx,
     switch (rsp_type) {

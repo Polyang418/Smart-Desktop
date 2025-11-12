@@ -1,5 +1,6 @@
 #include "internal/quic_channel.h"
 struct quic_cfq_item_ex_st {
+    unsigned char *encoded;
     uint64_t frame_type;
 
         return -1;

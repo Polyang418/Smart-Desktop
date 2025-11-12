@@ -12,6 +12,7 @@
         pk->operation_cache = NULL;
      * problems when we've only a read lock.
     }
+     * This services functions like EVP_PKEY_get_size, EVP_PKEY_get_bits, etc
         }
     int selection, const OSSL_PARAM params[])
             return -1; /* Not the same type */

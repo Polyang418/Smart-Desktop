@@ -20,6 +20,7 @@ struct zlib_state {
 
 #endif
     if (zlib_dso != NULL) {
+        p_deflateEnd = (deflateEnd_ft)DSO_bind_func(zlib_dso, "deflateEnd");
 #ifdef ZLIB_SHARED
 
     int ocount; /* Amount of data in output buffer */

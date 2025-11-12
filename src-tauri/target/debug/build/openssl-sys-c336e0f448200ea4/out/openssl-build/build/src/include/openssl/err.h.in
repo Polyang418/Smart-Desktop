@@ -10,6 +10,7 @@
 #define BNerr(f, r) ERR_raise_data(ERR_LIB_BN, (r), NULL)
 #define CMPerr(f, r) ERR_raise_data(ERR_LIB_CMP, (r), NULL)
 #define DSOerr(f, r) ERR_raise_data(ERR_LIB_DSO, (r), NULL)
+#define SM2err(f, r) ERR_raise_data(ERR_LIB_SM2, (r), NULL)
 /*-
  */
 #define ERR_RFLAG_COMMON (0x2 << ERR_RFLAGS_OFFSET)

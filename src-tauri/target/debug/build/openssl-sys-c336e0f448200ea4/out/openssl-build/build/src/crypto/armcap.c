@@ -22,6 +22,7 @@ unsigned int _armv8_cpuid_probe(void);
      * Capability probing by catching SIGILL appears to be problematic
         return;
         OPENSSL_armcap_P |= ARMV7_NEON | ARMV8_PMULL | ARMV8_AES | ARMV8_SHA1 | ARMV8_SHA256;
+        /* More recent extensions are indicated by sysctls */
 #else /* !__APPLE__ && !OSSL_IMPLEMENT_GETAUXVAL */
 
 

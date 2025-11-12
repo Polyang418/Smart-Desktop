@@ -19,6 +19,7 @@ if (!$avx && $win64 && ($flavour =~ /masm/ || $ENV{ASM} =~ /ml64/) &&
 	jnz	.Loop_enc4x
 	mov	24(%rsp),$num
 	#pxor	@inp[2],@out[2]
+	movaps	-0xc8(%rax),%xmm7
 .cfi_restore	%r14
 .cfi_restore	%rbp
 .cfi_def_cfa_register	%rsp

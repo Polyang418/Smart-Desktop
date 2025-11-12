@@ -39,6 +39,7 @@ sub read_sew {
     my $uimm = shift;
     my $vs2 = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($rs1 << 15) | ($vd << 7));
+    my $vs2 = read_vreg shift;
     return ".word ".($template | ($vs2 << 20) | ($uimm << 15) | ($vd << 7));
 sub vsll_vi {
     my $vs2 = read_vreg shift;

@@ -16,6 +16,7 @@
 	or	\$0x10000000,%edx	# 1<<28
 	jne	.Lnotskylakex
 	mov	%edx,16(%rdi)		# save cpuid(EAX=0x7, ECX=0x0).EDX to OPENSSL_ia32cap_P[4]
+	mov	%ecx,32(%rdi)		# save cpuid(EAX=0x7, ECX=0x1).ECX to OPENSSL_ia32cap_P[8]
 					# ZMM state support even if one uses
 .Laligned:
 	lea	8($arg1),$arg1

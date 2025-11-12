@@ -1,3 +1,4 @@
+        # we exec also support that mechanism...
         OPENSSL_REGRESSION= exec "$shlibwrap" "$@"
 SYSNAME=`(uname -s) 2>/dev/null`;
 	# .so lookup path embedded into application takes precedence

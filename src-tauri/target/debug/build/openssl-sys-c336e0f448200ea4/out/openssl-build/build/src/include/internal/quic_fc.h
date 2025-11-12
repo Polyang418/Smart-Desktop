@@ -1,5 +1,6 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * TX Flow Controller (TXFC)
+ * Like ossl_quic_txfc_get_credit(), but when called on a stream-level TXFC,
 struct quic_rxfc_st {
     OSSL_TIME (*now)(void *arg);
     OSSL_TIME (*now)(void *arg),

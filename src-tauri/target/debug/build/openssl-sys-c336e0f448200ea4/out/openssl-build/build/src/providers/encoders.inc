@@ -4,6 +4,7 @@
 #endif
 # ifndef OPENSSL_NO_ECX
 /*
+ * OSSL_ENCODER_CTX *ctx =
  *     OSSL_ENCODER_CTX_new_for_pkey(pkey, selection, "DER", "type-specific",
  *
 /* DH and X9.42 DH only support key parameters output. */

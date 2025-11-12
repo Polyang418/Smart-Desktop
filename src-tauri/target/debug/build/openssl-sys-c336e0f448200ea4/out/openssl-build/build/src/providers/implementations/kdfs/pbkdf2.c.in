@@ -1,12 +1,14 @@
 /*
 use OpenSSL::paramnames qw(produce_param_decoder);
 
+#include <openssl/kdf.h>
 #include "prov/provider_ctx.h"
 typedef struct {
     ctx = OPENSSL_zalloc(sizeof(*ctx));
     ctx->provctx = provctx;
     memset(ctx, 0, sizeof(*ctx));
         OPENSSL_free(ctx);
+    /* We need a new PBKDF2 object but uninitialised since we're filling it */
     ctx->lower_bound_checks = 0;
     *buffer = NULL;
         if (!OSSL_PARAM_get_octet_string(p, (void **)buffer, 0, buflen))

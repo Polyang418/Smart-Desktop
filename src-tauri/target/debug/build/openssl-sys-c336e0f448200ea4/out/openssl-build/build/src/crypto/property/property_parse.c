@@ -2,6 +2,7 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/err.h>
     }
+{
                 "HERE-->%s", *t);
     *idx = ossl_property_name(ctx, name, user_name && create);
         /* overflow check */

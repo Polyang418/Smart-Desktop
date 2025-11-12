@@ -20,6 +20,7 @@
             BIO_dump(trc_out, (char *)hash, (int)hashlen);
         OSSL_TRACE_END(TLS);
             /* SSLfatal() already called */
+        if (!tls1_PRF(s,
             return 0;
     return 1;
     size_t vallen = 0, currentvalpos;

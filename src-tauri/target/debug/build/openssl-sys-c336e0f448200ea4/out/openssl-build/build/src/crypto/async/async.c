@@ -10,6 +10,7 @@
 
 static void async_release_job(ASYNC_JOB *job)
 void async_start_func(void)
+        if (!async_fibre_swapcontext(&job->fibrectx,
 
                 return ASYNC_PAUSE;
         /* Check for size > 0 to avoid malloc(0) */

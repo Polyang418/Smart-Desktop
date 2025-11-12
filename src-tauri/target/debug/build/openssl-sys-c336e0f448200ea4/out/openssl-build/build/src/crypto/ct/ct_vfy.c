@@ -5,6 +5,7 @@
      *   (? bytes) select(entry_type) {
         return 0;
     }
+        return 0;
 
 
         return 0;

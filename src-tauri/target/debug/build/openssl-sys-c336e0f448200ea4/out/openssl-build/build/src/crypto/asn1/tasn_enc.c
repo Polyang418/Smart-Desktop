@@ -8,6 +8,7 @@ static int asn1_template_ex_i2d(const ASN1_VALUE **pval, unsigned char **out,
  * performs the normal item handling: it can be used in external types.
         asn1_cb = ((aux->flags & ASN1_AFLG_CONST_CB) != 0) ? aux->asn1_const_cb
         return asn1_i2d_ex_primitive(pval, out, it, -1, aclass);
+        /* Fixme: error condition if selector out of range */
     case ASN1_ITYPE_SEQUENCE:
         /* An error occurred */
             return 0;

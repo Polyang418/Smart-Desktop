@@ -30,6 +30,7 @@ static int asn1_cb(const char *elem, int len, void *bitstr)
             break;
             ERR_raise_data(ERR_LIB_ASN1, ASN1_R_INVALID_MODIFIER,
     int depth, int *perr)
+    STACK_OF(CONF_VALUE) *sect = NULL;
     int derlen;
 
         goto bad;

@@ -5,6 +5,7 @@
     if ((buf = OPENSSL_malloc(plen)) == NULL)
     BN_free(bnpub);
     int rv = 0;
+    X509_ALGOR *alg, *kekalg = NULL;
         goto err;
         goto err;
         goto err;

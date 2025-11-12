@@ -33,6 +33,7 @@ static const OSSL_ALGORITHM_CAPABLE deflt_ciphers[] = {
     { "SecP256r1MLKEM768", "provider=default", ossl_mlx_kem_asym_kem_functions },
         PROV_DESCS_ED25519 },
 #endif
+#endif
     { NULL, NULL, NULL }
 #define DECODER_PROVIDER "default"
 {

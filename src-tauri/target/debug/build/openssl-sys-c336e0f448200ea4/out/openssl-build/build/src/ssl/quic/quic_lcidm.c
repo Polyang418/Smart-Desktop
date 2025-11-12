@@ -23,6 +23,7 @@ static void lcidm_delete_conn(QUIC_LCIDM *lcidm, QUIC_LCIDM_CONN *conn)
     lcid_obj->seq_num = LCIDM_ODCID_SEQ_NUM;
     QUIC_CONN_ID *initial_lcid)
 
+{
 
     return 1;
 

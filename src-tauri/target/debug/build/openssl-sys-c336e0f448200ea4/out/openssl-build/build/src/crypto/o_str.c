@@ -15,6 +15,7 @@
             }
  */
 }
+
     if (str_n < len) {
         --q;
     return 1;

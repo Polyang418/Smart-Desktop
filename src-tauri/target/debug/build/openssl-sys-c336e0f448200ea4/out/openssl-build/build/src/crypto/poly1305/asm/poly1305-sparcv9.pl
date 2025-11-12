@@ -29,6 +29,7 @@ my ($r3lo,$r3hi,$s1lo,$s1hi) = ($c0lo,$c0hi,$c1lo,$c1hi);
 	ldd	[%o7+8*2],$two64
 	std	$two64,[$ctx+8*6]
 	fsubd	$h3lo,$two96,$h3lo		! r3
+	fsubd	$h2hi,$two64,$h2hi
 
 	fsubd	$s3hi,$two64,$s3hi
 	std	$h2lo,[$ctx+8*8] 		! r2lo

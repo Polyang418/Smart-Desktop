@@ -4,6 +4,7 @@
 
 
             ERR_clear_last_mark();
+        EVP_PKEY_free(pkey);
         pkey = NULL;
 {
                 bp, cb, u)) {

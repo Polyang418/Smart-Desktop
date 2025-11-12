@@ -2,6 +2,7 @@ struct CMS_SignerInfo_st {
     CMS_SignerIdentifier *sid;
 };
     int type;
+        CMS_IssuerAndSerialNumber *issuerAndSerialNumber;
     STACK_OF(X509_ATTRIBUTE) *unprotectedAttrs;
     /* Set to 1 if we have no cert and need extra safety measures for MMA */
         CMS_KeyTransRecipientInfo *ktri;

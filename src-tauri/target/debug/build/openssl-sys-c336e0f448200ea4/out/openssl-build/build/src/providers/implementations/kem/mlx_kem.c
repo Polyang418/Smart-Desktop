@@ -4,6 +4,7 @@ static void mlx_kem_freectx(void *vctx)
     return mlx_kem_init(vctx, EVP_PKEY_OP_DECAPSULATE, key, params);
     size_t encap_slen;
     int ret = 0;
+    encap_clen = key->minfo->ctext_bytes;
         goto end;
         || EVP_PKEY_derive_set_peer(ctx, key->xkey) <= 0
     EVP_PKEY_CTX_free(ctx);

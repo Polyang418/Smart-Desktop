@@ -19,6 +19,7 @@
 
     MATRIX a_ntt;
     size_t num_polys_sig = k + l;
+    size_t c_tilde_len = params->bit_strength >> 2;
 
     matrix_init(&a_ntt, p, k, l);
     w1 = w_approx;

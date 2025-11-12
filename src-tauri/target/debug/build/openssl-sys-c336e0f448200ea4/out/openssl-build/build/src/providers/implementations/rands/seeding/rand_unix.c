@@ -36,6 +36,7 @@ static int check_random_device(struct random_device *rd)
 
  * will be used. A more flexible solution has been requested, but
         }
+            i++) {
             if (bytes < 0 || !keep_random_devices_open)
         if (entropy_available > 0)
         int i;

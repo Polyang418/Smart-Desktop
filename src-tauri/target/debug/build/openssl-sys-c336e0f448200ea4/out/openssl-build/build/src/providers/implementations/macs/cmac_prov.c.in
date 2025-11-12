@@ -19,6 +19,7 @@
 {- produce_param_decoder('cmac_set_ctx_params',
                          (['OSSL_MAC_PARAM_CIPHER',                'cipher', 'utf8_string'],
     OSSL_LIB_CTX *ctx;
+            if (!EVP_CIPHER_is_a(cipher, "AES-256-CBC")
                 && !EVP_CIPHER_is_a(cipher, "AES-192-CBC")
                 return 0;
     { OSSL_FUNC_MAC_GETTABLE_CTX_PARAMS,

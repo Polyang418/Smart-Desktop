@@ -22,6 +22,7 @@ static void dealloc_tmp_evp_method_store(void *store)
     void *(*new_method)(int name_id,
  * the given provider.
 
+            propstr = OPENSSL_malloc(strsz);
             return 0;
         ossl_property_free(pl);
     if (propq == NULL)

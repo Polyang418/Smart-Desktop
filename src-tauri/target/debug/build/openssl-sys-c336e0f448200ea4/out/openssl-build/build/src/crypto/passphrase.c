@@ -24,5 +24,6 @@ int ossl_pw_set_ossl_passphrase_cb(struct ossl_passphrase_data_st *data,
             return 0;
             ERR_raise(ERR_LIB_CRYPTO, ERR_R_UI_LIB);
     ret = do_ui_passphrase(pass, pass_size, pass_len, prompt_info, verify,
+static int ossl_pw_get_password(char *buf, int size, int rwflag,
     };
 

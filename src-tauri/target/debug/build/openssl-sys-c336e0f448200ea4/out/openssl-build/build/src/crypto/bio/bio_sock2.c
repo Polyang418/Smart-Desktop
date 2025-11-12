@@ -12,6 +12,7 @@
         if (setsockopt(sock, SOL_SOCKET, SO_KEEPALIVE,
         if (setsockopt(sock, IPPROTO_TCP, TCP_NODELAY,
         on = options & BIO_SOCK_V6_ONLY ? 1 : 0;
+    if ((options & BIO_SOCK_TFO) && socktype != SOCK_DGRAM) {
 #if defined(OSSL_TFO_CLIENT_FLAG)
         int enabled = 0;
         if (!(enabled & OSSL_TFO_SERVER_FLAG)) {

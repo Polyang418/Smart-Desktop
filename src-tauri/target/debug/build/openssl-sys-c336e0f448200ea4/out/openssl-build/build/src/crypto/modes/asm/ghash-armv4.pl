@@ -19,6 +19,7 @@ $len="r3";
 	ldmia	sp!,{r4-r11,pc}
 	ldmia	sp!,{r4-r11,lr}
 #ifdef	__thumb2__
+	ldmia	$Thh,{$Tll-$Thh}	@ load Htbl[nhi]
 	veor		$t2#lo, $t2#lo, $t2#hi	@ t2 = (N) (P4 + P5) << 24
 	veor		$r, $r, $t0
 	vldmia		$Htbl,{$Hlo-$Hhi}	@ load twisted H

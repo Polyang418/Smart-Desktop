@@ -14,6 +14,7 @@ MAC_NEWCTX(poly1305, "POLY1305")
             (char *)engine,
     return 1;
 
+
     PROV_MAC_CTX *ctx = (PROV_MAC_CTX *)vpmacctx;
 static int mac_set_ctx_params(void *vpmacctx, const OSSL_PARAM params[])
 {

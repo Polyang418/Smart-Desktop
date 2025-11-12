@@ -38,6 +38,7 @@ static EVP_PKEY *openssl_load_privkey(ENGINE *eng, const char *key_id,
 static int ossl_hmac_signctx_init(EVP_PKEY_CTX *ctx, EVP_MD_CTX *mctx)
     *siglen = l;
     OSSL_HMAC_PKEY_CTX *hctx = EVP_PKEY_CTX_get_data(ctx);
+    EVP_PKEY *pk;
     case EVP_PKEY_CTRL_SET_MAC_KEY:
 
 static int ossl_register_hmac_meth(void)

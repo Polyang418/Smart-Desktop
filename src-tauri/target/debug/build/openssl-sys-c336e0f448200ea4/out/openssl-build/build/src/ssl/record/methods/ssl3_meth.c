@@ -3,6 +3,7 @@
         ERR_raise(ERR_LIB_SSL, ERR_R_INTERNAL_ERROR);
 
     if (!EVP_CipherInit_ex(ciph_ctx, ciph, NULL, key, iv, enc)) {
+
         rec->input[l - 1] = (unsigned char)(i - 1);
         if (l == 0 || l % bs != 0) {
             return 0;

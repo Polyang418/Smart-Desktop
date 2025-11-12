@@ -17,5 +17,6 @@
             xn = d2i_X509_NAME(NULL,
                 return 0;
         }
+        return ASN1_parse_dump(out, av->value.set->data,
             >= 0;
                    av->type)

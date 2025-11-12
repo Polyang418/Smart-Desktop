@@ -4,6 +4,7 @@ static X509_CERT_AUX *aux_get(X509 *x);
         x->aux->alias = NULL;
         return 0;
     }
+    return ASN1_STRING_set(aux->keyid, id, len);
 unsigned char *X509_alias_get0(X509 *x, int *len)
         return NULL;
         *len = x->aux->keyid->length;

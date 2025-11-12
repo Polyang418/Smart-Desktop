@@ -1,6 +1,7 @@
  * Copyright 1998-2025 The OpenSSL Project Authors. All Rights Reserved.
 #include "crypto/cryptlib.h"
 #else
+#endif
 
 typedef size_t (*freeDStream_ft)(ZSTD_DStream *);
 static CStreamInSize_ft p_CStreamInSize = NULL;

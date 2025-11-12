@@ -5,6 +5,7 @@
 # Each round3_step() takes about 4.2 clocks (8 instructions, 1.9 IPC)
 	or	$x,		%r11d		/* x | ... */
 $code .= <<EOF;
+.cfi_startproc
 .cfi_push	%r14
 	mov	%ebx,		%r9d
 	mov	%ecx,		%r14d

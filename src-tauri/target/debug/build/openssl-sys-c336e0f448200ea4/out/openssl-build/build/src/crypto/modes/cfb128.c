@@ -12,6 +12,7 @@
     /* construct the new IV */
             out[n] = (ovec[16 + n] = in[n] ^ ivec[n]);
     /* shift ovec left... */
+    size_t bits, const void *key,
 
         cfbr_encrypt_block(c, d, 1, key, ivec, enc, block);
 
