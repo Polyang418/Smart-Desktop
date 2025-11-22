@@ -1,1 +1,2 @@
+description = "Shared SmartShare daemon IPC wire protocol (MessagePack + u32 length prefix)"
 dirs = "5"
