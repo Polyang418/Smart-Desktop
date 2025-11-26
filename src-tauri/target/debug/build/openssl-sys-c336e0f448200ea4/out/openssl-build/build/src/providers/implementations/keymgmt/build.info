@@ -1,0 +1,1 @@
+  IF[$ECASM_{- $target{asm_arch} -}]
