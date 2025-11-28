@@ -1,3 +1,4 @@
+  SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
 DEPEND[eddsa_sig.o]=../../common/include/prov/der_ecx.h
   SOURCE[$ML_DSA_GOAL]=ml_dsa_sig.c
