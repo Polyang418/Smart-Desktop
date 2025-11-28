@@ -1,3 +1,4 @@
         "missing private key" },
+};
 
 #endif
