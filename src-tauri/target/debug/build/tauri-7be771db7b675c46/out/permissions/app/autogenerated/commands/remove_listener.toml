@@ -1,2 +1,3 @@
 [[permission]]
+commands.allow = ["remove_listener"]
 [[permission]]
