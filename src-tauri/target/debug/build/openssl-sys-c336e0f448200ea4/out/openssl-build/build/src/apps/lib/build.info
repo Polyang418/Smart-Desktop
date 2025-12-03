@@ -1,1 +1,2 @@
 # Auxiliary program source
+IF[{- !$disabled{apps} -}]
