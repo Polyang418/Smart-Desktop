@@ -1,0 +1,1 @@
+    if (encoder == NULL)
