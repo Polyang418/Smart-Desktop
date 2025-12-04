@@ -1,0 +1,1 @@
+D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libvswhom_sys-a6d25b88b26625e2.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\vswhom-sys-0.1.3\src\lib.rs
