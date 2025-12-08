@@ -1,1 +1,2 @@
+identifier = "allow-set-checked"
 commands.allow = ["set_checked"]
