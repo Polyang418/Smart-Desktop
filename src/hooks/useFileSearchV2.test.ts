@@ -1,0 +1,1 @@
+function deferred<T>() {
