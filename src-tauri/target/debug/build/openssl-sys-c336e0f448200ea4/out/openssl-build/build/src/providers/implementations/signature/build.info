@@ -1,4 +1,5 @@
   SOURCE[$DSA_GOAL]=dsa_sig.c
+  SOURCE[$EC_GOAL]=ecdsa_sig.c
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
 DEPEND[rsa_sig.o]=../../common/include/prov/der_rsa.h
