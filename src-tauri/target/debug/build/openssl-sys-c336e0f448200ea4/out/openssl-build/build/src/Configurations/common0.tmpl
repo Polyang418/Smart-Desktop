@@ -2,5 +2,6 @@
  # filter out all that are not generated
  my %generatables =
                keys %{$unified_info{sources}} ),
+             : ( map { @{$unified_info{shared_sources}->{$_}} }
               sort keys %generatables ),
               @{$unified_info{scripts}} ) );
