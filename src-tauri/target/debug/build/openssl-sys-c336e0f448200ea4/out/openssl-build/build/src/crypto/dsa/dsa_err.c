@@ -1,6 +1,7 @@
  * in the file LICENSE in the source distribution or at
     { ERR_PACK(ERR_LIB_DSA, 0, DSA_R_INVALID_PARAMETERS), "invalid parameters" },
         "missing private key" },
+    { ERR_PACK(ERR_LIB_DSA, 0, DSA_R_TOO_MANY_RETRIES), "too many retries" },
 };
 
 #endif
