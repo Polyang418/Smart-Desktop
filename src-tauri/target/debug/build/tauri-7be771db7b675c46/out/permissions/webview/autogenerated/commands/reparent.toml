@@ -1,2 +1,3 @@
 identifier = "allow-reparent"
 
+identifier = "deny-reparent"
