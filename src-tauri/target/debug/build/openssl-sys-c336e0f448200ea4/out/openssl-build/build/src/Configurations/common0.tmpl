@@ -1,6 +1,7 @@
  # The reason for the complexity is that the build.info files provide
  # filter out all that are not generated
  my %generatables =
+     map { $_ => 1 }
                keys %{$unified_info{sources}} ),
              : ( map { @{$unified_info{shared_sources}->{$_}} }
               sort keys %generatables ),
