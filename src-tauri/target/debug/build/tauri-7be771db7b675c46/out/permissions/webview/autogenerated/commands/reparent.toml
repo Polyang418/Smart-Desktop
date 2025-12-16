@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 identifier = "allow-reparent"
 
 identifier = "deny-reparent"
