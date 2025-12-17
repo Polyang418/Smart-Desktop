@@ -1,4 +1,5 @@
  *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
 /* Found in crypto/pem/pvkfmt.c */
 
     unsigned int *pmagic, unsigned int *pbitlen,
