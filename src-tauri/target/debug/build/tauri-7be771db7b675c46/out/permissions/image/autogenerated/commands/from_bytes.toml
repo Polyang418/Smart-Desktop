@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 
 description = "Enables the from_bytes command without any pre-configured scope."
 commands.allow = ["from_bytes"]
