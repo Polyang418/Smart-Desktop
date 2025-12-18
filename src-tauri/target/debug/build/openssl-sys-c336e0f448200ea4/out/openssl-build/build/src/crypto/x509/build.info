@@ -1,2 +1,3 @@
         x509_trust.c by_file.c by_dir.c by_store.c x509_vpm.c \
         v3_pcia.c v3_pci.c v3_ist.c \
+  SOURCE[../../libcrypto]=x509type.c
