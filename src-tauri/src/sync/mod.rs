@@ -1,0 +1,1 @@
+    pub attempts: i32,
