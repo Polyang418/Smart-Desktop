@@ -1,1 +1,2 @@
+    $HMACASM_s390x=hmac_s390x.c
 SOURCE[../../providers/libfips.a]=$COMMON $HMACASM
