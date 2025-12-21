@@ -4,3 +4,4 @@
  * https://www.openssl.org/source/license.html
 
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000
+#endif
