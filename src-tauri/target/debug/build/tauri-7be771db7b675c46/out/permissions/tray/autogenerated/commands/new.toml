@@ -1,2 +1,3 @@
 # Automatically generated - DO NOT EDIT!
 identifier = "deny-new"
+description = "Denies the new command without any pre-configured scope."
