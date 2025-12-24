@@ -1,2 +1,3 @@
+SUBDIRS=der
 $FIPSCOMMON=provider_util.c capabilities.c bio_prov.c digest_to_nid.c\
 IF[{- !$disabled{module} && !$disabled{shared} -}]
