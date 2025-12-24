@@ -1,2 +1,3 @@
     $HMACASM_s390x=hmac_s390x.c
+SOURCE[../../libcrypto]=$COMMON $HMACASM
 SOURCE[../../providers/libfips.a]=$COMMON $HMACASM
