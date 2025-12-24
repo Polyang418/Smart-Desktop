@@ -1,5 +1,6 @@
  * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
 #pragma once
+#include <openssl/cryptoerr_legacy.h>
 #define OCSP_R_DIGEST_NAME_ERR 106
 #define OCSP_R_NO_REVOKED_TIME 109
 #define OCSP_R_ROOT_CA_NOT_TRUSTED 112
