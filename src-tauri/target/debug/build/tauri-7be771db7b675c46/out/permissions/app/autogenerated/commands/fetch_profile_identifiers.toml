@@ -1,3 +1,4 @@
+# Copyright 2019-2024 Tauri Programme within The Commons Conservancy
 # SPDX-License-Identifier: MIT
 
 description = "Enables the fetch_profile_identifiers command without any pre-configured scope."
