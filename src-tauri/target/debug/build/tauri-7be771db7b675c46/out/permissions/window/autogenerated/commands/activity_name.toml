@@ -1,1 +1,2 @@
 [[permission]]
+commands.deny = ["activity_name"]

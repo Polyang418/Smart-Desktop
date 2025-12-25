@@ -1,1 +1,2 @@
 description = "Enables the bundle_type command without any pre-configured scope."
+identifier = "deny-bundle-type"
