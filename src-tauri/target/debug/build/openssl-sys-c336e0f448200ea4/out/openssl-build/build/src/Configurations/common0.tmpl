@@ -2,6 +2,7 @@
  # filter out all that are not generated
  my %generatables =
      map { $_ => 1 }
+     ( # The sources of stuff may be generated
                keys %{$unified_info{sources}} ),
              : ( map { @{$unified_info{shared_sources}->{$_}} }
               sort keys %generatables ),
