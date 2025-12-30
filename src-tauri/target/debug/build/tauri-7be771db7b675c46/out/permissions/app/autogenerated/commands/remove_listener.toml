@@ -1,4 +1,5 @@
 # Automatically generated - DO NOT EDIT!
 [[permission]]
+identifier = "allow-remove-listener"
 commands.allow = ["remove_listener"]
 [[permission]]
