@@ -1,3 +1,4 @@
 /*
  */
 
+                          ['OSSL_MAC_PARAM_CUSTOM',  'cust', 'octet_string'],
