@@ -1,4 +1,5 @@
 # To run the demos when linked with a shared library (default) ensure that
+                   EVP_PKEY_DSA_paramgen \
 SOURCE[EVP_PKEY_RSA_keygen]=EVP_PKEY_RSA_keygen.c
 
 SOURCE[EVP_PKEY_DSA_paramvalidate]=EVP_PKEY_DSA_paramvalidate.c
