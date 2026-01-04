@@ -1,5 +1,6 @@
 /*
  */
+#include <string.h>
                           ['OSSL_MAC_PARAM_BLOCK_SIZE',              'bsize',  'size_t'],
 
                           ['OSSL_MAC_PARAM_CUSTOM',  'cust', 'octet_string'],
