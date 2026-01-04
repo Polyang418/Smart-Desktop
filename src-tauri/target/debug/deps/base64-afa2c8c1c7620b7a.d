@@ -2,4 +2,5 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libbase64-afa2c8
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\base64-0.23.1\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\base64-0.23.1\src\write\encoder_string_writer.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\base64-0.23.1\src\engine\general_purpose\mod.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\base64-0.23.1\src\engine\simd.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\base64-0.23.1\src\prelude.rs:
