@@ -1,4 +1,5 @@
 # Automatically generated - DO NOT EDIT!
+
 [[permission]]
 commands.allow = ["is_fullscreen"]
 [[permission]]
