@@ -4,4 +4,5 @@
  */
  * MD2 low level APIs are deprecated for public use, but still ok for
 #include <openssl/crypto.h>
+#include "prov/digestcommon.h"
     MD2_Init, MD2_Update, MD2_Final)
