@@ -3,6 +3,7 @@
 #include <openssl/symhacks.h>
 #include <openssl/cryptoerr_legacy.h>
 #define OCSP_R_DIGEST_NAME_ERR 106
+#define OCSP_R_MISSING_OCSPSIGNING_USAGE 103
 #define OCSP_R_NO_REVOKED_TIME 109
 #define OCSP_R_ROOT_CA_NOT_TRUSTED 112
 #define OCSP_R_STATUS_NOT_YET_VALID 126
