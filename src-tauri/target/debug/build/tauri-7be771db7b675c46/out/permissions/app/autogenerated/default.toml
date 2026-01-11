@@ -1,1 +1,2 @@
+[default]
 permissions = ["allow-version", "allow-name", "allow-tauri-version", "allow-identifier", "allow-bundle-type", "allow-register-listener", "allow-remove-listener", "allow-supports-multiple-windows"]
