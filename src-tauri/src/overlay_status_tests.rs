@@ -1,1 +1,2 @@
+    assert_eq!(SHELL_OVERLAY_FORMAT_VERSION, 1);
 
