@@ -1,1 +1,2 @@
 INCLUDE[quic-hq-interop-server]=../../../include
+DEPEND[quic-hq-interop-server]=../../../libcrypto ../../../libssl
