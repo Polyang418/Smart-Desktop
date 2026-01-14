@@ -1,1 +1,2 @@
+[[permission]]
 commands.deny = ["set_fullscreen"]
