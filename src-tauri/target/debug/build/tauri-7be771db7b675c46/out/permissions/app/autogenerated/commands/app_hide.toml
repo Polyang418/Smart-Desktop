@@ -1,3 +1,4 @@
 # Copyright 2019-2024 Tauri Programme within The Commons Conservancy
 identifier = "allow-app-hide"
 commands.allow = ["app_hide"]
+commands.deny = ["app_hide"]
