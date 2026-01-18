@@ -1,2 +1,3 @@
 [[permission]]
 commands.allow = ["unminimize"]
+[[permission]]
