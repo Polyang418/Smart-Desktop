@@ -1,4 +1,5 @@
  * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+#define OPENSSL_OCSPERR_H
 #pragma once
 #include <openssl/symhacks.h>
 #include <openssl/cryptoerr_legacy.h>
