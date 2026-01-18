@@ -1,2 +1,3 @@
 
+identifier = "deny-set-webview-background-color"
 commands.deny = ["set_webview_background_color"]
