@@ -1,1 +1,2 @@
 cargo:rustc-check-cfg=cfg(path_buf_deref_mut)
+cargo:rustc-cfg=path_add_extension
