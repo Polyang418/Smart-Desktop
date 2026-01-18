@@ -1,2 +1,3 @@
+        store_err.c store_lib.c store_result.c store_strings.c store_meth.c
 
 ENDIF
