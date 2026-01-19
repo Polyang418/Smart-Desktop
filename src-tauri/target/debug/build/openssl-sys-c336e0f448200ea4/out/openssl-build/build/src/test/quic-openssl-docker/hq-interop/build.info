@@ -1,2 +1,3 @@
+SOURCE[quic-hq-interop]=quic-hq-interop.c
 INCLUDE[quic-hq-interop-server]=../../../include
 DEPEND[quic-hq-interop-server]=../../../libcrypto ../../../libssl
