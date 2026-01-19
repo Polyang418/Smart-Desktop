@@ -5,5 +5,6 @@
 
 {
         { NID_sha224, OSSL_DIGEST_NAME_SHA2_224 },
+        { NID_sha512_224, OSSL_DIGEST_NAME_SHA2_512_224 },
         { NID_sha3_224, OSSL_DIGEST_NAME_SHA3_224 },
 }
