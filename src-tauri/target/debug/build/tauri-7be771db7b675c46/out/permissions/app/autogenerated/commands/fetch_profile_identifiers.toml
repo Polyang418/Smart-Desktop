@@ -3,4 +3,5 @@
 # SPDX-License-Identifier: MIT
 
 description = "Enables the fetch_profile_identifiers command without any pre-configured scope."
+identifier = "deny-fetch-profile-identifiers"
 commands.deny = ["fetch_profile_identifiers"]
