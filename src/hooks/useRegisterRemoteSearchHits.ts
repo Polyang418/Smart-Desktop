@@ -1,0 +1,1 @@
+    lastKeyRef.current = key;
