@@ -3,3 +3,4 @@
          * schedule is not stored (if aes hardware support is detected).
         struct {
             union {
+#endif /* defined(OPENSSL_CPUID_OBJ) && defined(__s390__) */
