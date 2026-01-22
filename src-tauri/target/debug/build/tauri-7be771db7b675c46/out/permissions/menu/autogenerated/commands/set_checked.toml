@@ -1,3 +1,4 @@
 identifier = "allow-set-checked"
 commands.allow = ["set_checked"]
 description = "Denies the set_checked command without any pre-configured scope."
+commands.deny = ["set_checked"]
