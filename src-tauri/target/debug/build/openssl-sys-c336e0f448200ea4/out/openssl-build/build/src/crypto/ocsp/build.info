@@ -1,1 +1,2 @@
 SOURCE[../../libcrypto]=\
+        ocsp_srv.c ocsp_prn.c ocsp_vfy.c ocsp_err.c v3_ocsp.c
