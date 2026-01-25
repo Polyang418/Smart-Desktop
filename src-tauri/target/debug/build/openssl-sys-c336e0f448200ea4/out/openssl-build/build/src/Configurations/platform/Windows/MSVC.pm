@@ -1,3 +1,4 @@
+package platform::Windows::MSVC;
 use warnings;
 require platform::Windows;
                                     ($_[0]->shlibvariant() // ''));
