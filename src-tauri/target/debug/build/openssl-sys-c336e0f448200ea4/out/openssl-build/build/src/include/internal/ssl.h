@@ -3,6 +3,7 @@
  * in the file LICENSE in the source distribution or at
  * https://www.openssl.org/source/license.html
 #include <openssl/ssl.h>
+
 #pragma once
 
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000

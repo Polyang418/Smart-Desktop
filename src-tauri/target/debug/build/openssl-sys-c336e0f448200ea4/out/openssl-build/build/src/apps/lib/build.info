@@ -1,4 +1,5 @@
 # Auxiliary program source
 IF[{- $config{target} =~ /^(?:VC-|mingw|BC-)/ -}]
 IF[{- !$disabled{apps} -}]
+  LIBS{noinst}=../libapps.a
 ENDIF
