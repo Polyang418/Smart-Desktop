@@ -1,3 +1,4 @@
+#endif
 #ifdef __cplusplus
 extern "C" {
 #define os_toascii _openssl_os_toascii
