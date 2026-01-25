@@ -1,4 +1,5 @@
 #include "ec_local.h"
+
     const unsigned char *sinfo, size_t sinfolen,
     EVP_KDF_CTX *kctx = NULL;
     if ((kctx = EVP_KDF_CTX_new(kdf)) != NULL) {

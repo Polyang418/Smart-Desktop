@@ -1,4 +1,5 @@
  * Copyright 2025 The OpenSSL Project Authors. All Rights Reserved.
 
+{-
                                        filter => \&oids_to_c::filter_to_H });
 /* clang-format on */
