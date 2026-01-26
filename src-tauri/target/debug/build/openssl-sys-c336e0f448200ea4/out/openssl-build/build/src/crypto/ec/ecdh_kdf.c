@@ -1,3 +1,4 @@
+#include <openssl/evp.h>
 #include "ec_local.h"
 
     const unsigned char *sinfo, size_t sinfolen,
