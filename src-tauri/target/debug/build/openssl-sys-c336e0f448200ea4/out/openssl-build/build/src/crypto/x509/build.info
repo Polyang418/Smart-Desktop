@@ -1,3 +1,4 @@
+SOURCE[../../libcrypto]=\
         x509name.c x509_v3.c x509_ext.c x509_att.c \
         x509_trust.c by_file.c by_dir.c by_store.c x509_vpm.c \
         v3_pcia.c v3_pci.c v3_ist.c \
