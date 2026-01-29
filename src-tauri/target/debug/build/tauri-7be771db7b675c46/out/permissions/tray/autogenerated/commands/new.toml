@@ -1,4 +1,5 @@
 # Automatically generated - DO NOT EDIT!
+
 description = "Enables the new command without any pre-configured scope."
 identifier = "deny-new"
 description = "Denies the new command without any pre-configured scope."
