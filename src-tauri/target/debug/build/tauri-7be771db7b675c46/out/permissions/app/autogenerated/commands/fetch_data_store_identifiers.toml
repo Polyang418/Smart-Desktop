@@ -1,1 +1,2 @@
+identifier = "allow-fetch-data-store-identifiers"
 description = "Denies the fetch_data_store_identifiers command without any pre-configured scope."
