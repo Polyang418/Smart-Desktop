@@ -1,4 +1,5 @@
  * this file except in compliance with the License.  You can obtain a copy
+#ifndef OSSL_CRYPTO_PPC_ARCH_H
 
 #define PPC_ALTIVEC (1 << 1)
 #define PPC_FPU (1 << 3)
