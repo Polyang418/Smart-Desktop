@@ -1,0 +1,1 @@
+cargo:rerun-if-changed=crypto\perlasm\x86_64-xlate.pl

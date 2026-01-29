@@ -1,3 +1,4 @@
+ * internal use.
 #include <openssl/evp.h>
 #include "ec_local.h"
 
