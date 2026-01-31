@@ -6,6 +6,7 @@
      ( # The sources of stuff may be generated
                keys %{$unified_info{sources}} ),
              : ( map { @{$unified_info{shared_sources}->{$_}} }
+         ( map { $_ eq "" ? () : @{$unified_info{depends}->{$_}} }
               sort keys %generatables ),
               @{$unified_info{scripts}} ) );
 

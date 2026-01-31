@@ -1,2 +1,3 @@
 LIBS=../../libcrypto
 # idea functions, so we must include them directly in liblegacy.a
+IF[{- $disabled{'deprecated-3.0'} && !$disabled{module} && !$disabled{shared} -}]
