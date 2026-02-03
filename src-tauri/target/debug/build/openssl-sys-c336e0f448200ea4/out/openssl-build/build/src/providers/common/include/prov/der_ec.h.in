@@ -5,4 +5,5 @@
 /* Well known OIDs precompiled */
 /* clang-format off */
                                      { dir => $config{sourcedir},
+-}
 
