@@ -1,4 +1,5 @@
  * internal use.
+#include "internal/deprecated.h"
 #include <openssl/evp.h>
 #include "ec_local.h"
 
