@@ -1,0 +1,1 @@
+            | (hdr->reserved << 3)
