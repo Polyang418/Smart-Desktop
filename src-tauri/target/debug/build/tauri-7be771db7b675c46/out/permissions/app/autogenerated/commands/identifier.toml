@@ -3,3 +3,4 @@
 
 description = "Enables the identifier command without any pre-configured scope."
 commands.allow = ["identifier"]
+[[permission]]
