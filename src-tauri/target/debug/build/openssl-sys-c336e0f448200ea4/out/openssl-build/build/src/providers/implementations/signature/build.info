@@ -1,3 +1,4 @@
+$LMS_GOAL=../../libdefault.a ../../libfips.a
 
   SOURCE[$DSA_GOAL]=dsa_sig.c
   SOURCE[$EC_GOAL]=ecdsa_sig.c
