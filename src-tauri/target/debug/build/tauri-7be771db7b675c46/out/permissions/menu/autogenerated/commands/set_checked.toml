@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 identifier = "allow-set-checked"
 commands.allow = ["set_checked"]
 description = "Denies the set_checked command without any pre-configured scope."
