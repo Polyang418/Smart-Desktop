@@ -2,6 +2,7 @@
 #ifdef __cplusplus
 extern "C" {
 #define os_toascii _openssl_os_toascii
+#define ascii2ebcdic _openssl_ascii2ebcdic
 extern const unsigned char os_toascii[256];
 
 #endif
