@@ -3,6 +3,7 @@
 /* Found in crypto/pem/pvkfmt.c */
 
     unsigned int *pmagic, unsigned int *pbitlen,
+    unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
     int ispub);
 
