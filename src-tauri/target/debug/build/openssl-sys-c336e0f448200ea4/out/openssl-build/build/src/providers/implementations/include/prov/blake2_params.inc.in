@@ -1,5 +1,6 @@
 /*
  * Copyright 2025 The OpenSSL Project Authors. All Rights Reserved.
+ *
  */
 #include <string.h>
                           ['OSSL_MAC_PARAM_BLOCK_SIZE',              'bsize',  'size_t'],

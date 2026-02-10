@@ -1,3 +1,4 @@
 # SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 description = "Enables the webview_show command without any pre-configured scope."
 [[permission]]

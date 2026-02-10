@@ -3,4 +3,5 @@
 
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
+    dc->width = maxlen + 2;
     dc->columns = (80 - 1) / dc->width;
