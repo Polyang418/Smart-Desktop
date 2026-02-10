@@ -1,5 +1,6 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * https://www.openssl.org/source/license.html
+#ifndef OPENSSL_NO_DH
 
 
 #ifdef __cplusplus

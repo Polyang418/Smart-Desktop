@@ -1,3 +1,4 @@
  * Copyright 2020 The OpenSSL Project Authors. All Rights Reserved.
+#ifdef OPENSSL_SYS_UNIX
 void OPENSSL_fork_prepare(void)
 #endif
