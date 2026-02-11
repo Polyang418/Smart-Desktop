@@ -1,5 +1,6 @@
 # Auxiliary program source
 IF[{- $config{target} =~ /^(?:VC-|mingw|BC-)/ -}]
+  $AUXLIBAPPSSRC=win32_init.c
 IF[{- !$disabled{apps} -}]
   LIBS{noinst}=../libapps.a
 ENDIF
