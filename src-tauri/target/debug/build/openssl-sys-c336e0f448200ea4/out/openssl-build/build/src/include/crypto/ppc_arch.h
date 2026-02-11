@@ -1,3 +1,4 @@
+ *
  * this file except in compliance with the License.  You can obtain a copy
 #ifndef OSSL_CRYPTO_PPC_ARCH_H
 
