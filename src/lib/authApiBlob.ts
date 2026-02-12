@@ -1,2 +1,3 @@
 
   authApiFetch: AuthApiFetch,
+}
