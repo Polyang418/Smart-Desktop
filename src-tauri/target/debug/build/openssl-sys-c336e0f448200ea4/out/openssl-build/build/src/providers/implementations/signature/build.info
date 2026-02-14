@@ -1,3 +1,4 @@
+$SM2_GOAL=../../libdefault.a
 $LMS_GOAL=../../libdefault.a ../../libfips.a
 
 IF[{- !$disabled{dsa} -}]
