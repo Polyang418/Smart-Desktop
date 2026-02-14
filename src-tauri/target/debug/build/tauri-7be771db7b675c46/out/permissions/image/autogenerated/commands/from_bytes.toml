@@ -2,4 +2,5 @@
 
 description = "Enables the from_bytes command without any pre-configured scope."
 commands.allow = ["from_bytes"]
+identifier = "deny-from-bytes"
 description = "Denies the from_bytes command without any pre-configured scope."
