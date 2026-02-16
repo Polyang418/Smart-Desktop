@@ -3,3 +3,4 @@
  */
 static const char *point_format_options[] = {
 static const char *asn1_encoding_options[] = {
+    "explicit",
