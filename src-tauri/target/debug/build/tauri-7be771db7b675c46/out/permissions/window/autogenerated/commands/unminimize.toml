@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 [[permission]]
 commands.allow = ["unminimize"]
 [[permission]]
