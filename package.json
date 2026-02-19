@@ -1,2 +1,3 @@
   "name": "smartshare-desktop",
+    "tauri:build:windows-xwin-clang": "node scripts/block-cargo-xwin-non-windows.mjs && XWIN_CROSS_COMPILER=clang tauri build --runner cargo-xwin --target x86_64-pc-windows-msvc",
     "vitest": "^2.1.9"
