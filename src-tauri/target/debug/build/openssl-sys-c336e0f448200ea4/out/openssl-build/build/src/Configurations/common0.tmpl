@@ -4,6 +4,7 @@
  my %generatables =
      map { $_ => 1 }
      ( # The sources of stuff may be generated
+         ( map { @{$unified_info{sources}->{$_}} }
                keys %{$unified_info{sources}} ),
              : ( map { @{$unified_info{shared_sources}->{$_}} }
          ( map { $_ eq "" ? () : @{$unified_info{depends}->{$_}} }
