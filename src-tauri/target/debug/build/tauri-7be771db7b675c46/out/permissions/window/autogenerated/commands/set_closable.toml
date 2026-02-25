@@ -2,4 +2,5 @@
 
 [[permission]]
 identifier = "allow-set-closable"
+
 identifier = "deny-set-closable"
