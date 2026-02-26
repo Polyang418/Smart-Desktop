@@ -5,3 +5,4 @@
     let cfg = DaemonListenConfig {
         named_pipe_path: args
 
+mod smartshare_daemon_tests;
