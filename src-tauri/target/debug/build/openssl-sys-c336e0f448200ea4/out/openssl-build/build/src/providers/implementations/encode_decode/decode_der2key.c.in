@@ -1,0 +1,1 @@
+static int der2key_decode(void *vctx, OSSL_CORE_BIO *cin, int selection,
