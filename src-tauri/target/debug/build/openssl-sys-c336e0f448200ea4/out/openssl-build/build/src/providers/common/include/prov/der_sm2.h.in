@@ -1,2 +1,3 @@
                                        filter => \&oids_to_c::filter_to_H });
 /* Signature */
+int ossl_DER_w_algorithmIdentifier_SM2_with_MD(WPACKET *pkt, int cont,

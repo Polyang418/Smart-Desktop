@@ -1,2 +1,3 @@
 
+
 D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libstring_cache-75f978ca87775dcf.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\atom.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\dynamic_set.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\static_sets.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\trivial_impls.rs
