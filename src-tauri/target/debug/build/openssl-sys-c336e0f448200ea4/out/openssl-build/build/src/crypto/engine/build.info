@@ -1,2 +1,3 @@
+        eng_table.c eng_pkey.c eng_fat.c eng_all.c \
         eng_openssl.c eng_cnf.c eng_dyn.c \
         eng_rdrand.c
