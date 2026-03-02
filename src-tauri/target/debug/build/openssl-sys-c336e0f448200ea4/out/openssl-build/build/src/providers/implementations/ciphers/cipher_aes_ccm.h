@@ -7,4 +7,5 @@
 #if defined(OPENSSL_CPUID_OBJ) && defined(__s390__)
         struct {
             union {
+                unsigned long long g[2];
 #endif /* defined(OPENSSL_CPUID_OBJ) && defined(__s390__) */
