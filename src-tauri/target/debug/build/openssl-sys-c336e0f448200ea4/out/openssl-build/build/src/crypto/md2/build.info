@@ -1,4 +1,5 @@
 LIBS=../../libcrypto
+
 SOURCE[../../libcrypto]=md2_dgst.c md2_one.c
 
 # MD2 functions, so we must include them directly in liblegacy.a
