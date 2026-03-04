@@ -7,3 +7,4 @@
  * understands the corresponding command line qualifier.
 /* restore state.  Must correspond to the save in __decc_include_prologue.h */
 # pragma names restore
+#endif
