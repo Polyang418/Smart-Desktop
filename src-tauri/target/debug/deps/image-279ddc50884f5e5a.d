@@ -13,4 +13,5 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imag
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\images\sub_image.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\io\encoder.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\io\limits.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\traits.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\utils\mod.rs:
