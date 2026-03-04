@@ -1,3 +1,4 @@
+ */
 
         ARIA_KEY ks;
     } ks; /* ARIA key schedule to use */
