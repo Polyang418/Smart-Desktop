@@ -1,3 +1,4 @@
+ *
  * in the file LICENSE in the source distribution or at
 
 typedef struct prov_aria_gcm_ctx_st {
