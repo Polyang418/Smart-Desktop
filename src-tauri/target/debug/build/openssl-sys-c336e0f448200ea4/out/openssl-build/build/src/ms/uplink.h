@@ -1,5 +1,6 @@
 /*
  * this file except in compliance with the License.  You can obtain a copy
+
 extern void *OPENSSL_UplinkTable[];
 
 #define UP_fread (*(size_t (*)(void *, size_t, size_t, void *))OPENSSL_UplinkTable[APPLINK_FREAD])

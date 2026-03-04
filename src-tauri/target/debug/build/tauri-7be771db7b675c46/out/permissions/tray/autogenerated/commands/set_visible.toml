@@ -1,3 +1,4 @@
+# Copyright 2019-2024 Tauri Programme within The Commons Conservancy
 # Automatically generated - DO NOT EDIT!
 
 description = "Denies the set_visible command without any pre-configured scope."
