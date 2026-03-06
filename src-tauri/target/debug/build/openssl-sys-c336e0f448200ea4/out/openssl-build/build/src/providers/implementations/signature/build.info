@@ -3,6 +3,7 @@ $LMS_GOAL=../../libdefault.a ../../libfips.a
 
 IF[{- !$disabled{dsa} -}]
   SOURCE[$DSA_GOAL]=dsa_sig.c
+ENDIF
   SOURCE[$EC_GOAL]=ecdsa_sig.c
     SOURCE[$EC_GOAL]=eddsa_sig.c
   SOURCE[$SM2_GOAL]=sm2_sig.c
