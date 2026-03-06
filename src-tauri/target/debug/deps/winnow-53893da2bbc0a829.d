@@ -4,4 +4,5 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winn
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winnow-1.0.5\src\stream\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winnow-1.0.5\src\stream\bstr.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winnow-1.0.5\src\stream\locating.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winnow-1.0.5\src\stream\partial.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winnow-1.0.5\src\../examples/css/parser.rs:
