@@ -4,3 +4,4 @@
 {-
                                        filter => \&oids_to_c::filter_to_H });
 /* clang-format on */
+int ossl_DER_w_algorithmIdentifier_SLH_DSA(WPACKET *pkt, int tag, SLH_DSA_KEY *key);
