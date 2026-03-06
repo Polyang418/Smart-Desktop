@@ -2,3 +2,4 @@
 
 PROGRAMS{noinst} = server
 SOURCE[server]=server.c
+DEPEND[server]=../../../libcrypto ../../../libssl
