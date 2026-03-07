@@ -1,5 +1,6 @@
 /*
  * Copyright 2019-2020 The OpenSSL Project Authors. All Rights Reserved.
+#include "prov/ciphercommon_ccm.h"
         OSSL_UNION_ALIGN;
         /*-
          * schedule is not stored (if aes hardware support is detected).
