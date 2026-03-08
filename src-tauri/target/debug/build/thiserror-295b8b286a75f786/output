@@ -1,1 +1,2 @@
+cargo:rustc-check-cfg=cfg(error_generic_member_access)
 cargo:rustc-check-cfg=cfg(thiserror_nightly_testing)

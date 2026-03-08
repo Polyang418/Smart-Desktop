@@ -3,6 +3,7 @@
  *
  */
 #include <string.h>
+{- produce_param_decoder('blake2_get_ctx',
                           ['OSSL_MAC_PARAM_BLOCK_SIZE',              'bsize',  'size_t'],
 
                          (['OSSL_MAC_PARAM_SIZE',    'size', 'size_t'],
