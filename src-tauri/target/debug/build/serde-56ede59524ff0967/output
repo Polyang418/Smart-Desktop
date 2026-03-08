@@ -1,4 +1,5 @@
 cargo:rerun-if-changed=build.rs
+cargo:rustc-check-cfg=cfg(no_core_cstr)
 cargo:rustc-check-cfg=cfg(no_serde_derive)
 cargo:rustc-check-cfg=cfg(no_std_atomic64)
 cargo:rustc-check-cfg=cfg(no_target_has_atomic)
