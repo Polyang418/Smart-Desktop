@@ -1,3 +1,4 @@
 # SPDX-License-Identifier: Apache-2.0
+identifier = "allow-bundle-type"
 description = "Enables the bundle_type command without any pre-configured scope."
 identifier = "deny-bundle-type"
