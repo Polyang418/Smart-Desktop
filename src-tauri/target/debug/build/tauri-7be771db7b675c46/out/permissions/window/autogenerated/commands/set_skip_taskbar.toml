@@ -2,4 +2,5 @@
 # SPDX-License-Identifier: MIT
 description = "Enables the set_skip_taskbar command without any pre-configured scope."
 
+[[permission]]
 commands.deny = ["set_skip_taskbar"]
