@@ -1,5 +1,6 @@
 
     $HMACASM_s390x=hmac_s390x.c
+  ENDIF
 
   ENDIF
 SOURCE[../../libcrypto]=$COMMON $HMACASM
