@@ -1,3 +1,4 @@
+ * {- join("\n * ", @autowarntext) -}
  * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
 
 /* Well known OIDs precompiled */
