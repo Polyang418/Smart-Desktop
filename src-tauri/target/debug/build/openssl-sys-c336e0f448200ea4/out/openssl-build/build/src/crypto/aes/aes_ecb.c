@@ -1,6 +1,7 @@
 
 
 /*
+ * AES_encrypt/AES_decrypt are deprecated - but we need to use them to implement
  */
 
 #include <openssl/aes.h>
