@@ -1,1 +1,2 @@
 [[permission]]
+commands.allow = ["set_size"]
