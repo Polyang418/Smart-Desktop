@@ -3,3 +3,4 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "deny-set-simple-fullscreen"
