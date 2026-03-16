@@ -4,6 +4,7 @@
  * https://www.openssl.org/source/license.html
 #include <openssl/ssl.h>
 
+#ifndef OSSL_INTERNAL_SSL_H
 #pragma once
     const void *buf, size_t len, SSL *ssl, void *arg);
 
