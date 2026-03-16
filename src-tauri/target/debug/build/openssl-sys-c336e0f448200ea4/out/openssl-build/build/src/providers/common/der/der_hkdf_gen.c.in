@@ -4,5 +4,6 @@
 #include "prov/der_hkdf.h"
 /* Well known OIDs precompiled */
 /* clang-format off */
+{-
     $OUT = oids_to_c::process_leaves('providers/common/der/HKDF.asn1',
 -}

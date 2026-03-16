@@ -1,1 +1,2 @@
 cargo:rustc-check-cfg=cfg(desktop)
+cargo:rustc-cfg=desktop
