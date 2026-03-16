@@ -1,5 +1,6 @@
  * Copyright 2016 The OpenSSL Project Authors. All Rights Reserved.
  *
+ * https://www.openssl.org/source/license.html
 DEFINE_STACK_OF(NAME_FUNCS)
 DEFINE_LHASH_OF_EX(OBJ_NAME);
 DEFINE_LHASH_OF_EX(ADDED_OBJ);
