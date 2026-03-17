@@ -1,1 +1,2 @@
+LIBS=../../libcrypto
         cms_pwri.c cms_kari.c cms_rsa.c cms_dh.c cms_ec.c cms_kem.c cms_kemri.c
