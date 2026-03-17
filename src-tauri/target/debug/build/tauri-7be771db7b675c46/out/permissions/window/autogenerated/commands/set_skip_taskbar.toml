@@ -3,4 +3,5 @@
 description = "Enables the set_skip_taskbar command without any pre-configured scope."
 
 [[permission]]
+identifier = "deny-set-skip-taskbar"
 commands.deny = ["set_skip_taskbar"]
