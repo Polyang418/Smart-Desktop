@@ -6,6 +6,7 @@
 
     return 1;
 
+static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
     hw_x86_64_sm4_gcm_initkey,
     ossl_gcm_one_shot
 };
