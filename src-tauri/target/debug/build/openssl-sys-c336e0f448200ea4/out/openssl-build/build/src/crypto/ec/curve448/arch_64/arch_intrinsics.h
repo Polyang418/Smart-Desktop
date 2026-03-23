@@ -5,3 +5,4 @@
 #define OSSL_CRYPTO_EC_CURVE448_ARCH_64_INTRINSICS_H
 
 
+#define word_is_zero(a) constant_time_is_zero_64(a)
