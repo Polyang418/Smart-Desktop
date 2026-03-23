@@ -8,3 +8,4 @@
         CASE_OID(NID_SLH_DSA_SHAKE_128s, id_slh_dsa_shake_128s);
     default:
     }
+    return ossl_DER_w_begin_sequence(pkt, tag)
