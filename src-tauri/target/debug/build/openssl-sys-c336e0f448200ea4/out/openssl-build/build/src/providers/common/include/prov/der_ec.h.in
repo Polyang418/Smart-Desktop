@@ -9,4 +9,5 @@
 {-
                                      { dir => $config{sourcedir},
 -}
+/* clang-format on */
 
