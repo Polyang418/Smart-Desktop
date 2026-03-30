@@ -5,6 +5,7 @@
         OSSL_UNION_ALIGN;
         /*-
          * schedule is not stored (if aes hardware support is detected).
+        struct {
         } ks;
 #if defined(OPENSSL_CPUID_OBJ) && defined(__s390__)
         struct {
