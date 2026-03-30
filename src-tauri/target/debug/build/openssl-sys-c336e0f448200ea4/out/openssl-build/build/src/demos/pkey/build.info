@@ -1,6 +1,7 @@
 # To run the demos when linked with a shared library (default) ensure that
                    EVP_PKEY_DSA_keygen \
                    EVP_PKEY_DSA_paramgen \
+                   EVP_PKEY_DSA_paramvalidate \
 
 INCLUDE[EVP_PKEY_EC_keygen]=../../include
 
