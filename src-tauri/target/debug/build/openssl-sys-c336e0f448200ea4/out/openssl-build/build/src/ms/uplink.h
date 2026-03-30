@@ -4,6 +4,7 @@
 
 extern void *OPENSSL_UplinkTable[];
 
+#define UP_stdout (*(void *(*)(void))OPENSSL_UplinkTable[APPLINK_STDOUT])()
 #define UP_fread (*(size_t (*)(void *, size_t, size_t, void *))OPENSSL_UplinkTable[APPLINK_FREAD])
 #define UP_fwrite (*(size_t (*)(const void *, size_t, size_t, void *))OPENSSL_UplinkTable[APPLINK_FWRITE])
 #define UP_feof (*(int (*)(void *))OPENSSL_UplinkTable[APPLINK_FEOF])
