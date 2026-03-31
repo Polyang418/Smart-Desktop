@@ -1,1 +1,2 @@
 SOURCE[../../libcrypto]=\
+        pk7_mime.c bio_pk7.c

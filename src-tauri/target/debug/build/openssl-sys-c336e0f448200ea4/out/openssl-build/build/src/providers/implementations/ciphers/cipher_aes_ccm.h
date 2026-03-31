@@ -11,6 +11,7 @@
         struct {
             union {
                 unsigned long long g[2];
+                unsigned char b[AES_BLOCK_SIZE];
 #endif /* defined(OPENSSL_CPUID_OBJ) && defined(__s390__) */
     } ccm;
 
