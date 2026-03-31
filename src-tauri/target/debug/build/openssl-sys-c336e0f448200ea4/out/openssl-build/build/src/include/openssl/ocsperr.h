@@ -5,6 +5,7 @@
 #include <openssl/symhacks.h>
 #include <openssl/cryptoerr_legacy.h>
 
+
 /*
 #define OCSP_R_DIGEST_ERR 102
 #define OCSP_R_DIGEST_NAME_ERR 106
