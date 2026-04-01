@@ -1,3 +1,4 @@
 
 $RSA_GOAL=../../libdefault.a ../../libfips.a
 
+ENDIF

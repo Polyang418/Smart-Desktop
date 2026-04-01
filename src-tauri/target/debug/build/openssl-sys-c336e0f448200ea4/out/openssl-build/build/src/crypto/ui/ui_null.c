@@ -7,3 +7,4 @@
 
 {
     return &ui_null;
+}
