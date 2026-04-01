@@ -5,3 +5,4 @@ description = "Enables the is_fullscreen command without any pre-configured scop
 commands.allow = ["is_fullscreen"]
 
 [[permission]]
+commands.deny = ["is_fullscreen"]
