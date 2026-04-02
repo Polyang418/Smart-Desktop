@@ -6,3 +6,4 @@
 
 
 #define word_is_zero(a) constant_time_is_zero_64(a)
+
