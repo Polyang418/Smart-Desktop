@@ -3,6 +3,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * https://www.openssl.org/source/license.html
  */
+#include <openssl/asn1.h>
 #include <openssl/pkcs7.h>
 #include <openssl/bio.h>
 BIO *BIO_new_PKCS7(BIO *out, PKCS7 *p7)
