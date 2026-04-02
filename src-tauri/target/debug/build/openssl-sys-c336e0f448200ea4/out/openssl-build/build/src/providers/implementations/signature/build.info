@@ -14,6 +14,7 @@ DEPEND[eddsa_sig.o]=../../common/include/prov/der_ecx.h
 DEPEND[sm2_sig.o]=../../common/include/prov/der_sm2.h
 
 ENDIF
+
   SOURCE[$ML_DSA_GOAL]=ml_dsa_sig.c
 ENDIF
   SOURCE[$DSA_GOAL]=slh_dsa_sig.c
