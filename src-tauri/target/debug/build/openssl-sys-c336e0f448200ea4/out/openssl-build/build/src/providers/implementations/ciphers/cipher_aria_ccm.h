@@ -5,4 +5,5 @@
         ARIA_KEY ks;
     } ks; /* ARIA key schedule to use */
 } PROV_ARIA_CCM_CTX;
+
 const PROV_CCM_HW *ossl_prov_aria_hw_ccm(size_t keylen);
