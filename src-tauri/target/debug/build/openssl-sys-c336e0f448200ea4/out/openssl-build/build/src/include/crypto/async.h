@@ -3,6 +3,7 @@
  * https://www.openssl.org/source/license.html
  */
 #pragma once
+
 #include <openssl/async.h>
 void async_deinit(void);
 #endif
