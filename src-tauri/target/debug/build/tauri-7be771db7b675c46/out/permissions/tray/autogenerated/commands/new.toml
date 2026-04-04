@@ -3,5 +3,6 @@
 [[permission]]
 description = "Enables the new command without any pre-configured scope."
 
+[[permission]]
 identifier = "deny-new"
 description = "Denies the new command without any pre-configured scope."
