@@ -5,6 +5,7 @@
  */
 #pragma once
 
+#include <openssl/opensslconf.h>
 
 #ifdef __cplusplus
 int ossl_err_load_UI_strings(void);
