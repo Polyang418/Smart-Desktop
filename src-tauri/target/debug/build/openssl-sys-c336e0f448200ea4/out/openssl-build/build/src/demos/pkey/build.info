@@ -2,6 +2,7 @@
                    EVP_PKEY_DSA_keygen \
                    EVP_PKEY_DSA_paramgen \
                    EVP_PKEY_DSA_paramvalidate \
+                   EVP_PKEY_DSA_paramfromdata
 
 INCLUDE[EVP_PKEY_EC_keygen]=../../include
 
