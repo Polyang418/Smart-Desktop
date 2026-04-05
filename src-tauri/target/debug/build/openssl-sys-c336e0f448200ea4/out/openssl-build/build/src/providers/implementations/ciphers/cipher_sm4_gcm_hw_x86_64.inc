@@ -2,6 +2,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 /*-
                                      const unsigned char *key,
+{
     SM4_KEY *ks = &actx->ks.ks;
 
     return 1;
