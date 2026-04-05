@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 identifier = "allow-rgba"
+description = "Enables the rgba command without any pre-configured scope."
 commands.allow = ["rgba"]
 [[permission]]
 description = "Denies the rgba command without any pre-configured scope."
