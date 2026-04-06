@@ -1,3 +1,4 @@
+identifier = "allow-text"
 description = "Enables the text command without any pre-configured scope."
 
 [[permission]]
