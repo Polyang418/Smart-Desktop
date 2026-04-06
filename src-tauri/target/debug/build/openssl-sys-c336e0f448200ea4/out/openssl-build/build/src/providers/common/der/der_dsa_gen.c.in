@@ -10,3 +10,4 @@
 #include "prov/der_dsa.h"
 
 {-
+                                       filter => \&oids_to_c::filter_to_C });
