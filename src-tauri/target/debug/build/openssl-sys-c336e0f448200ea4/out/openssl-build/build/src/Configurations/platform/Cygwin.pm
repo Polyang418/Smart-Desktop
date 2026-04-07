@@ -6,5 +6,6 @@ require platform::mingw;
 
 sub sharedname {
     my $lib = platform::mingw->sharedname(@_);
+    return $lib;
 }
 1;
