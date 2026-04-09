@@ -8,6 +8,7 @@ ENDIF
     SOURCE[$EC_GOAL]=eddsa_sig.c
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
+SOURCE[$RSA_GOAL]=rsa_sig.c
 
 DEPEND[rsa_sig.o]=../../common/include/prov/der_rsa.h
 DEPEND[eddsa_sig.o]=../../common/include/prov/der_ecx.h
