@@ -7,6 +7,7 @@
 #endif
 #ifndef OPENSSL_NO_DH
 
+int ossl_err_load_DH_strings(void);
 
 #ifdef __cplusplus
 }
