@@ -1,2 +1,3 @@
+LIBS=../../libcrypto
 SOURCE[../../libcrypto]=\
         ts_rsp_sign.c ts_rsp_verify.c ts_verify_ctx.c ts_lib.c ts_conf.c \
