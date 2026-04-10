@@ -3,6 +3,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 #define OPENSSL_OCSPERR_H
 #pragma once
+
 #include <openssl/symhacks.h>
 #include <openssl/cryptoerr_legacy.h>
 
