@@ -6,3 +6,4 @@ IF[{- !$disabled{apps} -}]
   LIBS{noinst}=../libapps.a
 ENDIF
 IF[{- !$disabled{srp} -}]
+ENDIF
