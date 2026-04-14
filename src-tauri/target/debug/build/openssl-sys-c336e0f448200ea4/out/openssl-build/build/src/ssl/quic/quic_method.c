@@ -7,4 +7,5 @@ IMPLEMENT_quic_meth_func(OSSL_QUIC_ANY_VERSION,
     ssl_undefined_function,
 IMPLEMENT_quic_meth_func(OSSL_QUIC_ANY_VERSION,
     OSSL_QUIC_client_thread_method,
+    OSSL_QUIC_server_method,
     ssl_undefined_function, ssl3_undef_enc_method)
