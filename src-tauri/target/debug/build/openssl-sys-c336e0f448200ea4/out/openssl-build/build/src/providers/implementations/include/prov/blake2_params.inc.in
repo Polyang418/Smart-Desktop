@@ -10,3 +10,4 @@
                          (['OSSL_MAC_PARAM_SIZE',    'size', 'size_t'],
                           ['OSSL_MAC_PARAM_KEY',     'key',  'octet_string'],
                           ['OSSL_MAC_PARAM_CUSTOM',  'cust', 'octet_string'],
+                          ['OSSL_MAC_PARAM_SALT',    'salt', 'octet_string'],
