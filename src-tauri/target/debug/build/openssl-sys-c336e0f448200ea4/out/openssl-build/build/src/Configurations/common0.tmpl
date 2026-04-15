@@ -10,6 +10,7 @@
              : ( map { @{$unified_info{shared_sources}->{$_}} }
          ( map { $_ eq "" ? () : @{$unified_info{depends}->{$_}} }
               sort keys %generatables ),
+            # Scripts are assumed to be generated, so add them too
               @{$unified_info{scripts}} ) );
 
  # Avoid strange output

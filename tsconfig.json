@@ -1,4 +1,5 @@
     "lib": [
+    "moduleResolution": "bundler",
     "jsx": "react-jsx",
     "strict": true,
     "types": [
