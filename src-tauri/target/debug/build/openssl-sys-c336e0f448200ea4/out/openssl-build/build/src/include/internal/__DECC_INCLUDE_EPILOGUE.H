@@ -4,3 +4,4 @@
  * after each header file from this directory
  */
 
+#pragma names restore
