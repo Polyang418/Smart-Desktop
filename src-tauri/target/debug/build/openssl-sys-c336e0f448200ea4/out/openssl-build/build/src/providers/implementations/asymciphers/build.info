@@ -1,4 +1,5 @@
 
 $RSA_GOAL=../../libdefault.a ../../libfips.a
 
+IF[{- !$disabled{"sm2"} -}]
 ENDIF
