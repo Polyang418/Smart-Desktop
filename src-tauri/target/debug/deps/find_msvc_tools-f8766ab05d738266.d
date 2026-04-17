@@ -5,3 +5,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\find
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\find-msvc-tools-0.1.17\src\windows_link.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\find-msvc-tools-0.1.17\src\com.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\find-msvc-tools-0.1.17\src\setup_config.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\find-msvc-tools-0.1.17\src\vs_instances.rs:
