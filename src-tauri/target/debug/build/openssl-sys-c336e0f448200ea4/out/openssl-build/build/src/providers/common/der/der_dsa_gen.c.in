@@ -9,5 +9,6 @@
 #include "internal/deprecated.h"
 #include "prov/der_dsa.h"
 
+/* Well known OIDs precompiled */
 {-
                                        filter => \&oids_to_c::filter_to_C });
