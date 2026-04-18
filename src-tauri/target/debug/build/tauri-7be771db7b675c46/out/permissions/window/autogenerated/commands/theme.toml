@@ -3,4 +3,5 @@
 
 [[permission]]
 [[permission]]
+identifier = "deny-theme"
 commands.deny = ["theme"]
