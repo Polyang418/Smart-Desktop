@@ -1,6 +1,7 @@
  * https://www.openssl.org/source/license.html
 
 #include <openssl/e_os2.h>
+#include "prov/providercommon.h"
 void ossl_set_error_state(const char *type)
 }
 
