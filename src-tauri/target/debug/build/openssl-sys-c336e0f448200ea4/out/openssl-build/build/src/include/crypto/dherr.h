@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
 
 #ifdef __cplusplus
+extern "C" {
 #endif
 #ifndef OPENSSL_NO_DH
 
