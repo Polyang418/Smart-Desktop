@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
 [[permission]]
+description = "Enables the webview_position command without any pre-configured scope."
 description = "Denies the webview_position command without any pre-configured scope."
 commands.deny = ["webview_position"]
