@@ -8,6 +8,7 @@
     size_t i;
         return NID_undef;
     for (i = 0; i < it_len; i++)
+}
 
  * See FIPS 180-4 "Secure Hash Standard" and FIPS 202 - SHA-3.
  */
