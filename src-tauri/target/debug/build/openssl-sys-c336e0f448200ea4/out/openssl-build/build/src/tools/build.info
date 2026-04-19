@@ -1,3 +1,4 @@
    "" -}
 IF[{- !$disabled{apps} -}]
+  SCRIPTS={- $c_rehash_name -}
 ENDIF
