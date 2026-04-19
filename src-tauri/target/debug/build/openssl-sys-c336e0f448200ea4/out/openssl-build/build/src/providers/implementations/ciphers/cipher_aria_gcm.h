@@ -4,6 +4,7 @@
  * in the file LICENSE in the source distribution or at
 #include "crypto/aria.h"
 #include "prov/ciphercommon.h"
+#include "prov/ciphercommon_gcm.h"
 
 typedef struct prov_aria_gcm_ctx_st {
     PROV_GCM_CTX base; /* must be first entry in struct */
