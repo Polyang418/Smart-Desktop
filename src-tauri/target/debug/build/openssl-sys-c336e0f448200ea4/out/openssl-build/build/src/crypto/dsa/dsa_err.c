@@ -2,6 +2,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * in the file LICENSE in the source distribution or at
 #include <openssl/dsaerr.h>
+#ifndef OPENSSL_NO_DSA
 
 
 static const ERR_STRING_DATA DSA_str_reasons[] = {
