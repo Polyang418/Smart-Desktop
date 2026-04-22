@@ -4,3 +4,4 @@
 #include "prov/ciphercommon.h"
 typedef struct prov_sm4_ccm_ctx_st {
         OSSL_UNION_ALIGN;
+} PROV_SM4_CCM_CTX;
