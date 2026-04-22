@@ -1,1 +1,2 @@
 cargo:rustc-check-cfg=cfg(stable_vpclmulqdq)
+cargo:rustc-cfg=stable_vpclmulqdq
