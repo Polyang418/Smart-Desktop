@@ -20,5 +20,6 @@ static const ERR_STRING_DATA DSA_str_reasons[] = {
 
 #endif
 
+int ossl_err_load_DSA_strings(void)
 #endif
 #else
