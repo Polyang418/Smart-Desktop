@@ -12,3 +12,4 @@
 /* Well known OIDs precompiled */
 {-
                                        filter => \&oids_to_c::filter_to_C });
+/* clang-format on */
