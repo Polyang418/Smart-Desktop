@@ -2,5 +2,6 @@
 identifier = "allow-activity-name"
 description = "Enables the activity_name command without any pre-configured scope."
 
+[[permission]]
 description = "Denies the activity_name command without any pre-configured scope."
 commands.deny = ["activity_name"]
