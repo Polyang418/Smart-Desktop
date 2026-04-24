@@ -1,6 +1,7 @@
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\assign.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\delete.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\resolve.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\token.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\index.rs:
 # env-dep:CARGO_PKG_VERSION=0.8.2
