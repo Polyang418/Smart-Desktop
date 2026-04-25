@@ -1,0 +1,1 @@
+use OpenSSL::stackhash qw(generate_stack_macros);
