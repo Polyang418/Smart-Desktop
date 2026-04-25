@@ -23,4 +23,5 @@ static const ERR_STRING_DATA DSA_str_reasons[] = {
 
 int ossl_err_load_DSA_strings(void)
 #endif
+    return 1;
 #else
