@@ -1,1 +1,2 @@
 cargo:rerun-if-changed=build.rs
+cargo:rustc-check-cfg=cfg(fast_arithmetic, values("32", "64"))
