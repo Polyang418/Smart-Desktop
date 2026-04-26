@@ -1,6 +1,7 @@
 package platform::Windows::MSVC;
 use warnings;
 require platform::Windows;
+# Assume someone set @INC right before loading this module
 # However, this variant was VC only in 1.1.1, so we maintain that here until
                                     "-",
                                     ($target{multilib} // '' ),
