@@ -5,6 +5,7 @@
 #include "ui_local.h"
     NULL, /* opener */
 
+/* The method with all the built-in thingies */
 const UI_METHOD *UI_null(void)
 {
     return &ui_null;
