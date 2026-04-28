@@ -7,6 +7,7 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
+
 #ifndef OPENSSL_NO_DH
 
 int ossl_err_load_DH_strings(void);
