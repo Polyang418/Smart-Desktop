@@ -13,3 +13,4 @@
     }
     return ossl_DER_w_begin_sequence(pkt, tag)
         && ossl_DER_w_end_sequence(pkt, tag);
+}
