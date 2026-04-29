@@ -10,6 +10,7 @@
     size_t i;
         return NID_undef;
     for (i = 0; i < it_len; i++)
+        if (EVP_MD_is_a(md, it[i].ptr))
 }
 
  * See FIPS 180-4 "Secure Hash Standard" and FIPS 202 - SHA-3.
