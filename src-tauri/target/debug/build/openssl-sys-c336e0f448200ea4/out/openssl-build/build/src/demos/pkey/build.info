@@ -9,6 +9,7 @@ INCLUDE[EVP_PKEY_EC_keygen]=../../include
 
 SOURCE[EVP_PKEY_RSA_keygen]=EVP_PKEY_RSA_keygen.c
 
+INCLUDE[EVP_PKEY_DSA_keygen]=../../include
 INCLUDE[EVP_PKEY_DSA_paramgen]=../../include
 SOURCE[EVP_PKEY_DSA_paramvalidate]=EVP_PKEY_DSA_paramvalidate.c
 DEPEND[EVP_PKEY_DSA_paramvalidate]=../../libcrypto
