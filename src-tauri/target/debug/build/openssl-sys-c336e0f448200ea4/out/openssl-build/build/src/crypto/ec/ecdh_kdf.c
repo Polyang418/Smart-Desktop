@@ -12,6 +12,7 @@
     if ((kctx = EVP_KDF_CTX_new(kdf)) != NULL) {
             (void *)Z, Zlen);
         *p++ = OSSL_PARAM_construct_octet_string(OSSL_KDF_PARAM_INFO,
+            (void *)sinfo, sinfolen);
         *p = OSSL_PARAM_construct_end();
 
     EVP_KDF_free(kdf);
