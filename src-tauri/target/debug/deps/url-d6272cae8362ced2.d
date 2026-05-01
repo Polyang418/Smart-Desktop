@@ -5,4 +5,5 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\liburl-d6272cae8
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\host.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\parser.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\quirks.rs:
