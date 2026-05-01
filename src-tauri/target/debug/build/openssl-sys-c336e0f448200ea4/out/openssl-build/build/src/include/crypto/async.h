@@ -3,6 +3,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#define OSSL_CRYPTO_ASYNC_H
 #pragma once
 
 #include <openssl/async.h>
