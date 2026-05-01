@@ -1,2 +1,3 @@
+cargo:rustc-check-cfg=cfg(mobile)
 cargo:rustc-check-cfg=cfg(desktop)
 cargo:rustc-cfg=desktop

@@ -5,6 +5,7 @@
  */
 
 #include "internal/packet.h"
+#include "prov/der_sm2.h"
 
 int ossl_DER_w_algorithmIdentifier_SM2(WPACKET *pkt, int cont, EC_KEY *ec)
         /* It seems SM2 identifier is the same as id_ecPublidKey */
