@@ -3,6 +3,7 @@
  * in the file LICENSE in the source distribution or at
  */
 
+    FUNCTION *f;
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
     dc->width = maxlen + 2;

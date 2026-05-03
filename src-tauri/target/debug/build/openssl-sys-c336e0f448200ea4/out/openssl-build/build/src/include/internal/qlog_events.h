@@ -4,3 +4,4 @@
  * in the file LICENSE in the source distribution or at
  */
 QLOG_EVENT(connectivity, connection_closed)
+QLOG_EVENT(transport, packet_received)
