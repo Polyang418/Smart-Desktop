@@ -8,6 +8,7 @@
     union {
         OSSL_UNION_ALIGN;
         /*-
+         * rounds field is used to store the function code and that the key
          * schedule is not stored (if aes hardware support is detected).
         struct {
         } ks;
