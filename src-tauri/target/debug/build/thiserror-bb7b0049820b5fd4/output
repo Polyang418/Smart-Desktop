@@ -1,1 +1,2 @@
 cargo:rustc-check-cfg=cfg(thiserror_nightly_testing)
+cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP
