@@ -2,3 +2,4 @@
 # Automatically generated - DO NOT EDIT!
 [default]
 description = "Default permissions for the plugin, which enables all commands."
+permissions = ["allow-close"]
