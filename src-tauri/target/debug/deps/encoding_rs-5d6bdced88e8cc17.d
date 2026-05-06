@@ -4,6 +4,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libencoding_rs-5
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\euc_jp.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\euc_kr.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\gb18030.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\gb18030_2022.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\replacement.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs-0.8.44\src\shift_jis.rs:
