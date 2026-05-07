@@ -1,1 +1,2 @@
+    tauri_build::build()
 }
