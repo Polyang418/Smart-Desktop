@@ -1,3 +1,4 @@
+# Automatically generated - DO NOT EDIT!
 [default]
 description = "Default permissions for the plugin."
 permissions = ["allow-version", "allow-name", "allow-tauri-version", "allow-identifier", "allow-bundle-type", "allow-register-listener", "allow-remove-listener", "allow-supports-multiple-windows"]
