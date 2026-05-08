@@ -4,3 +4,4 @@
 
 [[permission]]
 identifier = "deny-set-simple-fullscreen"
+commands.deny = ["set_simple_fullscreen"]

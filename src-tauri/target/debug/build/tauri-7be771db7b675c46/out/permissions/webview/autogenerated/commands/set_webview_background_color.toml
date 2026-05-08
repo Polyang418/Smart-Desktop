@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 identifier = "allow-set-webview-background-color"
 
 identifier = "deny-set-webview-background-color"
