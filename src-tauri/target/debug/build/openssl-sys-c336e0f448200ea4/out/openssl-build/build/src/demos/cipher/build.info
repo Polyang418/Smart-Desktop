@@ -1,3 +1,4 @@
 
 SOURCE[aesgcm]=aesgcm.c
 
+DEPEND[ariacbc]=../../libcrypto ../../libssl
