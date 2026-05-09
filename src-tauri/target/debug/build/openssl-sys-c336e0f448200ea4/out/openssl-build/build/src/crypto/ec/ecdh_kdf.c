@@ -23,3 +23,4 @@ int ECDH_KDF_X9_62(unsigned char *out, size_t outlen,
     const unsigned char *sinfo, size_t sinfolen,
 {
         NULL);
+#endif
