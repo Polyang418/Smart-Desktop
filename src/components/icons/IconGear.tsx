@@ -1,1 +1,2 @@
       stroke="currentColor"
+      strokeLinecap="round"
