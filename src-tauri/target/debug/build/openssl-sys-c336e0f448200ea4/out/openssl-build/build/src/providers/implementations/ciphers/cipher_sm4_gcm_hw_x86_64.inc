@@ -7,6 +7,7 @@
     PROV_SM4_GCM_CTX *actx = (PROV_SM4_GCM_CTX *)ctx;
     SM4_KEY *ks = &actx->ks.ks;
 
+                              hw_x86_64_sm4_encrypt, NULL);
     return 1;
 
 static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
