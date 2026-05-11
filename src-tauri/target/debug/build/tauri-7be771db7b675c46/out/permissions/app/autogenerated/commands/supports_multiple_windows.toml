@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
 identifier = "allow-supports-multiple-windows"
 commands.allow = ["supports_multiple_windows"]
+[[permission]]
 identifier = "deny-supports-multiple-windows"
