@@ -4,4 +4,5 @@
 #include <sys/auxv.h>
 
 void OPENSSL_cpuid_setup(void)
+{
 }
