@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 [[permission]]
 description = "Enables the clear_all_browsing_data command without any pre-configured scope."
 [[permission]]
