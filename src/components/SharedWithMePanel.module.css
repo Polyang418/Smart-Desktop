@@ -1,2 +1,3 @@
   color: var(--color-text-muted);
   border-color: transparent;
+  background: var(--color-error-bg);
