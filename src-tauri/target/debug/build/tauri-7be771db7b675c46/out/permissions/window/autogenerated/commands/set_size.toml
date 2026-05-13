@@ -1,3 +1,4 @@
+# Automatically generated - DO NOT EDIT!
 [[permission]]
 commands.allow = ["set_size"]
 commands.deny = ["set_size"]
