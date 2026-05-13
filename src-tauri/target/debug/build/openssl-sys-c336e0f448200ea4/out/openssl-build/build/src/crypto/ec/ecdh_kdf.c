@@ -11,6 +11,7 @@ int ossl_ecdh_kdf_X9_63(unsigned char *out, size_t outlen,
     EVP_KDF_CTX *kctx = NULL;
 
     if ((kctx = EVP_KDF_CTX_new(kdf)) != NULL) {
+            (char *)mdname, 0);
             (void *)Z, Zlen);
         *p++ = OSSL_PARAM_construct_octet_string(OSSL_KDF_PARAM_INFO,
             (void *)sinfo, sinfolen);
