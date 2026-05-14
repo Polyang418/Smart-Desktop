@@ -6,6 +6,7 @@
 #define OSSL_INTERNAL_PEM_H
 /* Found in crypto/pem/pvkfmt.c */
 
+/* Maximum length of a blob after header */
     unsigned int *pmagic, unsigned int *pbitlen,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
