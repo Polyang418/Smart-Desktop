@@ -1,1 +1,2 @@
+        if (p.tag->data_type != OSSL_PARAM_OCTET_STRING) {
 

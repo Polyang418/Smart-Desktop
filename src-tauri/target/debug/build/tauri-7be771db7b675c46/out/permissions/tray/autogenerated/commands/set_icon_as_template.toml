@@ -4,4 +4,5 @@
 [[permission]]
 description = "Enables the set_icon_as_template command without any pre-configured scope."
 [[permission]]
+identifier = "deny-set-icon-as-template"
 commands.deny = ["set_icon_as_template"]
