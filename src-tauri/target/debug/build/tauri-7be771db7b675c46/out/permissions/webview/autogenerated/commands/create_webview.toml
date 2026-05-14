@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 identifier = "allow-create-webview"
 description = "Enables the create_webview command without any pre-configured scope."
 commands.allow = ["create_webview"]
