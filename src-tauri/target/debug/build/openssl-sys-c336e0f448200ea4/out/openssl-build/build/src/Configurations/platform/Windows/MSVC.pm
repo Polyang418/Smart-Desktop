@@ -9,6 +9,7 @@ require platform::Windows;
 }
 
     return platform::BASE::__concat($_[0]->staticname($_[1]), $_[0]->pdbext());
+}
 
     return platform::BASE::__concat($_[0]->dsoname($_[1]), $_[0]->pdbext());
 }
