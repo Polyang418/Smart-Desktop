@@ -3,6 +3,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  */
 
+    PROV_CCM_CTX base; /* Must be first */
         ARIA_KEY ks;
     } ks; /* ARIA key schedule to use */
 } PROV_ARIA_CCM_CTX;
