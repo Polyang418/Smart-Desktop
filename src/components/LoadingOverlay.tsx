@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+type LoadingOverlayProps = {
     <div
         .filter(Boolean)
         <div

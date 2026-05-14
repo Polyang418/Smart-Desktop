@@ -12,6 +12,7 @@ extern "C" {
 #ifndef OPENSSL_NO_DH
 
 int ossl_err_load_DH_strings(void);
+#endif
 
 #ifdef __cplusplus
 }
