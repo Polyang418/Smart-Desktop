@@ -1,3 +1,4 @@
+$OPENSSLSRC=\
 IF[{- !$disabled{'http'} -}]
   $OPENSSLSRC=$OPENSSLSRC cmp_http.c
 
