@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MIT
 # Automatically generated - DO NOT EDIT!
+
 description = "Enables the set_decorations command without any pre-configured scope."
 commands.allow = ["set_decorations"]
