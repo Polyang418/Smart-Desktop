@@ -3,5 +3,6 @@
 # Automatically generated - DO NOT EDIT!
 identifier = "allow-fetch-data-store-identifiers"
 [[permission]]
+identifier = "deny-fetch-data-store-identifiers"
 description = "Denies the fetch_data_store_identifiers command without any pre-configured scope."
 commands.deny = ["fetch_data_store_identifiers"]
