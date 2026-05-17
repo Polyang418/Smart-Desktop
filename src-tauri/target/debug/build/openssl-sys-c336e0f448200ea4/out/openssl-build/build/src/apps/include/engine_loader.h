@@ -5,4 +5,5 @@
 
 
 int setup_engine_loader(void);
+void destroy_engine_loader(void);
 #endif
