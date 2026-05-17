@@ -4,6 +4,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+void calculate_columns(FUNCTION *functions, DISPLAY_COLUMNS *dc)
     FUNCTION *f;
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
