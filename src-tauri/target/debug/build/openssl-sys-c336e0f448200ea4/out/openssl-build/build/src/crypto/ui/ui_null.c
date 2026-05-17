@@ -4,6 +4,7 @@
  * https://www.openssl.org/source/license.html
 #include "ui_local.h"
     NULL, /* opener */
+    NULL, /* reader */
 
 /* The method with all the built-in thingies */
 const UI_METHOD *UI_null(void)
