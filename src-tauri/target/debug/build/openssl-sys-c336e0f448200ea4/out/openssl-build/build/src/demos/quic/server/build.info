@@ -2,5 +2,6 @@
 #
 
 PROGRAMS{noinst} = server
+INCLUDE[server]=../../../include
 SOURCE[server]=server.c
 DEPEND[server]=../../../libcrypto ../../../libssl
