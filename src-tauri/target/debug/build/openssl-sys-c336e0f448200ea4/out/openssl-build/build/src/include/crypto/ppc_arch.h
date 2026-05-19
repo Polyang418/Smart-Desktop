@@ -10,5 +10,6 @@
 #define PPC_ALTIVEC (1 << 1)
 #define PPC_FPU (1 << 3)
 #define PPC_MADD300 (1 << 4)
+#define PPC_MFTB (1 << 5)
 #define PPC_BRD31 (1 << 7)
 #endif
