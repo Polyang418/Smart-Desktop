@@ -7,6 +7,7 @@ IF[{- !$disabled{dsa} -}]
 ENDIF
   SOURCE[$EC_GOAL]=ecdsa_sig.c
     SOURCE[$EC_GOAL]=eddsa_sig.c
+ENDIF
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
 SOURCE[$RSA_GOAL]=rsa_sig.c
