@@ -1,1 +1,2 @@
+  SCRIPTS{noinst}=shlib_wrap.sh
   SOURCE[shlib_wrap.sh]=shlib_wrap.sh.in
