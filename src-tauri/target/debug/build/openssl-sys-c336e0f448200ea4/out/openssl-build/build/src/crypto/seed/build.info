@@ -1,3 +1,4 @@
+LIBS=../../libcrypto
 $ALL=seed.c seed_ecb.c seed_cbc.c seed_cfb.c seed_ofb.c
 SOURCE[../../libcrypto]=$ALL
 
