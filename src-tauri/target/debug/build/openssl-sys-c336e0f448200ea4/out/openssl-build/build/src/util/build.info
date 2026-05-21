@@ -1,2 +1,3 @@
+IF[{- $target{build_scheme}->[1] eq "unix" -}]
   SCRIPTS{noinst}=shlib_wrap.sh
   SOURCE[shlib_wrap.sh]=shlib_wrap.sh.in

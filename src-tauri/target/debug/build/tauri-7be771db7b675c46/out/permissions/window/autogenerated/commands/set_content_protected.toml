@@ -1,3 +1,4 @@
 # SPDX-License-Identifier: MIT
 # Automatically generated - DO NOT EDIT!
 
+commands.deny = ["set_content_protected"]
