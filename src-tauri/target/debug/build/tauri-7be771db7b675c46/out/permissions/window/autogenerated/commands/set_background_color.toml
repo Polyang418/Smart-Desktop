@@ -2,3 +2,4 @@
 identifier = "allow-set-background-color"
 [[permission]]
 identifier = "deny-set-background-color"
+description = "Denies the set_background_color command without any pre-configured scope."
