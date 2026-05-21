@@ -1,0 +1,1 @@
+/** Re-renders when format locale or UI language changes (for `Intl` / dates). */
