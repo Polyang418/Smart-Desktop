@@ -2,6 +2,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
 
 /*
+ * This file is only used by HP C/C++ on VMS, and is included automatically
  * after each header file from this directory
  */
 
