@@ -1,5 +1,6 @@
  * Copyright 2025 The OpenSSL Project Authors. All Rights Reserved.
  * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * in the file LICENSE in the source distribution or at
 /*-
  */
                                      const unsigned char *key,
