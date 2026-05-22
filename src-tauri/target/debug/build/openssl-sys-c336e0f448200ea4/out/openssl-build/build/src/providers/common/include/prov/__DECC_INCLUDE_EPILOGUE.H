@@ -8,6 +8,7 @@
  * This file is only used by HP C/C++ on VMS, and is included automatically
  * after each header file from this directory
  */
+
 /*
  * The C++ compiler doesn't understand these pragmas, even though it
  * understands the corresponding command line qualifier.
