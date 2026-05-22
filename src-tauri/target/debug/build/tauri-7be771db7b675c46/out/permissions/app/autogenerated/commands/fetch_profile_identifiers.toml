@@ -4,6 +4,7 @@
 
 [[permission]]
 description = "Enables the fetch_profile_identifiers command without any pre-configured scope."
+commands.allow = ["fetch_profile_identifiers"]
 identifier = "deny-fetch-profile-identifiers"
 description = "Denies the fetch_profile_identifiers command without any pre-configured scope."
 commands.deny = ["fetch_profile_identifiers"]
