@@ -3,3 +3,4 @@
       .then((n) => {
           void emit('sync:cloud_list_reload', {});
           onRegistered?.();
+}
