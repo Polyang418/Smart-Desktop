@@ -18,6 +18,7 @@ DEPEND[dsa_sig.o]=../../common/include/prov/der_dsa.h
 DEPEND[eddsa_sig.o]=../../common/include/prov/der_ecx.h
 DEPEND[sm2_sig.o]=../../common/include/prov/der_sm2.h
 
+SOURCE[$MAC_GOAL]=mac_legacy_sig.c
 ENDIF
 
 IF[{- !$disabled{'ml-dsa'} -}]
