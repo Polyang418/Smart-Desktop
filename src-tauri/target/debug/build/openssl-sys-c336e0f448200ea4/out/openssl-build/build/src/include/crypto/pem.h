@@ -10,6 +10,7 @@
     unsigned int *pmagic, unsigned int *pbitlen,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
+#endif
     int ispub);
 EVP_PKEY *ossl_b2i(const unsigned char **in, unsigned int length, int *ispub);
 
