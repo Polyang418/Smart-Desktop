@@ -5,6 +5,7 @@
 #ifndef OSSL_INTERNAL_PEM_H
 #define OSSL_INTERNAL_PEM_H
 
+#include "crypto/types.h"
 /* Found in crypto/pem/pvkfmt.c */
 
 /* Maximum length of a blob after header */
