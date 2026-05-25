@@ -1,1 +1,2 @@
 cargo:rerun-if-changed=permissions
+cargo:rustc-check-cfg=cfg(desktop)
