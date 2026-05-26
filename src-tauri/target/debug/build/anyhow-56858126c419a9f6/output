@@ -1,1 +1,2 @@
+cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP
 cargo:rustc-check-cfg=cfg(error_generic_member_access)
