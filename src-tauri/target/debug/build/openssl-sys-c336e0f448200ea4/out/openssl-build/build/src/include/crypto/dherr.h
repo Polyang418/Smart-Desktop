@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#define OSSL_CRYPTO_DHERR_H
 #ifdef __cplusplus
 extern "C" {
 #endif
