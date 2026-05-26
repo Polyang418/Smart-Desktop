@@ -2,6 +2,7 @@
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  * this file except in compliance with the License.  You can obtain a copy
 #include "prov/ciphercommon.h"
+#include "prov/ciphercommon_ccm.h"
 typedef struct prov_sm4_ccm_ctx_st {
         OSSL_UNION_ALIGN;
 } PROV_SM4_CCM_CTX;
