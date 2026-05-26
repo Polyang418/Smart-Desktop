@@ -2,6 +2,7 @@
 
 /*
  * AES_encrypt/AES_decrypt are deprecated - but we need to use them to implement
+ * AES_ecb_encrypt
  */
 #include "internal/deprecated.h"
 
