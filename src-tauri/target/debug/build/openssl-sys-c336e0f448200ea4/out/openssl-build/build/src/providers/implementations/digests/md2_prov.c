@@ -4,6 +4,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * in the file LICENSE in the source distribution or at
  */
+/*
  * MD2 low level APIs are deprecated for public use, but still ok for
 #include <openssl/crypto.h>
 #include "prov/digestcommon.h"
