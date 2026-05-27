@@ -17,4 +17,5 @@ static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
     ossl_gcm_aad_update,
     ossl_gcm_one_shot
 };
+    if (HWSM4_CAPABLE_X86_64)
 }
