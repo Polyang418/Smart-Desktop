@@ -2,6 +2,7 @@
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\convert.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\header\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\header\name.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\method.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\request.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\builder.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\port.rs:

@@ -10,6 +10,7 @@
  * Internal library code deals with NIDs, so we need to translate from a name.
  * We do so using EVP_MD_is_a(), and therefore need a name to NID map.
     size_t i;
+
         return NID_undef;
     for (i = 0; i < it_len; i++)
         if (EVP_MD_is_a(md, it[i].ptr))
