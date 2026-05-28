@@ -3,4 +3,5 @@
 # SPDX-License-Identifier: MIT
 # Automatically generated - DO NOT EDIT!
 
+commands.allow = ["set_webview_size"]
 [[permission]]
