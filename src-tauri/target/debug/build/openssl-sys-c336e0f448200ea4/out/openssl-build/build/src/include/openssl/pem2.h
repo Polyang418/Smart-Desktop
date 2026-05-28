@@ -7,5 +7,6 @@
 #pragma once
 
 #include <openssl/macros.h>
+#define HEADER_PEM2_H
 #endif
 #endif
