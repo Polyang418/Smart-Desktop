@@ -1,3 +1,4 @@
+        errors: vec!["Docs/broken.bin".to_string()],
     assert_eq!(SHELL_OVERLAY_FORMAT_VERSION, 1);
     assert_eq!(SHELL_OVERLAY_FILE_NAME, "shell_overlay_status.json");
     assert!(p.ends_with("SmartShare/shell_overlay_status.json"), "{p:?}");
