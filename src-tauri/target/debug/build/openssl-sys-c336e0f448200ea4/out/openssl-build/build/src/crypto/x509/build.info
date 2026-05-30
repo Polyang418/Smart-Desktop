@@ -1,3 +1,4 @@
+LIBS=../../libcrypto
 SOURCE[../../libcrypto]=\
         x509_def.c x509_d2.c x509_r2x.c x509_cmp.c \
         x509_obj.c x509_req.c x509spki.c x509_vfy.c \
