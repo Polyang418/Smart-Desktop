@@ -6,6 +6,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imag
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\imageops\affine.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\imageops\fast_blur.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\imageops\filter_1d.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\codecs\bmp\decoder.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\codecs\bmp\encoder.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\animation.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\image-0.25.10\src\color.rs:
