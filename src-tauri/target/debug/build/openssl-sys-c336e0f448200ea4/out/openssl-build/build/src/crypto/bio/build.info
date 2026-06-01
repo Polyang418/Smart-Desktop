@@ -1,6 +1,7 @@
 
 # Base library
 SOURCE[../../libcrypto]=\
+        bio_meth.c ossl_core_bio.c
 
 # Source / sink implementations
         bss_null.c bss_mem.c bss_bio.c bss_fd.c bss_file.c \
