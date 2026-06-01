@@ -3,6 +3,7 @@ IF[{- !$disabled{asm} -}]
     $HMACASM_s390x=hmac_s390x.c
   ENDIF
 
+  # appropriate ones, and define the appropriate macros
     $HMACDEF=$HMACDEF_{- $target{asm_arch} -}
   ENDIF
 DEFINE[../../libcrypto]=$HMACDEF
