@@ -6,6 +6,7 @@
  */
 
 #define OSSL_CRYPTO_DHERR_H
+#include <openssl/symhacks.h>
 #ifdef __cplusplus
 extern "C" {
 #endif
