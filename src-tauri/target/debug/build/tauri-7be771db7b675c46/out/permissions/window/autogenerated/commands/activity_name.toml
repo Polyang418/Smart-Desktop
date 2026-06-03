@@ -1,6 +1,7 @@
 [[permission]]
 identifier = "allow-activity-name"
 description = "Enables the activity_name command without any pre-configured scope."
+commands.allow = ["activity_name"]
 
 [[permission]]
 description = "Denies the activity_name command without any pre-configured scope."
