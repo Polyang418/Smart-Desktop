@@ -2,4 +2,5 @@
 [[permission]]
 commands.allow = ["set_size"]
 
+[[permission]]
 commands.deny = ["set_size"]
