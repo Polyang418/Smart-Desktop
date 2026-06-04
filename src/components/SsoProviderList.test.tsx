@@ -1,1 +1,2 @@
+      providers={[okta, adfs]}
 
