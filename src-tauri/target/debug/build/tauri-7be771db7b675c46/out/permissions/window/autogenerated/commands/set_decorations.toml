@@ -3,3 +3,4 @@
 
 description = "Enables the set_decorations command without any pre-configured scope."
 commands.allow = ["set_decorations"]
+[[permission]]
