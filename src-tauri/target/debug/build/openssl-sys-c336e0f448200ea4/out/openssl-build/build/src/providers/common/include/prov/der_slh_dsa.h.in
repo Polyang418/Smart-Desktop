@@ -1,6 +1,7 @@
 /*
  * {- join("\n * ", @autowarntext) -}
  * Copyright 2025 The OpenSSL Project Authors. All Rights Reserved.
+ *
 
 {-
     $OUT = oids_to_c::process_leaves('providers/common/der/SLH_DSA.asn1',
