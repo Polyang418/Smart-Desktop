@@ -2,5 +2,6 @@
 identifier = "allow-app-hide"
 description = "Enables the app_hide command without any pre-configured scope."
 commands.allow = ["app_hide"]
+
 description = "Denies the app_hide command without any pre-configured scope."
 commands.deny = ["app_hide"]
