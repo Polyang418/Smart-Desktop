@@ -13,6 +13,7 @@
         CASE_OID(NID_SLH_DSA_SHAKE_128f, id_slh_dsa_shake_128f);
         CASE_OID(NID_SLH_DSA_SHAKE_192f, id_slh_dsa_shake_192f);
     default:
+        return 0;
     }
     return ossl_DER_w_begin_sequence(pkt, tag)
         && ossl_DER_w_end_sequence(pkt, tag);
