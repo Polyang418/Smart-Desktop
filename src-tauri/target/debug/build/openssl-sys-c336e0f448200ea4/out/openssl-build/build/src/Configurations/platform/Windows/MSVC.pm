@@ -1,4 +1,5 @@
 package platform::Windows::MSVC;
+use strict;
 use warnings;
 require platform::Windows;
 # Assume someone set @INC right before loading this module
