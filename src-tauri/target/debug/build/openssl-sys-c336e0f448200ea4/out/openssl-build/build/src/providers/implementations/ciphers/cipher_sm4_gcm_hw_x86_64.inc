@@ -5,6 +5,7 @@
 /*-
  */
                                      const unsigned char *key,
+                                     size_t keylen)
 {
     PROV_SM4_GCM_CTX *actx = (PROV_SM4_GCM_CTX *)ctx;
     SM4_KEY *ks = &actx->ks.ks;

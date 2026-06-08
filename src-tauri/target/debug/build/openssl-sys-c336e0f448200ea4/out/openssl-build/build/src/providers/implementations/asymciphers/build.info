@@ -1,3 +1,4 @@
+# switch each to the Legacy provider when needed.
 
 $RSA_GOAL=../../libdefault.a ../../libfips.a
 $SM2_GOAL=../../libdefault.a
