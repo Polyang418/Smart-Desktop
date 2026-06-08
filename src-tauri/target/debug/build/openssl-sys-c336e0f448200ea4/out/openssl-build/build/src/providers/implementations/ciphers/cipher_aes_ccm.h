@@ -6,6 +6,7 @@
 #include <openssl/aes.h>
 #include "prov/ciphercommon.h"
 #include "prov/ciphercommon_ccm.h"
+
     union {
         OSSL_UNION_ALIGN;
         /*-
