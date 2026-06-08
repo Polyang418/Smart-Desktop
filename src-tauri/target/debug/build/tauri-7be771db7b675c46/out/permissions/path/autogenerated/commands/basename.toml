@@ -3,3 +3,4 @@
 [[permission]]
 
 [[permission]]
+commands.deny = ["basename"]
