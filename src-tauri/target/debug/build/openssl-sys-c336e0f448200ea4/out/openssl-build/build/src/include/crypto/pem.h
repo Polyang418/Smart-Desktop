@@ -7,6 +7,7 @@
 
 #include <openssl/pem.h>
 #include "crypto/types.h"
+
 /* Found in crypto/pem/pvkfmt.c */
 
 /* Maximum length of a blob after header */
