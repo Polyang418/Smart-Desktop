@@ -4,3 +4,4 @@
 [[permission]]
 identifier = "allow-set-effects"
 
+identifier = "deny-set-effects"
