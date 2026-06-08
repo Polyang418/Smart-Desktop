@@ -10,6 +10,7 @@
     const void *buf, size_t len, SSL *ssl, void *arg);
 
 
+ * but made private for current stable branches
 
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000
 #endif
