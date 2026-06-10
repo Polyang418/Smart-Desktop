@@ -4,6 +4,7 @@
 #include "crypto/ec.h"
 
 {-
+                                     { dir => $config{sourcedir},
                                        filter => \&oids_to_c::filter_to_H });
 -}
 
