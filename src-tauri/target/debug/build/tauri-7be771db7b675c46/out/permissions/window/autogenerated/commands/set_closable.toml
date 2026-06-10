@@ -7,3 +7,4 @@ identifier = "allow-set-closable"
 
 identifier = "deny-set-closable"
 description = "Denies the set_closable command without any pre-configured scope."
+commands.deny = ["set_closable"]
