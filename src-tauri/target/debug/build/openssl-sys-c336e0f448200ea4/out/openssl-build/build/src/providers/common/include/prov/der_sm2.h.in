@@ -3,6 +3,7 @@
  * https://www.openssl.org/source/license.html
 #include "crypto/ec.h"
 
+{-
                                        filter => \&oids_to_c::filter_to_H });
 -}
 
