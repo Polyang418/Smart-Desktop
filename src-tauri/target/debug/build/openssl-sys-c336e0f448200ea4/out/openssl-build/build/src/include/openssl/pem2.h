@@ -9,4 +9,5 @@
 #include <openssl/macros.h>
 #define HEADER_PEM2_H
 #endif
+#include <openssl/pemerr.h>
 #endif
