@@ -7,6 +7,7 @@
  */
 #ifndef OPENSSL_NO_EC
 static const char *point_format_options[] = {
+    "compressed",
     "hybrid",
 static const char *asn1_encoding_options[] = {
     "explicit",
