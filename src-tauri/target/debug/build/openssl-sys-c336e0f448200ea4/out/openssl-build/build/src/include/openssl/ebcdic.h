@@ -1,5 +1,6 @@
 #ifndef OPENSSL_EBCDIC_H
 #define OPENSSL_EBCDIC_H
+#include <openssl/macros.h>
 #endif
 #ifdef __cplusplus
 extern "C" {
