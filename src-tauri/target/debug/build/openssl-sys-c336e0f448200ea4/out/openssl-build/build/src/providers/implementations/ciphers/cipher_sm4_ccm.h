@@ -7,4 +7,5 @@
 typedef struct prov_sm4_ccm_ctx_st {
     PROV_CCM_CTX base; /* Must be first */
         OSSL_UNION_ALIGN;
+    } ks; /* SM4 key schedule to use */
 } PROV_SM4_CCM_CTX;

@@ -17,6 +17,7 @@ int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
 #ifndef OPENSSL_NO_DSA
 #endif
     int ispub);
+#endif
 EVP_PKEY *ossl_b2i(const unsigned char **in, unsigned int length, int *ispub);
 
 DSA *b2i_DSA_PVK_bio(BIO *in, pem_password_cb *cb, void *u);
