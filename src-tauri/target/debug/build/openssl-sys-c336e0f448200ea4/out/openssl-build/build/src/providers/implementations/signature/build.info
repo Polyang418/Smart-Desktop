@@ -6,6 +6,7 @@ $SLH_DSA_GOAL=../../libdefault.a ../../libfips.a
 IF[{- !$disabled{dsa} -}]
   SOURCE[$DSA_GOAL]=dsa_sig.c
 ENDIF
+
   SOURCE[$EC_GOAL]=ecdsa_sig.c
     SOURCE[$EC_GOAL]=eddsa_sig.c
 ENDIF
