@@ -6,6 +6,7 @@
  */
 
  */
+ * understands the corresponding command line qualifier.
  */
 #ifndef __cplusplus
 /* restore state.  Must correspond to the save in __decc_include_prologue.h */
