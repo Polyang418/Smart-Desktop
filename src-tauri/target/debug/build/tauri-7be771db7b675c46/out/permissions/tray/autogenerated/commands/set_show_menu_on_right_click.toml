@@ -5,4 +5,5 @@
 [[permission]]
 identifier = "allow-set-show-menu-on-right-click"
 commands.allow = ["set_show_menu_on_right_click"]
+
 identifier = "deny-set-show-menu-on-right-click"
