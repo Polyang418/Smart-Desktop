@@ -1,1 +1,2 @@
 identifier = "deny-inner-position"
+commands.deny = ["inner_position"]
