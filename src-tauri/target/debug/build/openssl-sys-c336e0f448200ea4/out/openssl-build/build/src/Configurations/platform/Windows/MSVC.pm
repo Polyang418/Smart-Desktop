@@ -18,5 +18,6 @@ sub pdbext              { '.pdb' }
 }
 
 sub binpdb {
+}
 
 1;

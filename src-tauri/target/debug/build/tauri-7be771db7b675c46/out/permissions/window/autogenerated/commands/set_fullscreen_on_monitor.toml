@@ -2,6 +2,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-set-fullscreen-on-monitor"
 
 [[permission]]
 description = "Denies the set_fullscreen_on_monitor command without any pre-configured scope."
