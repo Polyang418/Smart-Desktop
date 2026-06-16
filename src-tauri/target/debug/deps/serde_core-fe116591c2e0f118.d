@@ -8,3 +8,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serd
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\src\private\string.rs:
 D:\workspace\smartshare-desktop-app\src-tauri\target\debug\build\serde_core-7497e30f31d3fa41\out/private.rs:
 
+# env-dep:OUT_DIR=D:\\workspace\\smartshare-desktop-app\\src-tauri\\target\\debug\\build\\serde_core-7497e30f31d3fa41\\out
