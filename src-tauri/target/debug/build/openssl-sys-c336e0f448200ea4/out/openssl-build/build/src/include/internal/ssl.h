@@ -13,5 +13,6 @@
 /*
  * but made private for current stable branches
 
+/* Set if this is our QUIC handshake layer */
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000
 #endif
