@@ -19,5 +19,6 @@
         return 0;
     }
     return ossl_DER_w_begin_sequence(pkt, tag)
+        && ossl_DER_w_precompiled(pkt, -1, alg, len)
         && ossl_DER_w_end_sequence(pkt, tag);
 }

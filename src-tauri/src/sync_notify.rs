@@ -1,3 +1,4 @@
+    let t = s.trim();
     }
         tracing::warn!("sync notification (conflict): {e}");
 
