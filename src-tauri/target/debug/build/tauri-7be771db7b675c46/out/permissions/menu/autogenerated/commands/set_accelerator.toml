@@ -10,3 +10,4 @@ commands.allow = ["set_accelerator"]
 
 [[permission]]
 identifier = "deny-set-accelerator"
+commands.deny = ["set_accelerator"]

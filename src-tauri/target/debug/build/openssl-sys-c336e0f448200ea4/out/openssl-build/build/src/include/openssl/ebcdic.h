@@ -16,4 +16,5 @@ extern const unsigned char os_toascii[256];
 void *ebcdic2ascii(void *dest, const void *srce, size_t count);
 
 #ifdef __cplusplus
+}
 #endif
