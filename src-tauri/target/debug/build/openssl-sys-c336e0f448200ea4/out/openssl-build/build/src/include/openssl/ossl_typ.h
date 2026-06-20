@@ -2,6 +2,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * in the file LICENSE in the source distribution or at
 
+/*
  * This header file only exists for compatibility reasons with older
  * applications which #include <openssl/ossl_typ.h>.
 #include <openssl/types.h>
