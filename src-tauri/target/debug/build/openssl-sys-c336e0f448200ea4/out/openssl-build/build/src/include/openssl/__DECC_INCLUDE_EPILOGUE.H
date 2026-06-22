@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+/*
  * This file is only used by HP C/C++ on VMS, and is included automatically
  */
  * understands the corresponding command line qualifier.
