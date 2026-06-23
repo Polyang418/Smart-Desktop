@@ -1,0 +1,1 @@
+	cmp	$blocks,#4
