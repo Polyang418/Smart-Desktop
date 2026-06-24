@@ -4,3 +4,4 @@ commands.allow = ["set_icon"]
 
 [[permission]]
 identifier = "deny-set-icon"
+commands.deny = ["set_icon"]
