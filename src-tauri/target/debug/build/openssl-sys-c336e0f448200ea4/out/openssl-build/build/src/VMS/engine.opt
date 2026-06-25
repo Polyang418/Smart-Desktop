@@ -1,1 +1,2 @@
 CASE_SENSITIVE=YES
+               bind_engine/BIND_ENGINE=PROCEDURE,v_check/V_CHECK=PROCEDURE)
