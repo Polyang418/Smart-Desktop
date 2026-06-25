@@ -11,4 +11,5 @@
 #include <openssl/crypto.h>
 #include "prov/digestcommon.h"
 #include "prov/implementations.h"
+/* ossl_md2_functions */
     MD2_Init, MD2_Update, MD2_Final)
