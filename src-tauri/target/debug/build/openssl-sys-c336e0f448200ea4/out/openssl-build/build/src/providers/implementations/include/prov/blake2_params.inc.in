@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
  */
 use OpenSSL::paramnames qw(produce_param_decoder);
+-}
 #include <string.h>
 #include "internal/common.h"
 {- produce_param_decoder('blake2_get_ctx',
