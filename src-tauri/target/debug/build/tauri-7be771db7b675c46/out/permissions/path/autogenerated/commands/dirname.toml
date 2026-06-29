@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: MIT
 
 [[permission]]
+commands.allow = ["dirname"]
 
 identifier = "deny-dirname"
 commands.deny = ["dirname"]
