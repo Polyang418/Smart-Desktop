@@ -7,3 +7,4 @@ commands.allow = ["reparent"]
 
 identifier = "deny-reparent"
 description = "Denies the reparent command without any pre-configured scope."
+commands.deny = ["reparent"]
