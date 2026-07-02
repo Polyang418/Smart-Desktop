@@ -1,1 +1,2 @@
 LIBS=../../libcrypto
+        dso_openssl.c dso_win32.c dso_vms.c
