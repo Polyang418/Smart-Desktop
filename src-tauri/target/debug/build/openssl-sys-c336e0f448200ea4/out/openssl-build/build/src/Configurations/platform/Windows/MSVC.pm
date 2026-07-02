@@ -1,6 +1,7 @@
 package platform::Windows::MSVC;
 use strict;
 use warnings;
+use Carp;
 require platform::Windows;
 # Assume someone set @INC right before loading this module
 sub pdbext              { '.pdb' }
