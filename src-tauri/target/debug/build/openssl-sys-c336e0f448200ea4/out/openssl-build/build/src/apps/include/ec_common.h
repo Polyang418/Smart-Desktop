@@ -9,6 +9,7 @@
 static const char *point_format_options[] = {
     "compressed",
     "hybrid",
+    NULL
 static const char *asn1_encoding_options[] = {
     "explicit",
     NULL
