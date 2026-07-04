@@ -4,6 +4,7 @@
 
 [[permission]]
 identifier = "allow-set-closable"
+description = "Enables the set_closable command without any pre-configured scope."
 
 identifier = "deny-set-closable"
 description = "Denies the set_closable command without any pre-configured scope."
