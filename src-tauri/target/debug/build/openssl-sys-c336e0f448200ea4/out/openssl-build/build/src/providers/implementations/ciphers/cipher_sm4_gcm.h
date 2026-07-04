@@ -2,6 +2,7 @@
  *
  * Licensed under the Apache License 2.0 (the "License").  You may not use
  */
+#include "prov/ciphercommon.h"
 #include "prov/ciphercommon_gcm.h"
 
 typedef struct prov_sm4_gcm_ctx_st {
