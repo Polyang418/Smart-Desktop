@@ -34,4 +34,5 @@ int ossl_err_load_DSA_strings(void)
 #ifndef OPENSSL_NO_ERR
 #endif
     return 1;
+}
 #else
