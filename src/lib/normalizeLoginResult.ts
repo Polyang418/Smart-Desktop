@@ -1,5 +1,6 @@
   for (const k of keys) {
 /** Map Tauri/serde `AccountSummary` (snake_case or camelCase) into our TS shape. */
+  if (raw == null || typeof raw !== "object") return null;
   const a = raw as Record<string, unknown>;
 }
     if (typeof v === "string" && v.length > 0) return v;

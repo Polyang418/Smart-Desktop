@@ -2,4 +2,5 @@ LIBS=../../libcrypto
 SOURCE[../../libcrypto]=\
         store_err.c store_lib.c store_result.c store_strings.c store_meth.c
 
+  SOURCE[../../libcrypto]=store_init.c store_register.c
 ENDIF
