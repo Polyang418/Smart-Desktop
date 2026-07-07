@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#include <string.h>
 void calculate_columns(FUNCTION *functions, DISPLAY_COLUMNS *dc)
 {
     FUNCTION *f;
