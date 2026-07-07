@@ -1,0 +1,1 @@
+  const switchOn = totpEnabled && !qr;
