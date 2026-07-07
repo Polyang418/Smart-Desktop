@@ -12,6 +12,7 @@
                  keys %{$unified_info{shared_sources}} ),
          ( map { $_ eq "" ? () : @{$unified_info{depends}->{$_}} }
                keys %{$unified_info{depends}} ));
+ our @generated =
               sort keys %generatables ),
             # Scripts are assumed to be generated, so add them too
               @{$unified_info{scripts}} ) );
