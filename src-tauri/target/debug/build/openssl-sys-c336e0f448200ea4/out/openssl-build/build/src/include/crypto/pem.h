@@ -12,6 +12,7 @@
 
 /* Maximum length of a blob after header */
     unsigned int *pmagic, unsigned int *pbitlen,
+    int *pisdss, int *pispub);
 int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
