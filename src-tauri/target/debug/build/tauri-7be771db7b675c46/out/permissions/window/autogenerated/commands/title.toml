@@ -5,3 +5,4 @@
 
 identifier = "allow-title"
 [[permission]]
+commands.deny = ["title"]
