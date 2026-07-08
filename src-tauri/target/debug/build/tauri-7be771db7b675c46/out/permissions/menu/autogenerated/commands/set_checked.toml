@@ -5,6 +5,7 @@
 identifier = "allow-set-checked"
 description = "Enables the set_checked command without any pre-configured scope."
 commands.allow = ["set_checked"]
+
 [[permission]]
 description = "Denies the set_checked command without any pre-configured scope."
 commands.deny = ["set_checked"]
