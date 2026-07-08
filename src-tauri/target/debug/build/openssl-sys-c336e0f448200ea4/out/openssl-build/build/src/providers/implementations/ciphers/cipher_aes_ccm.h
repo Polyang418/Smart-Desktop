@@ -8,6 +8,7 @@
 #include "prov/ciphercommon.h"
 #include "prov/ciphercommon_ccm.h"
 
+typedef struct prov_aes_ccm_ctx_st {
     union {
         OSSL_UNION_ALIGN;
         /*-
