@@ -7,6 +7,7 @@
 
     PROV_CCM_CTX base; /* Must be first */
     union {
+        OSSL_UNION_ALIGN;
         ARIA_KEY ks;
     } ks; /* ARIA key schedule to use */
 } PROV_ARIA_CCM_CTX;
