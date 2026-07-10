@@ -11,6 +11,7 @@
 /* Found in crypto/pem/pvkfmt.c */
 
 /* Maximum length of a blob after header */
+int ossl_do_blob_header(const unsigned char **in, unsigned int length,
     unsigned int *pmagic, unsigned int *pbitlen,
     int *pisdss, int *pispub);
 int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
