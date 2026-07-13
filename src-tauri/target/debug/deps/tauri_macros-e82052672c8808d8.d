@@ -4,5 +4,6 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\tauri_macros-e82
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\command\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\command\wrapper.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\menu.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\mobile.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-macros-2.8.0\src\runtime.rs:
