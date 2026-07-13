@@ -10,6 +10,7 @@
 #include <openssl/symhacks.h>
 
 #ifdef __cplusplus
+extern "C" {
 #endif
 
 
