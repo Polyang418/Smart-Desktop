@@ -1,3 +1,4 @@
 SOURCE[../../libcrypto]= \
         c_brotli.c \
+        c_zstd.c \
         c_zlib.c
