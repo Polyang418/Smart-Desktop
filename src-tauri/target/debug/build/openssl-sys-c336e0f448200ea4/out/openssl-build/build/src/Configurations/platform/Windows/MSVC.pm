@@ -8,6 +8,7 @@ require platform::Windows;
 sub pdbext              { '.pdb' }
 # However, this variant was VC only in 1.1.1, so we maintain that here until
 # further notice.
+    return platform::BASE::__concat(platform::BASE->sharedname($_[1]),
                                     "-",
                                     ($target{multilib} // '' ),
                                     ($_[0]->shlibvariant() // ''));
