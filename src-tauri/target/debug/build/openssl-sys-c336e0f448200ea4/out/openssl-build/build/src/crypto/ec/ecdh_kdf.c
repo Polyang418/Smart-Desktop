@@ -4,6 +4,7 @@
  * internal use.
  */
 #include "internal/deprecated.h"
+
 #include <openssl/ec.h>
 #include <openssl/evp.h>
 #include "ec_local.h"
@@ -12,6 +13,7 @@ int ossl_ecdh_kdf_X9_63(unsigned char *out, size_t outlen,
     const unsigned char *Z, size_t Zlen,
     const unsigned char *sinfo, size_t sinfolen,
     const EVP_MD *md,
+{
     EVP_KDF_CTX *kctx = NULL;
 
     if ((kctx = EVP_KDF_CTX_new(kdf)) != NULL) {

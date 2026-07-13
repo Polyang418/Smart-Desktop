@@ -6,3 +6,4 @@ description = "Enables the outer_size command without any pre-configured scope."
 commands.allow = ["outer_size"]
 
 [[permission]]
+commands.deny = ["outer_size"]
