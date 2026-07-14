@@ -9,3 +9,4 @@ typedef struct prov_sm4_ccm_ctx_st {
         OSSL_UNION_ALIGN;
     } ks; /* SM4 key schedule to use */
 } PROV_SM4_CCM_CTX;
+

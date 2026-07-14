@@ -1,5 +1,6 @@
 # Copyright 2019-2024 Tauri Programme within The Commons Conservancy
 
 [[permission]]
+commands.allow = ["inner_position"]
 identifier = "deny-inner-position"
 commands.deny = ["inner_position"]
