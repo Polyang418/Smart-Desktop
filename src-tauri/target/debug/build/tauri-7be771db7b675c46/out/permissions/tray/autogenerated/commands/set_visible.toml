@@ -4,6 +4,7 @@
 
 [[permission]]
 identifier = "allow-set-visible"
+description = "Enables the set_visible command without any pre-configured scope."
 commands.allow = ["set_visible"]
 
 description = "Denies the set_visible command without any pre-configured scope."
