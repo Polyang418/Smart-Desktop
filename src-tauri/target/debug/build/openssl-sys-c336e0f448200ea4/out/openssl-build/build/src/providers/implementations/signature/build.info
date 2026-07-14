@@ -11,11 +11,13 @@ ENDIF
   IF[{- !$disabled{ecx} -}]
     SOURCE[$EC_GOAL]=eddsa_sig.c
 ENDIF
+IF[{- !$disabled{sm2} -}]
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
 SOURCE[$RSA_GOAL]=rsa_sig.c
 
 DEPEND[ml_dsa_sig.o]=../../common/include/prov/der_ml_dsa.h
+DEPEND[slh_dsa_sig.o]=../../common/include/prov/der_slh_dsa.h
 DEPEND[rsa_sig.o]=../../common/include/prov/der_rsa.h
 DEPEND[dsa_sig.o]=../../common/include/prov/der_dsa.h
 DEPEND[eddsa_sig.o]=../../common/include/prov/der_ecx.h
