@@ -7,6 +7,7 @@ IF[{- !$disabled{asm} -}]
 
   # Now that we have defined all the arch specific variables, use the
   # appropriate ones, and define the appropriate macros
+  IF[$HMACASM_{- $target{asm_arch} -}]
     $HMACASM=$HMACASM_{- $target{asm_arch} -}
     $HMACDEF=$HMACDEF_{- $target{asm_arch} -}
   ENDIF
