@@ -1,6 +1,7 @@
 use strict;
 use warnings;
 
+
 require platform::mingw;
 # Assume someone set @INC right before loading this module
 
