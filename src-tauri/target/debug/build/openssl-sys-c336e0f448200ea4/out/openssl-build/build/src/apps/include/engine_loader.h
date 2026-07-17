@@ -3,6 +3,7 @@
  * in the file LICENSE in the source distribution or at
  */
 
+#define ENGINE_SCHEME_COLON ENGINE_SCHEME ":"
 
 int setup_engine_loader(void);
 void destroy_engine_loader(void);
