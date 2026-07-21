@@ -3,3 +3,4 @@
     "jsx": "react-jsx",
     "strict": true,
     "types": [
+      "vitest/globals",
