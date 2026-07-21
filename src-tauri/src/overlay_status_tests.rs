@@ -7,6 +7,7 @@
             "updated_ms": 1_700_000_000_123u64,
             "sync_root": "/home/ada/SmartShare",
 }
+    };
 fn snapshot_bytes_are_valid_json_as_written_to_disk() {
     let v: serde_json::Value = serde_json::from_slice(&bytes).unwrap();
 
