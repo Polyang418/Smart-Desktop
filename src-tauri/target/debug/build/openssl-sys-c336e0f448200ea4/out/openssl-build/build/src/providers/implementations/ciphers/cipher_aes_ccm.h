@@ -25,6 +25,7 @@ typedef struct prov_aes_ccm_ctx_st {
             } nonce;
                 unsigned long long g[2];
                 unsigned char b[AES_BLOCK_SIZE];
+            unsigned char dummy_pad[168];
 #endif /* defined(OPENSSL_CPUID_OBJ) && defined(__s390__) */
     } ccm;
 

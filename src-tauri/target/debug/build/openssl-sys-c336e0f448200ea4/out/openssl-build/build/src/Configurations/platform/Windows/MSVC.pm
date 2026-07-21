@@ -10,6 +10,7 @@ sub pdbext              { '.pdb' }
 # further notice.
     return platform::BASE::__concat(platform::BASE->sharedname($_[1]),
                                     "-",
+                                    $_[0]->shlib_version_as_filename(),
                                     ($target{multilib} // '' ),
                                     ($_[0]->shlibvariant() // ''));
 }

@@ -7,6 +7,7 @@
 
 #ifndef OSSL_CRYPTO_PPC_ARCH_H
 
+
  * Flags' usage can appear ambiguous, because they are set rather
 #define PPC_FPU64 (1 << 0)
 #define PPC_ALTIVEC (1 << 1)
