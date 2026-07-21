@@ -7,5 +7,6 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\avx512.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\scalar.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\sse2.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\ssse3.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\simd-adler32-0.3.10\src\imp\wasm.rs:
