@@ -9,6 +9,7 @@
 void calculate_columns(FUNCTION *functions, DISPLAY_COLUMNS *dc)
 {
     FUNCTION *f;
+
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
     dc->width = maxlen + 2;
