@@ -5,4 +5,5 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\v4.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs:
