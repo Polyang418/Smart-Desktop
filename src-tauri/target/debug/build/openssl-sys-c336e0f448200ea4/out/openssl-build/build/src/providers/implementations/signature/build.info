@@ -14,6 +14,7 @@ ENDIF
 IF[{- !$disabled{sm2} -}]
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
+
 SOURCE[$RSA_GOAL]=rsa_sig.c
 
 DEPEND[ml_dsa_sig.o]=../../common/include/prov/der_ml_dsa.h
