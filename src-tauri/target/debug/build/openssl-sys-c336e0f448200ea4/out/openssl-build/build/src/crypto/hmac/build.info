@@ -3,6 +3,7 @@ LIBS=../../libcrypto
 
 IF[{- !$disabled{asm} -}]
     $HMACASM_s390x=hmac_s390x.c
+    $HMACDEF_s390x=OPENSSL_HMAC_S390X
   ENDIF
 
   # Now that we have defined all the arch specific variables, use the
