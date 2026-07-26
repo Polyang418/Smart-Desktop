@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 identifier = "allow-text"
 description = "Enables the text command without any pre-configured scope."
+commands.allow = ["text"]
 
 [[permission]]
 description = "Denies the text command without any pre-configured scope."
