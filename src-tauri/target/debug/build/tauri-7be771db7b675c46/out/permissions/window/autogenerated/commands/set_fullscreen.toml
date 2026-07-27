@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 [[permission]]
+description = "Enables the set_fullscreen command without any pre-configured scope."
 
 [[permission]]
 description = "Denies the set_fullscreen command without any pre-configured scope."
