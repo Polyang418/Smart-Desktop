@@ -8,4 +8,5 @@
 -- Taken from https://datatracker.ietf.org/doc/rfc8619/
 id-smime OBJECT IDENTIFIER ::= { 1 2 840 113549 1 9 16 }
 id-alg OBJECT IDENTIFIER ::= { id-smime  3 }
+id-alg-hkdf-with-sha384 OBJECT IDENTIFIER ::= { id-alg 29 }
 id-alg-hkdf-with-sha512 OBJECT IDENTIFIER ::= { id-alg 30 }
