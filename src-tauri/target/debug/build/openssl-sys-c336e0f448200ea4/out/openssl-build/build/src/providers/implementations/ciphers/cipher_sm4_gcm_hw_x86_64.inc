@@ -22,5 +22,6 @@ static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
     ossl_gcm_cipher_final,
     ossl_gcm_one_shot
 };
+const PROV_GCM_HW *ossl_prov_sm4_hw_gcm(size_t keybits)
     if (HWSM4_CAPABLE_X86_64)
 }
