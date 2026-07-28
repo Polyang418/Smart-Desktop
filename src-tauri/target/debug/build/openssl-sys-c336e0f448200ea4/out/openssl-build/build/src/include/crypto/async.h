@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#ifndef OSSL_CRYPTO_ASYNC_H
 #define OSSL_CRYPTO_ASYNC_H
 #pragma once
 
