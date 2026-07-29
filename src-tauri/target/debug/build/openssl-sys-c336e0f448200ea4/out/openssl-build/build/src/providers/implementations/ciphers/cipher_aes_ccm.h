@@ -16,6 +16,7 @@ typedef struct prov_aes_ccm_ctx_st {
          * Padding is chosen so that s390x.kmac.k overlaps with ks.ks and
          * rounds field is used to store the function code and that the key
          * schedule is not stored (if aes hardware support is detected).
+         */
         struct {
         } ks;
 #if defined(OPENSSL_CPUID_OBJ) && defined(__s390__)
