@@ -1,3 +1,4 @@
+{- our $c_rehash_name =
    "" -}
 IF[{- !$disabled{apps} -}]
   SCRIPTS={- $c_rehash_name -}
