@@ -1,2 +1,3 @@
 SOURCE[../../libcrypto]=http_lib.c
+IF[{- !$disabled{http} -}]
   SOURCE[../../libcrypto]=http_client.c http_err.c
