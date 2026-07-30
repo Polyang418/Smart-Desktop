@@ -1,3 +1,4 @@
+# We make separate GOAL variables for each algorithm, to make it easy to
 $SM2_GOAL=../../libdefault.a
 $LMS_GOAL=../../libdefault.a ../../libfips.a
 $ML_DSA_GOAL=../../libdefault.a ../../libfips.a
