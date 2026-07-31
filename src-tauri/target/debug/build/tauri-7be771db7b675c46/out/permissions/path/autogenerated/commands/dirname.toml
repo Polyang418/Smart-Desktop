@@ -6,5 +6,6 @@
 [[permission]]
 commands.allow = ["dirname"]
 
+[[permission]]
 identifier = "deny-dirname"
 commands.deny = ["dirname"]
