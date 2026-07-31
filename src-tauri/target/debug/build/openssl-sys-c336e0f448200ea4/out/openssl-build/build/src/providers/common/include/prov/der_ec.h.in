@@ -8,6 +8,7 @@
  */
 #include "crypto/ec.h"
 #include "internal/der.h"
+
 /* Well known OIDs precompiled */
 /* clang-format off */
 {-
