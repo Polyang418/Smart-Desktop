@@ -1,3 +1,4 @@
+PROGRAMS{noinst} = quic-hq-interop \
                    quic-hq-interop-server
 INCLUDE[quic-hq-interop]=../../../include
 SOURCE[quic-hq-interop]=quic-hq-interop.c
