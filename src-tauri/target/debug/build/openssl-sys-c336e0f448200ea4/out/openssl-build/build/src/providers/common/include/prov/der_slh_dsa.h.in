@@ -7,6 +7,7 @@
  */
 #include "internal/der.h"
 
+/* Well known OIDs precompiled */
 {-
     $OUT = oids_to_c::process_leaves('providers/common/der/SLH_DSA.asn1',
                                      { dir => $config{sourcedir},
