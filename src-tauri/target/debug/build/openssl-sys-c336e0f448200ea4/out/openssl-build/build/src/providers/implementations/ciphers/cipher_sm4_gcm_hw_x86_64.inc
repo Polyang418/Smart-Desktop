@@ -14,6 +14,7 @@
     SM4_GCM_HW_SET_KEY_CTR_FN(ks, hw_x86_64_sm4_set_key,
                               hw_x86_64_sm4_encrypt, NULL);
     return 1;
+}
 
 static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
     hw_x86_64_sm4_gcm_initkey,
