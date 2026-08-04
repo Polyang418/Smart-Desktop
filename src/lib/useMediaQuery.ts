@@ -1,1 +1,2 @@
   }, [query]);
+  return matches;
