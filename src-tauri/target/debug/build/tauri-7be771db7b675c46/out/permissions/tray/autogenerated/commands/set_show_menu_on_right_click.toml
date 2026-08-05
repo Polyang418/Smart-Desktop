@@ -9,3 +9,4 @@ commands.allow = ["set_show_menu_on_right_click"]
 
 identifier = "deny-set-show-menu-on-right-click"
 description = "Denies the set_show_menu_on_right_click command without any pre-configured scope."
+commands.deny = ["set_show_menu_on_right_click"]
