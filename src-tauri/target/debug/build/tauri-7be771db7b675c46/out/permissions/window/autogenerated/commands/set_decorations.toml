@@ -3,6 +3,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-set-decorations"
 description = "Enables the set_decorations command without any pre-configured scope."
 commands.allow = ["set_decorations"]
 [[permission]]
