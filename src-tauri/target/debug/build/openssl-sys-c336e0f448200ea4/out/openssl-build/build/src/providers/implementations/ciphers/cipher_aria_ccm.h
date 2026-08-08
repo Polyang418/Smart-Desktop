@@ -4,6 +4,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  */
 
+#include "prov/ciphercommon.h"
 
     PROV_CCM_CTX base; /* Must be first */
     union {
