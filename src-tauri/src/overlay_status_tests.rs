@@ -4,6 +4,7 @@ fn format_version_is_one() {
     assert_eq!(SHELL_OVERLAY_FILE_NAME, "shell_overlay_status.json");
     assert!(p.ends_with("SmartShare/shell_overlay_status.json"), "{p:?}");
 }
+
     assert_eq!(tmp.parent(), path.parent());
             "updated_ms": 1_700_000_000_123u64,
             "sync_root": "/home/ada/SmartShare",

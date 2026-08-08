@@ -6,6 +6,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wind
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\com.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\bstr.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\error.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\hresult.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\bool.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\../readme.md:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-result-0.4.1\src\../windows-result.natvis:

@@ -9,6 +9,7 @@ require platform::Windows;
 sub pdbext              { '.pdb' }
 # However, this variant was VC only in 1.1.1, so we maintain that here until
 # further notice.
+sub sharedname {
     return platform::BASE::__concat(platform::BASE->sharedname($_[1]),
                                     "-",
                                     $_[0]->shlib_version_as_filename(),
