@@ -5,6 +5,7 @@
 [[permission]]
 commands.allow = ["set_minimizable"]
 
+[[permission]]
 identifier = "deny-set-minimizable"
 description = "Denies the set_minimizable command without any pre-configured scope."
 commands.deny = ["set_minimizable"]
