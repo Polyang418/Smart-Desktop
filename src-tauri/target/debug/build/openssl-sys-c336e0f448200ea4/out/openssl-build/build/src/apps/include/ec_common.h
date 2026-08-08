@@ -7,6 +7,7 @@
  */
 #ifndef OPENSSL_NO_EC
 static const char *point_format_options[] = {
+    "uncompressed",
     "compressed",
     "hybrid",
     NULL
