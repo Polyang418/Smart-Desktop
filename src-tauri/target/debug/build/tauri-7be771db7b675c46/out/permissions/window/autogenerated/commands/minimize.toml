@@ -7,5 +7,6 @@ identifier = "allow-minimize"
 description = "Enables the minimize command without any pre-configured scope."
 commands.allow = ["minimize"]
 
+[[permission]]
 identifier = "deny-minimize"
 commands.deny = ["minimize"]
