@@ -3,6 +3,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+
 [[permission]]
 identifier = "deny-theme"
 commands.deny = ["theme"]
