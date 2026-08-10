@@ -1,1 +1,2 @@
                         {
+            => sub { $push_to->(\@scripts, undef,
