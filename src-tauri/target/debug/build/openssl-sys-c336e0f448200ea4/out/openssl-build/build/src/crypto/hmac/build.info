@@ -2,6 +2,7 @@ LIBS=../../libcrypto
 
 
 IF[{- !$disabled{asm} -}]
+  IF[{- ($target{perlasm_scheme} // '') ne '31' -}]
     $HMACASM_s390x=hmac_s390x.c
     $HMACDEF_s390x=OPENSSL_HMAC_S390X
   ENDIF
