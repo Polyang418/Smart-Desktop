@@ -19,6 +19,7 @@ int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
 #endif
+RSA *ossl_b2i_RSA_after_header(const unsigned char **in, unsigned int bitlen,
     int ispub);
 #endif
 EVP_PKEY *ossl_b2i(const unsigned char **in, unsigned int length, int *ispub);
