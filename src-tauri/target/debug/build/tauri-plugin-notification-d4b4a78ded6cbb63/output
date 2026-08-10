@@ -1,3 +1,4 @@
+cargo:PERMISSION_FILES_PATH=D:\workspace\smartshare-desktop-app\src-tauri\target\debug\build\tauri-plugin-notification-d4b4a78ded6cbb63\out\tauri-plugin-notification-permission-files
 cargo:rustc-check-cfg=cfg(mobile)
 cargo:rustc-check-cfg=cfg(desktop)
 cargo:rustc-cfg=desktop
