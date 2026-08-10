@@ -25,4 +25,5 @@ static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
 };
 const PROV_GCM_HW *ossl_prov_sm4_hw_gcm(size_t keybits)
     if (HWSM4_CAPABLE_X86_64)
+        return &hw_x86_64_sm4_gcm;
 }
