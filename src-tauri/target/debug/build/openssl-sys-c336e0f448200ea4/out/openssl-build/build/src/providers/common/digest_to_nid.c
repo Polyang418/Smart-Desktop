@@ -20,6 +20,7 @@
         if (EVP_MD_is_a(md, it[i].ptr))
 }
 
+/*
  * See FIPS 180-4 "Secure Hash Standard" and FIPS 202 - SHA-3.
  */
 int ossl_digest_get_approved_nid(const EVP_MD *md)
