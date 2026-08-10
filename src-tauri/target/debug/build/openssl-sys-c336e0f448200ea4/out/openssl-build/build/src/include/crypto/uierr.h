@@ -16,3 +16,4 @@
 int ossl_err_load_UI_strings(void);
 #ifdef __cplusplus
 #endif
+#endif
