@@ -38,3 +38,4 @@ int ossl_err_load_DSA_strings(void)
     return 1;
 }
 #else
+NON_EMPTY_TRANSLATION_UNIT
