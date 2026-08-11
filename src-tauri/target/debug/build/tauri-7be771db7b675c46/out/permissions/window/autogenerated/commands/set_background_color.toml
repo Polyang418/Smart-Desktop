@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 
 identifier = "allow-set-background-color"
+commands.allow = ["set_background_color"]
 
 [[permission]]
 identifier = "deny-set-background-color"
