@@ -3,6 +3,7 @@
  * in the file LICENSE in the source distribution or at
  */
 
+#include <assert.h>
 
 /*
  * AES_encrypt/AES_decrypt are deprecated - but we need to use them to implement
