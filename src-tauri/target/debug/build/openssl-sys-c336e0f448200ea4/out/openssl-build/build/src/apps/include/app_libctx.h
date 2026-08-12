@@ -11,3 +11,4 @@
 
 OSSL_LIB_CTX *app_get0_libctx(void);
 
+#endif
