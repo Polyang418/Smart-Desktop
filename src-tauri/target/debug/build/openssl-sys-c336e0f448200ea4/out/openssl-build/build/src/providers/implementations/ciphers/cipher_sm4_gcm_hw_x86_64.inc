@@ -4,6 +4,7 @@
  * https://www.openssl.org/source/license.html
 
 /*-
+ * This file is included by cipher_sm4_gcm_hw.c
  */
                                      const unsigned char *key,
                                      size_t keylen)
