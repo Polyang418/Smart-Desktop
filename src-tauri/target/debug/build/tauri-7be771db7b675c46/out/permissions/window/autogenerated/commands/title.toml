@@ -4,5 +4,6 @@
 # Automatically generated - DO NOT EDIT!
 
 identifier = "allow-title"
+commands.allow = ["title"]
 [[permission]]
 commands.deny = ["title"]
