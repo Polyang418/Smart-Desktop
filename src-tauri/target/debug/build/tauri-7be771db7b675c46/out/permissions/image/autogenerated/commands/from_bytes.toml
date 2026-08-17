@@ -1,5 +1,6 @@
 # Copyright 2019-2024 Tauri Programme within The Commons Conservancy
 # SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 
 [[permission]]
 description = "Enables the from_bytes command without any pre-configured scope."
