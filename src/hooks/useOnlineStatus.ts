@@ -2,4 +2,5 @@
   useEffect(() => {
     window.addEventListener('online', onOnline);
   }, []);
+
   return online;
