@@ -19,6 +19,7 @@ typedef struct prov_aes_ccm_ctx_st {
          * schedule is not stored (if aes hardware support is detected).
          */
         struct {
+            AES_KEY ks;
         } ks;
 #if defined(OPENSSL_CPUID_OBJ) && defined(__s390__)
         struct {
