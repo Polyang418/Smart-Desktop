@@ -8,6 +8,7 @@
     "OpenSSL NULL UI",
     NULL, /* opener */
     NULL, /* reader */
+};
 
 /* The method with all the built-in thingies */
 const UI_METHOD *UI_null(void)

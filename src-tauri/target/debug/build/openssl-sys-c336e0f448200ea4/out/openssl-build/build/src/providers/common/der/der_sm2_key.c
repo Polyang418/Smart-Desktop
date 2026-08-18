@@ -6,6 +6,7 @@
  * in the file LICENSE in the source distribution or at
  */
 
+#include <openssl/obj_mac.h>
 #include "internal/packet.h"
 #include "prov/der_sm2.h"
 
