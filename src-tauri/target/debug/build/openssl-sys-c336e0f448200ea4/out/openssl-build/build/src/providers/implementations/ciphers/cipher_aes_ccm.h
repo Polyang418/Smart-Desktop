@@ -23,6 +23,7 @@ typedef struct prov_aes_ccm_ctx_st {
         } ks;
 #if defined(OPENSSL_CPUID_OBJ) && defined(__s390__)
         struct {
+            S390X_KMAC_PARAMS kmac;
             union {
                 unsigned long long g[2];
                 unsigned char b[AES_BLOCK_SIZE];
