@@ -7,4 +7,5 @@
 #ifndef OSSL_CRYPTO_EC_CURVE448_LOCAL_H
 #define OSSL_CRYPTO_EC_CURVE448_LOCAL_H
 #include "curve448utils.h"
+
 #endif /* OSSL_CRYPTO_EC_CURVE448_LOCAL_H */
