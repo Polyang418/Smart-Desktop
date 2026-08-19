@@ -1,5 +1,6 @@
 
 [[permission]]
+identifier = "allow-set-icon-with-as-template"
 
 [[permission]]
 identifier = "deny-set-icon-with-as-template"

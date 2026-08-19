@@ -4,5 +4,6 @@
 
 [[permission]]
 identifier = "allow-set-effects"
+commands.allow = ["set_effects"]
 
 identifier = "deny-set-effects"
