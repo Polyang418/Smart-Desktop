@@ -4,6 +4,7 @@
 [[permission]]
 identifier = "allow-normalize"
 description = "Enables the normalize command without any pre-configured scope."
+commands.allow = ["normalize"]
 
 [[permission]]
 identifier = "deny-normalize"
