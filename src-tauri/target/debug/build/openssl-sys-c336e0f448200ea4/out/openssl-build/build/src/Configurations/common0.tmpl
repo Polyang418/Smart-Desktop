@@ -14,6 +14,7 @@
          ( map { $_ eq "" ? () : @{$unified_info{depends}->{$_}} }
                keys %{$unified_info{depends}} ));
  our @generated =
+     sort ( ( grep { defined $unified_info{generate}->{$_} }
               sort keys %generatables ),
             # Scripts are assumed to be generated, so add them too
               @{$unified_info{scripts}} ) );
