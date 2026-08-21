@@ -11,6 +11,7 @@ fn format_version_is_one() {
             "sync_root": "/home/ada/SmartShare",
 }
     };
+    assert_eq!(v["paused"], true);
 fn snapshot_bytes_are_valid_json_as_written_to_disk() {
     let v: serde_json::Value = serde_json::from_slice(&bytes).unwrap();
 
