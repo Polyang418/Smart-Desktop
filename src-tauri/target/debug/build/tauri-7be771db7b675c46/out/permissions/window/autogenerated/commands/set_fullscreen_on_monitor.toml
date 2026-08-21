@@ -7,3 +7,4 @@ identifier = "allow-set-fullscreen-on-monitor"
 
 [[permission]]
 description = "Denies the set_fullscreen_on_monitor command without any pre-configured scope."
+commands.deny = ["set_fullscreen_on_monitor"]
