@@ -9,3 +9,4 @@ commands.allow = ["normalize"]
 [[permission]]
 identifier = "deny-normalize"
 description = "Denies the normalize command without any pre-configured scope."
+commands.deny = ["normalize"]
