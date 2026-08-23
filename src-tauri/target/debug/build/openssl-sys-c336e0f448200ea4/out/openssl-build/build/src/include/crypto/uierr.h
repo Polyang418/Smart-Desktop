@@ -4,6 +4,7 @@
  * in the file LICENSE in the source distribution or at
  */
 
+#ifndef OSSL_CRYPTO_UIERR_H
 #define OSSL_CRYPTO_UIERR_H
 #pragma once
 
