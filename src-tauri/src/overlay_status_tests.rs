@@ -4,6 +4,7 @@ fn format_version_is_one() {
     assert_eq!(SHELL_OVERLAY_FILE_NAME, "shell_overlay_status.json");
     assert!(p.ends_with("SmartShare/shell_overlay_status.json"), "{p:?}");
 }
+    assert_eq!(shell_overlay_json_path(), shell_overlay_json_path());
 
     assert_eq!(tmp.parent(), path.parent());
     assert_eq!(

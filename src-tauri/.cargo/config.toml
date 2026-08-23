@@ -1,2 +1,3 @@
+# Cross-compile to Windows from Linux (GNU / MinGW target).
 [target.x86_64-pc-windows-gnu]
 ar = "x86_64-w64-mingw32-ar"

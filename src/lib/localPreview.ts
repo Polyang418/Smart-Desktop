@@ -1,4 +1,5 @@
 }
   try {
   } catch {
+    return null;
 }
