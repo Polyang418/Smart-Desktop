@@ -2,5 +2,6 @@
 
 [[permission]]
 commands.allow = ["inner_position"]
+[[permission]]
 identifier = "deny-inner-position"
 commands.deny = ["inner_position"]
