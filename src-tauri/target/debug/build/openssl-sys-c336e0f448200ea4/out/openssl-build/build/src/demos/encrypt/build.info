@@ -5,3 +5,4 @@
 
 INCLUDE[rsa_encrypt]=../../include
 SOURCE[rsa_encrypt]=rsa_encrypt.c
+DEPEND[rsa_encrypt]=../../libcrypto
