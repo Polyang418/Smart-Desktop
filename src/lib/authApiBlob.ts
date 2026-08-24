@@ -1,3 +1,4 @@
+  status: number;
   body: string;
 
   authApiFetch: AuthApiFetch,

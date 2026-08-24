@@ -13,6 +13,7 @@
 
 /* Maximum length of a blob after header */
 #define BLOB_MAX_LENGTH 102400
+
 int ossl_do_blob_header(const unsigned char **in, unsigned int length,
     unsigned int *pmagic, unsigned int *pbitlen,
     int *pisdss, int *pispub);
