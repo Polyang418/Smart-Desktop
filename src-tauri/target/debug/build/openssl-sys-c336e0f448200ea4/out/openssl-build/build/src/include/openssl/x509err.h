@@ -1,0 +1,1 @@
+#define X509_R_BAD_X509_FILETYPE 100
