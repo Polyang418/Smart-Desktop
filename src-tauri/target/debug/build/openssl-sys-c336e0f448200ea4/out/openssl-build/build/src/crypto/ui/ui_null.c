@@ -7,6 +7,7 @@
 
     "OpenSSL NULL UI",
     NULL, /* opener */
+    NULL, /* writer */
     NULL, /* reader */
 };
 
