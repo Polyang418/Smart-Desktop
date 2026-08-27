@@ -6,6 +6,7 @@
 #define CASE_OID(nid, name)                \
         len = sizeof(ossl_der_oid_##name); \
         break
+
 {
     const uint8_t *alg;
     size_t len;
