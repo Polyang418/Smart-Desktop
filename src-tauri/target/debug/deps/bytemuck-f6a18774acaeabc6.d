@@ -3,6 +3,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\bytemuck-f6a1877
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\allocation.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\anybitpattern.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\checked.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\zeroable.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bytemuck-1.25.2\src\pod.rs:

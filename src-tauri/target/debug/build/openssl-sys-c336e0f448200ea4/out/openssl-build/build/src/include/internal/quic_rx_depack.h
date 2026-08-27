@@ -4,6 +4,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  * in the file LICENSE in the source distribution or at
  */
+
 #define OSSL_QUIC_RX_DEPACK_H
 
 #include "internal/quic_channel.h"
