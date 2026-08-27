@@ -41,3 +41,4 @@ int ossl_err_load_DSA_strings(void)
 }
 #else
 NON_EMPTY_TRANSLATION_UNIT
+#endif
