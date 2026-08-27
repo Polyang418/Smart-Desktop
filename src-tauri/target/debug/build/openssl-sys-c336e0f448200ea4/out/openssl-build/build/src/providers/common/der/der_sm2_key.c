@@ -11,6 +11,7 @@
 #include "prov/der_sm2.h"
 
 int ossl_DER_w_algorithmIdentifier_SM2(WPACKET *pkt, int cont, EC_KEY *ec)
+    return ossl_DER_w_begin_sequence(pkt, cont)
         /* No parameters (yet?) */
         /* It seems SM2 identifier is the same as id_ecPublidKey */
             sizeof(ossl_der_oid_id_ecPublicKey))
