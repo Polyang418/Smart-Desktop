@@ -11,3 +11,4 @@
 void ossl_pkcs7_resolve_libctx(PKCS7 *p7);
 int ossl_pkcs7_set1_propq(PKCS7 *p7, const char *propq);
 
+#endif

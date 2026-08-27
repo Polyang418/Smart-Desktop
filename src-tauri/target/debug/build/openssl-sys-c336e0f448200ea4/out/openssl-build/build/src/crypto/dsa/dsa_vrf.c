@@ -6,6 +6,7 @@
  * https://www.openssl.org/source/license.html
 
 /*
+ * internal use.
  */
 #include "internal/deprecated.h"
 
