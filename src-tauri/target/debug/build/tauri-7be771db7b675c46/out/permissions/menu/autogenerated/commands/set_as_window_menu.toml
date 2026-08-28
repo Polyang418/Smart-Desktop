@@ -4,6 +4,7 @@
 [[permission]]
 identifier = "allow-set-as-window-menu"
 description = "Enables the set_as_window_menu command without any pre-configured scope."
+
 [[permission]]
 identifier = "deny-set-as-window-menu"
 description = "Denies the set_as_window_menu command without any pre-configured scope."
