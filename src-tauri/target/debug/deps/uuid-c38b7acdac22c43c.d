@@ -5,6 +5,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libuuid-c38b7acd
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\v4.rs:
