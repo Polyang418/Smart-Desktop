@@ -4,6 +4,7 @@
     #[cfg(windows)]
     pipe: Option<String>,
 }
+}
 async fn main() -> Result<()> {
 
 
