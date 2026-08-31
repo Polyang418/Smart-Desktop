@@ -9,3 +9,4 @@ commands.allow = ["set_webview_size"]
 
 [[permission]]
 identifier = "deny-set-webview-size"
+commands.deny = ["set_webview_size"]
