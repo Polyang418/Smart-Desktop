@@ -1,2 +1,3 @@
     minor: 96,
+    patch: 0,
     channel: crate::version::Channel::Stable,
