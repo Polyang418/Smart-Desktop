@@ -4,4 +4,5 @@ SOURCE[aesgcm]=aesgcm.c
 DEPEND[aesgcm]=../../libcrypto ../../libssl
 
 DEPEND[aeskeywrap]=../../libcrypto ../../libssl
+INCLUDE[ariacbc]=../../include
 DEPEND[ariacbc]=../../libcrypto ../../libssl
