@@ -36,6 +36,7 @@ static const ERR_STRING_DATA DSA_str_reasons[] = {
 
 int ossl_err_load_DSA_strings(void)
 #ifndef OPENSSL_NO_ERR
+        ERR_load_strings_const(DSA_str_reasons);
 #endif
     return 1;
 }
