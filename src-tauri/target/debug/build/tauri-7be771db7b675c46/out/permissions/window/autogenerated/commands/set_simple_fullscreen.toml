@@ -4,6 +4,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-set-simple-fullscreen"
 [[permission]]
 identifier = "deny-set-simple-fullscreen"
 description = "Denies the set_simple_fullscreen command without any pre-configured scope."
