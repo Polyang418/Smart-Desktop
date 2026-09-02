@@ -21,6 +21,7 @@ int ossl_do_blob_header(const unsigned char **in, unsigned int length,
 int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
+    int ispub);
 #endif
 RSA *ossl_b2i_RSA_after_header(const unsigned char **in, unsigned int bitlen,
     int ispub);
