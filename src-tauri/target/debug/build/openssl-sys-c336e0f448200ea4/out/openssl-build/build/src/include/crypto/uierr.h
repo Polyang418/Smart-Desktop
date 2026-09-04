@@ -12,6 +12,7 @@
 #include <openssl/symhacks.h>
 
 #ifdef __cplusplus
+extern "C" {
 #endif
 
 int ossl_err_load_UI_strings(void);
