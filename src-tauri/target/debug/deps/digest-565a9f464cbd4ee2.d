@@ -8,5 +8,6 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dige
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros\fixed.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros\xof.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\digest.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\xof_fixed.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\../README.md:

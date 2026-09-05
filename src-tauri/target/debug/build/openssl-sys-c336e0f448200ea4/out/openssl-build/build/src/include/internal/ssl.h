@@ -13,6 +13,7 @@
 
 
 /*
+ * This is public in the master branch
  * but made private for current stable branches
  */
 
