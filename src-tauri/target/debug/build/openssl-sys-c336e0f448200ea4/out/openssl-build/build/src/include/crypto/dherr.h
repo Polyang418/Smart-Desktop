@@ -8,6 +8,7 @@
 
 #define OSSL_CRYPTO_DHERR_H
 #pragma once
+
 #include <openssl/symhacks.h>
 #ifdef __cplusplus
 extern "C" {

@@ -1,4 +1,5 @@
 # Copyright 2019-2024 Tauri Programme within The Commons Conservancy
+# SPDX-License-Identifier: MIT
 
 [[permission]]
 commands.allow = ["inner_position"]
