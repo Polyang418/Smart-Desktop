@@ -11,6 +11,7 @@
 
 #include <openssl/ec.h>
 #include <openssl/evp.h>
+#include <openssl/kdf.h>
 #include "ec_local.h"
 
 int ossl_ecdh_kdf_X9_63(unsigned char *out, size_t outlen,
