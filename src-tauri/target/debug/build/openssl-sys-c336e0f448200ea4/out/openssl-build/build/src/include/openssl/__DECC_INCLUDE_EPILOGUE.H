@@ -11,6 +11,7 @@
  * This file is only used by HP C/C++ on VMS, and is included automatically
  * after each header file from this directory
  */
+
  * understands the corresponding command line qualifier.
  */
 #ifndef __cplusplus
