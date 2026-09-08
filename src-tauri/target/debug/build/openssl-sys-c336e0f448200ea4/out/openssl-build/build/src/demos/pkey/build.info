@@ -3,6 +3,7 @@
 # libcrypto is on the library path. For example:
 #
 
+PROGRAMS{noinst} = EVP_PKEY_EC_keygen \
                    EVP_PKEY_DSA_keygen \
                    EVP_PKEY_DSA_paramgen \
                    EVP_PKEY_DSA_paramvalidate \
