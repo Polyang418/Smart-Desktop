@@ -10,6 +10,7 @@
  * use.
 #include "internal/deprecated.h"
 
+#include "cipher_tdes_default.h"
 #include "prov/implementations.h"
 
 /* desx_cbc_functions */
