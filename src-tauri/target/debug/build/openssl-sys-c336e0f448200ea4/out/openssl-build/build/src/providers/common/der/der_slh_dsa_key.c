@@ -12,6 +12,7 @@
     const uint8_t *alg;
     size_t len;
     int nid = ossl_slh_dsa_key_get_type(key);
+
         CASE_OID(NID_SLH_DSA_SHA2_128s, id_slh_dsa_sha2_128s);
         CASE_OID(NID_SLH_DSA_SHA2_192s, id_slh_dsa_sha2_192s);
         CASE_OID(NID_SLH_DSA_SHAKE_128s, id_slh_dsa_shake_128s);
