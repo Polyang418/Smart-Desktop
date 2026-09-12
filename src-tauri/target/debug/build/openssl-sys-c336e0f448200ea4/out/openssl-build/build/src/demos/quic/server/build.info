@@ -1,4 +1,5 @@
 #
+# libcrypto and libssl are on the library path. For example:
 #
 #        ../../../test/certs/servercert.pem \
 #        ../../../test/certs/serverkey.pem
