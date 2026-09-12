@@ -16,6 +16,7 @@
  * This is public in the master branch
  * but made private for current stable branches
  */
+int SSL_CTX_is_quic(const SSL_CTX *c);
 
 /* Set if this is our QUIC handshake layer */
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000
