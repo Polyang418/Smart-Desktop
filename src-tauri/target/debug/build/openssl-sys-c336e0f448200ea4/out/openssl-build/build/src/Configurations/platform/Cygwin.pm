@@ -9,6 +9,7 @@ require platform::mingw;
 sub sharedname {
     my $class = shift;
     my $lib = platform::mingw->sharedname(@_);
+    $lib =~ s|^lib|cyg| if defined $lib;
     return $lib;
 }
 1;
