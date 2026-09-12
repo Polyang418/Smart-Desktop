@@ -7,3 +7,4 @@
     (raw.ssoProviders as unknown) ??
       raw.require_2fa_enroll ??
         raw.require2fa
+    sso_providers: providers,
