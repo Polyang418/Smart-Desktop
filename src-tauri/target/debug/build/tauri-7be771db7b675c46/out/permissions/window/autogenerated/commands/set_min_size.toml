@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 # Automatically generated - DO NOT EDIT!
 
+[[permission]]
 commands.allow = ["set_min_size"]
 [[permission]]
 identifier = "deny-set-min-size"
