@@ -11,3 +11,4 @@ typedef struct prov_sm4_ccm_ctx_st {
     } ks; /* SM4 key schedule to use */
 } PROV_SM4_CCM_CTX;
 
+const PROV_CCM_HW *ossl_prov_sm4_hw_ccm(size_t keylen);
