@@ -2,6 +2,7 @@
 
 [[permission]]
 identifier = "allow-set-icon-with-as-template"
+description = "Enables the set_icon_with_as_template command without any pre-configured scope."
 
 [[permission]]
 identifier = "deny-set-icon-with-as-template"
