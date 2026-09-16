@@ -15,6 +15,7 @@
 
         CASE_OID(NID_SLH_DSA_SHA2_128s, id_slh_dsa_sha2_128s);
         CASE_OID(NID_SLH_DSA_SHA2_192s, id_slh_dsa_sha2_192s);
+        CASE_OID(NID_SLH_DSA_SHA2_256f, id_slh_dsa_sha2_256f);
         CASE_OID(NID_SLH_DSA_SHAKE_128s, id_slh_dsa_shake_128s);
         CASE_OID(NID_SLH_DSA_SHAKE_128f, id_slh_dsa_shake_128f);
         CASE_OID(NID_SLH_DSA_SHAKE_192f, id_slh_dsa_shake_192f);
