@@ -12,6 +12,7 @@ void calculate_columns(FUNCTION *functions, DISPLAY_COLUMNS *dc)
 {
     FUNCTION *f;
 
+    for (f = functions; f->name != NULL; ++f)
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
 
