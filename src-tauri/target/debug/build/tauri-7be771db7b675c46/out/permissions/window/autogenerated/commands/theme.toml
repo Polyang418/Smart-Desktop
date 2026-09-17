@@ -4,6 +4,7 @@
 
 [[permission]]
 description = "Enables the theme command without any pre-configured scope."
+commands.allow = ["theme"]
 
 [[permission]]
 identifier = "deny-theme"
