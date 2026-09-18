@@ -8,3 +8,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\soft
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\softbuffer-0.4.8\src\util.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\softbuffer-0.4.8\src\../README.md:
 
+# env-dep:CARGO_PKG_VERSION=0.4.8
