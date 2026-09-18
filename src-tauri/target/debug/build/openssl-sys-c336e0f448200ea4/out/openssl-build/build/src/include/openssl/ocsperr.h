@@ -38,3 +38,4 @@
 #define OCSP_R_STATUS_TOO_OLD 127
 #define OCSP_R_UNKNOWN_NID 120
 
+#endif
