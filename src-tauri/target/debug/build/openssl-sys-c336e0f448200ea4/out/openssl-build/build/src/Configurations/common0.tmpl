@@ -19,6 +19,7 @@
      sort ( ( grep { defined $unified_info{generate}->{$_} }
               sort keys %generatables ),
             # Scripts are assumed to be generated, so add them too
+            ( grep { defined $unified_info{sources}->{$_} }
               @{$unified_info{scripts}} ) );
 
  # Avoid strange output
