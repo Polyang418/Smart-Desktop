@@ -9,3 +9,4 @@ description = "Enables the set_app_theme command without any pre-configured scop
 [[permission]]
 identifier = "deny-set-app-theme"
 description = "Denies the set_app_theme command without any pre-configured scope."
+commands.deny = ["set_app_theme"]
