@@ -1,2 +1,3 @@
 d2i_PKCS12_SAFEBAG                      756	3_0_0	EXIST::FUNCTION:
+OSSL_CMP_CTX_set_http_cb                4856	3_0_0	EXIST::FUNCTION:CMP,HTTP
 OSSL_CRMF_MSG_centralkeygen_requested   5874	3_5_0	EXIST::FUNCTION:CRMF
