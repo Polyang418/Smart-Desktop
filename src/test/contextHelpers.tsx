@@ -1,1 +1,2 @@
+      subsFor(query).delete(cb);
     },
