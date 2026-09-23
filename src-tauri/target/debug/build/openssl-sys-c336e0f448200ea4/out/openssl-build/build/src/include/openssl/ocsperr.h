@@ -17,6 +17,7 @@
 
 /*
  * OCSP reason codes.
+ */
 #define OCSP_R_DIGEST_ERR 102
 #define OCSP_R_DIGEST_NAME_ERR 106
 #define OCSP_R_DIGEST_SIZE_ERR 107
