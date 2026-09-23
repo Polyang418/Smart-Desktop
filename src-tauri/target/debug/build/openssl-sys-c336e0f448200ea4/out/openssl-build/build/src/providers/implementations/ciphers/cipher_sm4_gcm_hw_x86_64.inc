@@ -22,6 +22,7 @@ static const PROV_GCM_HW hw_x86_64_sm4_gcm = {
     hw_x86_64_sm4_gcm_initkey,
     ossl_gcm_setiv,
     ossl_gcm_aad_update,
+    hw_gcm_cipher_update,
     ossl_gcm_cipher_final,
     ossl_gcm_one_shot
 };
