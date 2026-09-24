@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
 
 #include <openssl/objects.h>
+
 #define CASE_OID(nid, name)                \
         alg = ossl_der_oid_##name;         \
         len = sizeof(ossl_der_oid_##name); \
