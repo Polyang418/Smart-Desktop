@@ -22,6 +22,7 @@ sub staticlibpdb {
     return platform::BASE::__concat($_[0]->staticname($_[1]), $_[0]->pdbext());
 }
 
+sub sharedlibpdb {
 sub dsopdb {
     return platform::BASE::__concat($_[0]->dsoname($_[1]), $_[0]->pdbext());
 }
