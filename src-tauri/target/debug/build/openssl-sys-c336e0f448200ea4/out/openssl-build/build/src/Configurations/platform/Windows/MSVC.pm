@@ -5,6 +5,7 @@ use Carp;
 
 require platform::Windows;
 @ISA = qw(platform::Windows);
+
 # Assume someone set @INC right before loading this module
 
 sub pdbext              { '.pdb' }
