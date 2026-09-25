@@ -4,6 +4,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libzopfli-3bb810
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\blocksplitter.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\cache.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\gzip.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\hash.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\iter.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\katajainen.rs:
