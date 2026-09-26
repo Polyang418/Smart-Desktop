@@ -4,6 +4,7 @@
 #
 
 PROGRAMS{noinst} = EVP_PKEY_EC_keygen \
+                   EVP_PKEY_RSA_keygen \
                    EVP_PKEY_DSA_keygen \
                    EVP_PKEY_DSA_paramgen \
                    EVP_PKEY_DSA_paramvalidate \
