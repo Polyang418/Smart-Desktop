@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: MIT
 [[permission]]
 identifier = "allow-reparent"
+description = "Enables the reparent command without any pre-configured scope."
 commands.allow = ["reparent"]
 
 [[permission]]
