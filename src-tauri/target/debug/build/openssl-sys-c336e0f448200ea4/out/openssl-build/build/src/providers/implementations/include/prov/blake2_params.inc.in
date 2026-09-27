@@ -12,6 +12,7 @@ use OpenSSL::paramnames qw(produce_param_decoder);
 {- produce_param_decoder('blake2_get_ctx',
                           ['OSSL_MAC_PARAM_BLOCK_SIZE',              'bsize',  'size_t'],
 
+{- produce_param_decoder('blake2_mac_set_ctx',
                          (['OSSL_MAC_PARAM_SIZE',    'size', 'size_t'],
                           ['OSSL_MAC_PARAM_KEY',     'key',  'octet_string'],
                           ['OSSL_MAC_PARAM_CUSTOM',  'cust', 'octet_string'],

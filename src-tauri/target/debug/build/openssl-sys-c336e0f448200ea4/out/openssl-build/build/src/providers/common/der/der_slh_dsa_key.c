@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
 
 #include <openssl/objects.h>
+#include "internal/packet.h"
 
 #define CASE_OID(nid, name)                \
         alg = ossl_der_oid_##name;         \

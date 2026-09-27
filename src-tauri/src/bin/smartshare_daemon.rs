@@ -1,5 +1,6 @@
 //! - Windows: named pipe (default `\\.\pipe\SmartShareDaemon`).
 //! **Unix only — optional legacy TCP:** `--tcp-port` also listens on `127.0.0.1` (same framing; not plain text).
+#[cfg(windows)]
 
     /// [Unix/macOS] Also listen on TCP 127.0.0.1:PORT (optional; primary IPC stays the socket).
     #[cfg(windows)]
