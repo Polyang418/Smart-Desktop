@@ -2,6 +2,7 @@
 # Base library
 SOURCE[../../libcrypto]=\
         bio_lib.c bio_cb.c bio_err.c \
+        bio_print.c bio_dump.c bio_addr.c \
         bio_meth.c ossl_core_bio.c
 
 # Source / sink implementations
