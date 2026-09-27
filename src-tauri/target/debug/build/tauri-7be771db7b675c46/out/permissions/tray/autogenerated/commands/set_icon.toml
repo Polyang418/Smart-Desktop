@@ -5,6 +5,7 @@
 
 [[permission]]
 identifier = "allow-set-icon"
+description = "Enables the set_icon command without any pre-configured scope."
 commands.allow = ["set_icon"]
 
 [[permission]]

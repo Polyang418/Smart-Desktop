@@ -19,6 +19,7 @@ int ossl_do_blob_header(const unsigned char **in, unsigned int length,
     unsigned int *pmagic, unsigned int *pbitlen,
     int *pisdss, int *pispub);
 int ossl_do_PVK_header(const unsigned char **in, unsigned int length,
+    int skip_magic, int *isdss,
     unsigned int *psaltlen, unsigned int *pkeylen);
 #ifndef OPENSSL_NO_DSA
     int ispub);
