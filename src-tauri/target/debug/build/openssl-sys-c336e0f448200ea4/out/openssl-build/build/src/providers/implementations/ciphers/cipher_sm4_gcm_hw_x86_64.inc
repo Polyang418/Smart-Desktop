@@ -7,6 +7,7 @@
 /*-
  * This file is included by cipher_sm4_gcm_hw.c
  */
+static int hw_x86_64_sm4_gcm_initkey(PROV_GCM_CTX *ctx,
                                      const unsigned char *key,
                                      size_t keylen)
 {

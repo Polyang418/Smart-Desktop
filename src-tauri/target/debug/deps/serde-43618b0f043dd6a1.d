@@ -4,5 +4,6 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libserde-43618b0
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+D:\workspace\smartshare-desktop-app\src-tauri\target\debug\build\serde-34e4a11e7126b41d\out/private.rs:
 
 # env-dep:OUT_DIR=D:\\workspace\\smartshare-desktop-app\\src-tauri\\target\\debug\\build\\serde-34e4a11e7126b41d\\out
