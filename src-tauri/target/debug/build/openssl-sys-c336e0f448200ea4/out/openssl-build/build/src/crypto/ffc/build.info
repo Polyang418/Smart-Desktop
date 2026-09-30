@@ -1,4 +1,5 @@
 LIBS=../../libcrypto
+
 $COMMON=ffc_params.c ffc_params_generate.c ffc_key_generate.c \
         ffc_dh.c
 
