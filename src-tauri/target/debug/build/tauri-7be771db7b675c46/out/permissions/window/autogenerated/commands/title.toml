@@ -10,4 +10,5 @@ commands.allow = ["title"]
 
 [[permission]]
 identifier = "deny-title"
+description = "Denies the title command without any pre-configured scope."
 commands.deny = ["title"]
