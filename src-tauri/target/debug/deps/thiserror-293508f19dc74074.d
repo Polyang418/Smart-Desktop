@@ -9,4 +9,5 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\this
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
 D:\workspace\smartshare-desktop-app\src-tauri\target\debug\build\thiserror-bb7b0049820b5fd4\out/private.rs:
+
 # env-dep:OUT_DIR=D:\\workspace\\smartshare-desktop-app\\src-tauri\\target\\debug\\build\\thiserror-bb7b0049820b5fd4\\out
