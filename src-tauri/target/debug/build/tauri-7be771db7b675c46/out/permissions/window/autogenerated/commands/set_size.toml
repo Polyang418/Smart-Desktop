@@ -6,4 +6,5 @@ description = "Enables the set_size command without any pre-configured scope."
 commands.allow = ["set_size"]
 
 [[permission]]
+description = "Denies the set_size command without any pre-configured scope."
 commands.deny = ["set_size"]
