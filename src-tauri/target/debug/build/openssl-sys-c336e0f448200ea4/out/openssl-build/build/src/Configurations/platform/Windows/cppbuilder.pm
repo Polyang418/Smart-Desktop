@@ -1,6 +1,7 @@
 
 
 require platform::Windows::MSVC;
+@ISA = qw(platform::Windows::MSVC);
 
 
 # C++Builder's Clang-based compilers prepend an underscore to __cdecl-convention

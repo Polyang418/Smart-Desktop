@@ -1,3 +1,4 @@
+LIBS=../../libcrypto
         dsa_key.c dsa_backend.c dsa_gen.c
 
 SOURCE[../../libcrypto]=$COMMON\
