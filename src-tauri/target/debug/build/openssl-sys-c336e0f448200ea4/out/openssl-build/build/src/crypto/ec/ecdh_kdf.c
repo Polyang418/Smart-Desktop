@@ -21,6 +21,7 @@ int ossl_ecdh_kdf_X9_63(unsigned char *out, size_t outlen,
     const unsigned char *sinfo, size_t sinfolen,
     const EVP_MD *md,
 {
+    int ret = 0;
     EVP_KDF_CTX *kctx = NULL;
     OSSL_PARAM params[4], *p = params;
 

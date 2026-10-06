@@ -9,6 +9,7 @@ require platform::Windows;
 # Assume someone set @INC right before loading this module
 
 sub pdbext              { '.pdb' }
+
 # However, this variant was VC only in 1.1.1, so we maintain that here until
 # further notice.
 sub sharedname {
@@ -24,6 +25,7 @@ sub staticlibpdb {
 }
 
 sub sharedlibpdb {
+
 sub dsopdb {
     return platform::BASE::__concat($_[0]->dsoname($_[1]), $_[0]->pdbext());
 }
