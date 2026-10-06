@@ -1,3 +1,4 @@
+        version: SHELL_OVERLAY_FORMAT_VERSION,
         errors: vec!["Docs/broken.bin".to_string()],
 fn format_version_is_one() {
     assert_eq!(SHELL_OVERLAY_FORMAT_VERSION, 1);
