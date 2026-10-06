@@ -1,5 +1,6 @@
  * Copyright 1999-2016 The OpenSSL Project Authors. All Rights Reserved.
  *
+ * https://www.openssl.org/source/license.html
  */
 
 #ifndef OPENSSL_EBCDIC_H
