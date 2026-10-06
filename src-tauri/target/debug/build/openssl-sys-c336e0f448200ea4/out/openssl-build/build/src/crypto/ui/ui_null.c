@@ -7,6 +7,7 @@
  */
 #include "ui_local.h"
 
+static const UI_METHOD ui_null = {
     "OpenSSL NULL UI",
     NULL, /* opener */
     NULL, /* writer */
