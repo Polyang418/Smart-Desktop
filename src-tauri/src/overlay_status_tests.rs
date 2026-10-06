@@ -9,6 +9,7 @@ fn format_version_is_one() {
 
     assert_eq!(tmp.parent(), path.parent());
     assert_eq!(
+    assert_eq!(
             "updated_ms": 1_700_000_000_123u64,
             "sync_root": "/home/ada/SmartShare",
 }
