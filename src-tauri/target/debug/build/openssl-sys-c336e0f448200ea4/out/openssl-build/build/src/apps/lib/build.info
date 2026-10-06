@@ -4,6 +4,7 @@ IF[{- $config{target} =~ /^(?:VC-|mingw|BC-)/ -}]
   $AUXLIBAPPSSRC=win32_init.c
 ENDIF
 IF[{- $config{target} =~ /^vms-/ -}]
+  $AUXLIBAPPSSRC=vms_term_sock.c vms_decc_argv.c
 ENDIF
 
 $LIBAPPSSRC=apps.c apps_ui.c log.c opt.c fmt.c s_cb.c s_socket.c app_rand.c \
