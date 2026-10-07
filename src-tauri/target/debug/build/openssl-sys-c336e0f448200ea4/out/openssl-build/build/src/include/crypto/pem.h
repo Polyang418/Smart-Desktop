@@ -29,6 +29,7 @@ RSA *ossl_b2i_RSA_after_header(const unsigned char **in, unsigned int bitlen,
     int ispub);
 #endif
 EVP_PKEY *ossl_b2i(const unsigned char **in, unsigned int length, int *ispub);
+EVP_PKEY *ossl_b2i_bio(BIO *in, int *ispub);
 
 #ifndef OPENSSL_NO_DEPRECATED_3_0
 #ifndef OPENSSL_NO_DSA

@@ -5,4 +5,5 @@
 identifier = "allow-set-content-protected"
 commands.allow = ["set_content_protected"]
 
+identifier = "deny-set-content-protected"
 commands.deny = ["set_content_protected"]
