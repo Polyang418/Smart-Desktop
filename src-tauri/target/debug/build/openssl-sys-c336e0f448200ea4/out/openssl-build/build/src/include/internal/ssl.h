@@ -15,6 +15,7 @@
 
 
 /*
+ * Test to see if an SSL_CTX is using a QUIC method
  * This is public in the master branch
  * but made private for current stable branches
  */
