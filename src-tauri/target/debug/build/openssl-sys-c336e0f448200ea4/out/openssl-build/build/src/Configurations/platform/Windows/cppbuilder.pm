@@ -1,3 +1,4 @@
+package platform::Windows::cppbuilder;
 
 
 require platform::Windows::MSVC;
