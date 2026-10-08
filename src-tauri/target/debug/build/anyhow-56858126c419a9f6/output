@@ -1,2 +1,3 @@
 cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP
+cargo:rustc-check-cfg=cfg(anyhow_no_clippy_format_args)
 cargo:rustc-check-cfg=cfg(error_generic_member_access)
