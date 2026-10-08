@@ -1,3 +1,4 @@
 html/man3/EVP_EncodeInit.html \
+html/man3/SSL_CIPHER_get_name.html \
 man/man3/DH_get0_pqg.3 \
 man/man3/PKCS12_create.3 \

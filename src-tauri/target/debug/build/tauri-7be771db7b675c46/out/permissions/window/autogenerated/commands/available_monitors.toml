@@ -5,6 +5,7 @@
 
 [[permission]]
 identifier = "allow-available-monitors"
+commands.allow = ["available_monitors"]
 
 [[permission]]
 identifier = "deny-available-monitors"
