@@ -10,6 +10,7 @@ use std::path::PathBuf;
 }
 async fn main() -> Result<()> {
 
+    };
 
     #[cfg(windows)]
     let cfg = DaemonListenConfig {
