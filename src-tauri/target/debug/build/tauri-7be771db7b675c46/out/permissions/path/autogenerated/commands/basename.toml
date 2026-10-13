@@ -5,4 +5,5 @@
 identifier = "allow-basename"
 
 [[permission]]
+description = "Denies the basename command without any pre-configured scope."
 commands.deny = ["basename"]
