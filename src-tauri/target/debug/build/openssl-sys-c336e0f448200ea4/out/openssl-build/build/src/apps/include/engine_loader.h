@@ -7,6 +7,7 @@
 #ifndef HEADER_ENGINE_LOADER_H
 #define HEADER_ENGINE_LOADER_H
 
+#include <openssl/store.h>
 
 #define ENGINE_SCHEME "org.openssl.engine"
 #define ENGINE_SCHEME_COLON ENGINE_SCHEME ":"
