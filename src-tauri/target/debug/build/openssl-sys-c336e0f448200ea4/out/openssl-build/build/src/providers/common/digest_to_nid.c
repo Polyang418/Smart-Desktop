@@ -36,6 +36,7 @@ int ossl_digest_get_approved_nid(const EVP_MD *md)
     static const OSSL_ITEM name_to_nid[] = {
         { NID_sha1, OSSL_DIGEST_NAME_SHA1 },
         { NID_sha224, OSSL_DIGEST_NAME_SHA2_224 },
+        { NID_sha256, OSSL_DIGEST_NAME_SHA2_256 },
         { NID_sha384, OSSL_DIGEST_NAME_SHA2_384 },
         { NID_sha512, OSSL_DIGEST_NAME_SHA2_512 },
         { NID_sha512_224, OSSL_DIGEST_NAME_SHA2_512_224 },

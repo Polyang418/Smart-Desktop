@@ -7,6 +7,7 @@
 
 #include <openssl/objects.h>
 #include "internal/packet.h"
+#include "prov/der_slh_dsa.h"
 
 #define CASE_OID(nid, name)                \
         alg = ossl_der_oid_##name;         \

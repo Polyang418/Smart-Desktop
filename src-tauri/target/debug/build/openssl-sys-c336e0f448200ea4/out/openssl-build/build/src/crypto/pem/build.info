@@ -1,2 +1,3 @@
 LIBS=../../libcrypto
+SOURCE[../../libcrypto]=\
         pem_sign.c pem_info.c pem_lib.c pem_all.c pem_err.c \
