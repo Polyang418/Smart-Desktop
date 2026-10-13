@@ -1,6 +1,7 @@
   status: number;
   body: string;
 
+  }
   authApiFetch: AuthApiFetch,
   if (res.status !== 200 || !res.body_base64) {
   }
