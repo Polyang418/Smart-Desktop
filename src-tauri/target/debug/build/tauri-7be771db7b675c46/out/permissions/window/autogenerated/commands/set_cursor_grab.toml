@@ -4,6 +4,7 @@
 
 [[permission]]
 identifier = "allow-set-cursor-grab"
+description = "Enables the set_cursor_grab command without any pre-configured scope."
 commands.allow = ["set_cursor_grab"]
 
 [[permission]]
