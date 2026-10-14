@@ -11,6 +11,7 @@
 typedef struct prov_sm4_gcm_ctx_st {
     PROV_GCM_CTX base; /* must be first entry in struct */
     union {
+        OSSL_UNION_ALIGN;
         SM4_KEY ks;
     } ks;
 } PROV_SM4_GCM_CTX;
