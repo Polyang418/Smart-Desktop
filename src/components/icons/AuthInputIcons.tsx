@@ -1,3 +1,4 @@
   return (
+      <path
         strokeLinejoin="round"
 }
