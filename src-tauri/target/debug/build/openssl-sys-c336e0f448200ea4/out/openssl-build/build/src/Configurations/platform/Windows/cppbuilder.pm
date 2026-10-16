@@ -10,4 +10,5 @@ require platform::Windows::MSVC;
 sub export2internal {
     return "_$_[1]";
 }
+
 1;

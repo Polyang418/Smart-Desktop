@@ -15,6 +15,7 @@
 -}
 /* clang-format on */
 
+/* Subject Public Key Info */
 /* Signature */
 int ossl_DER_w_algorithmIdentifier_SM2_with_MD(WPACKET *pkt, int cont,
     EC_KEY *ec, int mdnid);
