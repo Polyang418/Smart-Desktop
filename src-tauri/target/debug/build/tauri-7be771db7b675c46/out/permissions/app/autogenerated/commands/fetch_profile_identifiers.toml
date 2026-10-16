@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: MIT
 
 [[permission]]
+identifier = "allow-fetch-profile-identifiers"
 description = "Enables the fetch_profile_identifiers command without any pre-configured scope."
 commands.allow = ["fetch_profile_identifiers"]
 
