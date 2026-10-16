@@ -9,4 +9,5 @@ description = "Enables the unminimize command without any pre-configured scope."
 commands.allow = ["unminimize"]
 [[permission]]
 identifier = "deny-unminimize"
+description = "Denies the unminimize command without any pre-configured scope."
 commands.deny = ["unminimize"]
