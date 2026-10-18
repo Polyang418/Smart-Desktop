@@ -5,6 +5,7 @@
 [[permission]]
 description = "Enables the webview_position command without any pre-configured scope."
 commands.allow = ["webview_position"]
+
 [[permission]]
 identifier = "deny-webview-position"
 description = "Denies the webview_position command without any pre-configured scope."
