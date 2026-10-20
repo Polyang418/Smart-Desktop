@@ -31,6 +31,7 @@ sub dsopdb {
 }
 
 sub binpdb {
+    return platform::BASE::__concat($_[0]->binname($_[1]), $_[0]->pdbext());
 }
 
 1;
