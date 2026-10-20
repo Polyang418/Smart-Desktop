@@ -9,4 +9,5 @@ commands.allow = ["outer_size"]
 
 [[permission]]
 identifier = "deny-outer-size"
+description = "Denies the outer_size command without any pre-configured scope."
 commands.deny = ["outer_size"]
