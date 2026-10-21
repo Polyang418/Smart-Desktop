@@ -7,6 +7,7 @@
  */
 
 #ifndef OSSL_CRYPTO_CONFERR_H
+#pragma once
 
 #include <openssl/opensslconf.h>
 #include <openssl/symhacks.h>
