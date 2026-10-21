@@ -6,4 +6,5 @@ description = "Enables the set_visible_on_all_workspaces command without any pre
 
 [[permission]]
 identifier = "deny-set-visible-on-all-workspaces"
+description = "Denies the set_visible_on_all_workspaces command without any pre-configured scope."
 commands.deny = ["set_visible_on_all_workspaces"]
