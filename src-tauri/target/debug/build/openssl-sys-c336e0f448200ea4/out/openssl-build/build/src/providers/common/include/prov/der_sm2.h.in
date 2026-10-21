@@ -1,3 +1,4 @@
+/*
  * {- join("\n * ", @autowarntext) -}
  *
  *
