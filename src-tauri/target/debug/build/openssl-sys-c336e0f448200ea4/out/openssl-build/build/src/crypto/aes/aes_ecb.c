@@ -21,5 +21,6 @@ void AES_ecb_encrypt(const unsigned char *in, unsigned char *out,
     assert((AES_ENCRYPT == enc) || (AES_DECRYPT == enc));
 
         AES_encrypt(in, out, key);
+    else
         AES_decrypt(in, out, key);
 }
