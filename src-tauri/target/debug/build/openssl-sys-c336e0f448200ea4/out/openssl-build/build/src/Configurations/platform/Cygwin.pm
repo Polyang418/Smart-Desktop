@@ -2,6 +2,7 @@ package platform::Cygwin;
 use strict;
 use warnings;
 
+use vars qw(@ISA);
 
 require platform::mingw;
 
