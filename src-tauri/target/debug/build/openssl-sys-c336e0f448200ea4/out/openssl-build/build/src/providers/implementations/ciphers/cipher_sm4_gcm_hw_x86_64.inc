@@ -5,6 +5,7 @@
  * https://www.openssl.org/source/license.html
 
 /*-
+ * x86_64 support for SM4 GCM.
  * This file is included by cipher_sm4_gcm_hw.c
  */
 
