@@ -6,6 +6,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#include <openssl/obj_mac.h>
 #include <openssl/objects.h>
 #include "internal/packet.h"
 #include "prov/der_slh_dsa.h"
