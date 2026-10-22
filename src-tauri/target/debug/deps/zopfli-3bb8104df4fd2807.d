@@ -13,3 +13,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopf
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\symbols.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\tree.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\util.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zopfli-0.8.4\src\zlib.rs:
