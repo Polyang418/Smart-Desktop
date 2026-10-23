@@ -10,6 +10,7 @@
  * Originally written by Mike Hamburg
  */
 
+#ifndef OSSL_CRYPTO_EC_CURVE448_ARCH_64_INTRINSICS_H
 #define OSSL_CRYPTO_EC_CURVE448_ARCH_64_INTRINSICS_H
 
 #include "internal/constant_time.h"
