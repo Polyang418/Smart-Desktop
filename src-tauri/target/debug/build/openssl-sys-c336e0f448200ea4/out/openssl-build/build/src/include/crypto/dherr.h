@@ -6,6 +6,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#ifndef OSSL_CRYPTO_DHERR_H
 #define OSSL_CRYPTO_DHERR_H
 #pragma once
 
