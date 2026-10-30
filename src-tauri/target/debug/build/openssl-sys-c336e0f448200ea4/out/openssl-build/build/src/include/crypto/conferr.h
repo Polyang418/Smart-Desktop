@@ -16,6 +16,7 @@
 extern "C" {
 #endif
 
+int ossl_err_load_CONF_strings(void);
 
 }
 #endif
