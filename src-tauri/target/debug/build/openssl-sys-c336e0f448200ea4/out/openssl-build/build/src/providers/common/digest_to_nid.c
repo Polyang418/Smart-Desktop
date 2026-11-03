@@ -8,6 +8,7 @@
 
 #include <openssl/objects.h>
 #include <openssl/core_names.h>
+#include <openssl/evp.h>
 #include <openssl/core.h>
 #include "prov/securitycheck.h"
 #include "internal/nelem.h"
