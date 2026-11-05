@@ -10,6 +10,7 @@
 #include "crypto/sm4_platform.h"
 typedef struct prov_sm4_ccm_ctx_st {
     PROV_CCM_CTX base; /* Must be first */
+    union {
         OSSL_UNION_ALIGN;
         SM4_KEY ks;
     } ks; /* SM4 key schedule to use */

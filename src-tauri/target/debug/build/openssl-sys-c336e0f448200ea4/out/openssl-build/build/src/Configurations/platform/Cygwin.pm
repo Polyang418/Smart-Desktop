@@ -1,4 +1,5 @@
 package platform::Cygwin;
+
 use strict;
 use warnings;
 
