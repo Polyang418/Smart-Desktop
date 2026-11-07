@@ -3,6 +3,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-set-min-size"
 commands.allow = ["set_min_size"]
 [[permission]]
 identifier = "deny-set-min-size"
