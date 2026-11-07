@@ -3,6 +3,7 @@
  # The reason for the complexity is that the build.info files provide
  # GENERATE rules for *all* platforms without discrimination, while the
  # build files only want those for a particular build.  Therefore, we
+ # need to extrapolate exactly what we need to generate.  The way to do
  # that is to extract all possible source files from diverse tables and
  # filter out all that are not generated
  my %generatables =
