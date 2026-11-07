@@ -11,6 +11,7 @@
  */
 #include "internal/deprecated.h"
 
+#include <string.h>
 #include <openssl/ec.h>
 #include <openssl/evp.h>
 #include <openssl/kdf.h>
