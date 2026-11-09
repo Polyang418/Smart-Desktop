@@ -1,4 +1,5 @@
 package platform::Windows::MSVC;
+
 use strict;
 use warnings;
 use Carp;
