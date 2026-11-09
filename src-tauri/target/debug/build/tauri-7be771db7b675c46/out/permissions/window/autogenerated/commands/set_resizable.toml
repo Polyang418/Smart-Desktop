@@ -9,4 +9,5 @@ description = "Enables the set_resizable command without any pre-configured scop
 
 [[permission]]
 identifier = "deny-set-resizable"
+description = "Denies the set_resizable command without any pre-configured scope."
 commands.deny = ["set_resizable"]
