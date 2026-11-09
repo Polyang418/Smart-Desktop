@@ -15,6 +15,7 @@ void calculate_columns(FUNCTION *functions, DISPLAY_COLUMNS *dc)
     int len, maxlen = 0;
 
     for (f = functions; f->name != NULL; ++f)
+        if (f->type == FT_general || f->type == FT_md || f->type == FT_cipher)
             if ((len = (int)strlen(f->name)) > maxlen)
                 maxlen = len;
 
