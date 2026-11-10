@@ -16,5 +16,6 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayo
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\quicksort_race1.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\quicksort_race2.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\quicksort_race3.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\rc_return.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\rc_upvar.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rayon-core-1.13.0\src\compile_fail\scope_join_bad.rs:
