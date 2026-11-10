@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 [[permission]]
+identifier = "allow-clear-all-browsing-data"
 description = "Enables the clear_all_browsing_data command without any pre-configured scope."
 commands.allow = ["clear_all_browsing_data"]
 
