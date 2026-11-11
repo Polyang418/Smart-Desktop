@@ -1,3 +1,4 @@
+PROGRAMS{noinst}=aesccm aesgcm aeskeywrap ariacbc
 
 INCLUDE[aesccm]=../../include
 
