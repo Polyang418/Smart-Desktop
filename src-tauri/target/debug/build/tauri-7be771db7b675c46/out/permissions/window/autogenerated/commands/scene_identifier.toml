@@ -8,5 +8,6 @@ identifier = "allow-scene-identifier"
 description = "Enables the scene_identifier command without any pre-configured scope."
 commands.allow = ["scene_identifier"]
 
+[[permission]]
 description = "Denies the scene_identifier command without any pre-configured scope."
 commands.deny = ["scene_identifier"]
