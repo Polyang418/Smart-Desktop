@@ -8,6 +8,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rege
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\find_byte.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regex\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regex\bytes.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regex\string.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regexset\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regexset\bytes.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\regex-1.13.2\src\regexset\string.rs:
