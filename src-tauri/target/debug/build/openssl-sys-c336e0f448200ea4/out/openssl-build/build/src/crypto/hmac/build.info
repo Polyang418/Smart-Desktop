@@ -16,6 +16,7 @@ IF[{- !$disabled{asm} -}]
   ENDIF
 ENDIF
 DEFINE[../../libcrypto]=$HMACDEF
+DEFINE[../../providers/libfips.a]=$HMACDEF
 
 SOURCE[../../libcrypto]=$COMMON $HMACASM
 SOURCE[../../providers/libfips.a]=$COMMON $HMACASM
