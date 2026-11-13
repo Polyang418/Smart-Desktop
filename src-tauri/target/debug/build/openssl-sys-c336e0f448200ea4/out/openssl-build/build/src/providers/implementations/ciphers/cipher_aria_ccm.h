@@ -6,6 +6,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#include "crypto/aria.h"
 #include "prov/ciphercommon.h"
 #include "prov/ciphercommon_ccm.h"
 
