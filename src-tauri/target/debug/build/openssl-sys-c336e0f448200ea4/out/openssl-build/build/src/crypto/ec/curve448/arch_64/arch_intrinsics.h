@@ -15,6 +15,7 @@
 
 #include "internal/constant_time.h"
 
+
 #define word_is_zero(a) constant_time_is_zero_64(a)
 
 static ossl_inline uint128_t widemul(uint64_t a, uint64_t b)
