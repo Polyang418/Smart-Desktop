@@ -15,6 +15,7 @@
 
 #include "internal/constant_time.h"
 
+#define ARCH_WORD_BITS 64
 
 #define word_is_zero(a) constant_time_is_zero_64(a)
 
