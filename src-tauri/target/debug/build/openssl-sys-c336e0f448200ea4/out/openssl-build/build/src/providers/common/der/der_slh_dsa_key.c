@@ -12,6 +12,7 @@
 #include "prov/der_slh_dsa.h"
 
 #define CASE_OID(nid, name)                \
+    case nid:                              \
         alg = ossl_der_oid_##name;         \
         len = sizeof(ossl_der_oid_##name); \
         break
