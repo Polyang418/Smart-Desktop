@@ -4,6 +4,7 @@
 
 [[permission]]
 identifier = "allow-basename"
+description = "Enables the basename command without any pre-configured scope."
 
 [[permission]]
 description = "Denies the basename command without any pre-configured scope."
