@@ -1,4 +1,5 @@
 LIBS=../../libcrypto
+$ALL=i_cbc.c i_cfb64.c i_ofb64.c i_ecb.c i_skey.c
 
 SOURCE[../../libcrypto]=$ALL
 # When all deprecated symbols are removed, libcrypto doesn't export the
