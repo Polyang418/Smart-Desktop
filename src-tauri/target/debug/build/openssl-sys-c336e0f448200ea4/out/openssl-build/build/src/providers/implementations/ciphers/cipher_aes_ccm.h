@@ -33,6 +33,7 @@ typedef struct prov_aes_ccm_ctx_st {
                 unsigned long long g[2];
                 unsigned char b[AES_BLOCK_SIZE];
             } nonce;
+            union {
                 unsigned long long g[2];
                 unsigned char b[AES_BLOCK_SIZE];
             } buf;
