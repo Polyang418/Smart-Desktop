@@ -16,6 +16,7 @@ void OPENSSL_fork_prepare(void)
 
 void OPENSSL_fork_parent(void)
 {
+}
 
 }
 

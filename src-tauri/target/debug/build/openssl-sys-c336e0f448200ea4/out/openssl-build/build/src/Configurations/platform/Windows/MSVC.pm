@@ -4,6 +4,7 @@ use strict;
 use warnings;
 use Carp;
 
+use vars qw(@ISA);
 
 require platform::Windows;
 @ISA = qw(platform::Windows);
