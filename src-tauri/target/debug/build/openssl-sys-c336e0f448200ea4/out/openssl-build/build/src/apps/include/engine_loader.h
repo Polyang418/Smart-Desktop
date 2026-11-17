@@ -10,6 +10,7 @@
 
 #include <openssl/store.h>
 
+/* this is a private URI scheme */
 #define ENGINE_SCHEME "org.openssl.engine"
 #define ENGINE_SCHEME_COLON ENGINE_SCHEME ":"
 
