@@ -5,5 +5,6 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libchacha20-41d7
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\soft.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\avx2.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\sse2.rs:
