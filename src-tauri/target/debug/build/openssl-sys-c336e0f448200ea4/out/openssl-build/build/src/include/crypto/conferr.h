@@ -19,6 +19,7 @@ extern "C" {
 
 int ossl_err_load_CONF_strings(void);
 
+#ifdef __cplusplus
 }
 #endif
 #endif
