@@ -6,6 +6,7 @@ INCLUDE[aesgcm]=../../include
 SOURCE[aesgcm]=aesgcm.c
 DEPEND[aesgcm]=../../libcrypto ../../libssl
 
+SOURCE[aeskeywrap]=aeskeywrap.c
 DEPEND[aeskeywrap]=../../libcrypto ../../libssl
 
 INCLUDE[ariacbc]=../../include
