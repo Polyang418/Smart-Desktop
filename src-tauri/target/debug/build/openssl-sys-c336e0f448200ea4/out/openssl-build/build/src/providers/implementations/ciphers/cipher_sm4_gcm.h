@@ -5,6 +5,7 @@
  * this file except in compliance with the License.  You can obtain a copy
  */
 
+#include "crypto/sm4.h"
 #include "prov/ciphercommon.h"
 #include "prov/ciphercommon_gcm.h"
 
