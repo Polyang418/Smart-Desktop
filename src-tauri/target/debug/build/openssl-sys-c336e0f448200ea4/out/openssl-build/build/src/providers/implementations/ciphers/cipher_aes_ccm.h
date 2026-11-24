@@ -43,3 +43,4 @@ typedef struct prov_aes_ccm_ctx_st {
     } ccm;
 } PROV_AES_CCM_CTX;
 
+const PROV_CCM_HW *ossl_prov_aes_hw_ccm(size_t keylen);
