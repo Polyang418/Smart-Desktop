@@ -1,3 +1,4 @@
+              "type": "null"
           "description": "Enables the set_accelerator command without any pre-configured scope.",
           "type": "string",
           "description": "Enables the set_icon command without any pre-configured scope.",
