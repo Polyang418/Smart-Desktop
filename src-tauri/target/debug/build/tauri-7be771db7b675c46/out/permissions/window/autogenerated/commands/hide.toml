@@ -7,4 +7,5 @@ identifier = "allow-hide"
 description = "Enables the hide command without any pre-configured scope."
 [[permission]]
 identifier = "deny-hide"
+description = "Denies the hide command without any pre-configured scope."
 commands.deny = ["hide"]
