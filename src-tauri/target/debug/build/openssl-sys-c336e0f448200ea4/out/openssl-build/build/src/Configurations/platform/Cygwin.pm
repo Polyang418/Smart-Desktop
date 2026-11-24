@@ -15,4 +15,5 @@ sub sharedname {
     $lib =~ s|^lib|cyg| if defined $lib;
     return $lib;
 }
+
 1;
