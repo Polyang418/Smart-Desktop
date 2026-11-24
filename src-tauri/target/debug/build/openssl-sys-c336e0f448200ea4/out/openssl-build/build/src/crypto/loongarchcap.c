@@ -9,6 +9,7 @@
 #include <sys/auxv.h>
 #include "loongarch_arch.h"
 
+unsigned int OPENSSL_loongarch_hwcap_P = 0;
 
 void OPENSSL_cpuid_setup(void)
 {
