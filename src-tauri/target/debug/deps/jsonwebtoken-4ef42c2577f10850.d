@@ -4,6 +4,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libjsonwebtoken-
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\algorithms.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\mod.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\ecdsa.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\eddsa.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\rsa.rs:
