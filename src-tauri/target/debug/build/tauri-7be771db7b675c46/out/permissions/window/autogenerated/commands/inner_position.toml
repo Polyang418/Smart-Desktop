@@ -3,6 +3,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-inner-position"
 commands.allow = ["inner_position"]
 
 [[permission]]

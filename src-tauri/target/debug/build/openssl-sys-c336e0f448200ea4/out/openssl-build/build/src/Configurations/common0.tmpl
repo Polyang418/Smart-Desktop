@@ -13,6 +13,7 @@
          ( map { @{$unified_info{sources}->{$_}} }
                keys %{$unified_info{sources}} ),
          $disabled{shared}
+             ? ()
              : ( map { @{$unified_info{shared_sources}->{$_}} }
                  keys %{$unified_info{shared_sources}} ),
          # Things we explicitly depend on are usually generated
