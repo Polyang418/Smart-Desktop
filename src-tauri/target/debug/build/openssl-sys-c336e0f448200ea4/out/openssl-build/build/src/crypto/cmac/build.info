@@ -1,4 +1,5 @@
 LIBS=../../libcrypto
+
 $COMMON=cmac.c
 
 SOURCE[../../libcrypto]=$COMMON

@@ -4,6 +4,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libsharded_slab-
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\macros.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\pool.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\cfg.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\sync.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\sharded-slab-0.1.7\src\clear.rs:
