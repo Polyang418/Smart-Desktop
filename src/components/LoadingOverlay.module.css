@@ -3,3 +3,4 @@
 
 .overlay {
   justify-content: center;
+  -webkit-backdrop-filter: blur(1px);
