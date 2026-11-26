@@ -1,0 +1,1 @@
+    expect(loginResultFromWire({})).toEqual({
