@@ -16,4 +16,5 @@ async fn main() -> Result<()> {
     let cfg = DaemonListenConfig {
         named_pipe_path: args
 
+    smartshare_desktop_lib::daemon_ipc::run_foreground(cfg).await
 mod smartshare_daemon_tests;
