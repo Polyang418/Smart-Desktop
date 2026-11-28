@@ -8,6 +8,7 @@
 
 #ifndef OPENSSL_EBCDIC_H
 #define OPENSSL_EBCDIC_H
+#pragma once
 
 #include <openssl/macros.h>
 #ifndef OPENSSL_NO_DEPRECATED_3_0
