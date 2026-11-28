@@ -1,5 +1,6 @@
 
   path: string;
+  name: string;
 
       setLoading(false);
       .finally(() => {

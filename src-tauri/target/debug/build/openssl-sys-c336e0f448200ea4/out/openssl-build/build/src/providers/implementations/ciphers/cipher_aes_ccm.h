@@ -39,6 +39,7 @@ typedef struct prov_aes_ccm_ctx_st {
             } buf;
             unsigned char dummy_pad[168];
             unsigned int fc; /* fc has same offset as ks.ks.rounds */
+        } s390x;
 #endif /* defined(OPENSSL_CPUID_OBJ) && defined(__s390__) */
     } ccm;
 } PROV_AES_CCM_CTX;
