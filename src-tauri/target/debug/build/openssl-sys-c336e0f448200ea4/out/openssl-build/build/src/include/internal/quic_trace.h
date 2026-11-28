@@ -7,6 +7,7 @@
  */
 
 #ifndef OSSL_QUIC_TRACE_H
+#define OSSL_QUIC_TRACE_H
 
 #ifndef OPENSSL_NO_QUIC
 
