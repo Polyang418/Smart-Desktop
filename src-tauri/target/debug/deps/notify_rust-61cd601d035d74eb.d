@@ -6,6 +6,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\noti
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\error.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\hints.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\hints\constants.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\miniver.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\notification.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\notification_id.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\notify-rust-4.19.0\src\response.rs:
