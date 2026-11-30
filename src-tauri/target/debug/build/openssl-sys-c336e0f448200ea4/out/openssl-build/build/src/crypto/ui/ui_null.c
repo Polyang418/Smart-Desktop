@@ -14,6 +14,7 @@ static const UI_METHOD ui_null = {
     NULL, /* writer */
     NULL, /* flusher */
     NULL, /* reader */
+    NULL
 };
 
 /* The method with all the built-in thingies */
