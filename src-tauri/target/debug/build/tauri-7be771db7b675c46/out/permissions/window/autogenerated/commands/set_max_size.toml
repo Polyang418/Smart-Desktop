@@ -6,5 +6,6 @@ identifier = "allow-set-max-size"
 description = "Enables the set_max_size command without any pre-configured scope."
 commands.allow = ["set_max_size"]
 
+[[permission]]
 description = "Denies the set_max_size command without any pre-configured scope."
 commands.deny = ["set_max_size"]
