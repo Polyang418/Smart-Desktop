@@ -18,5 +18,6 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\port.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\scheme.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\version.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\byte_str.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\error.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\extensions.rs:
