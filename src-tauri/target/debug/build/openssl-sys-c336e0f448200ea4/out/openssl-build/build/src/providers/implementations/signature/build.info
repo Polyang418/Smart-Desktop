@@ -18,6 +18,7 @@ IF[{- !$disabled{ec} -}]
   IF[{- !$disabled{ecx} -}]
     SOURCE[$EC_GOAL]=eddsa_sig.c
 ENDIF
+
 IF[{- !$disabled{sm2} -}]
   SOURCE[$SM2_GOAL]=sm2_sig.c
 ENDIF
