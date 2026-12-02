@@ -1,0 +1,1 @@
+      authApiFetch.mockResolvedValue(response);
