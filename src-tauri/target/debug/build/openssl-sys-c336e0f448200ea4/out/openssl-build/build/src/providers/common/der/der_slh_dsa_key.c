@@ -22,6 +22,7 @@
     size_t len;
     int nid = ossl_slh_dsa_key_get_type(key);
 
+    switch (nid) {
         CASE_OID(NID_SLH_DSA_SHA2_128s, id_slh_dsa_sha2_128s);
         CASE_OID(NID_SLH_DSA_SHA2_128f, id_slh_dsa_sha2_128f);
         CASE_OID(NID_SLH_DSA_SHA2_192s, id_slh_dsa_sha2_192s);
