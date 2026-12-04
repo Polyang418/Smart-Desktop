@@ -10,6 +10,7 @@ require platform::Windows;
 @ISA = qw(platform::Windows);
 
 # Assume someone set @INC right before loading this module
+use configdata;
 
 sub pdbext              { '.pdb' }
 
