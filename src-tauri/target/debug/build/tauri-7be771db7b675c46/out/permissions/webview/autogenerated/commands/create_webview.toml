@@ -11,3 +11,4 @@ commands.allow = ["create_webview"]
 [[permission]]
 identifier = "deny-create-webview"
 description = "Denies the create_webview command without any pre-configured scope."
+commands.deny = ["create_webview"]
