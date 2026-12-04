@@ -8,4 +8,5 @@ description = "Enables the webview_show command without any pre-configured scope
 commands.allow = ["webview_show"]
 
 [[permission]]
+description = "Denies the webview_show command without any pre-configured scope."
 commands.deny = ["webview_show"]
