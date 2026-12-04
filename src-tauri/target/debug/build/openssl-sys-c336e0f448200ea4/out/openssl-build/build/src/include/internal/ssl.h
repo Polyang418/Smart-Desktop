@@ -27,4 +27,5 @@ int SSL_CTX_is_quic(const SSL_CTX *c);
 #define TLS1_FLAGS_QUIC 0x2000
 /* Set if this is our QUIC handshake layer */
 #define TLS1_FLAGS_QUIC_INTERNAL 0x4000
+
 #endif
