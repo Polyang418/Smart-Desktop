@@ -50,5 +50,6 @@ int ossl_digest_get_approved_nid(const EVP_MD *md)
         { NID_sha3_384, OSSL_DIGEST_NAME_SHA3_384 },
         { NID_sha3_512, OSSL_DIGEST_NAME_SHA3_512 },
     };
+
     return ossl_digest_md_to_nid(md, name_to_nid, OSSL_NELEM(name_to_nid));
 }
