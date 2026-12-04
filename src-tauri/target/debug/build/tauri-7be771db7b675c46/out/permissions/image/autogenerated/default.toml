@@ -3,3 +3,4 @@
 
 [default]
 description = "Default permissions for the plugin, which enables all commands."
+permissions = ["allow-new", "allow-from-bytes", "allow-from-path", "allow-rgba", "allow-size"]
