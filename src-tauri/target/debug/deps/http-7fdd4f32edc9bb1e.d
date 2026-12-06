@@ -13,6 +13,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\response.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\status.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\mod.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\authority.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\builder.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\path.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.6.0\src\uri\port.rs:
