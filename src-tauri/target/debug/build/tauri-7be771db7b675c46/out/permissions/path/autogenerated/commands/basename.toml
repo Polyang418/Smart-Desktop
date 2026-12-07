@@ -6,6 +6,7 @@
 [[permission]]
 identifier = "allow-basename"
 description = "Enables the basename command without any pre-configured scope."
+commands.allow = ["basename"]
 
 [[permission]]
 identifier = "deny-basename"

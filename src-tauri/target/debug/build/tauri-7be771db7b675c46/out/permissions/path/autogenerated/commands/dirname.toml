@@ -9,4 +9,5 @@ commands.allow = ["dirname"]
 
 [[permission]]
 identifier = "deny-dirname"
+description = "Denies the dirname command without any pre-configured scope."
 commands.deny = ["dirname"]
