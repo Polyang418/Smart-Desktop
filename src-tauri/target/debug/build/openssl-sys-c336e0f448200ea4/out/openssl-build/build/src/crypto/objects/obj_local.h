@@ -7,6 +7,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+typedef struct name_funcs_st NAME_FUNCS;
 DEFINE_STACK_OF(NAME_FUNCS)
 DEFINE_LHASH_OF_EX(OBJ_NAME);
 DEFINE_LHASH_OF_EX(ADDED_OBJ);
