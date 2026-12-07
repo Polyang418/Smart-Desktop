@@ -10,4 +10,5 @@ commands.allow = ["available_monitors"]
 
 [[permission]]
 identifier = "deny-available-monitors"
+description = "Denies the available_monitors command without any pre-configured scope."
 commands.deny = ["available_monitors"]
