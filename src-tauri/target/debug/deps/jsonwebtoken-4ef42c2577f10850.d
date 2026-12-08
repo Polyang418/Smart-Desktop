@@ -9,6 +9,7 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\json
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\eddsa.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\crypto\rsa.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\decoding.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\encoding.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\errors.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\header.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonwebtoken-9.3.1\src\jwk.rs:
