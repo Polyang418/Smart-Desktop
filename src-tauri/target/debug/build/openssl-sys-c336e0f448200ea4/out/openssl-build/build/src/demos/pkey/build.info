@@ -28,5 +28,6 @@ INCLUDE[EVP_PKEY_DSA_paramvalidate]=../../include
 SOURCE[EVP_PKEY_DSA_paramvalidate]=EVP_PKEY_DSA_paramvalidate.c
 DEPEND[EVP_PKEY_DSA_paramvalidate]=../../libcrypto
 
+INCLUDE[EVP_PKEY_DSA_paramfromdata]=../../include
 SOURCE[EVP_PKEY_DSA_paramfromdata]=EVP_PKEY_DSA_paramfromdata.c
 DEPEND[EVP_PKEY_DSA_paramfromdata]=../../libcrypto
