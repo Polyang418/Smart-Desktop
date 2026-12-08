@@ -11,3 +11,4 @@ commands.allow = ["set_icon_with_as_template"]
 [[permission]]
 identifier = "deny-set-icon-with-as-template"
 description = "Denies the set_icon_with_as_template command without any pre-configured scope."
+commands.deny = ["set_icon_with_as_template"]
