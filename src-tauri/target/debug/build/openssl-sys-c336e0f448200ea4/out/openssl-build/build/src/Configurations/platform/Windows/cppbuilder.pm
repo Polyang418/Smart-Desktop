@@ -1,5 +1,6 @@
 package platform::Windows::cppbuilder;
 
+use vars qw(@ISA);
 
 require platform::Windows::MSVC;
 @ISA = qw(platform::Windows::MSVC);
