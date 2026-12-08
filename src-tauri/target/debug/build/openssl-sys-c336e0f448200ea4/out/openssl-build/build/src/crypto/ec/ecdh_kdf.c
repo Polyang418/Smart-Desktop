@@ -57,4 +57,5 @@ int ECDH_KDF_X9_62(unsigned char *out, size_t outlen,
 {
     return ossl_ecdh_kdf_X9_63(out, outlen, Z, Zlen, sinfo, sinfolen, md, NULL,
         NULL);
+}
 #endif
