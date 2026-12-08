@@ -17,6 +17,7 @@
         len = sizeof(ossl_der_oid_##name); \
         break
 
+int ossl_DER_w_algorithmIdentifier_SLH_DSA(WPACKET *pkt, int tag, SLH_DSA_KEY *key)
 {
     const uint8_t *alg;
     size_t len;
