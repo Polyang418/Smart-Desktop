@@ -11,3 +11,4 @@ commands.allow = ["create"]
 [[permission]]
 identifier = "deny-create"
 description = "Denies the create command without any pre-configured scope."
+commands.deny = ["create"]
