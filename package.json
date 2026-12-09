@@ -1,6 +1,7 @@
   "name": "smartshare-desktop",
   "private": true,
     "tauri:build:windows-gnu": "tauri build --target x86_64-pc-windows-gnu",
+    "tauri:build:windows-xwin": "node scripts/block-cargo-xwin-non-windows.mjs && tauri build --runner cargo-xwin --target x86_64-pc-windows-msvc",
     "tauri:build:windows-xwin-clang": "node scripts/block-cargo-xwin-non-windows.mjs && XWIN_CROSS_COMPILER=clang tauri build --runner cargo-xwin --target x86_64-pc-windows-msvc",
   "dependencies": {
     "react-router-dom": "^6.27.0"
