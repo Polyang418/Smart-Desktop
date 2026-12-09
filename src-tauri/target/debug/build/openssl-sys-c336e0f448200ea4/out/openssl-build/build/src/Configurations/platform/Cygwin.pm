@@ -6,6 +6,7 @@ use warnings;
 use vars qw(@ISA);
 
 require platform::mingw;
+@ISA = qw(platform::mingw);
 
 # Assume someone set @INC right before loading this module
 
