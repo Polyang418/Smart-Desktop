@@ -5,6 +5,7 @@
 
 [[permission]]
 identifier = "allow-inner-position"
+description = "Enables the inner_position command without any pre-configured scope."
 commands.allow = ["inner_position"]
 
 [[permission]]

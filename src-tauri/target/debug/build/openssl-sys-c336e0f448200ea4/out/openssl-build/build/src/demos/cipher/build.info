@@ -1,6 +1,7 @@
 PROGRAMS{noinst}=aesccm aesgcm aeskeywrap ariacbc
 
 INCLUDE[aesccm]=../../include
+DEPEND[aesccm]=../../libcrypto ../../libssl
 
 INCLUDE[aesgcm]=../../include
 SOURCE[aesgcm]=aesgcm.c
