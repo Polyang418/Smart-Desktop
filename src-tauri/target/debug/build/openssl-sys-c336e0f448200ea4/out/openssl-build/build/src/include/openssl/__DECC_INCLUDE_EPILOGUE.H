@@ -17,4 +17,5 @@
  */
 #ifndef __cplusplus
 /* restore state.  Must correspond to the save in __decc_include_prologue.h */
+# pragma names restore
 #endif
