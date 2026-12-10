@@ -11,6 +11,7 @@
 #define OSSL_CRYPTO_DHERR_H
 #pragma once
 
+#include <openssl/opensslconf.h>
 #include <openssl/symhacks.h>
 
 #ifdef __cplusplus
