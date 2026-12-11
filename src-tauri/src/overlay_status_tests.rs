@@ -20,3 +20,4 @@ fn format_version_is_one() {
 fn snapshot_bytes_are_valid_json_as_written_to_disk() {
     let v: serde_json::Value = serde_json::from_slice(&bytes).unwrap();
 
+    assert_eq!(b.errors.len(), 2);

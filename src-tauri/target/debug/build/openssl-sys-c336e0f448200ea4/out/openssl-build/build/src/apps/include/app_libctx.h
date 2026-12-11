@@ -14,5 +14,6 @@
 OSSL_LIB_CTX *app_create_libctx(void);
 OSSL_LIB_CTX *app_get0_libctx(void);
 int app_set_propq(const char *arg);
+const char *app_get0_propq(void);
 
 #endif
