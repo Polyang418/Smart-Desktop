@@ -10,4 +10,5 @@ commands.allow = ["set_icon"]
 
 [[permission]]
 identifier = "deny-set-icon"
+description = "Denies the set_icon command without any pre-configured scope."
 commands.deny = ["set_icon"]

@@ -13,6 +13,7 @@
  */
 
 /*
+ * The C++ compiler doesn't understand these pragmas, even though it
  * understands the corresponding command line qualifier.
  */
 #ifndef __cplusplus
