@@ -10,3 +10,4 @@ commands.allow = ["set_background_color"]
 [[permission]]
 identifier = "deny-set-background-color"
 description = "Denies the set_background_color command without any pre-configured scope."
+commands.deny = ["set_background_color"]
