@@ -4,6 +4,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-webview-position"
 description = "Enables the webview_position command without any pre-configured scope."
 commands.allow = ["webview_position"]
 
