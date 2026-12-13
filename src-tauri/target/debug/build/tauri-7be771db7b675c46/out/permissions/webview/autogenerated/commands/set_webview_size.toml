@@ -9,4 +9,5 @@ commands.allow = ["set_webview_size"]
 
 [[permission]]
 identifier = "deny-set-webview-size"
+description = "Denies the set_webview_size command without any pre-configured scope."
 commands.deny = ["set_webview_size"]
