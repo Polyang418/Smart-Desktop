@@ -1,5 +1,6 @@
 LIBS=../../libcrypto
 $ALL=seed.c seed_ecb.c seed_cbc.c seed_cfb.c seed_ofb.c
+
 SOURCE[../../libcrypto]=$ALL
 
 # When all deprecated symbols are removed, libcrypto doesn't export the
