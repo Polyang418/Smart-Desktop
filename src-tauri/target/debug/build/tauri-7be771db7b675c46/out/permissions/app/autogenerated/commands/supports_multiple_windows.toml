@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # SPDX-License-Identifier: MIT
 # Automatically generated - DO NOT EDIT!
+
 [[permission]]
 identifier = "allow-supports-multiple-windows"
 description = "Enables the supports_multiple_windows command without any pre-configured scope."
