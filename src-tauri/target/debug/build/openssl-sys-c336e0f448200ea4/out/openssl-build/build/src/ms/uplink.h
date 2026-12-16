@@ -7,6 +7,7 @@
  * https://www.openssl.org/source/license.html
  */
 
+#define APPMACROS_ONLY
 #include "applink.c"
 
 extern void *OPENSSL_UplinkTable[];
