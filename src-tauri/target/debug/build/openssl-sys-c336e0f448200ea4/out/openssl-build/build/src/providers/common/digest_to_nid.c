@@ -24,6 +24,7 @@ int ossl_digest_md_to_nid(const EVP_MD *md, const OSSL_ITEM *it, size_t it_len)
 
     if (md == NULL)
         return NID_undef;
+
     for (i = 0; i < it_len; i++)
         if (EVP_MD_is_a(md, it[i].ptr))
             return (int)it[i].id;
