@@ -10,6 +10,7 @@
 #ifndef OSSL_CRYPTO_PKCS7_H
 #define OSSL_CRYPTO_PKCS7_H
 #pragma once
+
 void ossl_pkcs7_resolve_libctx(PKCS7 *p7);
 
 void ossl_pkcs7_set0_libctx(PKCS7 *p7, OSSL_LIB_CTX *ctx);
