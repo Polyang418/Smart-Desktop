@@ -9,5 +9,6 @@
 QLOG_EVENT(connectivity, connection_started)
 QLOG_EVENT(connectivity, connection_closed)
 QLOG_EVENT(transport, parameters_set)
+QLOG_EVENT(transport, packet_sent)
 QLOG_EVENT(transport, packet_received)
 QLOG_EVENT(recovery, packet_lost)

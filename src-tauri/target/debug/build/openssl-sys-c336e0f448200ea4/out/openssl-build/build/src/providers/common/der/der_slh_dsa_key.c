@@ -35,6 +35,7 @@ int ossl_DER_w_algorithmIdentifier_SLH_DSA(WPACKET *pkt, int tag, SLH_DSA_KEY *k
         CASE_OID(NID_SLH_DSA_SHAKE_128f, id_slh_dsa_shake_128f);
         CASE_OID(NID_SLH_DSA_SHAKE_192s, id_slh_dsa_shake_192s);
         CASE_OID(NID_SLH_DSA_SHAKE_192f, id_slh_dsa_shake_192f);
+        CASE_OID(NID_SLH_DSA_SHAKE_256s, id_slh_dsa_shake_256s);
         CASE_OID(NID_SLH_DSA_SHAKE_256f, id_slh_dsa_shake_256f);
     default:
         return 0;
