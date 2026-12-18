@@ -41,6 +41,7 @@ int ossl_DER_w_algorithmIdentifier_SLH_DSA(WPACKET *pkt, int tag, SLH_DSA_KEY *k
         return 0;
     }
     return ossl_DER_w_begin_sequence(pkt, tag)
+        /* No parameters */
         && ossl_DER_w_precompiled(pkt, -1, alg, len)
         && ossl_DER_w_end_sequence(pkt, tag);
 }

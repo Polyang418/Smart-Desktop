@@ -4,6 +4,7 @@
 # Automatically generated - DO NOT EDIT!
 
 [[permission]]
+identifier = "allow-set-webview-size"
 description = "Enables the set_webview_size command without any pre-configured scope."
 commands.allow = ["set_webview_size"]
 
