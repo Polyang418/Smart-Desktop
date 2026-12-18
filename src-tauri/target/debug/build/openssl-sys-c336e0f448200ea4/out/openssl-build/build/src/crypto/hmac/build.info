@@ -15,6 +15,7 @@ IF[{- !$disabled{asm} -}]
     $HMACDEF=$HMACDEF_{- $target{asm_arch} -}
   ENDIF
 ENDIF
+
 DEFINE[../../libcrypto]=$HMACDEF
 DEFINE[../../providers/libfips.a]=$HMACDEF
 
