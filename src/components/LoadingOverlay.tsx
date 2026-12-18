@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 type LoadingOverlayProps = {
+  active: boolean;
 
 export function LoadingOverlay({
   children,

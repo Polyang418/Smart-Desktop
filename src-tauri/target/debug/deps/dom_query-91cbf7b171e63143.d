@@ -6,6 +6,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libdom_query-91c
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\css.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\document.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\dom_tree.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\dom_tree\helpers.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\dom_tree\ops.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dom_query-0.30.0\src\dom_tree\traversal.rs:
