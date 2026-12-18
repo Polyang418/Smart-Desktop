@@ -13,3 +13,4 @@ cargo:rustc-cfg=os_str_bytes
 cargo:rustc-cfg=absolute_path
 cargo:rustc-cfg=os_string_pathbuf_leak
 cargo:rustc-cfg=path_add_extension
+cargo:rustc-cfg=pathbuf_const_new
