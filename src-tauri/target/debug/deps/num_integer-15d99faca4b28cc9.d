@@ -4,3 +4,4 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libnum_integer-1
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\num-integer-0.1.47\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\num-integer-0.1.47\src\roots.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\num-integer-0.1.47\src\average.rs:
