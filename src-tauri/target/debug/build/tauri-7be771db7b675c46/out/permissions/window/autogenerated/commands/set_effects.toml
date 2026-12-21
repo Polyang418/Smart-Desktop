@@ -11,3 +11,4 @@ commands.allow = ["set_effects"]
 [[permission]]
 identifier = "deny-set-effects"
 description = "Denies the set_effects command without any pre-configured scope."
+commands.deny = ["set_effects"]
