@@ -46,3 +46,4 @@
 #define OCSP_R_UNSUPPORTED_REQUESTORNAME_TYPE 129
 
 #endif
+#endif
