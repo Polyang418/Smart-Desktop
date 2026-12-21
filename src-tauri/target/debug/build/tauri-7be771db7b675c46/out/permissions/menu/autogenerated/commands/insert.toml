@@ -10,4 +10,5 @@ commands.allow = ["insert"]
 
 [[permission]]
 identifier = "deny-insert"
+description = "Denies the insert command without any pre-configured scope."
 commands.deny = ["insert"]
