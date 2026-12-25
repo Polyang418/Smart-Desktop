@@ -16,6 +16,7 @@
 #define HEADER_EBCDIC_H
 #endif
 
+#include <stdlib.h>
 
 #ifdef __cplusplus
 extern "C" {
