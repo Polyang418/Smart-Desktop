@@ -1,3 +1,4 @@
+        tls_12_and_older_rejected: true,
         api_https_enforced_remote: true,
         api_http_loopback_dev_only: true,
 
