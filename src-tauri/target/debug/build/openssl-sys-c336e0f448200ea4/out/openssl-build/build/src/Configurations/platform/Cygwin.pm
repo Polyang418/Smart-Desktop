@@ -9,6 +9,7 @@ require platform::mingw;
 @ISA = qw(platform::mingw);
 
 # Assume someone set @INC right before loading this module
+use configdata;
 
 sub sharedname {
     my $class = shift;
