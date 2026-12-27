@@ -5,6 +5,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\thiserror_impl-6
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\ast.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\attr.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\expand.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\fallback.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\fmt.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-impl-2.0.21\src\generics.rs:
