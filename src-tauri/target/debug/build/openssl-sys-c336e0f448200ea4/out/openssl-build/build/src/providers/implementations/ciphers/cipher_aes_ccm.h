@@ -18,6 +18,7 @@ typedef struct prov_aes_ccm_ctx_st {
         OSSL_UNION_ALIGN;
         /*-
          * Padding is chosen so that s390x.kmac.k overlaps with ks.ks and
+         * fc with ks.ks.rounds. Remember that on s390x, an AES_KEY's
          * rounds field is used to store the function code and that the key
          * schedule is not stored (if aes hardware support is detected).
          */
