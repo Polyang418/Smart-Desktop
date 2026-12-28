@@ -20,6 +20,7 @@ IMPLEMENT_quic_meth_func(OSSL_QUIC_ANY_VERSION,
     ssl_undefined_function,
     ossl_quic_connect, ssl3_undef_enc_method)
 
+IMPLEMENT_quic_meth_func(OSSL_QUIC_ANY_VERSION,
     OSSL_QUIC_server_method,
     ossl_quic_accept,
     ssl_undefined_function, ssl3_undef_enc_method)

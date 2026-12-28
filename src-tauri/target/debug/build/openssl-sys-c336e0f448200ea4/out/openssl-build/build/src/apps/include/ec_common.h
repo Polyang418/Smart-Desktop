@@ -20,3 +20,4 @@ static const char *asn1_encoding_options[] = {
     "explicit",
     NULL
 };
+#endif
