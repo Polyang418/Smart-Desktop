@@ -12,3 +12,4 @@ C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\eras
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\erased-serde-0.4.11\src\map.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\erased-serde-0.4.11\src\sealed.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\erased-serde-0.4.11\src\ser.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\erased-serde-0.4.11\src\private.rs:
