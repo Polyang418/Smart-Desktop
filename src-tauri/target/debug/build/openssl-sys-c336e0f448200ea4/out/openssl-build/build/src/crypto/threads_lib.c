@@ -20,6 +20,7 @@ void OPENSSL_fork_parent(void)
 }
 
 void OPENSSL_fork_child(void)
+{
 }
 
 #endif
