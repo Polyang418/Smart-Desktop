@@ -6,6 +6,7 @@ D:\workspace\smartshare-desktop-app\src-tauri\target\debug\deps\libdigest-565a9f
 
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\lib.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\block_api.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\block_api\ct_variable.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros\fixed.rs:
 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\digest-0.11.3\src\buffer_macros\variable.rs:
