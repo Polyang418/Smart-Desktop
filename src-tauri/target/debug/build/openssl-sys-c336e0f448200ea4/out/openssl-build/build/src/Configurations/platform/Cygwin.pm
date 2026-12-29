@@ -2,6 +2,7 @@ package platform::Cygwin;
 
 use strict;
 use warnings;
+use Carp;
 
 use vars qw(@ISA);
 
