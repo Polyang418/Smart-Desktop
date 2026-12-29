@@ -5,6 +5,7 @@
 
 [[permission]]
 identifier = "allow-dirname"
+description = "Enables the dirname command without any pre-configured scope."
 commands.allow = ["dirname"]
 
 [[permission]]
