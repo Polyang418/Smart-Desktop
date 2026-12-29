@@ -1,1 +1,17 @@
+<!DOCTYPE html>
+  <title>Sign in — SmartShare</title>
+    *, *::before, *::after { box-sizing: border-box; }
     }
+    .page { width: 100%; max-width: 28rem; margin: 0 auto; }
+    }
+    input {
+      width: 100%; margin-top: 0.25rem; padding: 0.5rem 0.75rem;
+  </style>
+    <div class="header">
+      <h1>Sign in to your account</h1>
+      <p class="tagline">Secure file sharing and collaboration platform</p>
+      <p class="desktop-hint">Signing in to <strong>{{API_HOST}}</strong> for SmartShare Desktop.</p>
+      <div id="err-box" class="err-box"></div>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
+        <button type="submit">Sign in</button>
+  {{ERROR_SCRIPT}}

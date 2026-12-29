@@ -1,1 +1,2 @@
 static OSSL_FUNC_keymgmt_gen_fn x25519_gen;
+            const unsigned char *pa = key1->haspubkey ? key1->pubkey : NULL;

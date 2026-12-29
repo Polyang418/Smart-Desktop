@@ -1,1 +1,2 @@
     ID_Ed25519ph,
+ * and ed25519_verify())

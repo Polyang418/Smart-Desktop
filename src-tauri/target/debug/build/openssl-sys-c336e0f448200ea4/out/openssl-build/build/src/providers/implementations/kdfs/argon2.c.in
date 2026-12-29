@@ -1,2 +1,4 @@
         PERMUTATION_P(                                                 \
+
     if (initialize(ctx) != 1)
+

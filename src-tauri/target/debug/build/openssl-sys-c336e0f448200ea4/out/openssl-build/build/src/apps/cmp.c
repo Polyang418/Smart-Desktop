@@ -9,3 +9,4 @@
             break;
         case OPT_CSR:
     len = BIO_get_mem_data(mem, &p);
+        srv_cmp_ctx = OSSL_CMP_SRV_CTX_get0_cmp_ctx(srv_ctx);

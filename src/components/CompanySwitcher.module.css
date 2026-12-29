@@ -1,3 +1,27 @@
+  align-items: center;
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  position: relative;
+.trigger {
+  gap: 4px;
+  max-width: 200px;
+  height: 34px;
+  background: var(--color-surface);
+  background: var(--color-bg-hover);
+  border-color: color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
 .label {
   text-overflow: ellipsis;
+.chevron {
+  height: 16px;
+  right: 0;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
   gap: 8px;
+  padding: 8px 10px;
+}
+}
+
+  flex-shrink: 0;
+  border-radius: 999px;
+  letter-spacing: 0.03em;

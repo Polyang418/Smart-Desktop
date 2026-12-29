@@ -1,1 +1,2 @@
+	rex(\@opcode,$src,$dst);
 #

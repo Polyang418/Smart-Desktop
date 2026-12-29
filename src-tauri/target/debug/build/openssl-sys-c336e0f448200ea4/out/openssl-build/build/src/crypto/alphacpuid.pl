@@ -1,1 +1,2 @@
+.globl	OPENSSL_instrument_bus
 OPENSSL_instrument_bus:
